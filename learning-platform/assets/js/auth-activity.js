@@ -329,7 +329,7 @@
     if (mark && logoUrl) {
       var img = document.createElement("img");
       img.src = logoUrl;
-      img.alt = "نشان راه دانش";
+      img.alt = "نشان مسیر دانش";
       img.decoding = "async";
       mark.replaceChildren(img);
     }
@@ -350,7 +350,7 @@
     modal.innerHTML =
       '<section class="rd-dialog" role="dialog" aria-modal="true" aria-labelledby="rdModalTitle">' +
         '<button class="rd-close" type="button" aria-label="بستن">×</button>' +
-        '<div class="rd-dialog-top"><img class="rd-dialog-logo" src="' + logoUrl + '" alt=""><div><h2 id="rdModalTitle">حساب راه دانش</h2><p>پیشرفت و یادداشت‌هایت را نگه دار.</p></div></div>' +
+        '<div class="rd-dialog-top"><img class="rd-dialog-logo" src="' + logoUrl + '" alt=""><div><h2 id="rdModalTitle">حساب مسیر دانش</h2><p>پیشرفت و یادداشت‌هایت را نگه دار.</p></div></div>' +
         '<div class="rd-tabs"><button id="rdTabSignIn" type="button" class="active">ورود</button><button id="rdTabSignUp" type="button">ثبت‌نام</button></div>' +
         '<form id="rdAuthForm">' +
           '<label class="rd-field" id="rdNameWrap" hidden>نام و نام خانوادگی<input id="rdDisplayName" autocomplete="name" maxlength="80" placeholder="مثلاً احمد آبکیان"></label>' +
@@ -575,7 +575,7 @@
   }
   function init() {
     assetRoot = scriptAssetRoot();
-    logoUrl = new URL("images/rah-danesh-logo.webp", assetRoot).href;
+    logoUrl = new URL("images/masir-danesh-logo.webp", assetRoot).href;
     buildAccountUI();
     updateAccountButton();
     document.addEventListener("click", handleTrackedClick);

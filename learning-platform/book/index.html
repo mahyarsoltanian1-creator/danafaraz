@@ -148,12 +148,12 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 }
 
 </style>
-<link rel="icon" type="image/webp" href="../assets/images/rah-danesh-logo.webp">
+<link rel="icon" type="image/webp" href="../assets/images/masir-danesh-logo.webp">
 <link rel="stylesheet" href="../assets/css/brand-system.css?v=1">
 </head>
-<title>راه دانش | محیط اختصاصی کتاب</title>
+<title>مسیر دانش | محیط اختصاصی کتاب</title>
 <body>
-<header class="topbar wrap"><nav class="nav"><div class="brand"><div class="brand-mark"><img src="../assets/images/rah-danesh-logo.webp" alt="نشان راه دانش"></div><div>راهِ دانش<small>محیط اختصاصی کتاب درسی</small></div></div><div class="nav-actions"><a class="back-link" id="backGrade" href="../grades/">بازگشت به پایه</a><span class="nav-tag">درس‌نامه و فصل‌ها</span></div></nav></header>
+<header class="topbar wrap"><nav class="nav"><div class="brand"><div class="brand-mark"><img src="../assets/images/masir-danesh-logo.webp" alt="نشان مسیر دانش"></div><div>مسیر دانش<small>محیط اختصاصی کتاب درسی</small></div></div><div class="nav-actions"><a class="back-link" id="backGrade" href="../grades/">بازگشت به پایه</a><span class="nav-tag">درس‌نامه و فصل‌ها</span></div></nav></header>
 <main class="wrap">
 <section class="hero"><div class="eyebrow"><span></span> محیط اختصاصی کتاب</div><h1 id="bookTitle">کتاب درسی</h1><p id="bookIntro">فصل‌ها، آموزش مفهومی و نکات تکمیلی این کتاب</p><section class="theme-picker" aria-label="تنظیم رنگ پس‌زمینه"><div class="theme-picker-title">رنگ پس‌زمینه را انتخاب کن</div><div class="theme-options">
 <button class="theme-option" data-theme-choice="light" aria-pressed="false"><i class="theme-dot" style="background:#fff"></i> سفید</button>
@@ -169,7 +169,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <article class="chapter-detail hidden" id="chapterDetail" aria-live="polite"></article>
 <div class="note" id="sourceNote">درس‌نامه‌ها بر اساس منابع آموزشی و PDF رسمی کتاب تکمیل می‌شوند. متن توضیحات با بیان آموزشی مستقل نوشته خواهد شد.</div>
 </section>
-</main><footer class="wrap">راه دانش <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
+</main><footer class="wrap">مسیر دانش <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
 <script src="../data/course-content.js?v=20261203-17"></script>
 <script src="../data/lesson-enhancements.js?v=20261203-17"></script>
 <script src="../data/grade10-content.js?v=20261204-2"></script>
@@ -186,7 +186,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 (function(){
 const qs=new URLSearchParams(location.search),grade=Number(qs.get("g")),slug=qs.get("b")||"",title=qs.get("t")||"کتاب درسی",branch=qs.get("branch")||"";
 const names={1:"اول",2:"دوم",3:"سوم",4:"چهارم",5:"پنجم",6:"ششم",7:"هفتم",8:"هشتم",9:"نهم",10:"دهم",11:"یازدهم",12:"دوازدهم"};
-document.title="راه دانش | "+title;
+document.title="مسیر دانش | "+title;
 document.getElementById("bookTitle").textContent=title;
 document.getElementById("crumbBook").textContent=title;
 document.getElementById("crumbGrade").textContent="پایهٔ "+(names[grade]||"نامشخص");
@@ -693,7 +693,7 @@ document.querySelector(".course-breadcrumb").append(document.createTextNode("  �
 const chapter=course.chapters[index];
 const unitLabel=chapter.isSupplementary?"مطالعه و مرور":(course.unitLabel==="درس"?"درس "+(index+1):"فصل "+(index+1));
 document.getElementById("bookIntro").textContent=unitLabel+" · "+chapter.title+" · توضیحات چندبخشی، مثال و خودآزمایی";
-document.title="راه دانش | "+course.name+" | "+unitLabel;
+document.title="مسیر دانش | "+course.name+" | "+unitLabel;
 renderDetail(chapter,index);
 }
 function makeLearningPanel(title,items,kind){
@@ -737,12 +737,12 @@ print.addEventListener("click",()=>{
  window.addEventListener("afterprint",reset,{once:true});
  window.print();
 });
-const source=document.createElement("a");source.className="deep-source-link";source.href=extra.sourceUrl||"#";source.target="_blank";source.rel="noopener noreferrer";source.textContent=extra.sourceUrl?"منبع رسمیِ تطبیق سرفصل‌ها":"مطالب تألیفی راه دانش";toolbar.append(titleBox,source,print);wrap.appendChild(toolbar);
+const source=document.createElement("a");source.className="deep-source-link";source.href=extra.sourceUrl||"#";source.target="_blank";source.rel="noopener noreferrer";source.textContent=extra.sourceUrl?"منبع رسمیِ تطبیق سرفصل‌ها":"مطالب تألیفی مسیر دانش";toolbar.append(titleBox,source,print);wrap.appendChild(toolbar);
 extra.pages.forEach((page,index)=>{
  const article=document.createElement("article");article.className="deep-print-page";
  const top=document.createElement("div");top.className="deep-page-top";
  const number=document.createElement("span");number.className="deep-page-number";number.textContent=String(index+1);
- const label=document.createElement("span");label.className="deep-page-label";label.textContent="راه دانش · "+(extra.documentLabel||(key.includes("gifted")?"دفتر استعداد درخشان":"درس‌نامهٔ تکمیلی"));
+ const label=document.createElement("span");label.className="deep-page-label";label.textContent="مسیر دانش · "+(extra.documentLabel||(key.includes("gifted")?"دفتر استعداد درخشان":"درس‌نامهٔ تکمیلی"));
  top.append(number,label);article.appendChild(top);
  const h=document.createElement("h4");h.textContent=page.title||("بخش "+(index+1));article.appendChild(h);
  (page.paragraphs||[]).forEach(text=>{
@@ -894,7 +894,7 @@ detail.classList.remove("hidden");
 if(course){
 document.getElementById("bookTitle").textContent=course.name;
 document.getElementById("crumbBook").textContent=course.name;
-document.title="راه دانش | "+course.name;
+document.title="مسیر دانش | "+course.name;
 document.getElementById("bookIntro").textContent=(course.unitLabel==="درس"?"فهرست درس‌ها و درس‌نامه‌های مستقل ":"فهرست فصل‌ها و درس‌نامه‌های مستقل ")+course.name;
 if(course.edition){const meta=document.createElement("div");meta.className="note";meta.textContent=course.edition+" · "+course.sourcePageNote;document.querySelector(".course-breadcrumb").after(meta);}
 const requestedUnit=Number(qs.get("unit"));

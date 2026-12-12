@@ -1,4 +1,4 @@
-// گسترش آموزشی راه دانش: هدف‌ها، پیش‌نیازها، نکات کلیدی، توضیحات چندلایه و راهنمای تصویر
+// گسترش آموزشی مسیر دانش: هدف‌ها، پیش‌نیازها، نکات کلیدی، توضیحات چندلایه و راهنمای تصویر
 window.RahDaneshEnhancements = {
   "8-math": [
     {
@@ -186,8 +186,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/inscribed-polygons.svg",
         "alt": "دایرهٔ محاط در چندضلعی",
         "caption": "دایره با ضلع‌های چندضلعی مماس است و شعاع تا نقطهٔ تماس عمود بر ضلع است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -682,8 +682,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/inscribed-polygons.svg",
         "alt": "دایرهٔ محاط در چندضلعی",
         "caption": "دایره با ضلع‌های چندضلعی مماس است و شعاع تا نقطهٔ تماس عمود بر ضلع است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -923,8 +923,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/atom-model.svg",
         "alt": "مدل شماتیک اتم",
         "caption": "مدل آموزشی برای نمایش هسته و الکترون‌ها؛ اندازه‌ها و فاصله‌ها واقعی نیستند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -1011,8 +1011,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/neuron-path.svg",
         "alt": "ساختار سادهٔ نورون",
         "caption": "دندریت‌ها پیام را دریافت می‌کنند و آکسون آن را به سوی پایانه‌ها می‌برد.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -1099,8 +1099,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/neuron-path.svg",
         "alt": "ساختار سادهٔ نورون",
         "caption": "دندریت‌ها پیام را دریافت می‌کنند و آکسون آن را به سوی پایانه‌ها می‌برد.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -1427,8 +1427,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/circuit-basics.svg",
         "alt": "مدار الکتریکی بسته",
         "caption": "در مدار بسته، مسیر رسانا پیوسته است؛ این فقط یک مدل مفهومی کم‌خطر است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -2157,8 +2157,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/atom-model.svg",
         "alt": "مدل شماتیک اتم",
         "caption": "مدل آموزشی برای نمایش هسته و الکترون‌ها؛ اندازه‌ها و فاصله‌ها واقعی نیستند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -2405,8 +2405,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/water-cycle.svg",
         "alt": "چرخهٔ آب در طبیعت",
         "caption": "تبخیر، تراکم، بارش، رواناب و نفوذ آب بخش‌های پیوستهٔ چرخهٔ آب‌اند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -2813,8 +2813,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/cell-comparison.svg",
         "alt": "مقایسهٔ سلول گیاهی و جانوری",
         "caption": "هر دو نوع سلول غشا، سیتوپلاسم و هسته دارند؛ دیواره و کلروپلاست از ویژگی‌های شاخص سلول گیاهی‌اند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -5828,8 +5828,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/atom-model.svg",
         "alt": "مدل شماتیک اتم",
         "caption": "مدل آموزشی برای نمایش هسته و الکترون‌ها؛ اندازه‌ها و فاصله‌ها واقعی نیستند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -6396,8 +6396,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/moon-phases.svg",
         "alt": "فازهای اصلی ماه",
         "caption": "فاز ماه به بخش روشنِ قابل مشاهده از زمین بستگی دارد.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -10917,8 +10917,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/inscribed-polygons.svg",
         "alt": "دایرهٔ محاط در چندضلعی",
         "caption": "دایره با ضلع‌های چندضلعی مماس است و شعاع تا نقطهٔ تماس عمود بر ضلع است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -11285,8 +11285,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/inscribed-polygons.svg",
         "alt": "دایرهٔ محاط در چندضلعی",
         "caption": "دایره با ضلع‌های چندضلعی مماس است و شعاع تا نقطهٔ تماس عمود بر ضلع است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -11475,8 +11475,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/inscribed-polygons.svg",
         "alt": "دایرهٔ محاط در چندضلعی",
         "caption": "دایره با ضلع‌های چندضلعی مماس است و شعاع تا نقطهٔ تماس عمود بر ضلع است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -11843,8 +11843,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/inscribed-polygons.svg",
         "alt": "دایرهٔ محاط در چندضلعی",
         "caption": "دایره با ضلع‌های چندضلعی مماس است و شعاع تا نقطهٔ تماس عمود بر ضلع است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -12213,8 +12213,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/inscribed-polygons.svg",
         "alt": "دایرهٔ محاط در چندضلعی",
         "caption": "دایره با ضلع‌های چندضلعی مماس است و شعاع تا نقطهٔ تماس عمود بر ضلع است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -12463,8 +12463,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/atom-model.svg",
         "alt": "مدل شماتیک اتم",
         "caption": "مدل آموزشی برای نمایش هسته و الکترون‌ها؛ اندازه‌ها و فاصله‌ها واقعی نیستند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -12711,8 +12711,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/cell-comparison.svg",
         "alt": "مقایسهٔ سلول گیاهی و جانوری",
         "caption": "هر دو نوع سلول غشا، سیتوپلاسم و هسته دارند؛ دیواره و کلروپلاست از ویژگی‌های شاخص سلول گیاهی‌اند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -12779,8 +12779,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/water-cycle.svg",
         "alt": "چرخهٔ آب در طبیعت",
         "caption": "تبخیر، تراکم، بارش، رواناب و نفوذ آب بخش‌های پیوستهٔ چرخهٔ آب‌اند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -12909,8 +12909,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/atom-model.svg",
         "alt": "مدل شماتیک اتم",
         "caption": "مدل آموزشی برای نمایش هسته و الکترون‌ها؛ اندازه‌ها و فاصله‌ها واقعی نیستند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -12977,8 +12977,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/neuron-path.svg",
         "alt": "ساختار سادهٔ نورون",
         "caption": "دندریت‌ها پیام را دریافت می‌کنند و آکسون آن را به سوی پایانه‌ها می‌برد.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -13105,8 +13105,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/circuit-basics.svg",
         "alt": "مدار الکتریکی بسته",
         "caption": "در مدار بسته، مسیر رسانا پیوسته است؛ این فقط یک مدل مفهومی کم‌خطر است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -13293,8 +13293,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/neuron-path.svg",
         "alt": "ساختار سادهٔ نورون",
         "caption": "دندریت‌ها پیام را دریافت می‌کنند و آکسون آن را به سوی پایانه‌ها می‌برد.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -13423,8 +13423,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/atom-model.svg",
         "alt": "مدل شماتیک اتم",
         "caption": "مدل آموزشی برای نمایش هسته و الکترون‌ها؛ اندازه‌ها و فاصله‌ها واقعی نیستند.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
@@ -13671,8 +13671,8 @@ window.RahDaneshEnhancements = {
         "src": "../assets/images/circuit-basics.svg",
         "alt": "مدار الکتریکی بسته",
         "caption": "در مدار بسته، مسیر رسانا پیوسته است؛ این فقط یک مدل مفهومی کم‌خطر است.",
-        "credit": "تصویرسازی اختصاصی راه دانش",
-        "license": "تصویرسازی اختصاصی راه دانش",
+        "credit": "تصویرسازی اختصاصی مسیر دانش",
+        "license": "تصویرسازی اختصاصی مسیر دانش",
         "source": "",
         "external": false
       },
