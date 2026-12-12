@@ -463,7 +463,10 @@
       result = await supabaseClient.auth.signUp({
         email: email,
         password: password,
-        options: { data: { display_name: displayName } }
+        options: {
+          data: { display_name: displayName },
+          emailRedirectTo: window.location.origin + "/welcome-demo/learning-platform/"
+        }
       });
       if (!result.error && !result.data.session) {
         message(status, "ثبت‌نام انجام شد. ایمیلت را برای تأیید حساب بررسی کن؛ سپس وارد شو.", false);
