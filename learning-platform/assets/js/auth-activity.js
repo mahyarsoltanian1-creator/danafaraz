@@ -1,0 +1,593 @@
+(function () {
+  "use strict";
+
+  var CONFIG = window.RAH_DANESH_CONFIG || {};
+  var STORE = "rah-danesh-v1:";
+  var supabaseClient = null;
+  var activeSession = null;
+  var authMode = "signin";
+  var lastInteraction = "";
+  var noteObserver = null;
+  var assetRoot = "";
+  var logoUrl = "";
+
+  function safeRead(key, fallback) {
+    try {
+      var value = localStorage.getItem(STORE + key);
+      return value ? JSON.parse(value) : fallback;
+    } catch (error) { return fallback; }
+  }
+  function safeWrite(key, value) {
+    try { localStorage.setItem(STORE + key, JSON.stringify(value)); return true; }
+    catch (error) { return false; }
+  }
+  function id() {
+    if (window.crypto && typeof crypto.randomUUID === "function") return crypto.randomUUID();
+    return "rd-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
+  }
+  function guestProfile() {
+    var guest = safeRead("guest-profile", null);
+    if (!guest || !guest.id) {
+      guest = { id: "guest-" + id(), name: "کاربر مهمان", guest: true };
+      safeWrite("guest-profile", guest);
+    }
+    return guest;
+  }
+  function currentUser() {
+    if (activeSession && activeSession.user) {
+      var u = activeSession.user;
+      return {
+        id: u.id,
+        name: (u.user_metadata && (u.user_metadata.display_name || u.user_metadata.full_name)) || u.email || "کاربر",
+        email: u.email || "",
+        guest: false
+      };
+    }
+    return guestProfile();
+  }
+  function isCloudReady() {
+    return typeof CONFIG.supabaseUrl === "string" &&
+      typeof CONFIG.supabaseAnonKey === "string" &&
+      /^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(CONFIG.supabaseUrl) &&
+      CONFIG.supabaseAnonKey.length > 20;
+  }
+  function scriptAssetRoot() {
+    var scripts = Array.prototype.slice.call(document.scripts);
+    var script = scripts.find(function (item) { return item.src && item.src.indexOf("auth-activity.js") !== -1; });
+    if (!script) return "";
+    return new URL("../", script.src).href;
+  }
+  function resourceKey() {
+    var params = Array.from(new URLSearchParams(location.search).entries()).sort(function (a, b) {
+      return a[0].localeCompare(b[0]);
+    });
+    return location.pathname + (params.length ? "?" + new URLSearchParams(params).toString() : "");
+  }
+  function isLessonPage() {
+    var p = new URLSearchParams(location.search);
+    return p.has("g") && p.has("b") && p.has("unit");
+  }
+  function pageTitle() {
+    var book = document.getElementById("bookTitle");
+    var heading = document.querySelector("#chapterDetail h3");
+    var parts = [];
+    if (book && book.textContent.trim()) parts.push(book.textContent.trim());
+    if (heading && heading.textContent.trim()) parts.push(heading.textContent.trim());
+    return parts.join(" — ") || document.title || "صفحهٔ آموزشی";
+  }
+  function message(el, text, isError) {
+    if (!el) return;
+    el.textContent = text || "";
+    el.classList.toggle("error", !!isError);
+  }
+  function eventRecord(type, details) {
+    var user = currentUser();
+    var row = {
+      event_type: type,
+      resource_key: resourceKey(),
+      title: pageTitle(),
+      page_url: location.href,
+      details: details || {},
+      client_timezone: (Intl.DateTimeFormat().resolvedOptions().timeZone || "unknown"),
+      client_occurred_at: new Date().toISOString()
+    };
+    if (user.guest) {
+      var localEvents = safeRead("events:" + user.id, []);
+      localEvents.push(Object.assign({ id: id(), display_name: user.name }, row));
+      safeWrite("events:" + user.id, localEvents.slice(-500));
+      return;
+    }
+    row.user_id = user.id;
+    row.display_name = user.name;
+    var pending = safeRead("pending-events:" + user.id, []);
+    pending.push(Object.assign({ local_id: id() }, row));
+    safeWrite("pending-events:" + user.id, pending.slice(-150));
+    flushEvents();
+  }
+  async function flushEvents() {
+    if (!supabaseClient || !activeSession || !activeSession.user) return;
+    var userId = activeSession.user.id;
+    var key = "pending-events:" + userId;
+    var pending = safeRead(key, []);
+    if (!pending.length) return;
+    var batch = pending.slice(0, 40);
+    var rows = batch.map(function (item) {
+      return {
+        user_id: userId,
+        display_name: item.display_name,
+        event_type: item.event_type,
+        resource_key: item.resource_key,
+        title: item.title,
+        page_url: item.page_url,
+        details: item.details || {},
+        client_timezone: item.client_timezone,
+        client_occurred_at: item.client_occurred_at
+      };
+    });
+    var result = await supabaseClient.from("activity_events").insert(rows);
+    if (!result.error) {
+      var done = new Set(batch.map(function (item) { return item.local_id; }));
+      safeWrite(key, pending.filter(function (item) { return !done.has(item.local_id); }));
+      if (pending.length > batch.length) flushEvents();
+    }
+  }
+  function localProgressKey(user, key) { return "progress:" + user.id + ":" + key; }
+  function saveProgress(override) {
+    if (!isLessonPage()) return;
+    var user = currentUser();
+    var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    var data = {
+      resource_key: resourceKey(),
+      page_url: location.href,
+      title: pageTitle(),
+      scroll_y: Math.max(0, Math.round(window.scrollY || 0)),
+      scroll_ratio: Math.max(0, Math.min(1, (window.scrollY || 0) / maxScroll)),
+      last_interaction: override && override.last_interaction !== undefined ? override.last_interaction : lastInteraction,
+      last_opened_at: new Date().toISOString()
+    };
+    safeWrite(localProgressKey(user, data.resource_key), data);
+    safeWrite("last-progress:" + user.id, data);
+    if (supabaseClient && activeSession && !user.guest) {
+      var row = Object.assign({ user_id: user.id }, data);
+      supabaseClient.from("learning_progress").upsert(row, { onConflict: "user_id,resource_key" });
+    }
+  }
+  async function getSavedProgress(key) {
+    var user = currentUser();
+    var local = safeRead(localProgressKey(user, key), null);
+    if (supabaseClient && activeSession && !user.guest) {
+      var result = await supabaseClient.from("learning_progress").select("*")
+        .eq("user_id", user.id).eq("resource_key", key).maybeSingle();
+      if (!result.error && result.data) return result.data;
+    }
+    return local;
+  }
+  async function loadNote(panel, key) {
+    var user = currentUser();
+    var area = panel.querySelector("textarea");
+    var status = panel.querySelector(".rd-note-status");
+    var local = safeRead("note:" + user.id + ":" + key, "");
+    area.value = typeof local === "string" ? local : "";
+    if (supabaseClient && activeSession && !user.guest) {
+      var result = await supabaseClient.from("study_notes").select("body,updated_at")
+        .eq("user_id", user.id).eq("note_key", key).maybeSingle();
+      if (!result.error && result.data) {
+        area.value = result.data.body || "";
+        safeWrite("note:" + user.id + ":" + key, area.value);
+        message(status, "یادداشت از حساب ابری بازیابی شد · " + new Date(result.data.updated_at).toLocaleString("fa-IR"));
+        return;
+      }
+    }
+    message(status, local ? "یادداشت این درس روی همین مرورگر ذخیره شده است." : "یادداشت هنوز ثبت نشده است.");
+  }
+  async function saveNote(panel) {
+    var user = currentUser();
+    var area = panel.querySelector("textarea");
+    var status = panel.querySelector(".rd-note-status");
+    var key = panel.dataset.resourceKey;
+    var body = area.value.trim();
+    safeWrite("note:" + user.id + ":" + key, body);
+    if (supabaseClient && activeSession && !user.guest) {
+      var row = {
+        user_id: user.id,
+        note_key: key,
+        page_url: location.href,
+        title: pageTitle(),
+        body: body
+      };
+      var result = await supabaseClient.from("study_notes").upsert(row, { onConflict: "user_id,note_key" });
+      if (result.error) {
+        message(status, "نسخهٔ همین مرورگر ذخیره شد؛ همگام‌سازی ابری انجام نشد. اتصال را بررسی کن.", true);
+      } else {
+        message(status, "یادداشت در حساب کاربری ذخیره شد · " + new Date().toLocaleString("fa-IR"));
+      }
+    } else {
+      message(status, "یادداشت روی همین مرورگر ذخیره شد. برای همگام‌سازی بین دستگاه‌ها، حساب ابری را فعال کن.");
+    }
+    eventRecord("note_saved", { note_length: body.length });
+  }
+  function mountNotesPanel() {
+    var detail = document.getElementById("chapterDetail");
+    if (!detail || detail.classList.contains("hidden") || !detail.querySelector("h3")) return;
+    var key = resourceKey();
+    if (detail.dataset.rdNotesKey === key && detail.querySelector(".rd-notes")) return;
+    var old = detail.querySelector(".rd-notes");
+    if (old) old.remove();
+    detail.dataset.rdNotesKey = key;
+    var panel = document.createElement("section");
+    panel.className = "rd-notes";
+    panel.dataset.resourceKey = key;
+    var heading = document.createElement("h4");
+    heading.textContent = "یادداشت‌های من برای این درس";
+    var sub = document.createElement("p");
+    sub.textContent = "یادداشت‌ها به همین کتاب و همین فصل متصل می‌شوند؛ دفعهٔ بعد دوباره در همین صفحه در دسترس‌اند.";
+    var area = document.createElement("textarea");
+    area.setAttribute("aria-label", "یادداشت‌های شخصی این درس");
+    area.placeholder = "نکته‌ها، سؤال‌ها یا خلاصهٔ خودت را اینجا بنویس...";
+    var footer = document.createElement("div");
+    footer.className = "rd-notes-footer";
+    var status = document.createElement("span");
+    status.className = "rd-note-status";
+    status.setAttribute("role", "status");
+    var save = document.createElement("button");
+    save.type = "button";
+    save.className = "rd-note-save";
+    save.textContent = "ذخیرهٔ یادداشت";
+    save.addEventListener("click", function () { saveNote(panel); });
+    footer.append(status, save);
+    panel.append(heading, sub, area, footer);
+    detail.appendChild(panel);
+    loadNote(panel, key);
+  }
+  async function restoreLessonProgress() {
+    if (!isLessonPage()) return;
+    var saved = await getSavedProgress(resourceKey());
+    if (!saved) return;
+    lastInteraction = saved.last_interaction || "";
+    window.setTimeout(function () {
+      var summaries = Array.prototype.slice.call(document.querySelectorAll("#chapterDetail .lesson-check summary, #chapterDetail .deep-page-question summary"));
+      if (lastInteraction) {
+        var match = summaries.find(function (s) { return s.textContent.trim() === lastInteraction; });
+        if (match) {
+          match.parentElement.open = true;
+          match.scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
+      }
+      if (location.hash === "#rd-resume" && Number.isFinite(Number(saved.scroll_y))) {
+        window.scrollTo({ top: Number(saved.scroll_y), behavior: "smooth" });
+      }
+    }, 350);
+  }
+  function addContinueCard(progress) {
+    if (!progress || !progress.page_url || !document.querySelector(".hero") || isLessonPage()) return;
+    if (document.querySelector(".rd-continue")) return;
+    var box = document.createElement("section");
+    box.className = "rd-continue";
+    var title = document.createElement("strong");
+    title.textContent = "ادامهٔ یادگیری";
+    var line = document.createElement("p");
+    line.textContent = "آخرین مسیر ذخیره‌شده: " + (progress.title || "درس آموزشی") +
+      (progress.last_interaction ? " · آخرین بخش: " + progress.last_interaction : "");
+    var link = document.createElement("a");
+    link.href = progress.page_url.split("#")[0] + "#rd-resume";
+    link.textContent = "بازگشت به آخرین محل مطالعه ←";
+    box.append(title, line, link);
+    var hero = document.querySelector(".hero");
+    hero.insertAdjacentElement("afterend", box);
+  }
+  async function loadContinueCard() {
+    if (isLessonPage() || !document.querySelector(".hero")) return;
+    var user = currentUser();
+    var progress = safeRead("last-progress:" + user.id, null);
+    if (supabaseClient && activeSession && !user.guest) {
+      var result = await supabaseClient.from("learning_progress").select("*")
+        .eq("user_id", user.id).order("last_opened_at", { ascending: false }).limit(1).maybeSingle();
+      if (!result.error && result.data) progress = result.data;
+    }
+    addContinueCard(progress);
+  }
+  function updateAccountButton() {
+    var button = document.getElementById("rdAccountBtn");
+    if (!button) return;
+    var user = currentUser();
+    if (activeSession && !user.guest) button.textContent = user.name;
+    else button.textContent = "ورود / ثبت‌نام";
+    button.title = activeSession ? "حساب کاربری" : "ورود یا ایجاد حساب کاربری";
+  }
+  function setAuthMode(mode) {
+    authMode = mode === "signup" ? "signup" : "signin";
+    var nameWrap = document.getElementById("rdNameWrap");
+    var submit = document.getElementById("rdAuthSubmit");
+    var signIn = document.getElementById("rdTabSignIn");
+    var signUp = document.getElementById("rdTabSignUp");
+    if (nameWrap) nameWrap.hidden = authMode !== "signup";
+    if (submit) submit.textContent = authMode === "signup" ? "ساخت حساب کاربری" : "ورود به حساب";
+    if (signIn) signIn.classList.toggle("active", authMode === "signin");
+    if (signUp) signUp.classList.toggle("active", authMode === "signup");
+    message(document.getElementById("rdAuthMessage"), "", false);
+  }
+  function buildAccountUI() {
+    var nav = document.querySelector(".nav");
+    if (!nav) return;
+    var mark = nav.querySelector(".brand-mark");
+    if (mark && logoUrl) {
+      var img = document.createElement("img");
+      img.src = logoUrl;
+      img.alt = "نشان راه دانش";
+      img.decoding = "async";
+      mark.replaceChildren(img);
+    }
+    if (!document.getElementById("rdAccountBtn")) {
+      var button = document.createElement("button");
+      button.id = "rdAccountBtn";
+      button.type = "button";
+      button.className = "rd-account-btn";
+      button.textContent = "ورود / ثبت‌نام";
+      button.addEventListener("click", openAccountModal);
+      nav.appendChild(button);
+    }
+    if (document.getElementById("rdAccountModal")) return;
+    var modal = document.createElement("div");
+    modal.id = "rdAccountModal";
+    modal.className = "rd-modal";
+    modal.setAttribute("aria-hidden", "true");
+    modal.innerHTML =
+      '<section class="rd-dialog" role="dialog" aria-modal="true" aria-labelledby="rdModalTitle">' +
+        '<button class="rd-close" type="button" aria-label="بستن">×</button>' +
+        '<div class="rd-dialog-top"><img class="rd-dialog-logo" src="' + logoUrl + '" alt=""><div><h2 id="rdModalTitle">حساب راه دانش</h2><p>پیشرفت و یادداشت‌هایت را نگه دار.</p></div></div>' +
+        '<div class="rd-tabs"><button id="rdTabSignIn" type="button" class="active">ورود</button><button id="rdTabSignUp" type="button">ثبت‌نام</button></div>' +
+        '<form id="rdAuthForm">' +
+          '<label class="rd-field" id="rdNameWrap" hidden>نام و نام خانوادگی<input id="rdDisplayName" autocomplete="name" maxlength="80" placeholder="مثلاً احمد آبکیان"></label>' +
+          '<label class="rd-field">ایمیل<input id="rdEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>' +
+          '<label class="rd-field">گذرواژه<input id="rdPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="حداقل ۸ نویسه"></label>' +
+          '<div id="rdAuthMessage" class="rd-auth-message" role="status"></div>' +
+          '<button id="rdAuthSubmit" class="rd-primary-btn" type="submit" style="width:100%">ورود به حساب</button>' +
+        '</form>' +
+        '<div class="rd-user-card" id="rdSignedIn" hidden></div>' +
+        '<div class="rd-cloud-hint" id="rdCloudHint">حساب ابری پس از اتصال پروژهٔ Supabase فعال می‌شود. در حال حاضر یادداشت و ادامهٔ مطالعه در همین مرورگر ذخیره می‌شود.</div>' +
+        '<div class="rd-guest-box" id="rdGuestBox"><label class="rd-field">نام نمایشی مهمان<input id="rdGuestName" maxlength="80" placeholder="نامی که کنار فعالیت‌هایت ثبت شود"></label><button class="rd-secondary-btn" id="rdContinueGuest" type="button">ادامه به‌عنوان مهمان در این مرورگر</button></div>' +
+        '<button class="rd-secondary-btn" id="rdSignOut" type="button" hidden>خروج از حساب</button>' +
+      '</section>';
+    document.body.appendChild(modal);
+    modal.querySelector(".rd-close").addEventListener("click", closeAccountModal);
+    modal.addEventListener("click", function (event) { if (event.target === modal) closeAccountModal(); });
+    document.getElementById("rdTabSignIn").addEventListener("click", function () { setAuthMode("signin"); });
+    document.getElementById("rdTabSignUp").addEventListener("click", function () { setAuthMode("signup"); });
+    document.getElementById("rdAuthForm").addEventListener("submit", submitAuth);
+    document.getElementById("rdContinueGuest").addEventListener("click", function () {
+      var guest = guestProfile();
+      var name = document.getElementById("rdGuestName").value.trim();
+      if (name) guest.name = name;
+      safeWrite("guest-profile", guest);
+      closeAccountModal();
+      updateAccountButton();
+    });
+    document.getElementById("rdSignOut").addEventListener("click", async function () {
+      if (supabaseClient) {
+        var result = await supabaseClient.auth.signOut();
+        if (result.error) message(document.getElementById("rdAuthMessage"), result.error.message, true);
+      }
+    });
+    updateAccountModal();
+  }
+  function openAccountModal() {
+    var modal = document.getElementById("rdAccountModal");
+    if (!modal) return;
+    updateAccountModal();
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    var first = modal.querySelector("input:not([type=hidden])");
+    if (first) first.focus();
+  }
+  function closeAccountModal() {
+    var modal = document.getElementById("rdAccountModal");
+    if (!modal) return;
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+  }
+  function updateAccountModal() {
+    var form = document.getElementById("rdAuthForm");
+    var tabs = document.querySelector(".rd-tabs");
+    var signed = document.getElementById("rdSignedIn");
+    var signOut = document.getElementById("rdSignOut");
+    var guestBox = document.getElementById("rdGuestBox");
+    var hint = document.getElementById("rdCloudHint");
+    if (!form) return;
+    var user = currentUser();
+    var cloudConfigured = !!supabaseClient;
+    if (activeSession && !user.guest) {
+      form.hidden = true;
+      tabs.hidden = true;
+      guestBox.hidden = true;
+      hint.hidden = true;
+      signed.hidden = false;
+      signOut.hidden = false;
+      signed.innerHTML = "";
+      var strong = document.createElement("strong");
+      strong.textContent = user.name;
+      var email = document.createElement("span");
+      email.textContent = user.email;
+      signed.append(strong, email);
+    } else {
+      form.hidden = false;
+      tabs.hidden = false;
+      guestBox.hidden = false;
+      hint.hidden = false;
+      signed.hidden = true;
+      signOut.hidden = true;
+      hint.textContent = cloudConfigured
+        ? "حساب ابری آماده است. با ورود یا ثبت‌نام، فعالیت‌ها و یادداشت‌ها بین دستگاه‌ها همگام می‌شوند."
+        : "ورود و ثبت‌نام ابری هنوز پیکربندی نشده است. می‌توانی فعلاً مهمان بمانی؛ یادداشت‌ها فقط روی همین مرورگر نگه‌داری می‌شوند.";
+      setAuthMode(authMode);
+    }
+    var guestName = document.getElementById("rdGuestName");
+    if (guestName && !guestName.value) guestName.value = guestProfile().name === "کاربر مهمان" ? "" : guestProfile().name;
+  }
+  async function submitAuth(event) {
+    event.preventDefault();
+    var status = document.getElementById("rdAuthMessage");
+    var email = document.getElementById("rdEmail").value.trim();
+    var password = document.getElementById("rdPassword").value;
+    if (!supabaseClient) {
+      message(status, "ورود و ثبت‌نام واقعی هنوز فعال نیست. ابتدا تنظیمات Supabase را تکمیل کن؛ می‌توانی فعلاً به‌صورت مهمان ادامه بدهی.", true);
+      return;
+    }
+    var result;
+    var submit = document.getElementById("rdAuthSubmit");
+    submit.disabled = true;
+    submit.textContent = "در حال بررسی...";
+    if (authMode === "signup") {
+      var displayName = document.getElementById("rdDisplayName").value.trim();
+      if (!displayName) {
+        message(status, "نام و نام خانوادگی را وارد کن.", true);
+        submit.disabled = false;
+        submit.textContent = "ساخت حساب کاربری";
+        return;
+      }
+      result = await supabaseClient.auth.signUp({
+        email: email,
+        password: password,
+        options: { data: { display_name: displayName } }
+      });
+      if (!result.error && !result.data.session) {
+        message(status, "ثبت‌نام انجام شد. ایمیلت را برای تأیید حساب بررسی کن؛ سپس وارد شو.", false);
+      }
+    } else {
+      result = await supabaseClient.auth.signInWithPassword({ email: email, password: password });
+    }
+    submit.disabled = false;
+    submit.textContent = authMode === "signup" ? "ساخت حساب کاربری" : "ورود به حساب";
+    if (result && result.error) {
+      message(status, result.error.message || "ورود انجام نشد؛ اطلاعات را بررسی کن.", true);
+    } else if (result && result.data && result.data.session) {
+      activeSession = result.data.session;
+      updateAccountButton();
+      updateAccountModal();
+      closeAccountModal();
+      flushEvents();
+      saveProgress();
+      loadContinueCard();
+    }
+  }
+  async function initSupabase() {
+    if (!isCloudReady()) return;
+    try {
+      if (!window.supabase) {
+        await new Promise(function (resolve, reject) {
+          var script = document.createElement("script");
+          script.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
+          script.onload = resolve;
+          script.onerror = reject;
+          document.head.appendChild(script);
+        });
+      }
+      supabaseClient = window.supabase.createClient(CONFIG.supabaseUrl, CONFIG.supabaseAnonKey);
+      var result = await supabaseClient.auth.getSession();
+      if (result.data) activeSession = result.data.session;
+      supabaseClient.auth.onAuthStateChange(function (_event, session) {
+        activeSession = session;
+        updateAccountButton();
+        updateAccountModal();
+        if (activeSession) {
+          flushEvents();
+          saveProgress();
+          loadContinueCard();
+          mountNotesPanel();
+          restoreLessonProgress();
+        }
+      });
+      updateAccountButton();
+      updateAccountModal();
+      if (activeSession) {
+        flushEvents();
+        saveProgress();
+        loadContinueCard();
+        restoreLessonProgress();
+        mountNotesPanel();
+      }
+    } catch (error) {
+      supabaseClient = null;
+      var status = document.getElementById("rdAuthMessage");
+      message(status, "اتصال به سرویس حساب کاربری برقرار نشد. یادداشت‌ها همچنان روی مرورگر حفظ می‌شوند.", true);
+      updateAccountModal();
+    }
+  }
+  function handleTrackedClick(event) {
+    var target = event.target;
+    if (!target || !target.closest) return;
+    var grade = target.closest(".grade-btn");
+    if (grade) eventRecord("grade_selected", { label: grade.innerText.trim(), href: grade.href || "" });
+    var book = target.closest(".book-card");
+    if (book) eventRecord("book_selected", { label: book.innerText.trim() });
+    var chapter = target.closest(".chapter-btn");
+    if (chapter) {
+      var all = Array.prototype.slice.call(document.querySelectorAll(".chapter-btn"));
+      var index = all.indexOf(chapter);
+      var params = new URLSearchParams(location.search);
+      params.set("unit", String(index + 1));
+      var targetUrl = location.pathname + "?" + params.toString();
+      var upcoming = {
+        resource_key: location.pathname + "?" + Array.from(params.entries()).sort().map(function (p) { return p[0] + "=" + p[1]; }).join("&"),
+        page_url: targetUrl,
+        title: chapter.textContent.trim(),
+        scroll_y: 0,
+        scroll_ratio: 0,
+        last_interaction: "",
+        last_opened_at: new Date().toISOString()
+      };
+      var user = currentUser();
+      safeWrite(localProgressKey(user, upcoming.resource_key), upcoming);
+      safeWrite("last-progress:" + user.id, upcoming);
+      eventRecord("chapter_selected", { label: chapter.textContent.trim(), unit: index + 1 });
+    }
+    var question = target.closest(".lesson-check summary, .deep-page-question summary");
+    if (question && !question.parentElement.open) {
+      lastInteraction = question.textContent.trim();
+      eventRecord("question_opened", { question: lastInteraction });
+      saveProgress({ last_interaction: lastInteraction });
+    }
+    var subsection = target.closest(".lesson-toc button");
+    if (subsection) {
+      lastInteraction = subsection.textContent.trim();
+      eventRecord("lesson_subsection_selected", { subsection: lastInteraction });
+      saveProgress({ last_interaction: lastInteraction });
+    }
+    var nav = target.closest(".lesson-navigation button");
+    if (nav) eventRecord("lesson_navigation", { action: nav.textContent.trim() });
+    var theme = target.closest("[data-theme-choice]");
+    if (theme) eventRecord("theme_changed", { theme: theme.dataset.themeChoice });
+  }
+  function init() {
+    assetRoot = scriptAssetRoot();
+    logoUrl = new URL("images/rah-danesh-logo.webp", assetRoot).href;
+    buildAccountUI();
+    updateAccountButton();
+    document.addEventListener("click", handleTrackedClick);
+    if (window.MutationObserver) {
+      noteObserver = new MutationObserver(function () { mountNotesPanel(); });
+      var detail = document.getElementById("chapterDetail");
+      if (detail) noteObserver.observe(detail, { childList: true, subtree: true });
+    }
+    mountNotesPanel();
+    if (isLessonPage()) {
+      eventRecord("lesson_opened", { unit: new URLSearchParams(location.search).get("unit") });
+      saveProgress();
+      restoreLessonProgress();
+      var scrollTimer = null;
+      window.addEventListener("scroll", function () {
+        if (scrollTimer) clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(function () { saveProgress(); }, 900);
+      }, { passive: true });
+      window.addEventListener("pagehide", function () { saveProgress(); });
+      document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") saveProgress(); });
+    } else {
+      eventRecord("page_opened", { page: location.pathname });
+    }
+    loadContinueCard();
+    initSupabase();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();

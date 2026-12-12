@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f3ff">
+<meta name="theme-color" content="#38bdf8">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -148,10 +148,12 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 }
 
 </style>
+<link rel="icon" type="image/webp" href="../assets/images/rah-danesh-logo.webp">
+<link rel="stylesheet" href="../assets/css/brand-system.css?v=1">
 </head>
 <title>راه دانش | محیط اختصاصی کتاب</title>
 <body>
-<header class="topbar wrap"><nav class="nav"><div class="brand"><div class="brand-mark">✦</div><div>راهِ دانش<small>محیط اختصاصی کتاب درسی</small></div></div><div class="nav-actions"><a class="back-link" id="backGrade" href="../grades/">بازگشت به پایه</a><span class="nav-tag">درس‌نامه و فصل‌ها</span></div></nav></header>
+<header class="topbar wrap"><nav class="nav"><div class="brand"><div class="brand-mark"><img src="../assets/images/rah-danesh-logo.webp" alt="نشان راه دانش"></div><div>راهِ دانش<small>محیط اختصاصی کتاب درسی</small></div></div><div class="nav-actions"><a class="back-link" id="backGrade" href="../grades/">بازگشت به پایه</a><span class="nav-tag">درس‌نامه و فصل‌ها</span></div></nav></header>
 <main class="wrap">
 <section class="hero"><div class="eyebrow"><span></span> محیط اختصاصی کتاب</div><h1 id="bookTitle">کتاب درسی</h1><p id="bookIntro">فصل‌ها، آموزش مفهومی و نکات تکمیلی این کتاب</p><section class="theme-picker" aria-label="تنظیم رنگ پس‌زمینه"><div class="theme-picker-title">رنگ پس‌زمینه را انتخاب کن</div><div class="theme-options">
 <button class="theme-option" data-theme-choice="light" aria-pressed="false"><i class="theme-dot" style="background:#fff"></i> سفید</button>
@@ -912,4 +914,6 @@ function apply(theme){if(!allowed.includes(theme))theme="light";document.documen
 buttons.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.themeChoice)));
 try{apply(localStorage.getItem("rah-danesh-theme")||"light")}catch(e){apply("light")}
 })();
-</script></body></html>
+</script><script src="../assets/js/app-config.js"></script>
+<script src="../assets/js/auth-activity.js" defer></script>
+</body></html>
