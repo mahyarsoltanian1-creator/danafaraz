@@ -1,7 +1,7 @@
 /* تنظیمات عمومی مسیر دانش
-   برای فعال‌کردن حساب ابری، مقادیر پروژهٔ Supabase را وارد کن.
-   فقط کلید anon/public مجاز است؛ هرگز service_role را در این فایل نگذار. */
+   فقط کلید Publishable برای استفاده در مرورگر قرار می‌گیرد.
+   هرگز کلیدهای sb_secret یا service_role را در این فایل نگذار. */
 window.RAH_DANESH_CONFIG = Object.freeze({
-  supabaseUrl: "",
-  supabaseAnonKey: ""
+  supabaseUrl: "https://zonckkfuhqcguziotylf.supabase.co",
+  supabaseAnonKey: "sb_publishable_UsWMRjukcrKz51V4Vng2WA_VnoVBHVo"
 });
