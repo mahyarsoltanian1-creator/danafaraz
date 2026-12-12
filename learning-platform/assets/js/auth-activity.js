@@ -318,6 +318,8 @@
     var signUp = document.getElementById("rdTabSignUp");
     if (nameWrap) nameWrap.hidden = authMode !== "signup";
     if (submit) submit.textContent = authMode === "signup" ? "ساخت حساب کاربری" : "ورود به حساب";
+    var resend = document.getElementById("rdResendConfirmation");
+    if (resend) resend.style.display = authMode === "signup" ? "block" : "none";
     if (signIn) signIn.classList.toggle("active", authMode === "signin");
     if (signUp) signUp.classList.toggle("active", authMode === "signup");
     message(document.getElementById("rdAuthMessage"), "", false);
@@ -358,6 +360,7 @@
           '<label class="rd-field">گذرواژه<input id="rdPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="حداقل ۸ نویسه"></label>' +
           '<div id="rdAuthMessage" class="rd-auth-message" role="status"></div>' +
           '<button id="rdAuthSubmit" class="rd-primary-btn" type="submit" style="width:100%">ورود به حساب</button>' +
+          '<button id="rdResendConfirmation" class="rd-secondary-btn" type="button" style="display:none;margin-top:8px">ارسال دوبارهٔ ایمیل تأیید</button>' +
         '</form>' +
         '<div class="rd-user-card" id="rdSignedIn" hidden></div>' +
         '<div class="rd-cloud-hint" id="rdCloudHint">حساب ابری پس از اتصال پروژهٔ Supabase فعال می‌شود. در حال حاضر یادداشت و ادامهٔ مطالعه در همین مرورگر ذخیره می‌شود.</div>' +
@@ -370,6 +373,7 @@
     document.getElementById("rdTabSignIn").addEventListener("click", function () { setAuthMode("signin"); });
     document.getElementById("rdTabSignUp").addEventListener("click", function () { setAuthMode("signup"); });
     document.getElementById("rdAuthForm").addEventListener("submit", submitAuth);
+    document.getElementById("rdResendConfirmation").addEventListener("click", resendSignupConfirmation);
     document.getElementById("rdContinueGuest").addEventListener("click", function () {
       var guest = guestProfile();
       var name = document.getElementById("rdGuestName").value.trim();
@@ -439,6 +443,46 @@
     var guestName = document.getElementById("rdGuestName");
     if (guestName && !guestName.value) guestName.value = guestProfile().name === "کاربر مهمان" ? "" : guestProfile().name;
   }
+  async function resendSignupConfirmation() {
+    var status = document.getElementById("rdAuthMessage");
+    var emailInput = document.getElementById("rdEmail");
+    var email = emailInput ? emailInput.value.trim() : "";
+    var button = document.getElementById("rdResendConfirmation");
+    if (!supabaseClient) {
+      message(status, "اتصال به حساب ابری برقرار نیست؛ صفحه را تازه‌سازی کن و دوباره امتحان کن.", true);
+      return;
+    }
+    if (!email || !emailInput.checkValidity()) {
+      message(status, "ابتدا ایمیل حساب ثبت‌شده را درست وارد کن.", true);
+      if (emailInput) emailInput.focus();
+      return;
+    }
+    button.disabled = true;
+    button.textContent = "در حال ارسال...";
+    var result;
+    try {
+      result = await supabaseClient.auth.resend({
+        type: "signup",
+        email: email,
+        options: { emailRedirectTo: window.location.origin + "/welcome-demo/learning-platform/" }
+      });
+    } catch (error) {
+      result = { error: error };
+    }
+    button.disabled = false;
+    button.textContent = "ارسال دوبارهٔ ایمیل تأیید";
+    if (result && result.error) {
+      var errorText = result.error.message || "خطای نامشخص";
+      if (/rate.?limit|too many|over_email_send_rate_limit/i.test(errorText)) {
+        message(status, "محدودیت ارسال ایمیل فعال شده است. فعلاً درخواست تازه نزن و بعداً دوباره امتحان کن.", true);
+      } else {
+        message(status, "ارسال دوباره انجام نشد: " + errorText, true);
+      }
+    } else {
+      message(status, "درخواست ارسال دوباره ثبت شد. صندوق ورودی و پوشهٔ هرزنامه را بررسی کن.", false);
+    }
+  }
+
   async function submitAuth(event) {
     event.preventDefault();
     var status = document.getElementById("rdAuthMessage");
