@@ -125,6 +125,24 @@ create index if not exists parent_student_links_parent_idx
 create index if not exists parent_student_links_student_idx
   on public.parent_student_links (student_user_id, school_id, status);
 
+
+-- به‌روزرسانی خودکار زمان تغییر رکوردها.
+drop trigger if exists schools_set_updated_at on public.schools;
+create trigger schools_set_updated_at before update on public.schools
+for each row execute procedure public.set_updated_at();
+
+drop trigger if exists academic_years_set_updated_at on public.academic_years;
+create trigger academic_years_set_updated_at before update on public.academic_years
+for each row execute procedure public.set_updated_at();
+
+drop trigger if exists school_memberships_set_updated_at on public.school_memberships;
+create trigger school_memberships_set_updated_at before update on public.school_memberships
+for each row execute procedure public.set_updated_at();
+
+drop trigger if exists classes_set_updated_at on public.classes;
+create trigger classes_set_updated_at before update on public.classes
+for each row execute procedure public.set_updated_at();
+
 -- توابع کمکی SECURITY DEFINER برای جلوگیری از recursion در policyهای RLS.
 create or replace function public.is_school_admin(p_school_id uuid)
 returns boolean
