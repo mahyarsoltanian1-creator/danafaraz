@@ -348,6 +348,214 @@
     }
     addContinueCard(progress);
   }
+
+  function dashboardEl(tag, className, value) {
+    var el = document.createElement(tag);
+    if (className) el.className = className;
+    if (value !== undefined && value !== null) el.textContent = String(value);
+    return el;
+  }
+
+  function dashboardDate(value) {
+    if (!value) return "زمان نامشخص";
+    var date = new Date(value);
+    if (Number.isNaN(date.getTime())) return "زمان نامشخص";
+    try {
+      return date.toLocaleString("fa-IR", { dateStyle: "medium", timeStyle: "short" });
+    } catch (error) {
+      return date.toLocaleString("fa-IR");
+    }
+  }
+
+  function dashboardSafeHref(value, resume) {
+    if (!value) return "";
+    try {
+      var url = new URL(value, location.origin);
+      if (url.origin !== location.origin) return "";
+      if (resume) url.hash = "rd-resume";
+      return url.href;
+    } catch (error) {
+      return "";
+    }
+  }
+
+  function dashboardCard(title, subtitle) {
+    var card = dashboardEl("section", "rd-dash-card");
+    card.appendChild(dashboardEl("h2", "rd-dash-card-title", title));
+    if (subtitle) card.appendChild(dashboardEl("p", "rd-dash-card-subtitle", subtitle));
+    return card;
+  }
+
+  function dashboardEmpty(text) {
+    return dashboardEl("p", "rd-dash-empty", text);
+  }
+
+  async function loadDashboard() {
+    var root = document.getElementById("rdDashboardRoot");
+    if (!root) return;
+    root.replaceChildren();
+
+    if (!supabaseClient || !activeSession || !activeSession.user) {
+      var welcome = dashboardCard("پنل شخصی دانش‌آموز", "برای دیدن یادداشت‌ها و سوابق مطالعه، ابتدا وارد حساب کاربری‌ات شو.");
+      var login = dashboardEl("button", "rd-primary-btn", "ورود / ثبت‌نام");
+      login.type = "button";
+      login.addEventListener("click", function () {
+        var accountButton = document.getElementById("rdAccountBtn");
+        if (accountButton) accountButton.click();
+      });
+      welcome.appendChild(login);
+      root.appendChild(welcome);
+      return;
+    }
+
+    var loading = dashboardCard("پنل شخصی دانش‌آموز", "در حال دریافت اطلاعات حساب و سوابق مطالعه...");
+    root.appendChild(loading);
+
+    var userId = activeSession.user.id;
+    var results = await Promise.all([
+      supabaseClient.from("profiles").select("display_name,created_at").eq("id", userId).maybeSingle(),
+      supabaseClient.from("study_notes").select("note_key,title,body,page_url,updated_at").eq("user_id", userId).order("updated_at", { ascending: false }).limit(8),
+      supabaseClient.from("learning_progress").select("resource_key,title,page_url,last_interaction,last_opened_at,scroll_ratio").eq("user_id", userId).order("last_opened_at", { ascending: false }).limit(8),
+      supabaseClient.from("activity_events").select("event_type,title,page_url,details,created_at").eq("user_id", userId).order("created_at", { ascending: false }).limit(12)
+    ]);
+
+    var profileResult = results[0], notesResult = results[1], progressResult = results[2], eventsResult = results[3];
+    var profile = profileResult && !profileResult.error ? profileResult.data : null;
+    var notes = notesResult && !notesResult.error && Array.isArray(notesResult.data) ? notesResult.data : [];
+    var progress = progressResult && !progressResult.error && Array.isArray(progressResult.data) ? progressResult.data : [];
+    var events = eventsResult && !eventsResult.error && Array.isArray(eventsResult.data) ? eventsResult.data : [];
+    var user = currentUser();
+    var displayName = (profile && profile.display_name) || user.name || "دانش‌آموز";
+
+    root.replaceChildren();
+
+    var top = dashboardCard("سلام " + displayName + "، خوش آمدی!", "این صفحه خلاصه‌ای از یادداشت‌ها، مسیرهای مطالعه و فعالیت‌های ثبت‌شده در حساب توست.");
+    var meta = dashboardEl("div", "rd-dash-meta");
+    meta.appendChild(dashboardEl("span", "", user.email || ""));
+    if (profile && profile.created_at) meta.appendChild(dashboardEl("span", "", "عضویت از " + dashboardDate(profile.created_at)));
+    top.appendChild(meta);
+    root.appendChild(top);
+
+    var stats = dashboardEl("div", "rd-dash-stats");
+    [
+      { number: notes.length, label: "یادداشت‌های اخیر" },
+      { number: progress.length, label: "مسیرهای مطالعه" },
+      { number: events.length, label: "فعالیت‌های اخیر" }
+    ].forEach(function (item) {
+      var stat = dashboardEl("section", "rd-dash-stat");
+      stat.appendChild(dashboardEl("strong", "", item.number));
+      stat.appendChild(dashboardEl("span", "", item.label));
+      stats.appendChild(stat);
+    });
+    root.appendChild(stats);
+
+    var grid = dashboardEl("div", "rd-dash-grid");
+
+    var notesCard = dashboardCard("یادداشت‌های من", "آخرین یادداشت‌هایی که در کتاب‌ها و فصل‌ها ذخیره کرده‌ای.");
+    if (notesResult && notesResult.error) {
+      notesCard.appendChild(dashboardEmpty("دریافت یادداشت‌ها با خطا روبه‌رو شد. اتصال یا سیاست دسترسی جدول را بررسی کن."));
+    } else if (!notes.length) {
+      notesCard.appendChild(dashboardEmpty("هنوز یادداشتی در این حساب ثبت نشده است."));
+    } else {
+      notes.forEach(function (note) {
+        var item = dashboardEl("article", "rd-dash-item");
+        item.appendChild(dashboardEl("strong", "", note.title || "یادداشت آموزشی"));
+        var preview = (note.body || "").trim();
+        if (preview.length > 150) preview = preview.slice(0, 150) + "…";
+        item.appendChild(dashboardEl("p", "", preview || "این یادداشت هنوز متنی ندارد."));
+        item.appendChild(dashboardEl("small", "", dashboardDate(note.updated_at)));
+        var href = dashboardSafeHref(note.page_url, false);
+        if (href) {
+          var link = dashboardEl("a", "rd-dash-inline-link", "باز کردن صفحه");
+          link.href = href;
+          item.appendChild(link);
+        }
+        notesCard.appendChild(item);
+      });
+    }
+    grid.appendChild(notesCard);
+
+    var progressCard = dashboardCard("ادامهٔ مطالعه", "آخرین کتاب‌ها و فصل‌هایی که باز کرده‌ای.");
+    if (progressResult && progressResult.error) {
+      progressCard.appendChild(dashboardEmpty("دریافت پیشرفت مطالعه با خطا روبه‌رو شد."));
+    } else if (!progress.length) {
+      progressCard.appendChild(dashboardEmpty("هنوز مسیر مطالعه‌ای ثبت نشده است."));
+    } else {
+      progress.forEach(function (entry) {
+        var item = dashboardEl("article", "rd-dash-item");
+        item.appendChild(dashboardEl("strong", "", entry.title || "صفحهٔ آموزشی"));
+        if (entry.last_interaction) item.appendChild(dashboardEl("p", "", "آخرین بخش: " + entry.last_interaction));
+        item.appendChild(dashboardEl("small", "", dashboardDate(entry.last_opened_at)));
+        var href = dashboardSafeHref(entry.page_url, true);
+        if (href) {
+          var link = dashboardEl("a", "rd-dash-inline-link", "ادامهٔ مطالعه");
+          link.href = href;
+          item.appendChild(link);
+        }
+        progressCard.appendChild(item);
+      });
+    }
+    grid.appendChild(progressCard);
+
+    var activityCard = dashboardCard("فعالیت‌های اخیر", "رویدادهایی که هنگام استفاده از مسیر دانش ثبت شده‌اند.");
+    var labels = {
+      page_opened: "بازدید از صفحه",
+      grade_selected: "انتخاب پایه",
+      book_selected: "انتخاب کتاب",
+      chapter_selected: "انتخاب فصل",
+      lesson_opened: "باز کردن درس‌نامه",
+      question_opened: "باز کردن خودآزمایی",
+      lesson_subsection_selected: "انتخاب زیرعنوان",
+      note_saved: "ذخیرهٔ یادداشت",
+      lesson_navigation: "جابجایی بین فصل‌ها",
+      theme_changed: "تغییر رنگ صفحه"
+    };
+    if (eventsResult && eventsResult.error) {
+      activityCard.appendChild(dashboardEmpty("دریافت فعالیت‌ها با خطا روبه‌رو شد."));
+    } else if (!events.length) {
+      activityCard.appendChild(dashboardEmpty("هنوز فعالیتی ثبت نشده است."));
+    } else {
+      events.forEach(function (event) {
+        var item = dashboardEl("article", "rd-dash-item rd-dash-activity");
+        var description = labels[event.event_type] || "فعالیت آموزشی";
+        if (event.details && event.details.label) description += " · " + event.details.label;
+        if (event.details && event.details.question) description += " · " + event.details.question;
+        if (event.details && event.details.subsection) description += " · " + event.details.subsection;
+        item.appendChild(dashboardEl("strong", "", description));
+        item.appendChild(dashboardEl("p", "", event.title || ""));
+        item.appendChild(dashboardEl("small", "", dashboardDate(event.created_at)));
+        activityCard.appendChild(item);
+      });
+    }
+    grid.appendChild(activityCard);
+
+    var accountCard = dashboardCard("حساب کاربری", "مشخصات و خروج امن از حساب.");
+    accountCard.appendChild(dashboardEl("p", "rd-dash-account-email", user.email || ""));
+    var signOut = dashboardEl("button", "rd-secondary-btn rd-dash-signout", "خروج از حساب");
+    signOut.type = "button";
+    signOut.addEventListener("click", async function () {
+      signOut.disabled = true;
+      var result = await supabaseClient.auth.signOut();
+      if (result && result.error) {
+        signOut.disabled = false;
+        accountCard.appendChild(dashboardEmpty("خروج انجام نشد. دوباره امتحان کن."));
+      }
+    });
+    accountCard.appendChild(signOut);
+    grid.appendChild(accountCard);
+
+    root.appendChild(grid);
+
+    var errors = [];
+    if (profileResult && profileResult.error) errors.push("مشخصات حساب");
+    if (notesResult && notesResult.error) errors.push("یادداشت‌ها");
+    if (progressResult && progressResult.error) errors.push("پیشرفت مطالعه");
+    if (eventsResult && eventsResult.error) errors.push("فعالیت‌ها");
+    if (errors.length) {
+      root.appendChild(dashboardEl("p", "rd-dash-warning", "بخشی از اطلاعات دریافت نشد: " + errors.join("، ") + "."));
+    }
+  }
+
   function updateAccountButton() {
     var button = document.getElementById("rdAccountBtn");
     if (!button) return;
@@ -355,6 +563,8 @@
     if (activeSession && !user.guest) button.textContent = user.name;
     else button.textContent = "ورود / ثبت‌نام";
     button.title = activeSession ? "حساب کاربری" : "ورود یا ایجاد حساب کاربری";
+    var dashboardLink = document.getElementById("rdDashboardLink");
+    if (dashboardLink) dashboardLink.hidden = !(activeSession && !user.guest);
   }
   function setAuthMode(mode) {
     authMode = mode === "signup" ? "signup" : "signin";
@@ -380,6 +590,15 @@
       img.alt = "نشان مسیر دانش";
       img.decoding = "async";
       mark.replaceChildren(img);
+    }
+    if (!document.getElementById("rdDashboardLink")) {
+      var dashboardLink = document.createElement("a");
+      dashboardLink.id = "rdDashboardLink";
+      dashboardLink.className = "rd-dashboard-link";
+      dashboardLink.href = new URL("../dashboard/", assetRoot).href;
+      dashboardLink.textContent = "پنل من";
+      dashboardLink.hidden = true;
+      nav.appendChild(dashboardLink);
     }
     if (!document.getElementById("rdAccountBtn")) {
       var button = document.createElement("button");
@@ -597,6 +816,7 @@
         activeSession = session;
         updateAccountButton();
         updateAccountModal();
+        loadDashboard();
         if (activeSession) {
           flushEvents();
           saveProgress();
@@ -607,6 +827,7 @@
       });
       updateAccountButton();
       updateAccountModal();
+      loadDashboard();
       if (activeSession) {
         flushEvents();
         saveProgress();
@@ -619,6 +840,7 @@
       var status = document.getElementById("rdAuthMessage");
       message(status, "اتصال به سرویس حساب کاربری برقرار نشد. یادداشت‌ها همچنان روی مرورگر حفظ می‌شوند.", true);
       updateAccountModal();
+      loadDashboard();
     }
   }
   function handleTrackedClick(event) {
