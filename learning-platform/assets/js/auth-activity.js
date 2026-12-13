@@ -692,7 +692,11 @@
       strong.textContent = user.name;
       var email = document.createElement("span");
       email.textContent = user.email;
-      signed.append(strong, email);
+      var dashboardAction = document.createElement("a");
+      dashboardAction.className = "rd-dashboard-link rd-signed-dashboard-link";
+      dashboardAction.href = new URL("../dashboard/", assetRoot).href;
+      dashboardAction.textContent = "مشاهدهٔ مشخصات و فعالیت‌ها";
+      signed.append(strong, email, dashboardAction);
     } else {
       form.hidden = false;
       tabs.hidden = false;
