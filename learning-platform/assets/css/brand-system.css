@@ -75,3 +75,37 @@
  .rd-dialog{padding:22px 17px}
  .rd-notes{padding:14px}
 }
+
+
+/* پنل شخصی دانش‌آموز */
+.rd-dashboard-link{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;border:1px solid var(--rd-brand-line);border-radius:13px;background:var(--rd-brand-soft);color:var(--rd-brand-deep);padding:10px 15px;font:800 12px "Vazirmatn",Tahoma,sans-serif;transition:background .18s,border-color .18s}
+.rd-dashboard-link:hover{background:rgba(56,189,248,.2);border-color:var(--rd-brand)}
+.rd-dashboard-link[hidden]{display:none!important}
+.rd-dash-card{min-width:0;padding:20px;border:1px solid var(--line);border-radius:20px;background:var(--paper);box-shadow:0 10px 30px rgba(2,132,199,.055)}
+.rd-dash-card-title{margin:0 0 7px;font-size:16px;font-weight:900;color:var(--ink)}
+.rd-dash-card-subtitle{margin:0 0 14px;color:var(--muted);font-size:11px;line-height:2}
+.rd-dash-meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;color:var(--muted);font-size:11px}
+.rd-dash-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0}
+.rd-dash-stat{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:17px 10px;border:1px solid var(--rd-brand-line);border-radius:17px;background:var(--rd-brand-soft);text-align:center}
+.rd-dash-stat strong{font-size:25px;line-height:1.3;font-weight:900;color:var(--rd-brand-strong);font-variant-numeric:tabular-nums}
+.rd-dash-stat span{font-size:11px;color:var(--muted)}
+.rd-dash-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rd-dash-item{padding:12px 0;border-top:1px solid var(--line)}
+.rd-dash-item:first-of-type{border-top:0;padding-top:0}
+.rd-dash-item strong{display:block;color:var(--ink);font-size:12px;line-height:1.9}
+.rd-dash-item p{margin:4px 0;color:var(--muted);font-size:11px;line-height:1.9;overflow-wrap:anywhere}
+.rd-dash-item small{display:block;margin:5px 0;color:var(--muted);font-size:10px}
+.rd-dash-inline-link{display:inline-block;margin-top:5px;color:var(--rd-brand-strong);font-size:11px;font-weight:800}
+.rd-dash-inline-link:hover{text-decoration:underline}
+.rd-dash-empty{padding:12px;border-radius:12px;background:var(--rd-brand-soft);color:var(--muted);font-size:11px;line-height:2}
+.rd-dash-warning{margin-top:14px;padding:12px;border-radius:12px;background:rgba(245,158,11,.1);color:#9a6700;font-size:11px;line-height:2}
+.rd-dash-account-email{color:var(--muted);font-size:12px;direction:ltr;text-align:right;overflow-wrap:anywhere}
+.rd-dash-signout{margin-top:10px}
+@media(max-width:680px){
+  .rd-dash-grid{grid-template-columns:1fr}
+  .rd-dash-stats{gap:7px}
+  .rd-dash-stat{padding:13px 5px}
+  .rd-dash-stat strong{font-size:21px}
+  .rd-dash-stat span{font-size:10px}
+  .rd-dashboard-link{padding:9px 11px;font-size:11px}
+}
