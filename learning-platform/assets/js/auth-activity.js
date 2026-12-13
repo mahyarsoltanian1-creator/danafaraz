@@ -279,7 +279,9 @@
 
     // یادداشت کلی کتاب/درس: در صفحهٔ فهرست، درست زیر فهرست فصل‌ها یا درس‌ها.
     var params = new URLSearchParams(location.search);
-    var isBookCatalog = /\\/book\\/(?:index\\.html)?$/.test(location.pathname) && !params.has("unit");
+    var bookPath = location.pathname;
+    if (bookPath.endsWith("index.html")) bookPath = bookPath.slice(0, -10);
+    var isBookCatalog = bookPath.endsWith("/book/") && !params.has("unit");
     var chapterList = document.getElementById("chapterList");
     if (!isBookCatalog || !chapterList || !chapterList.parentNode) return;
 
