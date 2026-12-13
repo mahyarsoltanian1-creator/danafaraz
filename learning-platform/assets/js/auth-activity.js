@@ -206,33 +206,33 @@
     }
     if (trackEvent !== false) eventRecord("note_saved", { note_length: body.length });
   }
-  function mountNotesPanel() {
-    var detail = document.getElementById("chapterDetail");
-    if (!detail || detail.classList.contains("hidden") || !detail.querySelector("h3")) return;
-    var key = resourceKey();
-    if (detail.dataset.rdNotesKey === key && detail.querySelector(".rd-notes")) return;
-    var old = detail.querySelector(".rd-notes");
-    if (old) old.remove();
-    detail.dataset.rdNotesKey = key;
+  function createNotesPanel(key, headingText, subText, extraClass) {
     var panel = document.createElement("section");
-    panel.className = "rd-notes";
+    panel.className = "rd-notes" + (extraClass ? " " + extraClass : "");
     panel.dataset.resourceKey = key;
+
     var heading = document.createElement("h4");
-    heading.textContent = "یادداشت‌های من برای این درس";
+    heading.textContent = headingText;
+
     var sub = document.createElement("p");
-    sub.textContent = "یادداشت‌ها به همین کتاب و همین فصل متصل می‌شوند؛ دفعهٔ بعد دوباره در همین صفحه در دسترس‌اند.";
+    sub.textContent = subText;
+
     var area = document.createElement("textarea");
-    area.setAttribute("aria-label", "یادداشت‌های شخصی این درس");
+    area.setAttribute("aria-label", headingText);
     area.placeholder = "نکته‌ها، سؤال‌ها یا خلاصهٔ خودت را اینجا بنویس...";
+
     var footer = document.createElement("div");
     footer.className = "rd-notes-footer";
+
     var status = document.createElement("span");
     status.className = "rd-note-status";
     status.setAttribute("role", "status");
+
     var save = document.createElement("button");
     save.type = "button";
     save.className = "rd-note-save";
     save.textContent = "ذخیرهٔ یادداشت";
+
     var autosaveTimer = null;
     area.addEventListener("input", function () {
       var user = currentUser();
@@ -249,11 +249,55 @@
       if (autosaveTimer) clearTimeout(autosaveTimer);
       saveNote(panel, true);
     });
+
     footer.append(status, save);
     panel.append(heading, sub, area, footer);
-    detail.appendChild(panel);
-    loadNote(panel, key);
+    return panel;
   }
+
+  function mountNotesPanel() {
+    var key = resourceKey();
+    var detail = document.getElementById("chapterDetail");
+
+    // یادداشت مخصوص یک فصل/درس: داخل انتهای همان درس‌نامه قرار می‌گیرد.
+    if (detail && !detail.classList.contains("hidden") && detail.querySelector("h3")) {
+      if (detail.dataset.rdNotesKey === key && detail.querySelector(".rd-notes")) return;
+      var old = detail.querySelector(".rd-notes");
+      if (old) old.remove();
+
+      detail.dataset.rdNotesKey = key;
+      var chapterPanel = createNotesPanel(
+        key,
+        "یادداشت‌های من برای این درس",
+        "این یادداشت‌ها به همین فصل یا درس متصل‌اند؛ جدا از یادداشت‌های کلی کتاب ذخیره می‌شوند.",
+        "rd-chapter-notes"
+      );
+      detail.appendChild(chapterPanel);
+      loadNote(chapterPanel, key);
+      return;
+    }
+
+    // یادداشت کلی کتاب/درس: در صفحهٔ فهرست، درست زیر فهرست فصل‌ها یا درس‌ها.
+    var params = new URLSearchParams(location.search);
+    var isBookCatalog = /\\/book\\/(?:index\\.html)?$/.test(location.pathname) && !params.has("unit");
+    var chapterList = document.getElementById("chapterList");
+    if (!isBookCatalog || !chapterList || !chapterList.parentNode) return;
+
+    var existingBookPanel = document.querySelector(".rd-book-notes");
+    if (existingBookPanel && existingBookPanel.dataset.resourceKey === key) return;
+    if (existingBookPanel) existingBookPanel.remove();
+
+    var bookName = (document.getElementById("bookTitle") || {}).textContent || "این درس";
+    var bookPanel = createNotesPanel(
+      key,
+      "یادداشت‌های من برای این درس",
+      "این بخش برای یادداشت‌های کلی «" + bookName.trim() + "» است. یادداشت‌های هر فصل یا درس نیز در صفحهٔ خودش جداگانه ذخیره می‌شوند.",
+      "rd-book-notes"
+    );
+    chapterList.insertAdjacentElement("afterend", bookPanel);
+    loadNote(bookPanel, key);
+  }
+
   async function restoreLessonProgress() {
     if (!isLessonPage()) return;
     var saved = await getSavedProgress(resourceKey());
