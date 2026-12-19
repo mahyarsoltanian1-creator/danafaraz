@@ -3,6 +3,7 @@
  const courses=window.DanaFarazOfficialCodeCourses||{};
  const packs=window.DanaFarazOfficialCodeEnhancements||(window.DanaFarazOfficialCodeEnhancements={});
  const cfg={
+  "111232":{type:"belief",label:"تحلیل مفهومی و استدلال",focus:"تعریف دقیق، مبنا و پیوند آموزه‌ها",practice:"تبدیل مفهوم اعتقادی به تحلیل دلیل‌مند"},
   "112227":{type:"belief",label:"تحلیل مفهومی و استدلال",focus:"تعریف دقیق، مبنا و پیوند آموزه‌ها",practice:"تبدیل مفهوم اعتقادی به تحلیل دلیل‌مند"},
   "112228":{type:"religion",label:"مقایسهٔ منصفانهٔ دیدگاه‌ها",focus:"اصطلاح، زمینه و تفاوت تفسیرها",practice:"گفت‌وگو با حفظ کرامت و پرهیز از تعمیم"},
   "112232":{type:"usul",label:"تحلیل روش استنباط",focus:"موضوع، منبع، دلالت و شرایط",practice:"ردیابی مسیر استدلال تا نتیجه"},
