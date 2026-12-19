@@ -1,10 +1,10 @@
-// درس‌نامه‌های دروس عمومی پایه دهم تجربی — مسیر دانش
+// درس‌نامه‌های دروس عمومی پایه دهم تجربی — دانافراز
 // محتوای این فایل تألیفی است و ساختار آموزشی مستقل دارد؛ عنوان‌ها جایگزین فهرست رسمی کتاب نیستند.
 (function(){
  const S=(title,body,example,question,answer,...steps)=>{const solutionSteps=steps.length===1&&Array.isArray(steps[0])?steps[0]:steps;return {title,body,example,question,answer,...(solutionSteps.length?{solutionSteps,solutionTitle:"پاسخ مرحله‌به‌مرحله"}:{})};};
  const C=(title,explanation,advanced,sections,steps)=>({title,explanation,advanced,sections,review:"پس از مطالعه، مفهوم اصلی را با زبان خود توضیح بده؛ سپس یک نمونهٔ تازه بساز و پاسخ را با دلیل بررسی کن.",...(steps?{diagram:{type:"custom-flow",title:"مسیر یادگیری",steps}}:{})});
- const meta={edition:"درس‌نامهٔ مستقل آموزشی مسیر دانش",sourcePageNote:"محتوای توضیحی و مثال‌ها تألیفی‌اند؛ چینش این بخش‌ها لزوماً همان فصل‌بندی نسخهٔ چاپی کتاب نیست",unitLabel:"درس",examLabel:"نکتهٔ تکمیلی"};
- Object.assign(window.RahDaneshCourseContent,{
+ const meta={edition:"درس‌نامهٔ مستقل آموزشی دانافراز",sourcePageNote:"محتوای توضیحی و مثال‌ها تألیفی‌اند؛ چینش این بخش‌ها لزوماً همان فصل‌بندی نسخهٔ چاپی کتاب نیست",unitLabel:"درس",examLabel:"نکتهٔ تکمیلی"};
+ Object.assign(window.DanaFarazCourseContent,{
  "10-literature":{
   ...meta,name:"فارسی ۱ · پایه دهم",
   chapters:[
