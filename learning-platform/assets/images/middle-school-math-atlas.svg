@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+<title id="title">اطلس تصویری ریاضیات متوسطهٔ اول</title>
+<desc id="desc">شش تصویر آموزشی دربارهٔ عددهای گویا، تجزیه به عوامل اول، جبر و معادله، هندسه، مثلث قائم‌الزاویه، آمار و احتمال.</desc>
+<defs>
+ <linearGradient id="bg0" x2="1" y2="1"><stop stop-color="#122d60"/><stop offset="1" stop-color="#367aa1"/></linearGradient>
+ <linearGradient id="bg1" x2="1" y2="1"><stop stop-color="#233a70"/><stop offset="1" stop-color="#66549a"/></linearGradient>
+ <linearGradient id="bg2" x2="1" y2="1"><stop stop-color="#1b456c"/><stop offset="1" stop-color="#258a91"/></linearGradient>
+ <linearGradient id="bg3" x2="1" y2="1"><stop stop-color="#4c386f"/><stop offset="1" stop-color="#a76488"/></linearGradient>
+ <linearGradient id="bg4" x2="1" y2="1"><stop stop-color="#1b4c69"/><stop offset="1" stop-color="#4d9d9a"/></linearGradient>
+ <linearGradient id="bg5" x2="1" y2="1"><stop stop-color="#273b67"/><stop offset="1" stop-color="#a16b75"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe7a0"/><stop offset="1" stop-color="#eaa95b"/></linearGradient>
+ <linearGradient id="cyan" x2="0" y2="1"><stop stop-color="#bcf4f2"/><stop offset="1" stop-color="#54b8d0"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<g id="p0" transform="translate(0 0)">
+ <rect width="500" height="500" fill="url(#bg0)"/><circle cx="430" cy="70" r="115" fill="#6ed4df" opacity=".12"/>
+ <text x="250" y="58" fill="#fff" font-size="29" text-anchor="middle" font-family="Vazirmatn,Tahoma">عددهای صحیح و گویا</text>
+ <text x="250" y="91" fill="#d4f4f5" font-size="17" text-anchor="middle" font-family="Vazirmatn,Tahoma">مقایسه، فاصله و کسرهای هم‌ارز</text>
+ <path d="M56 267H444" stroke="#f8f2d6" stroke-width="5" stroke-linecap="round"/>
+ <path d="M435 254l16 13-16 13" fill="none" stroke="#f8f2d6" stroke-width="4"/>
+ <g fill="#fff" font-size="18" text-anchor="middle" font-family="Vazirmatn,Tahoma"><text x="75" y="308">−۳</text><text x="158" y="308">−۲</text><text x="250" y="308">۰</text><text x="342" y="308">۱</text><text x="425" y="308">۲</text></g>
+ <g stroke="#fff" stroke-width="3"><path d="M75 248v38M158 248v38M250 248v38M342 248v38M425 248v38"/></g>
+ <circle cx="206" cy="267" r="15" fill="url(#gold)" stroke="#fff" stroke-width="3"/>
+ <path d="M206 246V188" stroke="#ffe6a0" stroke-width="3" stroke-dasharray="6 6"/>
+ <rect x="113" y="132" width="188" height="54" rx="18" fill="#fff" opacity=".14" stroke="#bceff0"/>
+ <text x="207" y="165" fill="#fff" font-size="21" text-anchor="middle" font-family="Vazirmatn,Tahoma">−۱/۲</text>
+ <rect x="72" y="366" width="356" height="81" rx="20" fill="#fff" opacity=".12" stroke="#bceff0"/>
+ <text x="250" y="399" fill="#fff" font-size="18" text-anchor="middle" font-family="Vazirmatn,Tahoma">عددِ نزدیک‌تر به صفر</text>
+ <text x="250" y="426" fill="#d4f4f5" font-size="16" text-anchor="middle" font-family="Vazirmatn,Tahoma">در میان عددهای منفی، بزرگ‌تر است.</text>
+</g>
+<g id="p1" transform="translate(500 0)">
+ <rect width="500" height="500" fill="url(#bg1)"/><circle cx="70" cy="420" r="130" fill="#d9b7ff" opacity=".10"/>
+ <text x="250" y="58" fill="#fff" font-size="29" text-anchor="middle" font-family="Vazirmatn,Tahoma">عددهای اول و تجزیه</text>
+ <text x="250" y="91" fill="#eadfff" font-size="17" text-anchor="middle" font-family="Vazirmatn,Tahoma">درخت عوامل عدد ۸۴</text>
+ <rect x="194" y="123" width="112" height="56" rx="19" fill="url(#gold)" stroke="#fff" stroke-width="2"/>
+ <text x="250" y="160" fill="#3a2c54" font-size="27" text-anchor="middle" font-family="Vazirmatn,Tahoma">۸۴</text>
+ <g stroke="#f4dcff" stroke-width="4" fill="none"><path d="M220 180L138 241M280 180L362 241M138 241L88 321M138 241L188 321M362 241L312 321M362 241L412 321"/></g>
+ <g><rect x="94" y="225" width="88" height="52" rx="17" fill="#b9e8ef"/><rect x="318" y="225" width="88" height="52" rx="17" fill="#f3c8dc"/></g>
+ <g fill="#24345e" font-size="23" text-anchor="middle" font-family="Vazirmatn,Tahoma"><text x="138" y="259">۱۲</text><text x="362" y="259">۷</text></g>
+ <g><rect x="45" y="313" width="86" height="52" rx="16" fill="url(#gold)"/><rect x="145" y="313" width="86" height="52" rx="16" fill="#b9e8ef"/><rect x="269" y="313" width="86" height="52" rx="16" fill="#b9e8ef"/><rect x="369" y="313" width="86" height="52" rx="16" fill="#f3c8dc"/></g>
+ <g fill="#27304f" font-size="23" text-anchor="middle" font-family="Vazirmatn,Tahoma"><text x="88" y="347">۳</text><text x="188" y="347">۴</text><text x="312" y="347">۲</text><text x="412" y="347">۷</text></g>
+ <rect x="85" y="398" width="330" height="54" rx="18" fill="#fff" opacity=".13" stroke="#eadfff"/>
+ <text x="250" y="432" fill="#fff" font-size="21" text-anchor="middle" font-family="Vazirmatn,Tahoma">۸۴ = ۲ × ۲ × ۳ × ۷</text>
+</g>
+<g id="p2" transform="translate(1000 0)">
+ <rect width="500" height="500" fill="url(#bg2)"/>
+ <text x="250" y="58" fill="#fff" font-size="29" text-anchor="middle" font-family="Vazirmatn,Tahoma">جبر و معادله</text>
+ <text x="250" y="91" fill="#d2fbf3" font-size="17" text-anchor="middle" font-family="Vazirmatn,Tahoma">تساوی مانند ترازوی دوکفه‌ای</text>
+ <path d="M250 145V357M156 357H344" stroke="#f2f6d4" stroke-width="12" stroke-linecap="round"/>
+ <path d="M92 205L408 205" stroke="#f2f6d4" stroke-width="11" stroke-linecap="round"/>
+ <circle cx="250" cy="205" r="19" fill="url(#gold)" stroke="#fff" stroke-width="3"/>
+ <path d="M111 205L79 316M111 205L143 316M389 205L357 316M389 205L421 316" stroke="#bceff0" stroke-width="4"/>
+ <path d="M61 316Q111 355 161 316M339 316Q389 355 439 316" fill="#fff" fill-opacity=".12" stroke="#bceff0" stroke-width="4"/>
+ <rect x="81" y="269" width="60" height="45" rx="12" fill="url(#gold)"/><text x="111" y="299" fill="#24465a" font-size="21" text-anchor="middle" font-family="Vazirmatn,Tahoma">x</text>
+ <rect x="350" y="269" width="44" height="45" rx="12" fill="#d5f3ed"/><rect x="398" y="269" width="44" height="45" rx="12" fill="#d5f3ed"/>
+ <g fill="#24465a" font-size="20" text-anchor="middle" font-family="Vazirmatn,Tahoma"><text x="372" y="299">۳</text><text x="420" y="299">۲</text></g>
+ <text x="250" y="402" fill="#fff" font-size="25" text-anchor="middle" font-family="Vazirmatn,Tahoma">x = ۵</text>
+ <text x="250" y="440" fill="#d2fbf3" font-size="16" text-anchor="middle" font-family="Vazirmatn,Tahoma">با حفظ تعادل، یک کار را روی دو طرف انجام می‌دهیم.</text>
+</g>
+<g id="p3" transform="translate(0 500)">
+ <rect width="500" height="500" fill="url(#bg3)"/>
+ <text x="250" y="58" fill="#fff" font-size="29" text-anchor="middle" font-family="Vazirmatn,Tahoma">هندسه و چندضلعی‌ها</text>
+ <text x="250" y="91" fill="#ffe5ef" font-size="17" text-anchor="middle" font-family="Vazirmatn,Tahoma">زاویه، تقارن و دایرهٔ محاطی</text>
+ <polygon points="250,136 381,218 331,365 169,365 119,218" fill="#fff" fill-opacity=".10" stroke="#f8d7a1" stroke-width="7"/>
+ <circle cx="250" cy="269" r="79" fill="#5ed0c8" fill-opacity=".22" stroke="#9ef3eb" stroke-width="5"/>
+ <path d="M250 269V190M250 269L175 245M250 269L325 245" stroke="#fff" stroke-width="3" stroke-dasharray="7 7"/>
+ <circle cx="250" cy="269" r="7" fill="#fff"/>
+ <text x="250" y="409" fill="#fff" font-size="20" text-anchor="middle" font-family="Vazirmatn,Tahoma">شعاع بر ضلعِ مماس عمود است.</text>
+ <rect x="82" y="438" width="336" height="36" rx="12" fill="#fff" opacity=".12"/>
+</g>
+<g id="p4" transform="translate(500 500)">
+ <rect width="500" height="500" fill="url(#bg4)"/>
+ <text x="250" y="58" fill="#fff" font-size="29" text-anchor="middle" font-family="Vazirmatn,Tahoma">مثلث و رابطهٔ فیثاغورس</text>
+ <text x="250" y="91" fill="#d8fbef" font-size="17" text-anchor="middle" font-family="Vazirmatn,Tahoma">سه ضلع، یک زاویهٔ قائمه</text>
+ <polygon points="105,365 105,155 386,365" fill="#fff" fill-opacity=".10" stroke="#ffe5a7" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M105 335H135V365" fill="none" stroke="#fff" stroke-width="4"/>
+ <g fill="#fff" font-size="22" text-anchor="middle" font-family="Vazirmatn,Tahoma"><text x="83" y="263">۳</text><text x="246" y="400">۴</text><text x="273" y="245">۵</text></g>
+ <path d="M105 155L386 365" stroke="#f4c6de" stroke-width="4" stroke-dasharray="10 8"/>
+ <rect x="92" y="425" width="316" height="48" rx="16" fill="#fff" opacity=".14" stroke="#d8fbef"/>
+ <text x="250" y="457" fill="#fff" font-size="23" text-anchor="middle" font-family="Vazirmatn,Tahoma">۳² + ۴² = ۵²</text>
+</g>
+<g id="p5" transform="translate(1000 500)">
+ <rect width="500" height="500" fill="url(#bg5)"/>
+ <text x="250" y="58" fill="#fff" font-size="29" text-anchor="middle" font-family="Vazirmatn,Tahoma">آمار و احتمال</text>
+ <text x="250" y="91" fill="#ffe6d2" font-size="17" text-anchor="middle" font-family="Vazirmatn,Tahoma">از داده‌ها تا پیش‌بینی</text>
+ <path d="M75 355H425M95 355V145" stroke="#fff" stroke-width="4"/>
+ <g fill="#83d8db"><rect x="125" y="259" width="42" height="96" rx="9"/><rect x="195" y="206" width="42" height="149" rx="9"/><rect x="265" y="164" width="42" height="191" rx="9"/><rect x="335" y="226" width="42" height="129" rx="9"/></g>
+ <g fill="#fff" font-size="16" text-anchor="middle" font-family="Vazirmatn,Tahoma"><text x="146" y="380">۱</text><text x="216" y="380">۲</text><text x="286" y="380">۳</text><text x="356" y="380">۴</text></g>
+ <path d="M250 420V445M250 445L173 465M250 445L327 465" stroke="#ffe5a7" stroke-width="4" fill="none"/>
+ <circle cx="173" cy="465" r="13" fill="#ffe5a7"/><circle cx="327" cy="465" r="13" fill="#f0bfd7"/>
+ <text x="250" y="128" fill="#ffe6d2" font-size="18" text-anchor="middle" font-family="Vazirmatn,Tahoma">نمودار فراوانی و شاخه‌های احتمال</text>
+</g>
+</svg>
