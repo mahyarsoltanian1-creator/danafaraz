@@ -63,9 +63,9 @@ h1{margin:16px 0 9px;font-size:clamp(29px,5vw,48px);line-height:1.55;letter-spac
 (function(){
 const buttons=[...document.querySelectorAll("[data-theme-choice]")];
 const allowed=["light","dark","blue","red","green","cream"];
-function apply(theme){if(!allowed.includes(theme))theme="light";document.documentElement.dataset.theme=theme;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.themeChoice===theme)));try{localStorage.setItem("rah-danesh-theme",theme)}catch(e){}}
+function apply(theme){if(!allowed.includes(theme))theme="light";document.documentElement.dataset.theme=theme;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.themeChoice===theme)));try{localStorage.setItem("danafaraz-theme",theme)}catch(e){}}
 buttons.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.themeChoice)));
-try{apply(localStorage.getItem("rah-danesh-theme")||"light")}catch(e){apply("light")}
+try{apply(localStorage.getItem("danafaraz-theme")||"light")}catch(e){apply("light")}
 })();
 </script><script src="assets/js/app-config.js"></script>
 <script src="assets/js/auth-activity.js?v=20261219-danafaraz" defer></script>
