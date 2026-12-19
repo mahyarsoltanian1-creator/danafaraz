@@ -198,11 +198,13 @@ const key=grade+"-"+slug;
 const officialCode=qs.get("code")||"";
 const officialBranchNames={experimental:"علوم تجربی",math:"ریاضی‌فیزیک",humanities:"علوم انسانی",maaref:"علوم و معارف اسلامی"};
 let course=(window.RahDaneshCourseContent || {})[key];
-if(!course && officialCode && window.DanaFarazOfficialOutlines?.[officialCode]){
- course=window.DanaFarazOfficialOutlines[officialCode];
+const officialGrade10Outline=officialCode?window.DanaFarazOfficialOutlines?.[officialCode]:null;
+const officialUpperOutline=officialCode?window.DanaFarazUpperSecondaryOutlines?.[officialCode]:null;
+if((!course || course.outlineOnly) && officialGrade10Outline){
+ course=officialGrade10Outline;
 }
-if(!course && officialCode && window.DanaFarazUpperSecondaryOutlines?.[officialCode]){
- course=window.DanaFarazUpperSecondaryOutlines[officialCode];
+if((!course || course.outlineOnly) && officialUpperOutline){
+ course=officialUpperOutline;
 }
 if(officialCode){
  const sourceMeta=document.createElement("div");sourceMeta.className="note";
