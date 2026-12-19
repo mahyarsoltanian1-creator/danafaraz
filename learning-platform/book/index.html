@@ -194,6 +194,13 @@ document.getElementById("crumbGrade").href="../grades/?g="+grade+(branch?"&branc
 document.getElementById("backGrade").href="../grades/?g="+grade+(branch?"&branch="+encodeURIComponent(branch):"");
 const key=grade+"-"+slug;
 const course=(window.RahDaneshCourseContent || {})[key];
+const officialCode=qs.get("code")||"";
+const officialBranchNames={experimental:"علوم تجربی",math:"ریاضی‌فیزیک",humanities:"علوم انسانی",maaref:"علوم و معارف اسلامی"};
+if(officialCode){
+ const sourceMeta=document.createElement("div");sourceMeta.className="note";
+ sourceMeta.textContent="کد رسمی کتاب: "+officialCode+" · رشته: "+(officialBranchNames[branch]||"شاخهٔ نظری")+" · منبع: پایگاه رسمی کتاب‌های درسی آموزش‌وپرورش";
+ document.querySelector(".course-breadcrumb")?.after(sourceMeta);
+}
 const chapterList=document.getElementById("chapterList");
 const detail=document.getElementById("chapterDetail");
 function svgEl(tag,attrs,parent){
@@ -906,7 +913,7 @@ renderBookCatalog();
 }else{
 document.getElementById("bookIntro").textContent="این صفحه، محیط اختصاصی "+title+" است.";
 const msg=document.createElement("div");msg.className="empty-state";
-msg.textContent="ساختار اختصاصی این کتاب آماده است؛ برای افزودن فهرست دقیق فصل‌ها و درس‌نامه‌های کامل، PDF همین کتاب را بارگذاری کن. پس از بررسی آن، فصل‌ها و تیترها را با دقت می‌نویسیم.";
+msg.textContent="کتاب رسمی این رشته شناسایی شده است؛ فهرست دقیق فصل‌ها و درس‌نامهٔ مستقل آن در حال آماده‌سازی بر پایهٔ نسخهٔ رسمی کتاب است.";
 chapterList.appendChild(msg);
 }
 const buttons=[...document.querySelectorAll("[data-theme-choice]")];const allowed=["light","dark","blue","red","green","cream"];
