@@ -3,11 +3,11 @@
  const courses=window.DanaFarazOfficialCodeCourses||{};
  const packs=window.DanaFarazOfficialCodeEnhancements||{};
  const clean=v=>typeof v==="string"?v.replace(/\s+/g," ").trim():"";
- function firstThought(value,max=230){
+ function firstThought(value,max=420){
   const s=clean(value);if(!s)return "";
-  const end=s.search(/[.!؟؛]/);
-  const piece=end>=55?s.slice(0,Math.min(end+1,max)):s.slice(0,max);
-  return piece.trim();
+  const parts=s.match(/[^.!؟؛]+[.!؟؛]?/g)||[s];
+  const piece=parts.slice(0,2).join(" ");
+  return (piece||s).slice(0,max).trim();
  }
  function makeSteps(section,answer){
   const body=firstThought(section.body||section.explanation,220);
