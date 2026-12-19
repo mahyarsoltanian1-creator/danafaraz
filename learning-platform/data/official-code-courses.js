@@ -235,4 +235,196 @@
     ],
     chapterReview:"یک نقشهٔ مفهومی از واژه‌های کلیدی فصل بساز و ارتباط دست‌کم سه مفهوم را با پیکان و توضیح کوتاه نشان بده."
   }));
+
+  // نگاشت محتوای موجود به کد دقیق کتاب‌های رسمی و ساخت بسته‌های تکمیلی ده‌صفحه‌ای
+  // فقط برای کتاب‌هایی انجام می‌شود که درس‌نامهٔ تألیفی و زیرعنوان واقعی دارند؛
+  // کتاب‌های صرفاً دارای فهرست رسمی، به‌اشتباه درس‌نامهٔ کامل معرفی نمی‌شوند.
+  (function(){
+    const catalog=window.DanaFarazOfficialCatalog;
+    const shared=window.RahDaneshCourseContent||{};
+    const sharedEnhancements=window.RahDaneshEnhancements||{};
+    const codeCourses=window.DanaFarazOfficialCodeCourses||{};
+    const codeEnhancements=window.DanaFarazOfficialCodeEnhancements||{};
+    const branchNames={
+      math:"ریاضی‌فیزیک",
+      experimental:"علوم تجربی",
+      humanities:"علوم انسانی",
+      maaref:"علوم و معارف اسلامی"
+    };
+    const gradeNames={"10":"دهم","11":"یازدهم","12":"دوازدهم"};
+    const uniqueBooks=new Map();
+    if(catalog&&catalog.streams){
+      Object.entries(catalog.streams).forEach(([branch,stream])=>{
+        Object.entries(stream.grades||{}).forEach(([grade,books])=>{
+          books.forEach(book=>{
+            if(!uniqueBooks.has(book.code)){
+              uniqueBooks.set(book.code,{...book,grade:String(grade),branches:[]});
+            }
+            const item=uniqueBooks.get(book.code);
+            if(!item.branches.includes(branch))item.branches.push(branch);
+          });
+        });
+      });
+    }
+    const safeText=value=>typeof value==="string"?value.trim():"";
+    const questionFromSection=(section,level)=>{
+      const prompt=safeText(section&&section.question);
+      const answer=safeText(section&&section.answer);
+      if(!prompt||!answer)return null;
+      return {level:level||"مفهومی",prompt,answer,solution:answer};
+    };
+    const asPage=(title,paragraphs,extra={})=>({
+      title,
+      paragraphs:(paragraphs||[]).map(safeText).filter(Boolean),
+      ...extra
+    });
+    function buildTenPages(chapter,course,chapterIndex){
+      const sections=(chapter.sections||[]).filter(s=>safeText(s.body));
+      if(!sections.length)return null;
+      const title=safeText(chapter.title)||("فصل "+(chapterIndex+1));
+      const intro=safeText(chapter.explanation);
+      const advanced=safeText(chapter.advanced);
+      const review=safeText(chapter.review);
+      const sectionGroups=[[],[],[]];
+      sections.forEach((section,index)=>sectionGroups[index%3].push(section));
+      const firstExample=sections.find(s=>safeText(s.example));
+      const questionBank=sections.map((s,i)=>questionFromSection(s,i===0?"مفهومی":i===1?"کاربردی":"تحلیلی")).filter(Boolean);
+      const concepts=sections.map(s=>safeText(s.title)).filter(Boolean);
+      const pages=[];
+      pages.push(asPage("۱. نقشهٔ کلی فصل: "+title,
+        [intro,advanced||"برای یادگیری این فصل، ابتدا مفهوم اصلی را بفهم و سپس پیوند میان زیرموضوع‌ها را بررسی کن."],
+        {
+          bullets:concepts,
+          ...(chapter.diagram?{diagram:chapter.diagram}:{diagram:{type:"custom-flow",title:"مسیر یادگیری فصل",steps:concepts.slice(0,5)}}),
+          note:"هدف این صفحه ساختن تصویر کلی از فصل پیش از ورود به جزئیات است."
+        }));
+      for(let groupIndex=0;groupIndex<3;groupIndex++){
+        const group=sectionGroups[groupIndex];
+        const paragraphs=[];
+        group.forEach(section=>{
+          paragraphs.push(section.title+" — "+safeText(section.body));
+          if(safeText(section.example))paragraphs.push("نمونهٔ آموزشی: "+safeText(section.example));
+        });
+        if(!paragraphs.length){
+          const section=sections[Math.min(groupIndex,sections.length-1)];
+          paragraphs.push(section.title+" — "+safeText(section.body));
+        }
+        const qs=group.map(s=>questionFromSection(s,"خودآزمایی")).filter(Boolean);
+        pages.push(asPage((groupIndex+2)+". آموزش لایه‌ای: "+(group.map(s=>s.title).join("، ")||title),
+          paragraphs,
+          {
+            bullets:group.map(s=>s.title),
+            ...(qs.length?{questions:qs.slice(0,2)}:{}),
+            note:"پس از مطالعه، هر مفهوم را با بیان خودت توضیح بده و برای آن نمونه‌ای تازه پیدا کن."
+          }));
+      }
+      pages.push(asPage("۵. پیوند مفاهیم و استدلال",
+        [
+          "مفهوم‌های فصل را جدا از یکدیگر حفظ نکن. ابتدا ببین هر زیرموضوع چه مسئله‌ای را توضیح می‌دهد و سپس ارتباط علت و معلولی یا ساختاری میان آن‌ها را پیدا کن.",
+          advanced,
+          "برای بررسی درک عمیق، بتوانی مفهوم را در موقعیتی تازه به کار ببری، پیش‌بینی بسازی و دلیل پاسخ را توضیح بدهی."
+        ],
+        {
+          diagram:{type:"custom-flow",title:"پیوند زیرموضوع‌های فصل",steps:concepts.slice(0,5)},
+          bullets:["تعریف دقیق مفهوم","ارتباط با زیرموضوع‌های دیگر","پیش‌بینی پیامد یک تغییر"],
+          questions:questionBank.slice(0,2),
+          note:"در پاسخ تحلیلی، فقط نتیجه را ننویس؛ زنجیرهٔ استدلال را هم نشان بده."
+        }));
+      const application=firstExample||sections[0];
+      pages.push(asPage("۶. کاربرد و مثال آموزشی",
+        [
+          "مثال را به یک مسئلهٔ واقعی تبدیل کن: داده‌های مهم را جدا کن، مفهوم مرتبط را مشخص کن و سپس پاسخ را مرحله‌به‌مرحله بساز.",
+          safeText(application.example)||safeText(application.body),
+          "پس از رسیدن به پاسخ، بررسی کن که آیا نتیجه با تعریف‌ها و شرط‌های مطرح‌شده در درس سازگار است."
+        ],
+        {
+          example:{
+            title:"تحلیل مرحله‌به‌مرحلهٔ یک نمونه",
+            prompt:safeText(application.example)||("یک موقعیت تازه دربارهٔ "+title+" طراحی کن و آن را با مفهوم‌های فصل تحلیل کن."),
+            steps:[
+              "واژه‌ها و داده‌های مهم مسئله را مشخص کن.",
+              "مفهوم یا قاعدهٔ مناسب را از متن فصل انتخاب کن.",
+              "ارتباط میان داده‌ها و مفهوم را توضیح بده.",
+              "نتیجه را با دلیل و شرط‌های مسئله بررسی کن."
+            ],
+            result:safeText(application.answer)||"پاسخ باید با مفهوم‌های فصل و شواهد مسئله سازگار باشد."
+          },
+          ...(chapter.diagram?{diagram:chapter.diagram}:{})
+        }));
+      pages.push(asPage("۷. خطاهای رایج و اصلاح آن‌ها",
+        [
+          "خطای نخست: حفظ کردن یک جمله بدون فهمیدن اینکه آن جمله چه چیزی را توضیح می‌دهد. راه اصلاح: تعریف را با یک نمونه و یک مورد نقض مقایسه کن.",
+          "خطای دوم: تعمیم دادن یک قاعده بدون بررسی شرط‌ها و محدودهٔ کاربرد آن. راه اصلاح: پیش از پاسخ، شرایط مسئله را فهرست کن.",
+          "خطای سوم: نوشتن نتیجه بدون نشان دادن مسیر استدلال. راه اصلاح: پاسخ را به داده، مفهوم، ارتباط و نتیجه تقسیم کن."
+        ],
+        {
+          bullets:["تعریف را از مثال جدا کن.","شرط‌ها و استثناها را بررسی کن.","در پاسخ تشریحی دلیل بیاور."],
+          questions:questionBank.slice(1,3),
+          note:"این خطاها الگوهای عمومی مطالعه‌اند؛ خطای اختصاصی هر مفهوم را نیز از خود متن درس استخراج کن."
+        }));
+      pages.push(asPage("۸. دسته‌بندی و مقایسهٔ مفاهیم",
+        [
+          "یک جدول دو ستونی بساز: در ستون نخست مفهوم یا ساختار را بنویس و در ستون دوم ویژگی، نقش یا پیامد آن را ثبت کن.",
+          "برای هر زیرموضوع، یک شباهت و یک تفاوت با زیرموضوع دیگر پیدا کن. مقایسه باید بر اساس معیار روشن باشد، نه صرفاً شباهت ظاهری واژه‌ها.",
+          "در پایان، یک نقشهٔ مفهومی رسم کن که رابطهٔ میان مفهوم‌های اصلی و فرعی را با پیکان‌های دارای فعل نشان دهد."
+        ],
+        {
+          diagram:{type:"custom-flow",title:"نقشهٔ مرور فصل",steps:concepts.slice(0,5)},
+          bullets:concepts,
+          note:"در نقشهٔ مفهومی، روی پیکان‌ها رابطه را بنویس؛ مثلاً «سبب می‌شود»، «وابسته است به» یا «مقایسه می‌شود با»."
+        }));
+      pages.push(asPage("۹. پرسش‌های تحلیلی و پاسخ تشریحی",
+        [
+          "در این مرحله پاسخ را پیش از باز کردن راه‌حل بنویس. برای هر پرسش، ابتدا داده یا مفهوم مرتبط را مشخص کن و سپس استدلالت را توضیح بده.",
+          review||"در پرسش‌های تحلیلی، دقت مفهومی و دلیل‌آوری از طول پاسخ مهم‌تر است."
+        ],
+        {
+          questions:questionBank.slice(0,4),
+          bullets:["پاسخ مستدل","استفاده از واژگان علمی درست","توجه به شرط‌های مسئله"],
+          note:"پرسش‌ها از خودآزمایی‌های زیرعنوان‌های همین فصل گردآوری شده‌اند."
+        }));
+      pages.push(asPage("۱۰. آزمون جمع‌بندی و تثبیت یادگیری",
+        [
+          review||("برای جمع‌بندی فصل "+title+"، مفهوم‌های اصلی را از حفظ توضیح بده و یک نمونه برای هرکدام طراحی کن."),
+          "پس از پاسخ به پرسش‌ها، پاسخ خود را با راه‌حل مقایسه کن و دلیل هر اصلاح را در دفتر یادگیری بنویس.",
+          "برای تسلط پایدار، یک روز بعد دوباره پرسش‌هایی را که اشتباه پاسخ داده‌ای حل کن."
+        ],
+        {
+          questions:questionBank.slice(-4),
+          bullets:["تعریف و توضیح مفاهیم","تحلیل کاربردی","مقایسه و نتیجه‌گیری"],
+          ...(chapter.diagram?{diagram:chapter.diagram}:{}),
+          note:"این بستهٔ ده‌صفحه‌ای مکمل درس‌نامهٔ فصل است؛ برای دقت نهایی، آن را همراه متن و شکل‌های کتاب رسمی بخوان."
+        }));
+      return pages;
+    }
+    uniqueBooks.forEach(book=>{
+      const existingCourse=codeCourses[book.code];
+      const key=book.grade+"-"+book.slug;
+      const baseCourse=existingCourse||shared[key];
+      if(!baseCourse||baseCourse.outlineOnly||!Array.isArray(baseCourse.chapters))return;
+      if(!codeCourses[book.code]){
+        const branchLabel=book.branches.map(x=>branchNames[x]).filter(Boolean).join("، ");
+        codeCourses[book.code]={
+          ...baseCourse,
+          officialCode:book.code,
+          officialTitle:book.title,
+          branchVariants:branchLabel,
+          name:safeText(baseCourse.name)|| (book.title+" — پایهٔ "+(gradeNames[book.grade]||book.grade))
+        };
+      }
+      const previous=codeEnhancements[book.code]||[];
+      const sharedBookEnhancements=sharedEnhancements[key]||[];
+      codeEnhancements[book.code]=baseCourse.chapters.map((chapter,index)=>{
+        const exact=previous[index]||{};
+        const sharedExtra=sharedBookEnhancements[index]||{};
+        const extra={...sharedExtra,...exact};
+        const pages=(Array.isArray(extra.pages)&&extra.pages.length===10)
+          ?extra.pages:buildTenPages(chapter,baseCourse,index);
+        return {...extra,...(pages?{pages}:{})};
+      });
+    });
+    window.DanaFarazOfficialCodeCourses=codeCourses;
+    window.DanaFarazOfficialCodeEnhancements=codeEnhancements;
+  })();
+
 })();
