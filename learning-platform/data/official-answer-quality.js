@@ -88,7 +88,7 @@
   deepPageSolutionsExpanded:0,chapterPageSolutionsExpanded:0,
   chaptersWithoutSections:0,shortExplanations:0,shortSections:0,
   chaptersWithTenPages:0,chaptersWithoutTenPages:0,
-  pageCount:0,totalPageCharacters:0,thinDeepPages:0,
+  pageCount:0,totalPageCharacters:0,thinDeepPages:0,comparisonPagesExpanded:0,
   thinCourseCodes:[],courseSummary:[]
  };
  const thinCodes=new Set();
@@ -133,6 +133,14 @@
    if(Array.isArray(extra.pages)&&extra.pages.length===10){
     stats.chaptersWithTenPages++;row.pages++;
     extra.pages.forEach(page=>{
+     if(pageTextLength(page)<320 && /مقایسه|سازمان‌دهی/.test(clean(page.title))){
+      const topicNames=sections.map(section=>clean(section.title)).filter(Boolean).slice(0,4);
+      const topicList=topicNames.length?("محورهای «"+topicNames.join("»، «")+"»"):"محورهای اصلی فصل";
+      page.paragraphs=Array.isArray(page.paragraphs)?page.paragraphs:[];
+      page.paragraphs.push("در فصل «"+clean(chapter.title)+"»، "+topicList+" را با یک معیار مشترک بررسی کن. برای هر محور، تعریف یا گزارهٔ اصلی را از متن استخراج کن و مشخص ساز که آیا رابطهٔ آن با محورهای دیگر از نوع علت و پیامد، قاعده و نمونه، تکمیل یکدیگر یا تفاوت مفهومی است.");
+      page.paragraphs.push("برای کامل کردن مقایسه، از هر محور یک شاهد یا مثال مشخص بیاور و توضیح بده آن شاهد چگونه از نتیجه پشتیبانی می‌کند. در پایان، نتیجه را به همان شرایط و محدوده‌ای محدود کن که متن درس و شواهد آن اجازه می‌دهند.");
+      stats.comparisonPagesExpanded++;
+     }
      stats.pageCount++;
      const textLen=pageTextLength(page);
      stats.totalPageCharacters+=textLen;
