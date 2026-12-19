@@ -42,6 +42,7 @@
    const intro=ch.explanation||"";
    const base=s[0].body||intro;
    const answer=s[0].answer||"";
+   s[0].example="تمرین اختصاصیِ «"+topic+"»: "+(s[0].example||"یک نمونه از مفهوم درس بیاب.")+"; توضیح بده چرا این نمونه با عنوان درس ارتباط دارد.";
    const firstTitle=s[0].title||topic;
    let b1,q1,a1,b2,q2,a2,ex1,ex2;
    if(meta.type==="belief"){
