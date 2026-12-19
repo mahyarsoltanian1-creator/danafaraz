@@ -88,6 +88,7 @@ const readyCourses=new Set(["7-science","7-arabic","7-math","7-social","7-litera
 const outlineCourses=new Set(["11-biology","11-chemistry","11-physics","11-math","11-geology","12-biology","12-chemistry","12-physics","12-math"]);
 function bookSlug(title,index){
  if(title.includes("آزمایشگاه"))return "lab";
+ if(title.includes("علوم تجربی"))return "science";
  if(title.includes("زیست‌شناسی")||title.includes("زیست شناسی"))return "biology";
  if(title.includes("شیمی"))return "chemistry";
  if(title.includes("فیزیک"))return "physics";
