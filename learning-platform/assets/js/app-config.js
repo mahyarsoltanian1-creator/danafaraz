@@ -1,4 +1,4 @@
-/* تنظیمات عمومی مسیر دانش
+/* تنظیمات عمومی دانافراز
    فقط کلید Publishable برای استفاده در مرورگر قرار می‌گیرد.
    هرگز کلیدهای sb_secret یا service_role را در این فایل نگذار. */
 window.RAH_DANESH_CONFIG = Object.freeze({
