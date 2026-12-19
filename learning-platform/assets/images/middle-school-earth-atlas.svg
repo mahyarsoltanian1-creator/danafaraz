@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+<title id="title">اطلس تصویری زمین‌شناسی و محیط‌زیست متوسطهٔ اول</title>
+<desc id="desc">شش تصویر رنگی دربارهٔ ساختار زمین، کانی‌ها، چرخهٔ آب، آبخوان، فرسایش و زیست‌بوم‌های زمین.</desc>
+<defs>
+ <linearGradient id="e0" x2="1" y2="1"><stop stop-color="#17436f"/><stop offset="1" stop-color="#4e9e9b"/></linearGradient>
+ <linearGradient id="e1" x2="1" y2="1"><stop stop-color="#59436f"/><stop offset="1" stop-color="#b27768"/></linearGradient>
+ <linearGradient id="e2" x2="1" y2="1"><stop stop-color="#23577c"/><stop offset="1" stop-color="#60b5bd"/></linearGradient>
+ <linearGradient id="e3" x2="1" y2="1"><stop stop-color="#214e6f"/><stop offset="1" stop-color="#9a9f73"/></linearGradient>
+ <linearGradient id="e4" x2="1" y2="1"><stop stop-color="#5a496b"/><stop offset="1" stop-color="#bd976c"/></linearGradient>
+ <linearGradient id="e5" x2="1" y2="1"><stop stop-color="#243b69"/><stop offset="1" stop-color="#7b709a"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#b8eff4"/><stop offset="1" stop-color="#3694c8"/></linearGradient>
+ <linearGradient id="rock" x2="0" y2="1"><stop stop-color="#d6b17c"/><stop offset="1" stop-color="#835b59"/></linearGradient>
+</defs>
+<g transform="translate(0 0)">
+ <rect width="500" height="500" fill="url(#e0)"/><text x="250" y="58" fill="#fff" font-size="28" text-anchor="middle" font-family="Vazirmatn,Tahoma">زمین، سیارهٔ پویا</text>
+ <circle cx="248" cy="256" r="138" fill="#245b78" stroke="#b4e6d9" stroke-width="5"/>
+ <path d="M140 205Q184 145 242 165Q259 186 240 211Q210 230 214 260Q180 284 153 261Z" fill="#71ba85"/>
+ <path d="M268 141Q330 152 357 215Q333 244 301 228Q275 209 259 235Q229 208 268 141Z" fill="#b2c982"/>
+ <path d="M265 279Q306 260 360 303Q337 363 273 385Q236 343 265 279Z" fill="#7dc18a"/>
+ <path d="M116 255A132 132 0 0 0 375 258" fill="none" stroke="#f3d9a4" stroke-width="3" opacity=".65"/>
+ <text x="250" y="425" fill="#fff" font-size="20" text-anchor="middle" font-family="Vazirmatn,Tahoma">آب‌کره، هواکره و سنگ‌کره</text>
+</g>
+<g transform="translate(500 0)">
+ <rect width="500" height="500" fill="url(#e1)"/><text x="250" y="58" fill="#fff" font-size="28" text-anchor="middle" font-family="Vazirmatn,Tahoma">کانی‌ها و سنگ‌ها</text>
+ <path d="M97 359L152 226L211 265L253 136L309 252L374 198L418 359Z" fill="url(#rock)" stroke="#f4d0a4" stroke-width="5"/>
+ <path d="M118 323Q220 280 398 327M142 285Q252 253 368 284M170 245Q249 209 343 251" fill="none" stroke="#ead2b1" stroke-width="7" opacity=".7"/>
+ <path d="M203 232L250 138L294 232L250 283Z" fill="#9ad1df" stroke="#ecf8f5" stroke-width="4"/>
+ <path d="M250 138L275 198L250 283L225 198Z" fill="#d6b6ef" opacity=".8"/>
+ <text x="250" y="421" fill="#fff" font-size="20" text-anchor="middle" font-family="Vazirmatn,Tahoma">ساختار بلوری و لایه‌های سنگ</text>
+</g>
+<g transform="translate(1000 0)">
+ <rect width="500" height="500" fill="url(#e2)"/><text x="250" y="58" fill="#fff" font-size="28" text-anchor="middle" font-family="Vazirmatn,Tahoma">چرخهٔ آب</text>
+ <circle cx="390" cy="140" r="47" fill="#ffe49a"/>
+ <path d="M0 340Q100 295 195 350Q300 400 500 320V500H0Z" fill="#327c75"/>
+ <path d="M30 341Q120 235 220 310Q285 355 500 282V350Q308 424 190 365Q98 314 0 380Z" fill="#a8d7a0"/>
+ <path d="M0 429Q140 390 245 435Q350 468 500 411" fill="none" stroke="url(#water)" stroke-width="29"/>
+ <g fill="#fff" opacity=".83"><ellipse cx="145" cy="142" rx="72" ry="30"/><ellipse cx="199" cy="135" rx="52" ry="39"/><ellipse cx="248" cy="150" rx="60" ry="28"/></g>
+ <g stroke="#e4fbff" stroke-width="7" stroke-linecap="round" fill="none"><path d="M165 292Q140 260 153 220" /><path d="M262 300Q290 260 280 223"/><path d="M365 194Q390 230 372 270"/></g>
+ <path d="M150 225l-13 18M150 225l18 11M282 222l-16 11M282 222l8 18M372 268l-15-12M372 268l18-6" fill="none" stroke="#e4fbff" stroke-width="5"/>
+ <text x="250" y="462" fill="#fff" font-size="19" text-anchor="middle" font-family="Vazirmatn,Tahoma">تبخیر، تراکم، بارش و رواناب</text>
+</g>
+<g transform="translate(0 500)">
+ <rect width="500" height="500" fill="url(#e3)"/><text x="250" y="58" fill="#fff" font-size="28" text-anchor="middle" font-family="Vazirmatn,Tahoma">آب‌های زیرزمینی</text>
+ <path d="M0 188Q100 142 184 184Q284 226 365 172Q429 142 500 182V500H0Z" fill="#8a765c"/>
+ <path d="M0 247Q130 204 230 251Q345 292 500 230V340Q365 380 230 326Q119 282 0 335Z" fill="#b99b6d"/>
+ <path d="M0 342Q116 306 225 348Q365 397 500 340V500H0Z" fill="#5aa8cb" opacity=".86"/>
+ <path d="M0 342Q116 306 225 348Q365 397 500 340" fill="none" stroke="#c8f2fa" stroke-width="7"/>
+ <path d="M340 93V380" stroke="#efe2c6" stroke-width="19"/><path d="M327 300H353" stroke="#72c1df" stroke-width="13"/>
+ <path d="M320 84H360" stroke="#f2d3a6" stroke-width="14" stroke-linecap="round"/>
+ <g fill="#fff"><text x="135" y="225" font-size="17" font-family="Vazirmatn,Tahoma">خاک و سنگ</text><text x="132" y="390" font-size="19" font-family="Vazirmatn,Tahoma">آبخوان</text></g>
+ <text x="250" y="458" fill="#fff" font-size="18" text-anchor="middle" font-family="Vazirmatn,Tahoma">نفوذ آب و سطح ایستابی</text>
+</g>
+<g transform="translate(500 500)">
+ <rect width="500" height="500" fill="url(#e4)"/><text x="250" y="58" fill="#fff" font-size="28" text-anchor="middle" font-family="Vazirmatn,Tahoma">هوازدگی و فرسایش</text>
+ <path d="M0 344Q75 270 150 297Q235 208 315 288Q390 210 500 304V500H0Z" fill="#9d8a61"/>
+ <path d="M0 385Q120 340 220 390Q347 435 500 367V500H0Z" fill="#7d6b53"/>
+ <g fill="#d2c1a0" stroke="#f0dfc2" stroke-width="4"><path d="M105 297L148 218L196 303Z"/><path d="M237 277L284 185L332 293Z"/><path d="M355 288L394 219L442 301Z"/></g>
+ <g fill="#e5c27d"><circle cx="180" cy="350" r="11"/><circle cx="250" cy="369" r="8"/><circle cx="317" cy="346" r="13"/><circle cx="390" cy="366" r="8"/></g>
+ <path d="M55 170Q110 195 123 241M215 145Q238 180 259 202M388 143Q407 190 432 215" fill="none" stroke="#d5eff1" stroke-width="6" stroke-linecap="round"/>
+ <text x="250" y="458" fill="#fff" font-size="19" text-anchor="middle" font-family="Vazirmatn,Tahoma">تجزیهٔ سنگ و جابه‌جایی ذرات</text>
+</g>
+<g transform="translate(1000 500)">
+ <rect width="500" height="500" fill="url(#e5)"/><text x="250" y="58" fill="#fff" font-size="28" text-anchor="middle" font-family="Vazirmatn,Tahoma">زیست‌بوم و تنوع</text>
+ <circle cx="250" cy="250" r="133" fill="#6eb5a4" stroke="#e0f5da" stroke-width="7"/>
+ <path d="M130 200Q175 134 240 156Q268 198 220 230Q180 250 130 200Z" fill="#a4c985"/>
+ <path d="M270 151Q349 164 368 236Q330 277 282 231Q250 205 270 151Z" fill="#d5b77a"/>
+ <path d="M145 290Q190 247 249 285Q280 339 213 367Q163 358 145 290Z" fill="#4d9f86"/>
+ <path d="M283 286Q337 266 365 321Q339 373 281 351Q258 318 283 286Z" fill="#e8c88d"/>
+ <g stroke="#f2e7c7" stroke-width="5" fill="none"><path d="M202 110Q250 75 295 111M103 259Q68 236 84 193M395 260Q429 241 412 201"/></g>
+ <text x="250" y="435" fill="#fff" font-size="19" text-anchor="middle" font-family="Vazirmatn,Tahoma">اقلیم، پوشش گیاهی و جانداران</text>
+</g>
+</svg>
