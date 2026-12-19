@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+<title id="title">اطلس اندام‌ها و ساختارهای زیستی دانافراز</title>
+<desc id="desc">شش تصویر تشریحی رنگی شامل شش‌ها، چشم، کلیه و نفرون، دستگاه گوارش، گل و برش عرضی برگ</desc>
+<defs>
+ <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#e7f5ff"/><stop offset="1" stop-color="#b9d8f6"/></linearGradient>
+ <linearGradient id="rose" x2="1" y2="1"><stop stop-color="#ffb5b0"/><stop offset="1" stop-color="#d65d81"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#91d9f4"/><stop offset="1" stop-color="#397bb8"/></linearGradient>
+ <linearGradient id="red" x2="1" y2="1"><stop stop-color="#ff8c76"/><stop offset="1" stop-color="#b83251"/></linearGradient>
+ <linearGradient id="green" x2="1" y2="1"><stop stop-color="#b8e378"/><stop offset="1" stop-color="#429760"/></linearGradient>
+ <linearGradient id="leaf" x2="0" y2="1"><stop stop-color="#b5df82"/><stop offset=".5" stop-color="#68ae64"/><stop offset="1" stop-color="#d3e9a1"/></linearGradient>
+ <linearGradient id="cornea" x2="1" y2="1"><stop stop-color="#d7faff"/><stop offset="1" stop-color="#6ac7e3"/></linearGradient>
+ <linearGradient id="kidney" x2="1" y2="1"><stop stop-color="#e9878e"/><stop offset="1" stop-color="#a83c65"/></linearGradient>
+ <linearGradient id="flower" x2="1" y2="1"><stop stop-color="#f8a5c7"/><stop offset="1" stop-color="#9f75d7"/></linearGradient>
+ <pattern id="grain" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r="1.2" fill="#ffffff" opacity=".45"/></pattern>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<!-- LUNGS -->
+<g transform="translate(0 0)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="url(#sky)"/>
+ <ellipse cx="250" cy="415" rx="150" ry="19" fill="#426d9e" opacity=".18" filter="url(#sh)"/>
+ <!-- trachea -->
+ <path d="M239 66 L239 190 M261 66 L261 190" fill="none" stroke="#f1d0b8" stroke-width="19" stroke-linecap="round"/>
+ <path d="M239 86 L261 86 M239 111 L261 111 M239 136 L261 136 M239 161 L261 161" stroke="#c28c83" stroke-width="4" stroke-linecap="round"/>
+ <!-- primary bronchi -->
+ <path d="M250 185 C225 204 205 218 188 249 M250 185 C280 202 298 218 315 245" fill="none" stroke="#d28d8c" stroke-width="20" stroke-linecap="round"/>
+ <!-- lungs silhouettes -->
+ <path d="M219 194 C178 170 137 190 120 230 C100 280 112 348 137 375 C159 402 197 390 216 361 C232 336 234 286 231 248Z" fill="url(#rose)" stroke="#b94e70" stroke-width="7"/>
+ <path d="M280 194 C322 170 364 190 381 230 C401 280 389 348 364 375 C342 402 304 390 285 361 C269 336 267 286 270 248Z" fill="url(#rose)" stroke="#b94e70" stroke-width="7"/>
+ <!-- lobes and fissures -->
+ <path d="M119 302 C146 280 185 282 225 305 M128 342 C160 327 196 333 220 350" fill="none" stroke="#f8c5bd" stroke-width="7"/>
+ <path d="M277 302 C308 277 355 281 390 300 M282 339 C316 321 357 326 377 346" fill="none" stroke="#f8c5bd" stroke-width="7"/>
+ <!-- bronchial tree -->
+ <g fill="none" stroke="#f4d0bd" stroke-linecap="round">
+  <path d="M188 248 C168 263 160 284 153 312 M188 248 C194 268 189 288 181 304 M153 312 C140 321 137 338 139 352 M153 312 C169 319 177 339 175 356 M181 304 C201 313 207 331 207 348" stroke-width="9"/>
+  <path d="M315 245 C339 260 350 280 359 309 M315 245 C301 266 307 289 317 307 M359 309 C375 320 380 337 377 352 M359 309 C345 324 339 341 344 356 M317 307 C297 319 292 338 293 352" stroke-width="9"/>
+ </g>
+ <g fill="#ffe4c7"><circle cx="139" cy="353" r="5"/><circle cx="175" cy="356" r="5"/><circle cx="207" cy="348" r="5"/><circle cx="377" cy="352" r="5"/><circle cx="344" cy="356" r="5"/><circle cx="293" cy="352" r="5"/></g>
+ <path d="M245 187 C247 218 251 249 250 286" stroke="#b94e70" stroke-width="6" fill="none"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#3c678d">RESPIRATORY SYSTEM · LUNGS</text>
+</g>
+<!-- EYE -->
+<g transform="translate(500 0)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#eaf7ff"/>
+ <ellipse cx="250" cy="255" rx="192" ry="130" fill="#497eaa" opacity=".16" filter="url(#sh)"/>
+ <!-- eyeball outer cutaway -->
+ <path d="M70 249 C114 139 208 101 303 125 C394 147 433 210 430 254 C428 307 366 360 281 378 C193 396 108 342 70 249Z" fill="#f3f5ee" stroke="#477ca7" stroke-width="9"/>
+ <path d="M74 249 C113 151 201 120 285 137 C367 153 412 208 409 253 C405 307 351 348 281 363 C194 383 112 331 74 249Z" fill="url(#cornea)" opacity=".55"/>
+ <!-- sclera / choroid / retina arcs -->
+ <path d="M91 245 C130 162 202 133 278 148 C353 161 394 207 389 253 C384 294 340 333 280 348" fill="none" stroke="#e99a83" stroke-width="9"/>
+ <path d="M88 252 C128 171 201 146 275 159 C345 171 380 212 378 252" fill="none" stroke="#eb5b68" stroke-width="5"/>
+ <path d="M100 260 C137 193 204 170 268 180 C334 190 367 219 367 256" fill="none" stroke="#f7c37a" stroke-width="4"/>
+ <!-- lens -->
+ <path d="M182 186 C153 202 154 288 185 311 C209 325 229 302 233 253 C230 207 209 173 182 186Z" fill="#c8f5fb" stroke="#5aa8cb" stroke-width="7"/>
+ <path d="M183 198 C165 219 165 278 185 299" fill="none" stroke="#ffffff" stroke-width="6" opacity=".9"/>
+ <!-- iris and pupil -->
+ <path d="M131 205 C150 218 151 283 130 300 C111 285 110 223 131 205Z" fill="#3d9b8a" stroke="#287d79" stroke-width="6"/>
+ <path d="M129 227 C139 231 141 270 129 278 C120 267 120 239 129 227Z" fill="#183d5c"/>
+ <!-- optic nerve -->
+ <path d="M357 272 C400 281 425 290 465 302 L465 340 C420 324 387 319 345 315Z" fill="#f3d09e" stroke="#c49b78" stroke-width="7"/>
+ <g stroke="#fff0d4" stroke-width="3"><path d="M371 283 L449 310"/><path d="M366 297 L450 326"/></g>
+ <!-- ciliary body -->
+ <g fill="none" stroke="#cf8a8b" stroke-width="5"><path d="M159 179 C143 164 129 162 116 171"/><path d="M163 316 C143 334 129 337 115 325"/></g>
+ <!-- vitreous body shine -->
+ <path d="M244 166 C294 163 340 199 351 236" fill="none" stroke="#ffffff" stroke-width="8" opacity=".65" stroke-linecap="round"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#3c678d">HUMAN EYE · CROSS SECTION</text>
+</g>
+<!-- KIDNEY AND NEPHRON -->
+<g transform="translate(1000 0)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#f9edf1"/>
+ <!-- kidney bean outline -->
+ <path d="M265 67 C184 53 114 103 104 184 C91 284 146 384 231 396 C285 405 320 366 321 316 C322 279 291 254 276 230 C252 192 286 168 324 162 C379 153 388 114 355 87 C331 68 300 67 265 67Z" fill="url(#kidney)" stroke="#863c60" stroke-width="9"/>
+ <path d="M250 93 C191 86 137 131 133 197 C126 278 167 353 227 365 C262 371 285 345 286 314 C287 286 260 264 244 236 C217 187 251 151 302 145 C333 141 347 121 328 104 C309 89 280 91 250 93Z" fill="#f8c2bd" stroke="#e08a96" stroke-width="6"/>
+ <!-- renal pyramids -->
+ <g fill="#db8390" stroke="#b65370" stroke-width="4">
+  <path d="M151 172 L199 142 L194 242Z"/><path d="M208 137 L254 129 L235 248Z"/><path d="M260 151 L302 154 L270 250Z"/>
+  <path d="M155 255 L204 255 L200 340Z"/><path d="M211 259 L258 256 L235 350Z"/>
+ </g>
+ <!-- renal pelvis and ureter -->
+ <path d="M260 205 C279 227 293 246 283 269 C274 286 254 293 248 315 C243 332 260 356 278 382" fill="none" stroke="#f5d875" stroke-width="18" stroke-linecap="round"/>
+ <path d="M278 378 C285 408 287 430 288 447" fill="none" stroke="#e5b95e" stroke-width="13" stroke-linecap="round"/>
+ <!-- renal vessels -->
+ <path d="M438 165 C382 168 354 182 315 197" fill="none" stroke="#c83d54" stroke-width="15" stroke-linecap="round"/>
+ <path d="M438 220 C384 219 360 219 310 235" fill="none" stroke="#3678b4" stroke-width="15" stroke-linecap="round"/>
+ <!-- glomerulus inset -->
+ <circle cx="393" cy="323" r="45" fill="#fff9f3" stroke="#b55b75" stroke-width="5"/>
+ <path d="M368 324 C349 296 378 292 383 313 C388 336 417 336 412 309 C408 292 434 299 418 328 C404 353 377 347 368 324Z" fill="none" stroke="#d65367" stroke-width="8" stroke-linecap="round"/>
+ <path d="M436 322 C453 317 454 300 463 292 M436 332 C454 339 455 352 466 359" stroke="#3678b4" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#91445f">KIDNEY · NEPHRON / BLOOD FLOW</text>
+</g>
+<!-- DIGESTIVE -->
+<g transform="translate(0 500)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#fff0e4"/>
+ <!-- esophagus -->
+ <path d="M243 54 C241 108 246 129 247 157" stroke="#dfa07d" stroke-width="17" fill="none" stroke-linecap="round"/>
+ <path d="M249 67 L249 150" stroke="#f9d1ad" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <!-- liver -->
+ <path d="M106 154 C144 122 209 128 244 157 C239 205 201 229 142 224 C100 220 81 184 106 154Z" fill="#a94d52" stroke="#753d4c" stroke-width="7"/>
+ <path d="M119 164 C155 143 201 147 226 165" fill="none" stroke="#db8581" stroke-width="6"/>
+ <!-- stomach -->
+ <path d="M252 142 C279 142 292 159 288 186 C283 208 310 221 307 251 C304 292 269 311 231 299 C197 288 197 249 221 226 C238 209 238 185 230 168 C221 149 231 140 252 142Z" fill="url(#rose)" stroke="#ac5269" stroke-width="7"/>
+ <path d="M251 153 C255 182 245 207 260 222 C275 237 288 250 277 274" fill="none" stroke="#ffd0bf" stroke-width="7" stroke-linecap="round"/>
+ <!-- pancreas -->
+ <path d="M294 288 C323 275 353 279 374 293 C354 309 326 314 298 305Z" fill="#eab16b" stroke="#ac8250" stroke-width="5"/>
+ <!-- gall bladder -->
+ <path d="M180 217 C164 238 167 256 183 263 C201 252 197 231 180 217Z" fill="#5b9e6d" stroke="#357553" stroke-width="5"/>
+ <!-- small intestine loops -->
+ <path d="M151 270 C120 282 127 323 158 320 C183 318 189 282 215 287 C239 292 231 329 203 338 C171 349 157 370 184 385 C212 402 245 376 242 352 C239 328 268 322 282 343 C302 367 280 397 254 406" fill="none" stroke="#ee9c75" stroke-width="19" stroke-linecap="round"/>
+ <path d="M151 270 C120 282 127 323 158 320 C183 318 189 282 215 287 C239 292 231 329 203 338 C171 349 157 370 184 385 C212 402 245 376 242 352 C239 328 268 322 282 343 C302 367 280 397 254 406" fill="none" stroke="#ffd0a6" stroke-width="7" stroke-linecap="round"/>
+ <!-- large intestine around small -->
+ <path d="M133 258 C101 256 100 284 103 318 C105 355 122 396 155 405 C187 415 246 419 286 403 C324 387 333 358 326 319 C320 285 325 260 296 255" fill="none" stroke="#b8706b" stroke-width="20" stroke-linecap="round"/>
+ <path d="M133 258 C101 256 100 284 103 318 C105 355 122 396 155 405 C187 415 246 419 286 403 C324 387 333 358 326 319 C320 285 325 260 296 255" fill="none" stroke="#f1b199" stroke-width="8" stroke-linecap="round"/>
+ <g stroke="#a95768" stroke-width="4"><path d="M117 292 l17 4 M115 328 l18 3 M130 370 l17 -5 M177 407 l5 -16 M230 409 l-2 -18 M286 394 l-11 -13 M312 347 l-16 -2"/></g>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#954c58">DIGESTIVE SYSTEM · ORGANS</text>
+</g>
+<!-- FLOWER -->
+<g transform="translate(500 500)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#f2f8e9"/>
+ <!-- stem -->
+ <path d="M250 181 C244 246 255 302 249 409" fill="none" stroke="#3b9458" stroke-width="19" stroke-linecap="round"/>
+ <!-- leaves -->
+ <path d="M249 305 C195 274 153 281 135 314 C176 350 218 349 249 305Z" fill="url(#green)" stroke="#347e4c" stroke-width="6"/>
+ <path d="M251 344 C297 299 357 300 378 335 C347 374 295 377 251 344Z" fill="#5dae63" stroke="#317e4b" stroke-width="6"/>
+ <path d="M151 317 C188 321 218 319 244 308 M360 338 C323 342 285 349 256 348" stroke="#c8ed9c" stroke-width="5" fill="none"/>
+ <!-- petals -->
+ <g fill="url(#flower)" stroke="#9365bb" stroke-width="5">
+  <path d="M246 175 C183 164 157 120 175 83 C200 48 246 85 250 135 C253 75 297 47 326 79 C352 116 321 160 259 177Z"/>
+  <path d="M251 170 C294 124 354 128 373 162 C386 202 331 224 279 193 C330 218 334 272 303 291 C261 309 238 256 247 202 C225 256 174 267 149 234 C126 195 181 166 251 170Z"/>
+ </g>
+ <g fill="none" stroke="#ffd1e7" stroke-width="5" opacity=".9">
+  <path d="M246 170 C227 128 213 102 192 87 M255 174 C276 121 295 95 315 84 M266 181 C322 177 344 181 360 195 M237 188 C196 197 171 214 159 228"/>
+ </g>
+ <!-- reproductive structures -->
+ <path d="M250 157 C251 123 248 106 250 89" stroke="#6b9152" stroke-width="8" fill="none"/>
+ <ellipse cx="250" cy="82" rx="17" ry="27" fill="#78b35e" stroke="#4e8848" stroke-width="5"/>
+ <g stroke="#dfa94a" stroke-width="5" stroke-linecap="round">
+  <path d="M215 170 L193 133 M283 170 L307 132 M198 185 L169 158 M302 185 L331 155"/>
+ </g>
+ <g fill="#f0be4b" stroke="#a77c34" stroke-width="3">
+  <ellipse cx="190" cy="131" rx="9" ry="14"/><ellipse cx="309" cy="130" rx="9" ry="14"/><ellipse cx="166" cy="156" rx="8" ry="12"/><ellipse cx="334" cy="153" rx="8" ry="12"/>
+ </g>
+ <path d="M249 184 C233 209 222 229 222 247 C223 266 277 266 278 247 C278 227 264 207 249 184Z" fill="#69a65a" stroke="#437f47" stroke-width="5"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#40794e">FLOWER · REPRODUCTIVE STRUCTURES</text>
+</g>
+<!-- LEAF CROSS SECTION -->
+<g transform="translate(1000 500)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#eaf7df"/>
+ <!-- cutaway leaf layers -->
+ <path d="M59 139 C147 91 350 87 442 139 L442 344 C353 392 146 395 59 344Z" fill="#a9d575" stroke="#528c52" stroke-width="7"/>
+ <path d="M59 139 C147 91 350 87 442 139 L442 169 C350 127 150 128 59 171Z" fill="#d0eaa0" stroke="#80b86c" stroke-width="4"/>
+ <path d="M59 171 C150 128 350 127 442 169 L442 307 C352 349 149 350 59 307Z" fill="#8bc76c" stroke="#518e57" stroke-width="4"/>
+ <path d="M59 307 C150 350 352 349 442 307 L442 344 C353 392 146 395 59 344Z" fill="#c7e898" stroke="#80b86c" stroke-width="4"/>
+ <!-- palisade cells -->
+ <g fill="#73b85e" stroke="#4c9850" stroke-width="3">
+  <rect x="88" y="177" width="25" height="99" rx="12"/><rect x="126" y="164" width="25" height="112" rx="12"/><rect x="164" y="160" width="25" height="116" rx="12"/>
+  <rect x="202" y="158" width="25" height="118" rx="12"/><rect x="240" y="158" width="25" height="118" rx="12"/><rect x="278" y="158" width="25" height="118" rx="12"/>
+  <rect x="316" y="163" width="25" height="113" rx="12"/><rect x="354" y="170" width="25" height="106" rx="12"/><rect x="392" y="179" width="25" height="96" rx="12"/>
+ </g>
+ <!-- spongy mesophyll cells -->
+ <g fill="#b9dc7b" stroke="#6fa65b" stroke-width="4">
+  <path d="M92 288 C105 271 131 274 137 294 C141 311 121 328 104 317Z"/>
+  <path d="M158 286 C176 274 194 286 193 306 C191 323 171 334 156 320Z"/>
+  <path d="M219 293 C239 276 256 289 258 306 C259 325 236 338 220 324Z"/>
+  <path d="M291 286 C307 274 331 280 333 301 C334 319 312 331 296 316Z"/>
+  <path d="M363 288 C383 275 407 286 405 307 C402 325 382 333 369 318Z"/>
+ </g>
+ <!-- air spaces -->
+ <g fill="#f6fff1" opacity=".9"><ellipse cx="145" cy="300" rx="11" ry="16"/><ellipse cx="203" cy="325" rx="13" ry="10"/><ellipse cx="277" cy="304" rx="12" ry="15"/><ellipse cx="346" cy="328" rx="12" ry="10"/></g>
+ <!-- vascular bundle -->
+ <ellipse cx="254" cy="287" rx="49" ry="32" fill="#f5d287" stroke="#b98f4a" stroke-width="5"/>
+ <path d="M219 283 C225 266 240 264 250 275 C261 260 280 266 287 282 C283 303 267 314 251 300 C239 315 219 302 219 283Z" fill="#d36a62" stroke="#a54e5a" stroke-width="4"/>
+ <path d="M227 296 C237 282 245 285 252 295 C259 283 272 284 281 296" fill="none" stroke="#f6c0a3" stroke-width="5"/>
+ <!-- stomata on lower epidermis -->
+ <g transform="translate(250 366)">
+  <path d="M-23 -17 C-42 -8 -40 16 -17 22 C-5 5 -7 -8 -23 -17Z" fill="#4a9b5b" stroke="#327c4d" stroke-width="4"/>
+  <path d="M23 -17 C42 -8 40 16 17 22 C5 5 7 -8 23 -17Z" fill="#4a9b5b" stroke="#327c4d" stroke-width="4"/>
+  <path d="M0 -14 L0 21" stroke="#f8fff0" stroke-width="5"/>
+ </g>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#447b47">LEAF · TISSUES / STOMATA / VEIN</text>
+</g>
+</svg>
