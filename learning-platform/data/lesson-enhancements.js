@@ -89,21 +89,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ع",
-          "answer": "د",
-          "explanation": "د",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "−",
-          "answer": "۳",
-          "explanation": "/",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
+          "question": "عدد −۳/۴ و −۵/۸ را مقایسه کن و دلیل بیاور.",
+          "answer": "−۳/۴=−۶/۸ است؛ چون −۶/۸ از −۵/۸ کوچک‌تر است، پس −۳/۴ < −۵/۸.",
+          "explanation": "برای مقایسهٔ کسرها می‌توان مخرج مشترک گرفت و سپس علامت عددهای منفی را با دقت بررسی کرد.",
           "difficulty": "چالشی"
         }
       ]
@@ -176,21 +164,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ع",
-          "answer": "د",
-          "explanation": "د",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۲",
-          "answer": "۱",
-          "explanation": "۰",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ا",
-          "explanation": " ",
+          "question": "عدد ۲۱۰ را به عوامل اول تجزیه کن.",
+          "answer": "۲۱۰=۲×۳×۵×۷؛ همهٔ عامل‌ها عدد اول‌اند.",
+          "explanation": "با تقسیم پیاپی بر عامل‌های اول، تجزیه را تا رسیدن به حاصل‌ضرب عددهای اول ادامه می‌دهیم.",
           "difficulty": "چالشی"
         }
       ]
@@ -293,21 +269,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "م",
-          "answer": "ج",
-          "explanation": "م",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۱",
-          "answer": "۴",
-          "explanation": "۴",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ی",
-          "answer": "ک",
-          "explanation": " ",
+          "question": "مجموع زاویه‌های داخلی یک ده‌ضلعی محدب چند درجه است؟",
+          "answer": "۱۴۴۰ درجه؛ (۱۰−۲)×۱۸۰=۸×۱۸۰=۱۴۴۰.",
+          "explanation": "یک nضلعی محدب از یک رأس به n−۲ مثلث تقسیم می‌شود.",
           "difficulty": "چالشی"
         }
       ]
@@ -400,21 +364,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "x",
-          "answer": "=",
-          "explanation": "۱",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "خ",
-          "answer": "ا",
-          "explanation": "ص",
+          "question": "اگر ۳(x−۲)=۲x+۵ باشد، مقدار x را پیدا و بررسی کن.",
+          "answer": "x=۱۱؛ ابتدا ۳x−۶=۲x+۵، سپس با کم کردن ۲x و افزودن ۶ به دو طرف به x=۱۱ می‌رسیم. جای‌گذاری: ۲۷=۲۷.",
+          "explanation": "خاصیت توزیع و انجام عمل یکسان روی دو طرف معادله، مجهول را جدا می‌کند.",
           "difficulty": "چالشی"
         }
       ]
@@ -497,21 +449,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "د",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "(",
-          "answer": "۳",
-          "explanation": "،",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ج",
-          "answer": "م",
-          "explanation": "ع",
+          "question": "بردار (۴،−۲) را با بردار (−۱،۵) جمع کن؛ برآیند چه جهتی دارد؟",
+          "answer": "(۳،۳)؛ مؤلفه‌های متناظر را جمع می‌کنیم. برآیند ۳ واحد به راست و ۳ واحد به بالا است.",
+          "explanation": "جمع بردارها در مختصات با جمع جداگانهٔ مؤلفه‌های افقی و عمودی انجام می‌شود.",
           "difficulty": "چالشی"
         }
       ]
@@ -604,21 +544,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۱",
-          "answer": "۷",
-          "explanation": "؛",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ق",
-          "answer": "ض",
-          "explanation": "ی",
+          "question": "در مثلث قائم‌الزاویه‌ای با ضلع‌های قائم ۸ و ۱۵، طول وتر چیست؟",
+          "answer": "۱۷؛ زیرا وتر²=۸²+۱۵²=۶۴+۲۲۵=۲۸۹ و √۲۸۹=۱۷.",
+          "explanation": "قضیهٔ فیثاغورس فقط برای مثلث قائم‌الزاویه به کار می‌رود.",
           "difficulty": "چالشی"
         }
       ]
@@ -721,21 +649,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ب",
-          "answer": "ی",
-          "explanation": "ن",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ی",
-          "explanation": "ن",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
+          "question": "بین کدام دو عدد صحیح پیاپی √۷۰ قرار می‌گیرد؟",
+          "answer": "بین ۸ و ۹؛ زیرا ۸²=۶۴ و ۹²=۸۱ و ۷۰ میان این دو است.",
+          "explanation": "برای تقریب جذر، مربع‌های کامل اطراف عدد را پیدا می‌کنیم.",
           "difficulty": "چالشی"
         }
       ]
@@ -828,21 +744,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "ی",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
+          "question": "اگر داده‌های ۲، ۳، ۳، ۵، ۷، ۸ را داشته باشیم، میانه و نما چیست؟",
+          "answer": "میانه ۴ و نما ۳ است؛ میانه میانگین دو مقدار میانی ۳ و ۵ و نما پرتکرارترین مقدار است.",
+          "explanation": "برای تعداد زوج داده‌ها، میانه میانگین دو مقدار میانی پس از مرتب‌سازی است.",
           "difficulty": "چالشی"
         }
       ]
@@ -925,21 +829,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ز",
-          "answer": "ا",
-          "explanation": "و",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۴",
-          "answer": "۳",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ا",
-          "explanation": "و",
+          "question": "زاویهٔ محاطی روبه‌روی کمان ۸۶ درجه چند درجه است؟",
+          "answer": "۴۳ درجه؛ اندازهٔ زاویهٔ محاطی نصف اندازهٔ کمان روبه‌روی آن است.",
+          "explanation": "زاویهٔ محاطی و زاویهٔ مرکزیِ متکی بر یک کمان رابطهٔ دوبرابری دارند.",
           "difficulty": "چالشی"
         }
       ]
@@ -1034,21 +926,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ا",
-          "answer": "ب",
-          "explanation": "ت",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ر",
-          "answer": "و",
-          "explanation": "ش",
+          "question": "برای جدا کردن مخلوطی از ماسه، نمک و برادهٔ آهن چه ترتیب مناسبی از روش‌ها به کار می‌بری؟",
+          "answer": "ابتدا آهن‌ربا برای جدا کردن آهن؛ سپس آب برای حل کردن نمک؛ بعد صاف کردن برای جداسازی ماسه و در پایان تبخیر آب برای به‌دست‌آوردن نمک.",
+          "explanation": "روش جداسازی باید با ویژگی‌هایی مانند خاصیت مغناطیسی، انحلال‌پذیری و نقطهٔ جوش هماهنگ باشد.",
           "difficulty": "چالشی"
         }
       ]
@@ -1141,21 +1021,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "ش",
-          "explanation": "خ",
+          "question": "چرا تشکیل رسوب یا تولید گاز می‌تواند نشانهٔ تغییر شیمیایی باشد، اما همیشه به‌تنهایی کافی نیست؟",
+          "answer": "زیرا باید چند شاهد را در کنار هم بررسی کرد؛ گاهی گاز یا رسوب می‌تواند در فرایندی فیزیکی نیز ایجاد شود.",
+          "explanation": "تشخیص تغییر شیمیایی به شواهد تشکیل مادهٔ تازه وابسته است و نباید از یک نشانه نتیجه‌گیری شتاب‌زده کرد.",
           "difficulty": "چالشی"
         }
       ]
@@ -1248,21 +1116,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "د",
-          "answer": "و",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ل",
-          "explanation": "ه",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ه",
-          "answer": "و",
-          "explanation": "ی",
+          "question": "دو اتم از یک عنصر عدد اتمی ۸ دارند، اما یکی ۸ نوترون و دیگری ۱۰ نوترون دارد. آیا یک عنصرند؟",
+          "answer": "بله؛ هر دو ۸ پروتون دارند و اکسیژن‌اند، اما ایزوتوپ‌های متفاوتی با عدد جرمی ۱۶ و ۱۸ هستند.",
+          "explanation": "هویت عنصر با تعداد پروتون‌ها تعیین می‌شود، نه تعداد نوترون‌ها.",
           "difficulty": "چالشی"
         }
       ]
@@ -1355,21 +1211,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "س",
-          "explanation": "ی",
+          "question": "چرا پاسخ انعکاسی می‌تواند پیش از آگاهی کامل از محرک رخ دهد؟",
+          "answer": "زیرا مسیر عصبی انعکاسی کوتاه است و پردازش سریع در نخاع یا مسیرهای عصبی ویژه به وقوع پاسخ کمک می‌کند.",
+          "explanation": "مسیر انعکاسی برای واکنش سریع و محافظتی سازمان یافته است.",
           "difficulty": "چالشی"
         }
       ]
@@ -1462,21 +1306,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "م",
-          "answer": "ا",
-          "explanation": "ه",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ه",
-          "answer": "ن",
-          "explanation": "گ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "ا",
-          "explanation": "ه",
+          "question": "ماهیچهٔ دوسر و سه‌سر بازو هنگام خم و راست کردن آرنج چگونه همکاری می‌کنند؟",
+          "answer": "هنگام خم شدن، دوسر منقبض و سه‌سر شل‌تر می‌شود؛ هنگام راست شدن، سه‌سر منقبض و دوسر شل‌تر می‌شود.",
+          "explanation": "ماهیچه‌ها معمولاً به صورت جفت‌های مخالف عمل می‌کنند؛ ماهیچه با کشیدن استخوان حرکت ایجاد می‌کند.",
           "difficulty": "چالشی"
         }
       ]
@@ -1569,21 +1401,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ه",
-          "answer": "و",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "ن",
-          "explanation": "ظ",
+          "question": "چرا اثر هورمون‌ها می‌تواند دیرتر از پیام عصبی آغاز شود، اما مدت بیشتری ادامه یابد؟",
+          "answer": "هورمون‌ها از راه خون به سلول هدف می‌رسند و اثرشان به گیرنده و پاسخ سلول وابسته است؛ پیام عصبی در مسیرهای مشخص سریع منتقل می‌شود.",
+          "explanation": "تنظیم عصبی و هورمونی دو سامانهٔ هماهنگ‌کننده با سرعت و مدت اثر متفاوت‌اند.",
           "difficulty": "چالشی"
         }
       ]
@@ -1676,21 +1496,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ت",
-          "answer": "و",
-          "explanation": "ل",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "خ",
-          "explanation": "م",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "س",
+          "question": "تولید ماست با کمک باکتری‌ها نمونه‌ای از کدام کاربرد زیست‌فناوری است؟",
+          "answer": "تخمیر میکروبی در تولید مواد غذایی؛ میکروارگانیسم‌ها تغییرهای زیستی لازم را ایجاد می‌کنند.",
+          "explanation": "زیست‌فناوری از جانداران یا فرآورده‌های آن‌ها برای تولید محصول یا حل مسئله استفاده می‌کند.",
           "difficulty": "چالشی"
         }
       ]
@@ -1783,21 +1591,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "و",
-          "explanation": "ل",
+          "question": "چرا تولیدمثل غیرجنسی می‌تواند جمعیت را سریع افزایش دهد، اما تنوع ژنتیکی کمتری ایجاد کند؟",
+          "answer": "زیرا معمولاً یک والد در آن نقش دارد و ترکیب تازه‌ای از مادهٔ وراثتی دو والد صورت نمی‌گیرد.",
+          "explanation": "تولیدمثل جنسی با ترکیب مادهٔ وراثتی به تنوع ژنتیکی بیشتری کمک می‌کند.",
           "difficulty": "چالشی"
         }
       ]
@@ -1890,21 +1686,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
+          "question": "در یک مدار سری اگر یکی از لامپ‌ها قطع شود، چرا لامپ دیگر نیز خاموش می‌شود؟",
+          "answer": "زیرا مسیر جریان در مدار سری گسسته می‌شود و جریان از کل حلقه عبور نمی‌کند.",
+          "explanation": "برای عبور جریان، مدار باید مسیر رسانای بسته داشته باشد.",
           "difficulty": "چالشی"
         }
       ]
@@ -1997,21 +1781,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "د",
-          "explanation": "ل",
+          "question": "چرا خطوط میدان مغناطیسی در اطراف آهن‌ربا متراکم‌تر نشان داده می‌شوند؟",
+          "answer": "تراکم بیشتر خطوط در مدل، ناحیهٔ میدان قوی‌تر را نشان می‌دهد؛ خطوط ابزار تصویری‌اند، نه رشته‌های واقعی.",
+          "explanation": "مدل خطوط میدان برای نمایش جهت و شدت نسبی میدان استفاده می‌شود.",
           "difficulty": "چالشی"
         }
       ]
@@ -2104,21 +1876,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ر",
-          "answer": "ن",
-          "explanation": "گ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ش",
-          "answer": "ن",
-          "explanation": "ا",
+          "question": "چرا سختی و رنگ خاکه می‌توانند برای شناسایی کانی از رنگ ظاهری مطمئن‌تر باشند؟",
+          "answer": "رنگ ظاهری ممکن است به ناخالصی یا سطح نمونه وابسته باشد، اما سختی و رنگ خاکه معمولاً ویژگی‌های تشخیصی پایدارتری‌اند.",
+          "explanation": "شناسایی کانی با چند ویژگی مستقل دقیق‌تر از تکیه بر یک ویژگی است.",
           "difficulty": "چالشی"
         }
       ]
@@ -2211,21 +1971,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "س",
-          "answer": "ن",
-          "explanation": "گ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "س",
-          "answer": "ن",
-          "explanation": "گ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "س",
-          "answer": "ا",
-          "explanation": "خ",
+          "question": "سنگی دارای لایه‌های رسوبی و فسیل است. کدام گروه محتمل‌تر است و چرا؟",
+          "answer": "سنگ رسوبی؛ زیرا رسوبات می‌توانند در لایه‌ها ته‌نشین و فشرده شوند و فسیل‌ها بیشتر در چنین سنگ‌هایی حفظ می‌شوند.",
+          "explanation": "ساختار لایه‌ای و وجود فسیل از نشانه‌های مهم سنگ‌های رسوبی‌اند.",
           "difficulty": "چالشی"
         }
       ]
@@ -2318,21 +2066,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ه",
-          "answer": "و",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ه",
-          "answer": "و",
-          "explanation": "ا",
+          "question": "اگر قطعه‌ای سنگ در جای خود خرد شود ولی مواد جابه‌جا نشوند، هوازدگی رخ داده یا فرسایش؟",
+          "answer": "هوازدگی؛ زیرا سنگ در محل خرد شده و انتقال مواد اتفاق نیفتاده است.",
+          "explanation": "هوازدگی تغییر درجا و فرسایش جابه‌جایی مواد است.",
           "difficulty": "چالشی"
         }
       ]
@@ -2425,21 +2161,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ا",
-          "answer": "ی",
-          "explanation": "ن",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ا",
-          "explanation": "و",
+          "question": "چرا در آینهٔ صاف زاویهٔ بازتاب با زاویهٔ تابش برابر است؟",
+          "answer": "این رابطه قانون بازتاب است و هر دو زاویه نسبت به خط عمود بر سطح اندازه‌گیری می‌شوند.",
+          "explanation": "زاویه‌ها را نسبت به خط عمود می‌سنجیم، نه نسبت به خود سطح آینه.",
           "difficulty": "چالشی"
         }
       ]
@@ -2532,21 +2256,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "و",
-          "answer": "ق",
-          "explanation": "ت",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ش",
-          "answer": "ک",
-          "explanation": "س",
+          "question": "وقتی نور از هوا وارد شیشه می‌شود، چرا معمولاً به خط عمود نزدیک می‌شود؟",
+          "answer": "زیرا سرعت نور در شیشه کمتر است و پرتو هنگام ورود مایل به محیط نوریِ کندتر به خط عمود نزدیک می‌شود.",
+          "explanation": "شکست نور به تغییر سرعت انتشار در دو محیط مربوط است.",
           "difficulty": "چالشی"
         }
       ]
@@ -2641,21 +2353,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "آ",
-          "answer": "ز",
-          "explanation": "م",
+          "question": "در یک آزمایش، دانش‌آموز مشاهده می‌کند گیاه کنار پنجره رشد بیشتری دارد. چرا این مشاهده به‌تنهایی ثابت نمی‌کند نور علت رشد بیشتر بوده است؟",
+          "answer": "زیرا ممکن است متغیرهای دیگری مانند مقدار آب، دما یا نوع خاک نیز متفاوت باشند. برای آزمون اثر نور باید این عوامل را کنترل کنیم.",
+          "explanation": "آزمایش منصفانه تنها در متغیر مورد بررسی تفاوت ایجاد می‌کند و عوامل دیگر را تا حد امکان ثابت نگه می‌دارد.",
           "difficulty": "چالشی"
         }
       ]
@@ -2748,21 +2448,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ج",
-          "answer": "ر",
-          "explanation": "م",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۳",
-          "answer": " ",
-          "explanation": "گ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "چ",
-          "answer": "گ",
-          "explanation": "ا",
+          "question": "جرم جسمی ۱۸۰ گرم و حجم آن ۶۰ سانتی‌متر مکعب است. چگالی آن چقدر است؟",
+          "answer": "۳ گرم بر سانتی‌متر مکعب؛ چگالی=جرم÷حجم=۱۸۰÷۶۰.",
+          "explanation": "چگالی نسبت جرم به حجم است و یکای آن باید متناسب با یکاهای اندازه‌گیری باشد.",
           "difficulty": "چالشی"
         }
       ]
@@ -2855,21 +2543,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "د",
-          "explanation": "ل",
+          "question": "چرا گازها نسبت به جامدها آسان‌تر فشرده می‌شوند؟",
+          "answer": "زیرا فاصلهٔ ذره‌ها در گاز بسیار بیشتر است و می‌توان آن‌ها را به هم نزدیک‌تر کرد.",
+          "explanation": "مدل ذره‌ای، تفاوت فاصله و حرکت ذرات در حالت‌های ماده را توضیح می‌دهد.",
           "difficulty": "چالشی"
         }
       ]
@@ -2962,21 +2638,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ر",
-          "answer": "س",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ا",
-          "answer": "ن",
-          "explanation": "ت",
+          "question": "برای دسته‌بندی یک قاشق فلزی، دستهٔ چوبی و لیوان شیشه‌ای، کدام ویژگی‌ها برای انتخاب کاربردشان مفید است؟",
+          "answer": "رسانایی گرمایی و الکتریکی، استحکام، سختی و شفافیت؛ هر ویژگی باید با کاربرد مورد نظر سنجیده شود.",
+          "explanation": "انتخاب ماده به مجموعه‌ای از ویژگی‌ها وابسته است، نه فقط به ظاهر آن.",
           "difficulty": "چالشی"
         }
       ]
@@ -3069,21 +2733,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "و",
-          "answer": "ی",
-          "explanation": "ژ",
+          "question": "چرا استخراج یک مادهٔ معدنی از همهٔ نقاط زمین به یک اندازه آسان نیست؟",
+          "answer": "زیرا عمق ذخیره، نوع سنگ، مقدار مادهٔ مفید، شرایط زمین‌شناسی و دسترسی به محل متفاوت‌اند.",
+          "explanation": "ویژگی‌های زمین‌شناسی و فناوری استخراج بر امکان و هزینهٔ بهره‌برداری اثر می‌گذارند.",
           "difficulty": "چالشی"
         }
       ]
@@ -3176,21 +2828,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "د",
-          "answer": "ب",
-          "explanation": "ی",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ر",
-          "answer": "و",
-          "explanation": "د",
+          "question": "اگر بارش یک منطقه کم شود، چه تغییری ممکن است در دبی رودخانه رخ دهد و چرا؟",
+          "answer": "دبی ممکن است کاهش یابد، چون آب کمتری از بارش و رواناب به رودخانه می‌رسد؛ البته ذوب برف و آب زیرزمینی نیز مؤثرند.",
+          "explanation": "رودخانه از چند منبع تغذیه می‌شود و بارش تنها عامل تغییر جریان نیست.",
           "difficulty": "چالشی"
         }
       ]
@@ -3283,21 +2923,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "غ",
-          "explanation": "ذ",
+          "question": "چرا آبخوان را نباید منبعی بی‌پایان در نظر گرفت؟",
+          "answer": "زیرا سرعت برداشت ممکن است از سرعت تغذیهٔ طبیعی بیشتر شود و سطح آب زیرزمینی پایین بیاید.",
+          "explanation": "تغذیه و برداشت آب زیرزمینی باید با هم سنجیده شوند.",
           "difficulty": "چالشی"
         }
       ]
@@ -3390,21 +3018,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ا",
-          "answer": "ن",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
+          "question": "در چراغ‌قوه، انرژی باتری به چه شکل‌هایی تبدیل می‌شود؟",
+          "answer": "انرژی شیمیایی باتری به انرژی الکتریکی و سپس به نور و مقداری گرما تبدیل می‌شود.",
+          "explanation": "در هر تبدیل انرژی، بخشی از انرژی ممکن است به شکل گرما در محیط پخش شود.",
           "difficulty": "چالشی"
         }
       ]
@@ -3497,21 +3113,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ا",
-          "answer": "ن",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "ج",
-          "explanation": "د",
+          "question": "چرا انرژی خورشیدی را تجدیدپذیر می‌دانیم، اما سوخت فسیلی را نه؟",
+          "answer": "انرژی خورشید در مقیاس زمانی انسانی پیوسته در دسترس است، اما تشکیل سوخت فسیلی میلیون‌ها سال زمان می‌برد.",
+          "explanation": "تجدیدپذیری به سرعت بازسازی منبع در مقایسه با سرعت مصرف مربوط است.",
           "difficulty": "چالشی"
         }
       ]
@@ -3604,21 +3208,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "ا",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "و",
-          "explanation": "ا",
+          "question": "چرا دستهٔ قابلمه را معمولاً از ماده‌ای با رسانایی گرمایی کم می‌سازند؟",
+          "answer": "تا انتقال گرما به دست کاهش یابد و گرفتن قابلمه ایمن‌تر باشد.",
+          "explanation": "مواد عایق سرعت انتقال گرما را کاهش می‌دهند.",
           "difficulty": "چالشی"
         }
       ]
@@ -3711,21 +3303,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
+          "question": "چرا یاخته‌های ماهیچه‌ای و عصبی از نظر شکل و ساختار متفاوت‌اند؟",
+          "answer": "زیرا هر نوع یاخته برای انجام وظیفهٔ ویژه‌ای تخصص یافته است؛ ساختار یاخته با کار آن ارتباط دارد.",
+          "explanation": "در جانداران چندیاخته‌ای، یاخته‌ها تخصص می‌یابند و با هم بافت و اندام می‌سازند.",
           "difficulty": "چالشی"
         }
       ]
@@ -3818,21 +3398,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "گ",
-          "answer": "ر",
-          "explanation": "و",
+          "question": "چرا رژیم غذایی متنوع می‌تواند به دریافت مواد مغذی گوناگون کمک کند؟",
+          "answer": "زیرا هیچ گروه غذایی به‌تنهایی همهٔ مواد مورد نیاز بدن را به مقدار کافی فراهم نمی‌کند.",
+          "explanation": "گروه‌های غذایی نقش‌های متفاوتی در تأمین انرژی، ساخت بافت و تنظیم فعالیت بدن دارند.",
           "difficulty": "چالشی"
         }
       ]
@@ -3925,21 +3493,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ه",
-          "answer": "ض",
-          "explanation": "م",
+          "question": "چرا جویدن غذا به هضم کمک می‌کند، با اینکه هنوز آنزیم‌ها وارد کار نشده‌اند؟",
+          "answer": "زیرا غذا را خرد و سطح تماس آن را بیشتر می‌کند و مخلوط شدن با بزاق را آسان‌تر می‌سازد.",
+          "explanation": "هضم مکانیکی اندازهٔ قطعات غذا را کاهش می‌دهد و به هضم شیمیایی کمک می‌کند.",
           "difficulty": "چالشی"
         }
       ]
@@ -4032,21 +3588,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "م",
-          "explanation": "ک",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "د",
-          "answer": "ر",
-          "explanation": "ی",
+          "question": "اگر دریچه‌ای میان دهلیز و بطن درست بسته نشود، چه مشکلی در کار قلب ایجاد می‌شود؟",
+          "answer": "ممکن است بخشی از خون هنگام انقباض بطن به دهلیز بازگردد و کارایی پمپاژ کاهش یابد.",
+          "explanation": "دریچه‌های قلب جریان خون را یک‌طرفه نگه می‌دارند.",
           "difficulty": "چالشی"
         }
       ]
@@ -4139,21 +3683,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "ب",
-          "explanation": "ا",
+          "question": "چرا سطح داخلی شش‌ها برای تبادل گازها گسترده است؟",
+          "answer": "زیرا کیسه‌های هوایی فراوان سطح تماس زیادی ایجاد می‌کنند و تبادل اکسیژن و کربن‌دی‌اکسید را آسان می‌سازند.",
+          "explanation": "تبادل گازها با انتشار انجام می‌شود و سطح گسترده و دیوارهٔ نازک به آن کمک می‌کند.",
           "difficulty": "چالشی"
         }
       ]
@@ -5816,21 +5348,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "A",
-          "answer": "∩",
-          "explanation": "B",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
+          "question": "اگر A={۱،۲،۳،۴} و B={۳،۴،۵} باشد، اشتراک و اجتماع را بنویس.",
+          "answer": "A∩B={۳،۴} و A∪B={۱،۲،۳،۴،۵}. اشتراک عضوهای مشترک و اجتماع همهٔ عضوهای دو مجموعه بدون تکرار است.",
+          "explanation": "برای اشتراک، عضوهای مشترک را انتخاب می‌کنیم؛ اجتماع همهٔ عضوها را یک‌بار در بر می‌گیرد.",
           "difficulty": "چالشی"
         }
       ]
@@ -5913,21 +5433,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "√",
-          "answer": "۵",
-          "explanation": "۰",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ی",
-          "explanation": "ن",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ا",
-          "explanation": " ",
+          "question": "√۵۰ بین کدام دو عدد صحیح متوالی است و به کدام نزدیک‌تر است؟",
+          "answer": "بین ۷ و ۸ و به ۷ نزدیک‌تر است؛ √۵۰≈۷٫۰۷، چون ۵۰ به ۴۹ نزدیک‌تر از ۶۴ است.",
+          "explanation": "با مقایسهٔ عدد زیر رادیکال با مربع‌های کامل نزدیک، بازهٔ جذر تعیین می‌شود.",
           "difficulty": "چالشی"
         }
       ]
@@ -6030,21 +5538,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ا",
-          "answer": "ث",
-          "explanation": "ب",
+          "question": "برای اثبات هم‌نهشتی دو مثلث، چرا برابری فقط یک ضلع کافی نیست؟",
+          "answer": "زیرا یک ضلع برابر به‌تنهایی شکل و اندازهٔ کامل مثلث را تعیین نمی‌کند؛ باید شرط‌های کافی مانند سه ضلع متناظر یا دو ضلع و زاویهٔ بین آن‌ها نیز برقرار باشد.",
+          "explanation": "اثبات هندسی باید نشان دهد اطلاعات داده‌شده برای انطباق کامل دو مثلث کافی است.",
           "difficulty": "چالشی"
         }
       ]
@@ -6137,21 +5633,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "س",
-          "answer": "ا",
-          "explanation": "د",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۶",
-          "answer": "√",
-          "explanation": "۲",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ز",
-          "explanation": "ر",
+          "question": "ساده کن: √۷۲.",
+          "answer": "۶√۲؛ زیرا ۷۲=۳۶×۲ و √۷۲=√۳۶×√۲=۶√۲.",
+          "explanation": "بزرگ‌ترین مربع کاملِ مقسوم‌علیه را از زیر رادیکال خارج می‌کنیم.",
           "difficulty": "چالشی"
         }
       ]
@@ -6234,21 +5718,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "(",
-          "answer": "x",
-          "explanation": "−",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ا",
-          "answer": "ت",
-          "explanation": "ح",
+          "question": "اگر x²−۹ را تجزیه کنیم، چه به دست می‌آید؟",
+          "answer": "(x−۳)(x+۳)؛ این عبارت تفاضل دو مربع است.",
+          "explanation": "اتحاد تفاضل دو مربع به صورت a²−b²=(a−b)(a+b) است.",
           "difficulty": "چالشی"
         }
       ]
@@ -6331,21 +5803,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "خ",
-          "answer": "ط",
-          "explanation": "ی",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۲",
-          "answer": "؛",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ش",
-          "answer": "ی",
-          "explanation": "ب",
+          "question": "خطی از نقاط (۰،۲) و (۳،۸) می‌گذرد. شیب آن را بیاب.",
+          "answer": "۲؛ شیب برابر تغییر y تقسیم بر تغییر x است: (۸−۲)/(۳−۰)=۶/۳=۲.",
+          "explanation": "شیب نرخ تغییر عمودی نسبت به تغییر افقی است.",
           "difficulty": "چالشی"
         }
       ]
@@ -6428,21 +5888,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "x",
-          "answer": "=",
-          "explanation": "۳",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "د",
-          "answer": "ا",
-          "explanation": "م",
+          "question": "برای عبارت ۲/(x−۳)، چه مقداری از x مجاز نیست؟",
+          "answer": "x=۳؛ زیرا مخرج در این مقدار صفر می‌شود و تقسیم بر صفر تعریف نشده است.",
+          "explanation": "دامنهٔ عبارت گویا همهٔ مقدارهایی است که مخرج را صفر نکنند.",
           "difficulty": "چالشی"
         }
       ]
@@ -6525,21 +5973,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "س",
-          "explanation": "ت",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۴",
-          "answer": "۵",
-          "explanation": "π",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ح",
-          "answer": "ج",
-          "explanation": "م",
+          "question": "استوانه‌ای با شعاع قاعده ۳ و ارتفاع ۵ سانتی‌متر چه حجمی دارد؟",
+          "answer": "۴۵π سانتی‌متر مکعب؛ V=πr²h=π×۹×۵=۴۵π.",
+          "explanation": "حجم استوانه برابر مساحت دایرهٔ قاعده ضرب‌در ارتفاع است.",
           "difficulty": "چالشی"
         }
       ]
@@ -7172,21 +6608,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "و",
-          "answer": "ی",
-          "explanation": "ژ",
+          "question": "چرا انتخاب ماده برای ساخت یک وسیله فقط به سختی آن وابسته نیست؟",
+          "answer": "زیرا چگالی، رسانایی، واکنش‌پذیری، انعطاف‌پذیری، قیمت و اثر محیطی نیز ممکن است مهم باشند.",
+          "explanation": "ویژگی ماده باید با شرایط و کاربرد واقعی آن سنجیده شود.",
           "difficulty": "چالشی"
         }
       ]
@@ -7269,21 +6693,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "س",
-          "answer": "د",
-          "explanation": "ی",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "پ",
-          "answer": "ی",
-          "explanation": "و",
+          "question": "چرا اتم‌های سدیم و کلر با انتقال الکترون می‌توانند ترکیبی یونی بسازند؟",
+          "answer": "سدیم یک الکترون از دست می‌دهد و یون مثبت می‌شود؛ کلر آن را می‌گیرد و یون منفی می‌شود. جاذبهٔ الکتریکی یون‌ها پیوند یونی را ایجاد می‌کند.",
+          "explanation": "پیوند یونی از جاذبهٔ میان یون‌های با بار مخالف به وجود می‌آید.",
           "difficulty": "چالشی"
         }
       ]
@@ -7366,21 +6778,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "س",
-          "answer": "و",
-          "explanation": "ز",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ا",
-          "explanation": "ی",
+          "question": "چرا کاهش مصرف سوخت فسیلی می‌تواند هم به کیفیت هوا و هم به اقلیم کمک کند؟",
+          "answer": "سوزاندن سوخت‌های فسیلی آلاینده‌هایی وارد هوا می‌کند و دی‌اکسیدکربنِ ناشی از آن به افزایش اثر گلخانه‌ای کمک می‌کند.",
+          "explanation": "باید میان آلودگی‌های محلی و گازهای گلخانه‌ای تفاوت گذاشت، هرچند یک منبع ممکن است در هر دو نقش داشته باشد.",
           "difficulty": "چالشی"
         }
       ]
@@ -7463,21 +6863,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "خ",
-          "answer": "و",
-          "explanation": "د",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۱",
-          "answer": "۵",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "ن",
-          "explanation": "د",
+          "question": "خودرویی ۱۸۰ متر را در ۱۲ ثانیه طی می‌کند. تندی متوسط آن چقدر است؟",
+          "answer": "۱۵ متر بر ثانیه؛ تندی متوسط=مسافت÷زمان=۱۸۰÷۱۲.",
+          "explanation": "تندی متوسط از تقسیم کل مسافت طی‌شده بر کل زمان به دست می‌آید.",
           "difficulty": "چالشی"
         }
       ]
@@ -7560,21 +6948,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ه",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
+          "question": "اگر نیروی خالص بر جسمی ثابت بماند و جرم آن سه برابر شود، شتاب چه تغییری می‌کند؟",
+          "answer": "به یک‌سوم می‌رسد؛ طبق قانون دوم نیوتون a=F/m.",
+          "explanation": "برای نیروی خالص ثابت، شتاب با جرم نسبت وارون دارد.",
           "difficulty": "چالشی"
         }
       ]
@@ -7657,21 +7033,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ن",
-          "answer": "و",
-          "explanation": "ع",
+          "question": "چرا در مرز بعضی ورقه‌های زمین‌ساختی زلزله و آتشفشان فراوان‌تر است؟",
+          "answer": "زیرا حرکت نسبی ورقه‌ها تنش، شکستگی و در برخی مرزها صعود مواد مذاب را ایجاد می‌کند.",
+          "explanation": "نوع مرز همگرا، واگرا یا امتدادلغز بر نوع فعالیت زمین‌شناختی اثر می‌گذارد.",
           "difficulty": "چالشی"
         }
       ]
@@ -7754,21 +7118,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "س",
-          "answer": "ن",
-          "explanation": " ",
+          "question": "چرا فسیل‌ها می‌توانند برای مقایسهٔ سن نسبی لایه‌های رسوبی مفید باشند؟",
+          "answer": "زیرا برخی فسیل‌ها در بازهٔ زمانی مشخصی زندگی کرده‌اند و یافتن آن‌ها در لایه‌ها به مقایسهٔ سن نسبی کمک می‌کند.",
+          "explanation": "سن نسبی ترتیب قدیمی‌تر و جدیدتر بودن را نشان می‌دهد و لزوماً عدد دقیق سال را تعیین نمی‌کند.",
           "difficulty": "چالشی"
         }
       ]
@@ -7851,21 +7203,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ن",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۶",
-          "answer": "۰",
-          "explanation": "۰",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "ا",
+          "question": "نیرویی ۱۲۰ نیوتن بر سطحی به مساحت ۰٫۰۲ متر مربع وارد می‌شود. فشار چقدر است؟",
+          "answer": "۶۰۰۰ پاسکال؛ فشار=نیرو÷مساحت=۱۲۰÷۰٫۰۲.",
+          "explanation": "برای نیروی ثابت، هرچه سطح تماس کمتر باشد فشار بیشتر است.",
           "difficulty": "چالشی"
         }
       ]
@@ -7948,21 +7288,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ن",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "ا",
-          "explanation": "ش",
+          "question": "چرا استفاده از سطح شیب‌دار می‌تواند نیروی لازم برای بالا بردن یک جسم را کاهش دهد؟",
+          "answer": "نیرو در مسیر بلندتری وارد می‌شود؛ در حالت ایده‌آل کار کلی کاهش نمی‌یابد، اما نیروی لازم کمتر می‌شود.",
+          "explanation": "ماشین ساده مقدار نیرو یا جهت آن را تغییر می‌دهد، نه اینکه انرژی رایگان ایجاد کند.",
           "difficulty": "چالشی"
         }
       ]
@@ -8045,21 +7373,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ه",
-          "answer": "م",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "ش",
-          "explanation": "ا",
+          "question": "اگر نور یک ستاره ۵۰۰ سال طول بکشد تا به زمین برسد، ما آن را در چه زمانی می‌بینیم؟",
+          "answer": "همان‌گونه که ۵۰۰ سال پیش بوده است؛ نور برای رسیدن به ما به این مدت زمان نیاز داشته است.",
+          "explanation": "مشاهدهٔ اجرام دوردست، دیدن گذشتهٔ آن‌هاست؛ زیرا نور با سرعت محدود حرکت می‌کند.",
           "difficulty": "چالشی"
         }
       ]
@@ -8142,21 +7458,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ط",
-          "answer": "ب",
-          "explanation": "ق",
+          "question": "چرا طبقه‌بندی جانداران با استفاده از چند ویژگی بهتر از تکیه بر یک ویژگی ظاهری است؟",
+          "answer": "زیرا شباهت ظاهری ممکن است به تنهایی خویشاوندی را نشان ندهد؛ ساختارهای متعدد و شواهد وراثتی، مقایسه را دقیق‌تر می‌کنند.",
+          "explanation": "طبقه‌بندی علمی بر مجموعه‌ای از ویژگی‌های مشترک و روابط خویشاوندی تکیه دارد.",
           "difficulty": "چالشی"
         }
       ]
@@ -8239,21 +7543,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "س",
-          "answer": "ط",
-          "explanation": "ح",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "س",
-          "answer": "ا",
-          "explanation": "خ",
+          "question": "چرا بیشتر برگ‌ها سطح پهن و نازکی دارند؟",
+          "answer": "سطح پهن دریافت نور را افزایش می‌دهد و نازکی فاصلهٔ انتشار گازها را کاهش می‌دهد؛ این ویژگی‌ها به فتوسنتز کمک می‌کنند.",
+          "explanation": "ساختار برگ با دریافت نور و تبادل گازها ارتباط دارد.",
           "difficulty": "چالشی"
         }
       ]
@@ -8336,21 +7628,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ا",
-          "answer": "س",
-          "explanation": "ک",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ا",
-          "answer": "س",
-          "explanation": "ک",
+          "question": "چرا بندپایان با وجود نداشتن اسکلت داخلی می‌توانند حرکت کنند؟",
+          "answer": "اسکلت خارجی و اندام‌های بندبند، تکیه‌گاه و محل اتصال ماهیچه‌ها را فراهم می‌کنند.",
+          "explanation": "اسکلت خارجی علاوه بر حفاظت، در حرکت و پشتیبانی بدن نقش دارد.",
           "difficulty": "چالشی"
         }
       ]
@@ -8433,21 +7713,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "چ",
-          "answer": "ر",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "پ",
-          "answer": "ر",
-          "explanation": "ن",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "گ",
-          "answer": "ر",
-          "explanation": "و",
+          "question": "چرا پرندگان و پستانداران هر دو مهره‌دارند، اما در تنظیم دمای بدن تفاوت‌هایی با خزندگان دارند؟",
+          "answer": "پرندگان و پستانداران معمولاً دمای بدن را در محدودهٔ نسبتاً ثابتی تنظیم می‌کنند، در حالی که دمای بدن خزندگان بیشتر به دمای محیط وابسته است.",
+          "explanation": "گروه‌های مهره‌دار از نظر پوشش بدن، تولیدمثل، تنفس و تنظیم دما تفاوت دارند.",
           "difficulty": "چالشی"
         }
       ]
@@ -8530,21 +7798,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "م",
-          "explanation": "ک",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ر",
-          "answer": "ا",
-          "explanation": "ب",
+          "question": "اگر دو گونه برای یک منبع غذایی محدود رقابت کنند، چه پیامدی ممکن است رخ دهد؟",
+          "answer": "ممکن است یکی از گونه‌ها به منبع دیگری روی آورد، به ناحیهٔ دیگری برود یا جمعیت آن کاهش یابد؛ نتیجه به شرایط محیط وابسته است.",
+          "explanation": "رابطه‌های زیستی می‌توانند بر بقا، پراکندگی و اندازهٔ جمعیت گونه‌ها اثر بگذارند.",
           "difficulty": "چالشی"
         }
       ]
@@ -9401,21 +8657,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ی",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ش",
-          "answer": "ک",
-          "explanation": "ل",
+          "question": "در یک شکل، طول‌ها از ظاهر نقاشی اندازه‌گیری شده‌اند. چرا این روش برای اثبات کافی نیست؟",
+          "answer": "زیرا اندازهٔ ظاهری شکل ممکن است با داده‌های واقعی متفاوت باشد. باید از اندازه‌های داده‌شده یا رابطه‌های اثبات‌شده استفاده و در پایان همهٔ شرط‌ها را بررسی کنیم.",
+          "explanation": "شکل ابزار سازمان‌دهی اطلاعات است؛ اندازهٔ ظاهری آن به‌تنهایی دادهٔ ریاضی نیست.",
           "difficulty": "چالشی"
         }
       ]
@@ -9498,21 +8742,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "د",
-          "answer": "م",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۳",
-          "answer": " ",
-          "explanation": "د",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
+          "question": "دمای هوا ۴ درجه زیر صفر است. پس از افزایش ۷ درجه، دمای جدید چقدر است؟",
+          "answer": "۳ درجهٔ بالای صفر؛ ابتدا دما را −۴ می‌نویسیم و افزایش ۷ درجه را اضافه می‌کنیم: −۴+۷=۳.",
+          "explanation": "در تغییر دما، افزایش را با عدد مثبت و کاهش را با عدد منفی نمایش می‌دهیم.",
           "difficulty": "چالشی"
         }
       ]
@@ -9595,21 +8827,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ا",
-          "answer": "گ",
-          "explanation": "ر",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۲",
-          "answer": "۶",
-          "explanation": "؛",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
+          "question": "اگر جملهٔ nام یک الگو برابر ۳n+۲ باشد، جملهٔ هشتم چیست؟",
+          "answer": "۲۶؛ زیرا به جای n عدد ۸ قرار می‌دهیم: ۳×۸+۲=۲۶.",
+          "explanation": "در عبارت جبری، مقدار متغیر را جای‌گذاری و عملیات را با ترتیب درست انجام می‌دهیم.",
           "difficulty": "چالشی"
         }
       ]
@@ -9692,21 +8912,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "د",
-          "answer": "و",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۴",
-          "answer": "۵",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ز",
-          "answer": "ا",
-          "explanation": "و",
+          "question": "دو زاویهٔ مجاور روی یک خط راست‌اند. اگر یکی ۳ برابر دیگری باشد، اندازهٔ هر کدام را بیاب.",
+          "answer": "۴۵ و ۱۳۵ درجه؛ اگر زاویهٔ کوچک‌تر x باشد، x+۳x=۱۸۰ و در نتیجه x=۴۵.",
+          "explanation": "زاویه‌های مجاور روی خط راست مکمل‌اند و مجموعشان ۱۸۰ درجه است.",
           "difficulty": "چالشی"
         }
       ]
@@ -9789,21 +8997,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ع",
-          "answer": "د",
-          "explanation": "د",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۹",
-          "answer": "۰",
-          "explanation": "=",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "ج",
-          "explanation": "ز",
+          "question": "عدد ۹۰ را به عوامل اول تجزیه کن.",
+          "answer": "۹۰=۲×۳×۳×۵؛ همهٔ عامل‌ها عدد اول‌اند.",
+          "explanation": "تجزیه را با تقسیم پیاپی بر کوچک‌ترین عامل اول ادامه می‌دهیم تا همهٔ عامل‌ها اول باشند.",
           "difficulty": "چالشی"
         }
       ]
@@ -9886,21 +9082,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "م",
-          "answer": "ک",
-          "explanation": "ع",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۳",
-          "answer": "۶",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ح",
-          "answer": "ج",
-          "explanation": "م",
+          "question": "مکعب‌مستطیلی با طول ۶، عرض ۳ و ارتفاع ۲ سانتی‌متر چه حجمی دارد؟",
+          "answer": "۳۶ سانتی‌متر مکعب؛ حجم برابر طول×عرض×ارتفاع است: ۶×۳×۲=۳۶.",
+          "explanation": "حجم فضای سه‌بعدی را اندازه می‌گیرد و یکای آن مکعبی است.",
           "difficulty": "چالشی"
         }
       ]
@@ -9983,21 +9167,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ب",
-          "answer": "د",
-          "explanation": "و",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "۳",
-          "answer": "⁴",
-          "explanation": "=",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ت",
-          "answer": "و",
-          "explanation": "ا",
+          "question": "بدون محاسبهٔ طولانی، کدام بزرگ‌تر است: ۳⁴ یا ۴³؟",
+          "answer": "۳⁴=۸۱ و ۴³=۶۴؛ پس ۳⁴ بزرگ‌تر است.",
+          "explanation": "توان را به معنی ضرب تکراری پایه می‌خوانیم و مقدار دو عبارت را مقایسه می‌کنیم.",
           "difficulty": "چالشی"
         }
       ]
@@ -10080,21 +9252,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "ح",
-          "answer": "ر",
-          "explanation": "ک",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "ب",
-          "answer": "ر",
-          "explanation": "د",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
+          "question": "حرکت ۳ واحد به چپ و سپس ۵ واحد به بالا با چه برداری نمایش داده می‌شود؟",
+          "answer": "بردار (−۳،۵)؛ مؤلفهٔ افقی منفی و مؤلفهٔ عمودی مثبت است.",
+          "explanation": "در مختصات، مؤلفهٔ اول جابه‌جایی افقی و مؤلفهٔ دوم جابه‌جایی عمودی را نشان می‌دهد.",
           "difficulty": "چالشی"
         }
       ]
@@ -10177,21 +9337,9 @@ window.DanaFarazEnhancements = {
       ],
       "practiceQuestions": [
         {
-          "question": "د",
-          "answer": "ر",
-          "explanation": " ",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "ی",
-          "explanation": "ا",
-          "difficulty": "چالشی"
-        },
-        {
-          "question": "م",
-          "answer": "ی",
-          "explanation": "ا",
+          "question": "در یک گروه، داده‌ها ۴، ۴، ۶، ۸ و ۱۳ هستند. میانگین و نما را بیاب و بگو کدام از مقدار پرت بیشتر اثر می‌گیرد.",
+          "answer": "میانگین ۷ و نما ۴ است. میانگین از مقدار بزرگ ۱۳ اثر می‌پذیرد، اما نما پرتکرارترین داده است.",
+          "explanation": "میانگین از مجموع داده‌ها به دست می‌آید و نما پرتکرارترین مقدار است.",
           "difficulty": "چالشی"
         }
       ]
