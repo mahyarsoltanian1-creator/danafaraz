@@ -66,5 +66,5 @@
  add("112244",2,[C(4,"شکست نور در منشور و طیف رنگ‌ها","اپتیک؛ شکست نور و تجزیهٔ نور سفید")]);
  add("112244",3,[C(5,"موج مکانیکی و نوسان آونگ","نوسان و موج؛ انتشار موج و حرکت هماهنگ")]);
 
- window.DanaFarazGeneratedLessonIllustrations={atlases:[atlasA,atlasB,atlasC],panelsPerAtlas:6,assignments:28,imageItems:33};
+ window.DanaFarazGeneratedLessonIllustrations={atlases:[atlasA,atlasB,atlasC],panelsPerAtlas:6,assignments:29,imageItems:35};
 })();
