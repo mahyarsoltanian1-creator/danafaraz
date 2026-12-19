@@ -186,6 +186,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <script src="../data/official-grade10-outlines.js?v=20261219-1"></script>
 <script src="../data/official-upper-secondary-outlines.js?v=20261219-1"></script>
 <script src="../data/official-upper-secondary-catalog.js?v=20261219-1"></script>
+<script src="../data/course-catalog-policy.js?v=20261219-1"></script>
 <script src="../data/official-code-courses.js?v=20261219-4"></script>
 <script src="../data/official-additional-humanities.js?v=20261219-2"></script>
 <script src="../data/official-additional-grade11-humanities.js?v=20261219-2"></script>
@@ -216,16 +217,23 @@ const key=grade+"-"+slug;
 const officialCode=qs.get("code")||"";
 const officialBranchNames={experimental:"علوم تجربی",math:"ریاضی‌فیزیک",humanities:"علوم انسانی",maaref:"علوم و معارف اسلامی"};
 const officialCodeCourse=officialCode?window.DanaFarazOfficialCodeCourses?.[officialCode]:null;
+const officialCatalogCourse=officialCode?Object.values(window.DanaFarazOfficialCatalog?.streams||{}).flatMap(stream=>Object.values(stream.grades||{}).flat()).find(item=>String(item.code||"")===String(officialCode)):null;
+const courseIsExcluded=Boolean(
+ window.RahDaneshCatalogPolicy?.isExcludedCourse({slug,title}) ||
+ window.RahDaneshCatalogPolicy?.isExcludedCourse(officialCatalogCourse) ||
+ window.RahDaneshCatalogPolicy?.isExcludedCourse({title:officialCodeCourse?.name})
+);
 let course=officialCodeCourse || (window.DanaFarazCourseContent || {})[key];
+if(courseIsExcluded)course=null;
 const officialGrade10Outline=officialCode?window.DanaFarazOfficialOutlines?.[officialCode]:null;
 const officialUpperOutline=officialCode?window.DanaFarazUpperSecondaryOutlines?.[officialCode]:null;
-if((!course || course.outlineOnly) && officialGrade10Outline){
+if(!courseIsExcluded && (!course || course.outlineOnly) && officialGrade10Outline){
  course=officialGrade10Outline;
 }
-if((!course || course.outlineOnly) && officialUpperOutline){
+if(!courseIsExcluded && (!course || course.outlineOnly) && officialUpperOutline){
  course=officialUpperOutline;
 }
-if(officialCode){
+if(officialCode && !courseIsExcluded){
  const sourceMeta=document.createElement("div");sourceMeta.className="note";
  sourceMeta.textContent="کد رسمی کتاب: "+officialCode+" · رشته: "+(officialBranchNames[branch]||"شاخهٔ نظری")+" · منبع: پایگاه رسمی کتاب‌های درسی آموزش‌وپرورش";
  document.querySelector(".course-breadcrumb")?.after(sourceMeta);
@@ -949,6 +957,15 @@ renderUnitPage(requestedUnit-1);
 }else{
 renderBookCatalog();
 }
+}else if(courseIsExcluded){
+document.title="دانافراز | درس در دسترس نیست";
+document.getElementById("bookTitle").textContent="این درس در نسخهٔ فعلی ارائه نمی‌شود";
+document.getElementById("crumbBook").textContent="درس خارج از برنامه";
+document.getElementById("bookIntro").textContent="در نسخهٔ فعلی سایت، تمرکز بر درس‌های اصلی و تخصصی است.";
+chapterList.innerHTML="";
+const msg=document.createElement("div");msg.className="empty-state";
+msg.textContent="این عنوان فعلاً از فهرست درس‌های سایت حذف شده است. برای ادامه، به فهرست کتاب‌های پایه برگرد.";
+chapterList.appendChild(msg);
 }else{
 document.getElementById("bookIntro").textContent="این صفحه، محیط اختصاصی "+title+" است.";
 const msg=document.createElement("div");msg.className="empty-state";
