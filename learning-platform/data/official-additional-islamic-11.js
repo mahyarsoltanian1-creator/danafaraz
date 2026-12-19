@@ -45,11 +45,11 @@
    commonErrors:["تعمیم بدون بررسی شرایط","حفظ اصطلاح بدون فهم کاربرد","پاسخ بدون استدلال"],
    chapterReview:ch.review};
  }
- function C(title,intro,a,b,c){return {title,explanation:intro,
+ function C(title,intro,a,b,c){const parts=Array.isArray(a)?a:[a,b,c];return {title,explanation:intro,
   advanced:"در تحلیل این درس، میان مفهوم، شاهد و نتیجه تفاوت بگذار. ادعا را در متن و شرایط خودش بررسی کن.",
   review:"عنوان درس را با زبان خودت توضیح بده، رابطهٔ سه زیرموضوع را بنویس و برای هرکدام نمونه‌ای ارائه کن.",
-  diagram:{type:"custom-flow",title:"ساختار مفهومی درس",steps:[a.title,b.title,c.title]},
-  sections:[a,b,c]};}
+  diagram:{type:"custom-flow",title:"ساختار مفهومی درس",steps:parts.map(x=>x.title)},
+  sections:parts};}
  function add(code,name,label,chapters,exam){
   courses[code]={name,unitLabel:label,chapters,officialCode:code,officialTitle:name,edition:"۱۴۰۵–۱۴۰۶",outlineOnly:false,
    sourcePageNote:"عنوان و ترتیب درس‌ها با فهرست رسمی ۱۴۰۵–۱۴۰۶ تطبیق داده شده؛ توضیح‌ها، مثال‌ها و پرسش‌ها تألیفی‌اند.",examLabel:exam||"نکتهٔ اعتقادی و تحلیلی"};
