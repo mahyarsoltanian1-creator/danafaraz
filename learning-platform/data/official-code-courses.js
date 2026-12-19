@@ -241,8 +241,8 @@
   // کتاب‌های صرفاً دارای فهرست رسمی، به‌اشتباه درس‌نامهٔ کامل معرفی نمی‌شوند.
   (function(){
     const catalog=window.DanaFarazOfficialCatalog;
-    const shared=window.RahDaneshCourseContent||{};
-    const sharedEnhancements=window.RahDaneshEnhancements||{};
+    const shared=window.DanaFarazCourseContent||{};
+    const sharedEnhancements=window.DanaFarazEnhancements||{};
     const codeCourses=window.DanaFarazOfficialCodeCourses||{};
     const codeEnhancements=window.DanaFarazOfficialCodeEnhancements||{};
     const branchNames={
