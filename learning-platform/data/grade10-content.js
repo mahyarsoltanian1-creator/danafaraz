@@ -1,4 +1,4 @@
-// درس‌نامه‌های مستقل پایه دهم رشته علوم تجربی — مسیر دانش
+// درس‌نامه‌های مستقل پایه دهم رشته علوم تجربی — دانافراز
 // ساختار فصل‌ها با سرفصل‌های رسمی کتاب‌های درسی هماهنگ شده و توضیحات با بیان مستقل نوشته شده‌اند.
 (function(){
   const S=(title,body,example,question,answer)=>({title,body,example,question,answer});
@@ -8,11 +8,11 @@
     ...(diagram?{diagram}:{})
   });
   const meta={
-    edition:"درس‌نامهٔ مستقل آموزشی مسیر دانش",
+    edition:"درس‌نامهٔ مستقل آموزشی دانافراز",
     sourcePageNote:"ساختار فصل‌ها هم‌راستا با فهرست کتاب درسی؛ توضیحات و مثال‌ها تألیفی‌اند",
     unitLabel:"فصل"
   };
-  Object.assign(window.RahDaneshCourseContent, {
+  Object.assign(window.DanaFarazCourseContent, {
     "10-biology":{
       ...meta,name:"زیست‌شناسی ۱ — پایه دهم تجربی",examLabel:"نکتهٔ تحلیلی زیست‌شناسی",
       chapters:[
