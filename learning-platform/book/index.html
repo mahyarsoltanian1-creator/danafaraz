@@ -212,7 +212,7 @@ const key=grade+"-"+slug;
 const officialCode=qs.get("code")||"";
 const officialBranchNames={experimental:"علوم تجربی",math:"ریاضی‌فیزیک",humanities:"علوم انسانی",maaref:"علوم و معارف اسلامی"};
 const officialCodeCourse=officialCode?window.DanaFarazOfficialCodeCourses?.[officialCode]:null;
-let course=officialCodeCourse || (window.RahDaneshCourseContent || {})[key];
+let course=officialCodeCourse || (window.DanaFarazCourseContent || {})[key];
 const officialGrade10Outline=officialCode?window.DanaFarazOfficialOutlines?.[officialCode]:null;
 const officialUpperOutline=officialCode?window.DanaFarazUpperSecondaryOutlines?.[officialCode]:null;
 if((!course || course.outlineOnly) && officialGrade10Outline){
@@ -824,7 +824,7 @@ return wrap;
 function renderDetail(chapter,index){
 detail.innerHTML="";
 const codeEnhancement=officialCodeCourse?(window.DanaFarazOfficialCodeEnhancements||{})[officialCode]?.[index]:null;
-const extra=codeEnhancement || (window.RahDaneshEnhancements||{})[key]?.[index] || {};
+const extra=codeEnhancement || (window.DanaFarazEnhancements||{})[key]?.[index] || {};
 const kind=document.createElement("div");kind.className="unit-kind";
 kind.textContent=chapter.isSupplementary?"بخش مطالعه و مرور":(course.unitLabel==="درس"?"درس "+(index+1):"فصل "+(index+1));
 const h=document.createElement("h3");h.textContent=chapter.title;
@@ -944,9 +944,9 @@ msg.textContent="کتاب رسمی این رشته شناسایی شده است�
 chapterList.appendChild(msg);
 }
 const buttons=[...document.querySelectorAll("[data-theme-choice]")];const allowed=["light","dark","blue","red","green","cream"];
-function apply(theme){if(!allowed.includes(theme))theme="light";document.documentElement.dataset.theme=theme;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.themeChoice===theme)));try{localStorage.setItem("rah-danesh-theme",theme)}catch(e){}}
+function apply(theme){if(!allowed.includes(theme))theme="light";document.documentElement.dataset.theme=theme;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.themeChoice===theme)));try{localStorage.setItem("danafaraz-theme",theme)}catch(e){}}
 buttons.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.themeChoice)));
-try{apply(localStorage.getItem("rah-danesh-theme")||"light")}catch(e){apply("light")}
+try{apply(localStorage.getItem("danafaraz-theme")||"light")}catch(e){apply("light")}
 })();
 </script><script src="../assets/js/app-config.js"></script>
 <script src="../assets/js/auth-activity.js?v=20261219-danafaraz" defer></script>
