@@ -184,7 +184,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <script src="../data/grade10-deep-examples.js?v=20261204-3"></script>
 <script src="../data/official-grade10-outlines.js?v=20261219-1"></script>
 <script src="../data/official-upper-secondary-outlines.js?v=20261219-1"></script>
-<script src="../data/official-code-courses.js?v=20261219-1"></script>
+<script src="../data/official-code-courses.js?v=20261219-2"></script>
 <script>
 (function(){
 const qs=new URLSearchParams(location.search),grade=Number(qs.get("g")),slug=qs.get("b")||"",title=qs.get("t")||"کتاب درسی",branch=qs.get("branch")||"";
@@ -811,7 +811,7 @@ return wrap;
 function renderDetail(chapter,index){
 detail.innerHTML="";
 const codeEnhancement=officialCodeCourse?(window.DanaFarazOfficialCodeEnhancements||{})[officialCode]?.[index]:null;
-const extra=codeEnhancement || (officialCodeCourse?{}:(window.RahDaneshEnhancements||{})[key]?.[index]||{});
+const extra=codeEnhancement || (window.RahDaneshEnhancements||{})[key]?.[index] || {};
 const kind=document.createElement("div");kind.className="unit-kind";
 kind.textContent=chapter.isSupplementary?"بخش مطالعه و مرور":(course.unitLabel==="درس"?"درس "+(index+1):"فصل "+(index+1));
 const h=document.createElement("h3");h.textContent=chapter.title;
