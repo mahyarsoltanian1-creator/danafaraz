@@ -3,8 +3,8 @@
  const catalog=window.DanaFarazOfficialCatalog;
  const courses=window.DanaFarazOfficialCodeCourses||(window.DanaFarazOfficialCodeCourses={});
  const packs=window.DanaFarazOfficialCodeEnhancements||(window.DanaFarazOfficialCodeEnhancements={});
- const shared=window.RahDaneshCourseContent||{};
- const sharedExtra=window.RahDaneshEnhancements||{};
+ const shared=window.DanaFarazCourseContent||{};
+ const sharedExtra=window.DanaFarazEnhancements||{};
  const sourceUrl="https://chap.sch.ir/motevasete-list";
  const txt=x=>typeof x==="string"?x.trim():"";
  const question=(s,level)=>txt(s&&s.question)?{
