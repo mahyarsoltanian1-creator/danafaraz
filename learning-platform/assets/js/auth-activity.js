@@ -1,8 +1,9 @@
 (function () {
   "use strict";
 
-  var CONFIG = window.RAH_DANESH_CONFIG || {};
-  var STORE = "rah-danesh-v1:";
+  var CONFIG = window.DANAFARAZ_CONFIG || {};
+  var STORE = "danafaraz-v1:";
+  var LEGACY_STORE = "rah-danesh-v1:";
   var supabaseClient = null;
   var activeSession = null;
   var authMode = "signin";
@@ -14,13 +15,38 @@
   function safeRead(key, fallback) {
     try {
       var value = localStorage.getItem(STORE + key);
+      if (value === null) {
+        var legacyValue = localStorage.getItem(LEGACY_STORE + key);
+        if (legacyValue !== null) {
+          localStorage.setItem(STORE + key, legacyValue);
+          localStorage.removeItem(LEGACY_STORE + key);
+          value = legacyValue;
+        }
+      }
       return value ? JSON.parse(value) : fallback;
     } catch (error) { return fallback; }
   }
   function safeWrite(key, value) {
-    try { localStorage.setItem(STORE + key, JSON.stringify(value)); return true; }
-    catch (error) { return false; }
+    try {
+      localStorage.setItem(STORE + key, JSON.stringify(value));
+      try { localStorage.removeItem(LEGACY_STORE + key); } catch (ignored) {}
+      return true;
+    } catch (error) { return false; }
   }
+  function migrateLegacyStorage() {
+    try {
+      for (var i = localStorage.length - 1; i >= 0; i--) {
+        var oldKey = localStorage.key(i);
+        if (!oldKey || oldKey.indexOf(LEGACY_STORE) !== 0) continue;
+        var newKey = STORE + oldKey.slice(LEGACY_STORE.length);
+        if (localStorage.getItem(newKey) === null) {
+          localStorage.setItem(newKey, localStorage.getItem(oldKey));
+        }
+        localStorage.removeItem(oldKey);
+      }
+    } catch (error) {}
+  }
+  migrateLegacyStorage();
   function id() {
     if (window.crypto && typeof crypto.randomUUID === "function") return crypto.randomUUID();
     return "rd-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
