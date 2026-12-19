@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+<title id="title">اطلس تصویری زیست‌شناسی دانافراز</title>
+<desc id="desc">شش تصویر تشریحی رنگی شامل مغز، نورون، یاخته گیاهی، یاخته جانوری، قلب و مولکول DNA</desc>
+<defs>
+ <linearGradient id="bgBlue" x2="1" y2="1"><stop stop-color="#e7f5ff"/><stop offset="1" stop-color="#b8dff5"/></linearGradient>
+ <linearGradient id="bgViolet" x2="1" y2="1"><stop stop-color="#202d61"/><stop offset="1" stop-color="#5367a1"/></linearGradient>
+ <linearGradient id="bgGreen" x2="1" y2="1"><stop stop-color="#f0fae4"/><stop offset="1" stop-color="#b8df9c"/></linearGradient>
+ <linearGradient id="bgAqua" x2="1" y2="1"><stop stop-color="#e1f7fa"/><stop offset="1" stop-color="#b3dce9"/></linearGradient>
+ <linearGradient id="brain" x2=".2" y2="1"><stop stop-color="#ffb5a8"/><stop offset=".48" stop-color="#ed7f86"/><stop offset="1" stop-color="#b94769"/></linearGradient>
+ <linearGradient id="brainDeep" x2="1" y2="1"><stop stop-color="#f5a3a0"/><stop offset="1" stop-color="#c85879"/></linearGradient>
+ <linearGradient id="nerve" x2="1" y2="1"><stop stop-color="#fff5a2"/><stop offset=".5" stop-color="#ffb34e"/><stop offset="1" stop-color="#e86a42"/></linearGradient>
+ <linearGradient id="myelin" x2="0" y2="1"><stop stop-color="#fff4b1"/><stop offset=".5" stop-color="#eaa93c"/><stop offset="1" stop-color="#b76a34"/></linearGradient>
+ <linearGradient id="plantWall" x2="1" y2="1"><stop stop-color="#a7d765"/><stop offset=".48" stop-color="#5cae62"/><stop offset="1" stop-color="#2e805c"/></linearGradient>
+ <linearGradient id="vacuole" x2="1" y2="1"><stop stop-color="#a6e8fa"/><stop offset="1" stop-color="#58b9d8"/></linearGradient>
+ <linearGradient id="nucleus" x2="1" y2="1"><stop stop-color="#d8a8fa"/><stop offset="1" stop-color="#7754b2"/></linearGradient>
+ <linearGradient id="cell" x2="1" y2="1"><stop stop-color="#d7faff"/><stop offset=".6" stop-color="#82d8e6"/><stop offset="1" stop-color="#4aa5bf"/></linearGradient>
+ <linearGradient id="heart" x2="1" y2="1"><stop stop-color="#ff9a8f"/><stop offset=".55" stop-color="#d94b55"/><stop offset="1" stop-color="#9f2d4d"/></linearGradient>
+ <linearGradient id="artery" x2="0" y2="1"><stop stop-color="#ff7c6f"/><stop offset="1" stop-color="#b9213e"/></linearGradient>
+ <linearGradient id="vein" x2="0" y2="1"><stop stop-color="#7ed2f0"/><stop offset="1" stop-color="#2465a9"/></linearGradient>
+ <linearGradient id="dnaA" x2="1"><stop stop-color="#16a8c9"/><stop offset=".5" stop-color="#79e3cd"/><stop offset="1" stop-color="#ffca64"/></linearGradient>
+ <linearGradient id="dnaB" x2="1"><stop stop-color="#8f6cd9"/><stop offset=".5" stop-color="#f17aa7"/><stop offset="1" stop-color="#f6bd58"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+ <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#ffffff" opacity=".5"/></pattern>
+</defs>
+<!-- six distinct illustrated panels -->
+<g transform="translate(0 0)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="url(#bgBlue)"/><rect x="14" y="14" width="472" height="472" rx="34" fill="url(#dots)" opacity=".55"/>
+ <ellipse cx="249" cy="426" rx="176" ry="25" fill="#476e9a" opacity=".22" filter="url(#shadow)"/>
+ <!-- actual side-view brain silhouette -->
+ <path d="M92 271 C59 235 74 188 105 165 C99 121 142 86 183 97 C209 58 265 67 289 91 C330 70 379 97 382 132 C424 149 435 191 416 220 C438 253 415 293 389 309 C388 352 354 382 318 370 C292 403 246 397 222 376 C181 392 141 363 142 329 C111 324 89 302 92 271Z" fill="url(#brain)" stroke="#9e425f" stroke-width="7"/>
+ <path d="M91 270 C67 242 80 202 108 185 C100 144 135 111 171 119 C195 83 246 86 267 111 C299 84 350 105 350 141 C395 143 413 178 395 209 C427 240 405 276 379 287 C392 322 355 353 324 344 C306 376 263 370 244 347 C211 375 170 348 171 321 C135 321 111 302 116 279" fill="none" stroke="#ffd0c0" stroke-width="7" stroke-linecap="round"/>
+ <!-- curved cortical folds -->
+ <g fill="none" stroke="#a94768" stroke-width="5" stroke-linecap="round" opacity=".72">
+  <path d="M125 162 C145 135 172 149 171 176 C170 199 145 207 129 195"/>
+  <path d="M186 112 C207 129 202 151 184 160 C167 167 156 155 160 140"/>
+  <path d="M228 96 C246 121 237 143 215 147 C199 151 194 171 211 181"/>
+  <path d="M282 103 C302 126 295 149 275 157 C257 165 260 184 280 191"/>
+  <path d="M335 121 C354 145 345 164 327 173 C306 183 315 204 339 209"/>
+  <path d="M386 169 C365 171 358 191 373 205 C389 220 380 240 359 243"/>
+  <path d="M110 220 C137 211 154 229 144 252 C136 272 114 275 100 262"/>
+  <path d="M167 194 C191 184 210 203 201 225 C194 245 170 247 157 233"/>
+  <path d="M220 190 C242 174 264 191 257 216 C250 240 223 239 213 223"/>
+  <path d="M280 218 C303 199 327 213 321 237 C315 259 289 268 272 252"/>
+  <path d="M337 267 C358 244 382 256 376 279 C371 299 347 303 333 287"/>
+  <path d="M155 277 C178 258 201 270 194 295 C188 317 164 324 148 307"/>
+  <path d="M218 284 C239 261 263 275 256 300 C251 321 229 330 211 313"/>
+  <path d="M278 319 C294 296 319 306 315 329 C310 350 291 358 274 344"/>
+ </g>
+ <!-- corpus callosum and internal midline -->
+ <path d="M153 240 C173 186 242 164 307 190 C337 202 344 227 330 246 C311 218 283 212 259 221 C225 235 199 264 180 286 C157 281 146 263 153 240Z" fill="#f7cf9f" stroke="#b86e66" stroke-width="5"/>
+ <path d="M183 243 C218 213 263 203 307 224" fill="none" stroke="#fff1d2" stroke-width="9" stroke-linecap="round"/>
+ <!-- brain stem and cerebellum -->
+ <path d="M289 291 C300 319 310 352 305 397 C301 416 318 438 338 436 C355 434 359 418 353 398 C340 365 342 335 352 313Z" fill="#e7a27b" stroke="#9e5363" stroke-width="6"/>
+ <path d="M342 303 C375 277 422 291 431 326 C439 359 419 397 386 404 C353 411 328 386 328 354 C326 334 329 315 342 303Z" fill="url(#brainDeep)" stroke="#9e5363" stroke-width="6"/>
+ <g fill="none" stroke="#ffe0c4" stroke-width="4" opacity=".85">
+  <path d="M344 322 C370 309 397 315 417 333"/>
+  <path d="M337 341 C365 330 401 343 427 359"/>
+  <path d="M340 363 C368 354 398 373 414 390"/>
+  <path d="M353 388 C372 376 392 390 399 401"/>
+ </g>
+ <path d="M251 287 C263 272 282 270 296 283 C309 297 301 314 287 322 C274 330 254 317 251 287Z" fill="#d77d80" stroke="#9e5363" stroke-width="4"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#385a7e">HUMAN BRAIN · SAGITTAL VIEW</text>
+</g>
+<g transform="translate(500 0)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="url(#bgViolet)"/><rect x="14" y="14" width="472" height="472" rx="34" fill="url(#dots)" opacity=".28"/>
+ <!-- dendritic tree, layered branches -->
+ <g fill="none" stroke="url(#nerve)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M245 214 C212 180 173 151 127 119 C107 104 90 83 74 54" stroke-width="15"/>
+  <path d="M153 139 C142 109 137 87 144 60 M153 139 C123 137 105 127 88 110 M202 179 C206 143 195 113 177 89 M202 179 C176 173 157 181 138 198" stroke-width="8"/>
+  <path d="M127 119 C103 131 80 139 55 138 M127 119 C124 89 113 70 98 51 M178 159 C168 131 171 111 162 89" stroke-width="6"/>
+  <path d="M244 219 C277 178 313 141 352 103 C371 84 391 62 404 38" stroke-width="15"/>
+  <path d="M320 135 C325 105 320 79 304 56 M320 135 C348 129 367 112 382 91 M353 103 C377 112 404 109 431 95 M373 83 C373 59 386 47 402 31" stroke-width="7"/>
+  <path d="M245 218 C203 225 166 221 129 210 C99 203 74 205 48 220" stroke-width="11"/>
+  <path d="M137 212 C115 231 103 252 92 276 M137 212 C108 191 79 180 52 180" stroke-width="6"/>
+  <path d="M247 221 C289 225 327 214 366 198 C401 185 429 190 459 208" stroke-width="11"/>
+  <path d="M367 198 C388 218 401 241 410 265 M367 198 C391 176 414 165 447 162" stroke-width="6"/>
+ </g>
+ <!-- soma -->
+ <path d="M193 208 C188 171 211 143 248 139 C288 137 313 165 310 205 C308 242 282 267 246 263 C214 260 195 240 193 208Z" fill="url(#nerve)" stroke="#8d4a39" stroke-width="7"/>
+ <path d="M216 205 C217 182 229 164 249 162 C271 160 288 179 286 202 C283 225 269 242 246 240 C226 239 216 224 216 205Z" fill="#9d4db1" stroke="#513e94" stroke-width="5"/>
+ <path d="M232 190 C246 177 259 182 268 194 C259 203 244 215 229 211" fill="none" stroke="#f4b9eb" stroke-width="4"/>
+ <!-- axon and myelin segments -->
+ <path d="M246 263 C246 301 253 330 278 351 C299 369 332 368 365 378 C398 388 412 403 444 421" fill="none" stroke="#ffca65" stroke-width="14" stroke-linecap="round"/>
+ <g fill="url(#myelin)" stroke="#a36a32" stroke-width="3">
+  <path d="M262 286 Q273 270 288 281 L305 300 Q309 311 297 319 L285 328 Q272 332 267 317Z"/>
+  <path d="M301 328 Q313 314 329 326 L344 342 Q350 355 337 362 L324 370 Q311 370 306 355Z"/>
+  <path d="M352 354 Q364 343 378 354 L394 371 Q398 383 387 391 L373 398 Q359 398 355 384Z"/>
+  <path d="M402 386 Q415 376 429 387 L444 403 Q450 416 437 424 L424 431 Q412 430 406 416Z"/>
+ </g>
+ <g fill="#e9b64d"><circle cx="258" cy="279" r="3"/><circle cx="298" cy="324" r="3"/><circle cx="349" cy="350" r="3"/><circle cx="399" cy="382" r="3"/></g>
+ <!-- terminal arbor -->
+ <g fill="none" stroke="#ffc65e" stroke-width="7" stroke-linecap="round">
+  <path d="M441 419 C450 438 451 451 446 466 M442 428 C426 442 416 451 412 468 M448 437 C465 441 471 449 478 460"/>
+  <path d="M412 450 L395 456 M452 451 L467 466 M423 442 L418 431"/>
+ </g>
+ <g fill="#ffdd8d"><circle cx="446" cy="466" r="5"/><circle cx="412" cy="468" r="5"/><circle cx="478" cy="460" r="5"/></g>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#f5efff">NEURON · DENDRITES / AXON / MYELIN</text>
+</g>
+<g transform="translate(1000 0)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="url(#bgGreen)"/>
+ <!-- cell wall -->
+ <rect x="72" y="67" width="356" height="340" rx="65" fill="url(#plantWall)" stroke="#477c47" stroke-width="12"/>
+ <rect x="86" y="81" width="328" height="312" rx="54" fill="#edffce" stroke="#d4eaa7" stroke-width="6"/>
+ <rect x="98" y="93" width="304" height="288" rx="48" fill="#e9f8c7" stroke="#86c783" stroke-width="4"/>
+ <!-- large vacuole -->
+ <path d="M182 144 C218 113 328 117 360 152 C385 181 382 290 354 327 C329 358 208 357 179 325 C151 294 152 178 182 144Z" fill="url(#vacuole)" stroke="#4aa4c6" stroke-width="8"/>
+ <path d="M178 169 C207 143 323 141 353 169" fill="none" stroke="#e9fdff" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+ <!-- nucleus -->
+ <ellipse cx="139" cy="172" rx="44" ry="51" fill="url(#nucleus)" stroke="#684e9d" stroke-width="7"/>
+ <ellipse cx="151" cy="171" rx="18" ry="22" fill="#583e92"/>
+ <path d="M114 147 C130 130 153 131 167 145" fill="none" stroke="#f4d8ff" stroke-width="5"/>
+ <!-- chloroplasts, with thylakoid stacks -->
+ <g fill="#65b957" stroke="#3c864e" stroke-width="5">
+  <ellipse cx="120" cy="270" rx="28" ry="18" transform="rotate(-35 120 270)"/>
+  <ellipse cx="146" cy="335" rx="29" ry="17" transform="rotate(22 146 335)"/>
+  <ellipse cx="353" cy="113" rx="28" ry="16" transform="rotate(-28 353 113)"/>
+  <ellipse cx="378" cy="260" rx="28" ry="17" transform="rotate(56 378 260)"/>
+  <ellipse cx="346" cy="351" rx="31" ry="18" transform="rotate(-18 346 351)"/>
+  <ellipse cx="114" cy="114" rx="23" ry="15" transform="rotate(30 114 114)"/>
+ </g>
+ <g fill="none" stroke="#d2f29c" stroke-width="4" stroke-linecap="round">
+  <path d="M101 269 l19 -8 M107 278 l20 -8 M118 284 l17 -8"/>
+  <path d="M127 330 l20 4 M128 339 l22 4 M136 347 l20 2"/>
+  <path d="M334 112 l20 -8 M340 120 l20 -8 M349 126 l18 -8"/>
+  <path d="M364 248 l10 22 M371 245 l10 20 M380 250 l10 18"/>
+  <path d="M329 350 l21 -4 M337 359 l22 -4 M349 364 l19 -4"/>
+ </g>
+ <!-- mitochondrion -->
+ <path d="M205 102 C223 84 265 91 274 111 C281 131 257 143 232 141 C206 139 194 123 205 102Z" fill="#f59b43" stroke="#bd633d" stroke-width="5"/>
+ <path d="M208 112 C220 99 230 130 242 112 C252 98 261 119 269 115" fill="none" stroke="#fff0b0" stroke-width="4"/>
+ <!-- golgi and ER -->
+ <g fill="none" stroke="#e4a34e" stroke-width="8" stroke-linecap="round">
+  <path d="M113 220 C133 208 157 210 172 222 M109 231 C135 222 155 225 171 235 M112 242 C133 235 151 239 164 248"/>
+ </g>
+ <g fill="none" stroke="#4c91c5" stroke-width="6" stroke-linecap="round">
+  <path d="M281 111 C293 95 310 97 326 108 M283 122 C302 109 316 115 333 127 M283 133 C299 126 312 133 321 143"/>
+ </g>
+ <g fill="#7753a5"><circle cx="179" cy="290" r="5"/><circle cx="169" cy="300" r="4"/><circle cx="292" cy="345" r="5"/><circle cx="300" cy="354" r="4"/></g>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#386e4d">PLANT CELL · ORGANELLES</text>
+</g>
+<g transform="translate(0 500)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="url(#bgAqua)"/>
+ <!-- irregular animal cell membrane -->
+ <path d="M241 70 C290 66 333 86 359 117 C408 126 435 161 427 205 C454 247 431 291 399 316 C400 361 356 395 314 381 C275 420 224 407 199 381 C157 392 119 369 119 327 C82 300 69 259 91 222 C80 178 111 137 153 130 C163 92 204 69 241 70Z" fill="url(#cell)" stroke="#337eae" stroke-width="9"/>
+ <path d="M241 83 C288 80 321 100 345 129 C390 137 416 169 408 205 C430 244 411 281 384 306 C383 342 348 373 313 361 C274 395 231 386 207 365 C170 375 132 352 132 321 C101 295 91 261 111 225 C99 188 125 153 161 145 C171 107 207 83 241 83Z" fill="#c6f3f5" stroke="#75c5d5" stroke-width="5"/>
+ <!-- nucleus and nucleolus -->
+ <ellipse cx="244" cy="231" rx="76" ry="81" fill="url(#nucleus)" stroke="#63449b" stroke-width="8"/>
+ <ellipse cx="258" cy="239" rx="28" ry="32" fill="#65418f"/>
+ <path d="M197 188 C218 160 264 153 292 177" fill="none" stroke="#efd5ff" stroke-width="7"/>
+ <g fill="none" stroke="#af8ad9" stroke-width="4" opacity=".8"><path d="M201 219 C221 195 259 194 286 215"/><path d="M207 260 C230 278 266 278 284 254"/><path d="M216 291 C236 303 265 298 278 282"/></g>
+ <!-- mitochondria, cristae -->
+ <g fill="#fa9a4f" stroke="#bd5c3c" stroke-width="5">
+  <ellipse cx="142" cy="189" rx="29" ry="17" transform="rotate(-33 142 189)"/>
+  <ellipse cx="338" cy="198" rx="32" ry="19" transform="rotate(28 338 198)"/>
+  <ellipse cx="156" cy="318" rx="31" ry="18" transform="rotate(22 156 318)"/>
+  <ellipse cx="332" cy="326" rx="33" ry="19" transform="rotate(-28 332 326)"/>
+ </g>
+ <g fill="none" stroke="#fff0b2" stroke-width="4" stroke-linecap="round">
+  <path d="M122 189 q10 -20 20 0 t19 0 M319 199 q11 -23 20 0 t20 0 M137 316 q10 -20 20 0 t20 0 M312 327 q11 -22 22 0 t21 0"/>
+ </g>
+ <!-- rough and smooth ER -->
+ <g fill="none" stroke="#2f91bd" stroke-width="8" stroke-linecap="round">
+  <path d="M177 145 C199 123 228 121 251 135 M168 158 C194 140 226 142 244 155 M166 171 C185 157 205 160 220 171"/>
+  <path d="M281 295 C300 276 327 277 347 294 M279 309 C302 293 329 297 347 312 M274 322 C297 310 322 316 337 330"/>
+ </g>
+ <g fill="#315a9a"><circle cx="183" cy="143" r="4"/><circle cx="194" cy="135" r="4"/><circle cx="204" cy="156" r="4"/><circle cx="344" cy="295" r="4"/><circle cx="332" cy="282" r="4"/></g>
+ <!-- golgi stacks -->
+ <g fill="none" stroke="#e4a142" stroke-width="8" stroke-linecap="round">
+  <path d="M288 115 C309 100 329 101 345 115 M285 127 C310 115 330 119 345 132 M286 140 C305 133 324 137 337 148 M291 153 C308 148 319 151 329 161"/>
+ </g>
+ <!-- vesicles and lysosomes -->
+ <g fill="#f2c65d" stroke="#bd8839" stroke-width="4"><circle cx="377" cy="156" r="13"/><circle cx="106" cy="274" r="12"/><circle cx="373" cy="279" r="15"/><circle cx="222" cy="350" r="11"/></g>
+ <g fill="#7e68bd"><circle cx="111" cy="288" r="5"/><circle cx="370" cy="286" r="5"/><circle cx="224" cy="354" r="4"/></g>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#386a87">ANIMAL CELL · ORGANELLES</text>
+</g>
+<g transform="translate(500 500)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#fce8e7"/>
+ <ellipse cx="247" cy="415" rx="145" ry="22" fill="#8a4553" opacity=".2" filter="url(#shadow)"/>
+ <!-- aorta arch and great vessels -->
+ <path d="M236 177 C220 127 224 74 253 53 C272 39 295 55 291 78 L278 147" fill="none" stroke="url(#artery)" stroke-width="31" stroke-linecap="round"/>
+ <path d="M286 113 C321 91 355 95 372 122 C384 141 385 163 375 184" fill="none" stroke="url(#artery)" stroke-width="25" stroke-linecap="round"/>
+ <path d="M243 139 C216 106 188 102 172 115 C156 128 165 152 190 167" fill="none" stroke="url(#vein)" stroke-width="27" stroke-linecap="round"/>
+ <path d="M282 149 C307 120 345 120 360 139" fill="none" stroke="#5aa8dc" stroke-width="22" stroke-linecap="round"/>
+ <path d="M212 161 C198 128 205 94 225 74" fill="none" stroke="#bd354f" stroke-width="8" stroke-linecap="round"/>
+ <path d="M270 91 C265 64 274 40 290 31" fill="none" stroke="#f6a19a" stroke-width="8" stroke-linecap="round"/>
+ <!-- main heart muscle shape -->
+ <path d="M246 160 C217 126 164 130 139 164 C110 204 125 265 155 311 C182 354 218 390 248 417 C283 385 341 326 370 266 C393 218 381 167 344 148 C308 130 269 141 246 160Z" fill="url(#heart)" stroke="#8e2f4d" stroke-width="9"/>
+ <!-- right/left chamber regions -->
+ <path d="M242 186 C204 163 160 169 154 208 C148 245 185 281 231 304 C244 272 250 231 242 186Z" fill="#557fb7" opacity=".9"/>
+ <path d="M257 185 C292 163 347 173 353 211 C360 249 322 294 267 331 C250 287 250 225 257 185Z" fill="#e86a6b" opacity=".9"/>
+ <path d="M244 187 C247 233 252 291 263 356" fill="none" stroke="#ffe2c9" stroke-width="9"/>
+ <path d="M229 299 C203 327 185 341 166 353" fill="none" stroke="#f3bd9a" stroke-width="7"/>
+ <!-- coronary vessels -->
+ <g fill="none" stroke-linecap="round">
+  <path d="M250 180 C222 204 212 235 216 266 C220 295 199 319 182 337" stroke="#f3d9b8" stroke-width="10"/>
+  <path d="M264 180 C287 210 304 229 300 265 C296 291 314 314 332 328" stroke="#ffbbb0" stroke-width="9"/>
+  <path d="M215 256 C189 254 174 266 162 288 M302 254 C329 246 344 258 357 278" stroke="#f2cead" stroke-width="7"/>
+ </g>
+ <!-- vessel highlights -->
+ <path d="M239 158 C226 128 228 83 250 64" fill="none" stroke="#ffc3aa" stroke-width="8" stroke-linecap="round"/>
+ <path d="M291 114 C317 98 348 100 363 123" fill="none" stroke="#ffccc0" stroke-width="7" stroke-linecap="round"/>
+ <path d="M174 116 C158 127 165 145 183 157" fill="none" stroke="#c7edff" stroke-width="7" stroke-linecap="round"/>
+ <!-- vessel branches at base -->
+ <path d="M175 334 C154 360 144 389 150 420 M333 326 C355 351 372 379 369 408" fill="none" stroke="#b72f51" stroke-width="11" stroke-linecap="round"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#8f3548">HUMAN HEART · CHAMBERS / VESSELS</text>
+</g>
+<g transform="translate(1000 500)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#e5f4ff"/>
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="url(#dots)" opacity=".5"/>
+ <!-- DNA twin strands, genuine double helix curves -->
+ <path d="M118 74 C385 131 385 214 118 272 C-5 299 3 370 118 425 C385 480 385 566 118 620" fill="none" stroke="url(#dnaA)" stroke-width="20" stroke-linecap="round" transform="translate(0 -105)"/>
+ <path d="M382 74 C115 131 115 214 382 272 C505 299 497 370 382 425 C115 480 115 566 382 620" fill="none" stroke="url(#dnaB)" stroke-width="20" stroke-linecap="round" transform="translate(0 -105)"/>
+ <!-- base-pair rungs between strands -->
+ <g stroke-linecap="round" stroke-width="8">
+  <path d="M170 100 L330 100 M126 145 L374 145 M120 190 L380 190 M160 233 L340 233 M231 267 L269 267" stroke="#f2a74e"/>
+  <path d="M231 267 L269 267 M160 307 L340 307 M120 354 L380 354 M126 401 L374 401 M170 447 L330 447" stroke="#36a9c7"/>
+ </g>
+ <g stroke="#fff" stroke-width="3" opacity=".85">
+  <path d="M170 100 L330 100 M126 145 L374 145 M120 190 L380 190 M160 233 L340 233 M160 307 L340 307 M120 354 L380 354 M126 401 L374 401 M170 447 L330 447"/>
+ </g>
+ <!-- phosphate/sugar beads following strands -->
+ <g fill="#fff" stroke="#2d9db9" stroke-width="3">
+  <circle cx="118" cy="74" r="7"/><circle cx="149" cy="91" r="7"/><circle cx="191" cy="105" r="7"/><circle cx="239" cy="110" r="7"/>
+  <circle cx="382" cy="74" r="7"/><circle cx="351" cy="91" r="7"/><circle cx="309" cy="105" r="7"/><circle cx="261" cy="110" r="7"/>
+  <circle cx="126" cy="300" r="7"/><circle cx="154" cy="316" r="7"/><circle cx="191" cy="330" r="7"/><circle cx="238" cy="337" r="7"/>
+  <circle cx="374" cy="300" r="7"/><circle cx="346" cy="316" r="7"/><circle cx="309" cy="330" r="7"/><circle cx="262" cy="337" r="7"/>
+ </g>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#386c95">DNA · DOUBLE HELIX / BASE PAIRS</text>
+</g>
+</svg>
