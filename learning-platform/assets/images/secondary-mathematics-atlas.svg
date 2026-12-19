@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+<title id="title">اطلس تصویری ریاضیات دانافراز</title>
+<desc id="desc">شش تصویر آموزشی شامل نمودار تابع و سهمی، ساخت هندسی و تشابه مثلث‌ها، دایره مثلثاتی، مشتق و خط مماس، آمار توصیفی و توزیع داده‌ها، و درخت احتمال.</desc>
+<defs>
+ <linearGradient id="m1" x2="1" y2="1"><stop stop-color="#132f63"/><stop offset=".55" stop-color="#286c9c"/><stop offset="1" stop-color="#73d0d5"/></linearGradient>
+ <linearGradient id="m2" x2="1" y2="1"><stop stop-color="#4f2c69"/><stop offset=".55" stop-color="#b15c85"/><stop offset="1" stop-color="#f0b879"/></linearGradient>
+ <linearGradient id="m3" x2="1" y2="1"><stop stop-color="#163f58"/><stop offset=".5" stop-color="#238e98"/><stop offset="1" stop-color="#82d8c1"/></linearGradient>
+ <linearGradient id="m4" x2="1" y2="1"><stop stop-color="#162c59"/><stop offset=".5" stop-color="#315f99"/><stop offset="1" stop-color="#a8d1ef"/></linearGradient>
+ <linearGradient id="m5" x2="1" y2="1"><stop stop-color="#3d315f"/><stop offset=".5" stop-color="#87559a"/><stop offset="1" stop-color="#e4a6b0"/></linearGradient>
+ <linearGradient id="m6" x2="1" y2="1"><stop stop-color="#174369"/><stop offset=".5" stop-color="#337db0"/><stop offset="1" stop-color="#81d3df"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff5c3"/><stop offset=".5" stop-color="#efbd62"/><stop offset="1" stop-color="#c77749"/></linearGradient>
+ <linearGradient id="lineA" x2="1" y2="1"><stop stop-color="#ffdf91"/><stop offset="1" stop-color="#ff8f7a"/></linearGradient>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="11"/></filter>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e8f6ff" stroke-opacity=".14" stroke-width="1"/></pattern>
+</defs>
+<!-- coordinate functions -->
+<g>
+ <rect width="500" height="500" fill="url(#m1)"/><rect width="500" height="500" fill="url(#grid)"/>
+ <path d="M62 438V59 M62 438H456" stroke="#effaff" stroke-width="5" stroke-linecap="round"/>
+ <path d="M450 429l13 9-13 9 M53 68l9-13 9 13" fill="none" stroke="#effaff" stroke-width="5"/>
+ <g stroke="#d7efff" stroke-opacity=".5" stroke-width="2">
+  <path d="M62 358H453 M62 278H453 M62 198H453 M62 118H453"/>
+  <path d="M142 60V438 M222 60V438 M302 60V438 M382 60V438"/>
+ </g>
+ <path d="M89 386 L425 150" fill="none" stroke="#ffe59e" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/>
+ <path d="M97 125 Q260 495 425 125" fill="none" stroke="#ff9b80" stroke-width="8" stroke-linecap="round"/>
+ <path d="M96 354 Q258 210 425 354" fill="none" stroke="#8ff1e1" stroke-width="6" stroke-dasharray="12 9"/>
+ <circle cx="262" cy="266" r="9" fill="#fff" stroke="#ffdf9a" stroke-width="5"/>
+ <circle cx="222" cy="198" r="8" fill="#fff" stroke="#9af2e6" stroke-width="4"/>
+ <path d="M262 266V438 M62 266H262" stroke="#fff" stroke-dasharray="6 7" opacity=".6" stroke-width="2"/>
+ <g font-family="Tahoma,sans-serif" fill="#fff" font-size="18"><text x="468" y="457" text-anchor="end">x</text><text x="40" y="60">y</text><text x="272" y="252">رأس سهمی</text><text x="360" y="126">y=mx+b</text></g>
+ <g fill="#eaffff"><circle cx="95" cy="85" r="3"/><circle cx="420" cy="75" r="4"/><circle cx="455" cy="292" r="3"/></g>
+</g>
+<!-- geometry construction -->
+<g transform="translate(500)">
+ <rect width="500" height="500" fill="url(#m2)"/>
+ <path d="M78 388L245 83L431 388Z" fill="#fff" fill-opacity=".08" stroke="#fff3df" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M245 83V388" stroke="#f8eeff" stroke-width="4" stroke-dasharray="9 8"/>
+ <path d="M78 388L337 235" stroke="#ffe0a1" stroke-width="6"/>
+ <path d="M431 388L337 235" stroke="#ffe0a1" stroke-width="6"/>
+ <path d="M245 83L337 235" stroke="#9af1ed" stroke-width="7"/>
+ <path d="M235 368L255 368L255 388" fill="none" stroke="#fff" stroke-width="4"/>
+ <path d="M128 296 Q157 279 181 306" fill="none" stroke="#ffdf91" stroke-width="6"/>
+ <path d="M324 262 Q345 286 370 293" fill="none" stroke="#baf6ee" stroke-width="6"/>
+ <path d="M78 388 A75 75 0 0 1 118 323" fill="none" stroke="#fff" stroke-width="4"/>
+ <path d="M431 388 A72 72 0 0 0 393 328" fill="none" stroke="#fff" stroke-width="4"/>
+ <circle cx="337" cy="235" r="9" fill="#fff" stroke="#ef9a8d" stroke-width="4"/>
+ <circle cx="245" cy="83" r="9" fill="#fff" stroke="#ef9a8d" stroke-width="4"/>
+ <path d="M100 388H410" stroke="#fff" stroke-width="2" opacity=".35"/>
+ <g font-family="Tahoma,sans-serif" font-size="20" fill="#fff"><text x="62" y="420">A</text><text x="438" y="420">B</text><text x="244" y="60" text-anchor="middle">C</text><text x="356" y="225">D</text><text x="250" y="417" text-anchor="middle">ارتفاع و عمودمنصف</text></g>
+ <ellipse cx="249" cy="456" rx="150" ry="15" fill="#381e4b" opacity=".28" filter="url(#shadow)"/>
+ <g fill="#ffecc6" opacity=".8"><circle cx="66" cy="98" r="4"/><circle cx="421" cy="111" r="4"/><circle cx="89" cy="217" r="3"/></g>
+</g>
+<!-- trigonometry unit circle -->
+<g transform="translate(1000)">
+ <rect width="500" height="500" fill="url(#m3)"/>
+ <circle cx="250" cy="248" r="178" fill="#163a5a" fill-opacity=".24" stroke="#d9fff6" stroke-width="6"/>
+ <path d="M40 248H460 M250 38V458" stroke="#f4ffff" stroke-width="4"/>
+ <path d="M448 239l12 9-12 9 M241 50l9-12 9 12" fill="none" stroke="#f4ffff" stroke-width="4"/>
+ <path d="M250 248L126 120" stroke="#fff0a7" stroke-width="8" stroke-linecap="round"/>
+ <path d="M126 120V248H250" fill="none" stroke="#ffad86" stroke-width="5" stroke-dasharray="8 7"/>
+ <path d="M250 248L126 120" stroke="#fff" stroke-width="2" opacity=".5"/>
+ <path d="M250 248A178 178 0 0 0 126 120" fill="none" stroke="#fff" stroke-width="5"/>
+ <circle cx="126" cy="120" r="12" fill="#fff" stroke="#ed8a76" stroke-width="5"/>
+ <path d="M126 120H250" stroke="#f7db8c" stroke-width="4"/>
+ <path d="M126 120V248" stroke="#ffe3a2" stroke-width="4"/>
+ <path d="M250 248L376 122" stroke="#9ff2dc" stroke-width="5" stroke-dasharray="7 7"/>
+ <circle cx="376" cy="122" r="7" fill="#fff"/>
+ <g font-family="Tahoma,sans-serif" fill="#fff" font-size="18"><text x="455" y="230">x</text><text x="267" y="48">y</text><text x="147" y="106">P(cosθ,sinθ)</text><text x="170" y="273">cosθ</text><text x="93" y="186">sinθ</text><text x="282" y="225">θ</text></g>
+ <path d="M250 248L250 70" stroke="#f9edc9" stroke-opacity=".2" stroke-width="2"/>
+</g>
+<!-- derivative tangent -->
+<g transform="translate(0 500)">
+ <rect width="500" height="500" fill="url(#m4)"/><rect width="500" height="500" fill="url(#grid)"/>
+ <path d="M62 433V60 M62 433H456" stroke="#effaff" stroke-width="5" stroke-linecap="round"/>
+ <path d="M448 424l13 9-13 9 M53 69l9-13 9 13" fill="none" stroke="#effaff" stroke-width="5"/>
+ <g stroke="#d7efff" stroke-opacity=".3" stroke-width="2"><path d="M62 343H450 M62 253H450 M62 163H450"/><path d="M152 60V433 M242 60V433 M332 60V433 M422 60V433"/></g>
+ <path d="M93 366 Q169 377 235 287 Q303 185 420 75" stroke="#a9f1e4" stroke-width="9" fill="none" stroke-linecap="round"/>
+ <path d="M92 404L416 92" stroke="#ffdf94" stroke-width="7" fill="none"/>
+ <path d="M220 303L220 433 M62 303H220" stroke="#fff" stroke-width="3" stroke-dasharray="7 7" opacity=".75"/>
+ <circle cx="220" cy="303" r="10" fill="#fff" stroke="#ffb28e" stroke-width="5"/>
+ <path d="M220 303L310 216" stroke="#fff" stroke-width="3" opacity=".8"/>
+ <g font-family="Tahoma,sans-serif" fill="#fff" font-size="19"><text x="370" y="87">مماس</text><text x="267" y="275">نقطهٔ تماس</text><text x="442" y="455">x</text><text x="39" y="61">y</text></g>
+ <path d="M350 107L315 180" stroke="#fff" stroke-width="2" opacity=".8"/>
+</g>
+<!-- data statistics -->
+<g transform="translate(500 500)">
+ <rect width="500" height="500" fill="url(#m5)"/>
+ <path d="M52 414H454" stroke="#fff" stroke-width="4"/>
+ <g fill="#ffda91">
+  <rect x="83" y="337" width="35" height="77" rx="5"/><rect x="124" y="274" width="35" height="140" rx="5"/>
+  <rect x="165" y="206" width="35" height="208" rx="5"/><rect x="206" y="142" width="35" height="272" rx="5"/>
+  <rect x="247" y="194" width="35" height="220" rx="5"/><rect x="288" y="267" width="35" height="147" rx="5"/>
+  <rect x="329" y="330" width="35" height="84" rx="5"/><rect x="370" y="373" width="35" height="41" rx="5"/>
+ </g>
+ <path d="M77 128 Q237 10 416 124" stroke="#a7fff0" stroke-width="6" fill="none"/>
+ <g fill="#fff" stroke="#a7fff0" stroke-width="3">
+  <circle cx="95" cy="127" r="8"/><circle cx="150" cy="80" r="8"/><circle cx="210" cy="52" r="8"/><circle cx="270" cy="54" r="8"/><circle cx="330" cy="78" r="8"/><circle cx="390" cy="115" r="8"/>
+ </g>
+ <g transform="translate(252 448)">
+  <path d="M-145 0H145" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+  <path d="M-100 -18V18 M-35 -28V28 M45 -17V17 M105 -20V20" stroke="#fff" stroke-width="5"/>
+  <rect x="-45" y="-25" width="90" height="50" rx="12" fill="#ffe3a4" stroke="#fff" stroke-width="5"/>
+  <path d="M-17 0H18" stroke="#9e5485" stroke-width="7"/>
+  <path d="M-45 0H-100 M45 0H105" stroke="#fff" stroke-width="3"/>
+ </g>
+ <g font-family="Tahoma,sans-serif" fill="#fff" font-size="17"><text x="250" y="472" text-anchor="middle">میانه و چارک‌ها</text><text x="252" y="36" text-anchor="middle">توزیع فراوانی</text></g>
+</g>
+<!-- probability and discrete graph -->
+<g transform="translate(1000 500)">
+ <rect width="500" height="500" fill="url(#m6)"/>
+ <path d="M63 125L180 225L298 126 M180 225L298 324 M298 126L420 74 M298 126L420 177 M298 324L420 275 M298 324L420 377" fill="none" stroke="#fff0ad" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <g fill="#fff" stroke="#ffce87" stroke-width="6"><circle cx="63" cy="125" r="20"/><circle cx="180" cy="225" r="19"/><circle cx="298" cy="126" r="18"/><circle cx="298" cy="324" r="18"/></g>
+ <g fill="#8ef0dd" stroke="#f3ffff" stroke-width="5"><circle cx="420" cy="74" r="17"/><circle cx="420" cy="177" r="17"/><circle cx="420" cy="275" r="17"/><circle cx="420" cy="377" r="17"/></g>
+ <g font-family="Tahoma,sans-serif" fill="#fff" font-size="17"><text x="56" y="79">شروع</text><text x="173" y="191">انتخاب</text><text x="420" y="45" text-anchor="middle">A</text><text x="420" y="148" text-anchor="middle">B</text><text x="420" y="249" text-anchor="middle">A′</text><text x="420" y="351" text-anchor="middle">B′</text></g>
+ <g stroke="#fff" stroke-width="3" opacity=".8"><path d="M110 160L142 189 M218 194L277 141 M218 250L277 310"/></g>
+ <g transform="translate(84 374)">
+  <rect width="105" height="92" rx="14" fill="#fff" fill-opacity=".18" stroke="#eaffff" stroke-width="4"/>
+  <g fill="#fff"><circle cx="26" cy="24" r="7"/><circle cx="78" cy="24" r="7"/><circle cx="26" cy="68" r="7"/><circle cx="78" cy="68" r="7"/><circle cx="52" cy="46" r="7"/></g>
+ </g>
+ <g transform="translate(235 405)">
+  <path d="M0 35L0 0L45 0L45 35L90 35" fill="none" stroke="#fff" stroke-width="5"/>
+  <circle cx="45" cy="17" r="12" fill="url(#gold)" stroke="#fff" stroke-width="4"/>
+ </g>
+ <text x="250" y="477" text-anchor="middle" fill="#fff" font-size="18" font-family="Tahoma,sans-serif">درخت احتمال و شمارش حالت‌ها</text>
+</g>
+<path d="M500 0V1000 M1000 0V1000 M0 500H1500" stroke="#fff" stroke-opacity=".95" stroke-width="7"/>
+</svg>
