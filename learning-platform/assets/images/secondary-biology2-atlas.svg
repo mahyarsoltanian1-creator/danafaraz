@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+<title id="title">اطلس تکمیلی زیست‌شناسی دانافراز</title>
+<desc id="desc">شش تصویر تشریحی رنگی دربارهٔ دستگاه حرکتی انسان، غدد درون‌ریز، دستگاه ایمنی، تقسیم یاخته، تولیدمثل نهاندانگان و رفتار جانوران.</desc>
+<defs>
+ <linearGradient id="b1" x2="1" y2="1"><stop stop-color="#243d6b"/><stop offset=".5" stop-color="#8f527f"/><stop offset="1" stop-color="#e49a86"/></linearGradient>
+ <linearGradient id="b2" x2="1" y2="1"><stop stop-color="#304d78"/><stop offset=".5" stop-color="#397e9d"/><stop offset="1" stop-color="#b1d6bf"/></linearGradient>
+ <linearGradient id="b3" x2="1" y2="1"><stop stop-color="#143f68"/><stop offset=".5" stop-color="#387e9c"/><stop offset="1" stop-color="#b4e3d4"/></linearGradient>
+ <linearGradient id="b4" x2="1" y2="1"><stop stop-color="#4c3a78"/><stop offset=".5" stop-color="#9865a4"/><stop offset="1" stop-color="#e9b5b4"/></linearGradient>
+ <linearGradient id="b5" x2="1" y2="1"><stop stop-color="#2a6b63"/><stop offset=".5" stop-color="#85b77a"/><stop offset="1" stop-color="#f2d89a"/></linearGradient>
+ <linearGradient id="b6" x2="1" y2="1"><stop stop-color="#1b5272"/><stop offset=".5" stop-color="#4ca39b"/><stop offset="1" stop-color="#e8ca87"/></linearGradient>
+ <linearGradient id="bone" x2="1" y2="1"><stop stop-color="#fff5db"/><stop offset=".5" stop-color="#d6c6a9"/><stop offset="1" stop-color="#8a7b83"/></linearGradient>
+ <linearGradient id="muscle" x2="1" y2="1"><stop stop-color="#f4a39a"/><stop offset=".5" stop-color="#c84f67"/><stop offset="1" stop-color="#713e70"/></linearGradient>
+ <filter id="sh" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="10"/></filter>
+ <filter id="gl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<!-- skeletal and muscular -->
+<g>
+ <rect width="500" height="500" fill="url(#b1)"/>
+ <g opacity=".18" fill="#fff"><circle cx="80" cy="85" r="52"/><circle cx="427" cy="92" r="70"/></g>
+ <ellipse cx="250" cy="444" rx="136" ry="22" fill="#302b50" opacity=".42" filter="url(#sh)"/>
+ <g stroke="url(#bone)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <circle cx="250" cy="100" r="35" stroke-width="18"/>
+  <path d="M250 135V268 M250 159L194 194L158 269 M250 159L306 194L342 269 M250 268L206 338L190 422 M250 268L294 338L310 422" stroke-width="17"/>
+  <path d="M216 181L250 201L284 181 M222 220L250 239L278 220 M222 270L250 291L278 270" stroke-width="10"/>
+  <path d="M194 194L176 242 M306 194L324 242 M206 338L221 382 M294 338L279 382" stroke-width="10"/>
+  <path d="M190 422L176 438 M190 422L205 438 M310 422L295 438 M310 422L324 438" stroke-width="8"/>
+ </g>
+ <g fill="url(#muscle)" opacity=".9" stroke="#ffd7d3" stroke-width="3">
+  <path d="M222 147Q190 160 194 204Q220 225 238 192Z"/>
+  <path d="M278 147Q310 160 306 204Q280 225 262 192Z"/>
+  <path d="M195 198Q167 218 162 261Q186 277 204 243Z"/>
+  <path d="M305 198Q333 218 338 261Q314 277 296 243Z"/>
+  <path d="M228 268Q189 283 195 333Q222 344 240 302Z"/>
+  <path d="M272 268Q311 283 305 333Q278 344 260 302Z"/>
+ </g>
+ <g fill="#fff" font-family="Tahoma" font-size="17"><text x="66" y="185">عضله</text><text x="386" y="274">استخوان</text></g>
+ <path d="M112 190L175 207 M390 280L324 260" stroke="#fff" stroke-width="3"/>
+ <text x="250" y="477" text-anchor="middle" fill="#fff4e2" font-family="Tahoma" font-size="21">دستگاه حرکتی و ماهیچه‌ها</text>
+</g>
+<!-- endocrine -->
+<g transform="translate(500)">
+ <rect width="500" height="500" fill="url(#b2)"/>
+ <ellipse cx="248" cy="435" rx="126" ry="22" fill="#244057" opacity=".35" filter="url(#sh)"/>
+ <path d="M250 76Q206 76 202 118Q199 157 226 170L224 245Q190 254 185 292L180 390H320L315 292Q310 254 276 245L274 170Q301 157 298 118Q294 76 250 76Z" fill="#f3c6a7" stroke="#fff0d6" stroke-width="6"/>
+ <path d="M226 176Q190 192 187 235L167 275 M274 176Q310 192 313 235L333 275" stroke="#f0c1a4" stroke-width="21" stroke-linecap="round"/>
+ <path d="M221 292L191 382 M279 292L309 382" stroke="#e9b99b" stroke-width="27" stroke-linecap="round"/>
+ <g stroke="#fff4d8" stroke-width="4">
+  <path d="M250 108L250 133 M250 145L250 185 M250 185L217 219 M250 185L283 219 M217 219L250 269 M283 219L250 269"/>
+ </g>
+ <g fill="#d95c84" stroke="#fff4de" stroke-width="4">
+  <circle cx="250" cy="111" r="15"/><path d="M232 166Q250 147 268 166Q272 185 250 191Q228 185 232 166Z"/>
+  <ellipse cx="250" cy="250" rx="37" ry="20"/><ellipse cx="250" cy="302" rx="45" ry="15"/>
+  <circle cx="220" cy="342" r="11"/><circle cx="280" cy="342" r="11"/>
+ </g>
+ <g fill="#fff" font-family="Tahoma" font-size="16"><text x="70" y="112">هیپوفیز</text><text x="73" y="175">تیروئید</text><text x="348" y="250">لوزالمعده</text><text x="348" y="325">فوق‌کلیه</text></g>
+ <g stroke="#fff" stroke-width="3"><path d="M135 115L232 113 M143 177L230 174 M344 252L293 252 M340 326L291 341"/></g>
+ <text x="250" y="477" text-anchor="middle" fill="#fff4e2" font-family="Tahoma" font-size="21">غدد درون‌ریز و پیام‌رسانی شیمیایی</text>
+</g>
+<!-- immunity -->
+<g transform="translate(1000)">
+ <rect width="500" height="500" fill="url(#b3)"/>
+ <g fill="#fff" fill-opacity=".08"><circle cx="95" cy="90" r="63"/><circle cx="420" cy="112" r="72"/></g>
+ <g transform="translate(240 245)">
+  <circle r="112" fill="#d5f0e5" stroke="#fff" stroke-width="7"/>
+  <path d="M-78-11Q-69-70-16-71Q25-88 63-40Q90 2 50 55Q13 95-37 60Q-82 41-78-11Z" fill="#6ba2c1" stroke="#39769b" stroke-width="5"/>
+  <path d="M-37-22Q-7-65 31-37Q56-11 20 24Q-17 55-48 18Z" fill="#345b87"/>
+  <circle cx="10" cy="7" r="18" fill="#9bd6c3"/>
+ </g>
+ <g fill="#ec8e76" stroke="#fff2df" stroke-width="4">
+  <circle cx="96" cy="145" r="25"/><circle cx="409" cy="213" r="20"/><circle cx="101" cy="342" r="18"/><circle cx="392" cy="378" r="26"/>
+ </g>
+ <g stroke="#f7e6bd" stroke-width="7" stroke-linecap="round" fill="none">
+  <path d="M96 112V86 M96 86L78 68 M96 86L114 68"/>
+  <path d="M409 184V157 M409 157L392 141 M409 157L428 141"/>
+  <path d="M392 346V319 M392 319L373 302 M392 319L411 302"/>
+ </g>
+ <g fill="#f3d37e" stroke="#fff" stroke-width="3"><circle cx="153" cy="89" r="7"/><circle cx="330" cy="94" r="9"/><circle cx="338" cy="391" r="7"/><circle cx="190" cy="406" r="8"/></g>
+ <path d="M90 275Q148 185 164 160 M336 157Q364 162 390 193" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="7 7" opacity=".6"/>
+ <text x="250" y="477" text-anchor="middle" fill="#fff4e2" font-family="Tahoma" font-size="21">دستگاه ایمنی و سلول‌های دفاعی</text>
+</g>
+<!-- mitosis -->
+<g transform="translate(0 500)">
+ <rect width="500" height="500" fill="url(#b4)"/>
+ <g fill="#fff" opacity=".12"><circle cx="90" cy="90" r="55"/><circle cx="423" cy="116" r="65"/></g>
+ <g stroke="#fff1df" stroke-width="5" fill="#f6d3c7" fill-opacity=".35">
+  <circle cx="90" cy="235" r="54"/><circle cx="250" cy="235" r="54"/><circle cx="410" cy="235" r="54"/>
+ </g>
+ <g stroke="#b65d8e" stroke-width="9" stroke-linecap="round">
+  <path d="M67 218L111 252 M111 218L67 252"/>
+  <path d="M227 218L271 252 M271 218L227 252"/>
+  <path d="M386 219L432 252 M432 219L386 252"/>
+ </g>
+ <g stroke="#fff3dc" stroke-width="3" fill="none" opacity=".8"><path d="M143 235H190 M183 226L192 235L183 244 M303 235H350 M343 226L352 235L343 244"/></g>
+ <g fill="#fff"><circle cx="90" cy="235" r="12"/><circle cx="250" cy="235" r="12"/><circle cx="410" cy="235" r="12"/></g>
+ <path d="M195 345Q250 318 305 345" stroke="#ffe8d1" stroke-width="6" fill="none"/>
+ <g fill="#8ce5d8" stroke="#fff" stroke-width="4"><circle cx="222" cy="365" r="24"/><circle cx="278" cy="365" r="24"/></g>
+ <text x="250" y="477" text-anchor="middle" fill="#fff4e2" font-family="Tahoma" font-size="21">تقسیم یاخته و انتقال مادهٔ وراثتی</text>
+</g>
+<!-- flowering plant reproduction -->
+<g transform="translate(500 500)">
+ <rect width="500" height="500" fill="url(#b5)"/>
+ <circle cx="412" cy="95" r="48" fill="#fff0b7" opacity=".8"/>
+ <path d="M0 387Q120 347 250 375T500 369V500H0Z" fill="#41785b"/>
+ <path d="M250 383V174" stroke="#377f54" stroke-width="16" stroke-linecap="round"/>
+ <path d="M250 280Q160 226 125 270Q175 325 250 280Z" fill="#62a96e" stroke="#d7f0b8" stroke-width="5"/>
+ <path d="M250 320Q342 246 385 286Q337 356 250 320Z" fill="#6ab575" stroke="#d7f0b8" stroke-width="5"/>
+ <g transform="translate(250 160)">
+  <g fill="#e97891" stroke="#fff0d7" stroke-width="4">
+   <ellipse cx="0" cy="-69" rx="32" ry="63"/><ellipse cx="0" cy="69" rx="32" ry="63"/>
+   <ellipse cx="-69" cy="0" rx="63" ry="32"/><ellipse cx="69" cy="0" rx="63" ry="32"/>
+   <ellipse cx="-48" cy="-48" rx="30" ry="58" transform="rotate(-45 -48 -48)"/>
+   <ellipse cx="48" cy="-48" rx="30" ry="58" transform="rotate(45 48 -48)"/>
+   <ellipse cx="-48" cy="48" rx="30" ry="58" transform="rotate(45 -48 48)"/>
+   <ellipse cx="48" cy="48" rx="30" ry="58" transform="rotate(-45 48 48)"/>
+  </g>
+  <circle r="37" fill="url(#gold)" stroke="#fff5d7" stroke-width="5"/>
+  <circle r="17" fill="#805d43"/>
+ </g>
+ <path d="M147 198Q160 140 203 134 M355 192Q341 135 300 130" stroke="#fff0c8" stroke-width="4" stroke-dasharray="7 7" fill="none"/>
+ <g fill="#ffd57d"><circle cx="172" cy="146" r="7"/><circle cx="188" cy="132" r="5"/><circle cx="326" cy="140" r="7"/></g>
+ <text x="250" y="477" text-anchor="middle" fill="#fff4e2" font-family="Tahoma" font-size="21">گل، گرده‌افشانی و تولیدمثل گیاهان</text>
+</g>
+<!-- animal behavior -->
+<g transform="translate(1000 500)">
+ <rect width="500" height="500" fill="url(#b6)"/>
+ <circle cx="380" cy="98" r="48" fill="#ffe8b0" opacity=".85"/>
+ <path d="M0 375Q110 335 250 359T500 360V500H0Z" fill="#477c76"/>
+ <path d="M0 404Q125 384 250 401T500 390" fill="none" stroke="#f2daa8" stroke-width="8"/>
+ <path d="M58 359Q80 238 151 230Q197 274 176 360" fill="#567f5d" stroke="#c5e1aa" stroke-width="5"/>
+ <path d="M338 367Q353 237 430 226Q473 278 452 367" fill="#507a59" stroke="#c5e1aa" stroke-width="5"/>
+ <g fill="#394b68" stroke="#fff0d8" stroke-width="4">
+  <path d="M100 191Q125 152 156 185Q166 200 147 214L127 207L108 218Z"/>
+  <path d="M210 130Q238 91 267 124Q276 143 257 155L237 148L219 161Z"/>
+  <path d="M322 179Q345 142 375 174Q384 193 365 204L345 198L328 211Z"/>
+  <path d="M235 272Q260 237 288 267Q298 284 280 296L260 291L242 304Z"/>
+ </g>
+ <g fill="#f4d18e"><path d="M152 194L174 187L162 204Z"/><path d="M263 133L285 126L274 144Z"/><path d="M371 184L394 177L380 195Z"/></g>
+ <g stroke="#fff3cb" stroke-width="4" fill="none"><path d="M126 177Q182 95 226 109 M234 117Q296 82 336 145 M270 261Q324 231 356 253"/></g>
+ <path d="M92 347Q175 314 249 349T419 342" stroke="#f8e8bd" stroke-width="5" fill="none" opacity=".65"/>
+ <text x="250" y="477" text-anchor="middle" fill="#fff4e2" font-family="Tahoma" font-size="21">رفتار جانوران و سازگاری با محیط</text>
+</g>
+<path d="M500 0V1000 M1000 0V1000 M0 500H1500" stroke="#fff" stroke-opacity=".95" stroke-width="7"/>
+</svg>
