@@ -46,17 +46,19 @@ h1{margin:16px 0 9px;font-size:clamp(29px,5vw,48px);line-height:1.55;letter-spac
 <section class="panel" id="booksPanel"><div class="books-head"><div><h2 id="booksHeading">کتاب‌های این پایه</h2><p id="booksIntro" style="margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.9">کتاب‌های هر پایه در این بخش نمایش داده می‌شوند.</p></div><span class="nav-tag" id="catalogLabel"></span></div><div class="book-grid" id="bookGrid"></div><section class="catalog-group hidden" id="specialGroup"><div class="catalog-heading"><div><h3>کتاب‌های تخصصی رشتهٔ علوم تجربی</h3><p>درس‌های اختصاصی رشته؛ هر کتاب صفحه و فهرست مستقل دارد.</p></div></div><div class="book-grid" id="specialGrid"></div></section><section class="catalog-group hidden" id="sharedGroup"><div class="catalog-heading"><div><h3>کتاب‌های عمومی و مشترک</h3><p>دروس عمومی، مشترک و مهارتی پایه.</p></div></div><div class="book-grid" id="sharedGrid"></div></section><div class="note" id="bookNote">کارت‌های کتاب باز می‌شوند؛ وضعیت محتوای هر کتاب نیز مشخص شده است.</div><a class="back-link" href="../">← بازگشت به انتخاب پایه</a></section>
 <section class="panel hidden" id="giftedPanel"><div class="books-head"><div><h2>کتاب‌های استعداد درخشان</h2><p style="margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.9">مسیر تکمیلی در کنار کتاب درسی؛ با مثال‌های تحلیلی و چالش‌های سطح بالاتر</p></div><span class="nav-tag">مکمل کتاب درسی</span></div><div class="book-grid" id="giftedGrid"></div><div class="note">این درس‌نامه‌ها جایگزین کتاب‌های رسمی نیستند؛ آن‌ها را در کنار آموزش اصلی و به‌صورت مرحله‌ای مطالعه کن.</div></section>
 </main><footer class="wrap">دانافراز <b>✦</b> محیط آموزشی پایه</footer>
+<script src="../data/official-upper-secondary-catalog.js?v=20261219-1"></script>
 <script>
 (function(){
 const qs=new URLSearchParams(location.search);
 const grade=Number(qs.get("g"));
 const branch=qs.get("branch");
 const gradeNames={1:"اول",2:"دوم",3:"سوم",4:"چهارم",5:"پنجم",6:"ششم",7:"هفتم",8:"هشتم",9:"نهم",10:"دهم",11:"یازدهم",12:"دوازدهم"};
-const branchNames={experimental:"علوم تجربی",math:"ریاضی و فیزیک",humanities:"علوم انسانی"};
+const branchNames={experimental:"علوم تجربی",math:"ریاضی‌فیزیک",humanities:"علوم انسانی",maaref:"علوم و معارف اسلامی"};
 const branchInfo=[
  {key:"experimental",title:"علوم تجربی",icon:"🧬",desc:"زیست‌شناسی، شیمی، فیزیک و ریاضی"},
- {key:"math",title:"ریاضی و فیزیک",icon:"📐",desc:"ریاضی، هندسه، فیزیک و شیمی"},
- {key:"humanities",title:"علوم انسانی",icon:"📚",desc:"تاریخ، جامعه‌شناسی، ادبیات و فلسفه"}
+ {key:"math",title:"ریاضی‌فیزیک",icon:"📐",desc:"ریاضی، هندسه، فیزیک و شیمی"},
+ {key:"humanities",title:"علوم انسانی",icon:"📚",desc:"تاریخ، جامعه‌شناسی، ادبیات و فلسفه"},
+ {key:"maaref",title:"علوم و معارف اسلامی",icon:"📜",desc:"علوم قرآنی، معارف اسلامی، ادبیات و علوم انسانی"}
 ];
 function generalBooks(g){
 if(g<=6){const b=["فارسی","نگارش فارسی","ریاضی","علوم تجربی","قرآن","هدیه‌های آسمان"];if(g>=3)b.push("مطالعات اجتماعی");return b}
@@ -113,21 +115,38 @@ function bookSlug(title,index){
  if(title.includes("هنر"))return "art";
  return "subject-"+index;
 }
-function makeBookCard(grid,title,index){
- const slug=bookSlug(title,index),key=grade+"-"+slug;
+function makeBookCard(grid,bookOrTitle,index){
+ const book=typeof bookOrTitle==="string"?{title:bookOrTitle}:bookOrTitle;
+ const title=book.title||"کتاب درسی";
+ const slug=book.slug||bookSlug(title,index),key=grade+"-"+slug;
  const detailed=readyCourses.has(key)&&!outlineCourses.has(key);
  const outlined=outlineCourses.has(key);
  const params=new URLSearchParams({g:String(grade),b:slug,t:title});
+ if(book.code)params.set("code",book.code);
  if(branch)params.set("branch",branch);
  const item=document.createElement("a");
  item.className="book-card"+(detailed?"":" pending");
  item.href="../book/?"+params.toString();
  const icon=document.createElement("span");icon.className="book-icon";
- icon.textContent=title.includes("ریاضی")||title.includes("هندسه")?"📐":title.includes("زیست")||title.includes("شیمی")||title.includes("فیزیک")||title.includes("آزمایشگاه")?"🔬":title.includes("عربی")||title.includes("انگلیسی")?"🗣️":"📘";
+ icon.textContent=title.includes("ریاضی")||title.includes("هندسه")? "📐":title.includes("زیست")||title.includes("شیمی")||title.includes("فیزیک")||title.includes("آزمایشگاه")?"🔬":title.includes("عربی")||title.includes("انگلیسی")?"🗣️":"📘";
  const info=document.createElement("span"),strong=document.createElement("strong"),small=document.createElement("small");
  strong.textContent=title;
- small.textContent=detailed?"درس‌نامهٔ مستقل، مثال و خودآزمایی":outlined?"فهرست فصل‌ها ثبت شده؛ درس‌نامه در حال تکمیل":"صفحهٔ کتاب باز می‌شود؛ محتوا در حال آماده‌سازی";
+ small.textContent=detailed?"درس‌نامهٔ مستقل، مثال و خودآزمایی":outlined?"فهرست فصل‌ها ثبت شده؛ درس‌نامه در حال تکمیل":"محتوای اختصاصی این کتاب در حال آماده‌سازی";
  info.append(strong,small);item.append(icon,info);grid.appendChild(item);
+}
+function renderOfficialCatalog(g,branchKey){
+ const stream=window.DanaFarazOfficialCatalog?.streams?.[branchKey];
+ const books=stream?.grades?.[g]||[];
+ const panel=$("booksPanel"),grid=$("bookGrid");
+ panel.classList.remove("hidden");
+ grid.classList.remove("hidden");grid.innerHTML="";
+ $("specialGroup").classList.add("hidden");
+ $("sharedGroup").classList.add("hidden");
+ $("booksHeading").textContent="کتاب‌های رسمی پایهٔ "+gradeNames[g]+" — "+(branchNames[branchKey]||"رشتهٔ نظری");
+ $("booksIntro").textContent="فهرست بر اساس کد و عنوان کتاب در پایگاه رسمی کتاب‌های درسی آموزش‌وپرورش تنظیم شده است.";
+ $("catalogLabel").textContent=(branchNames[branchKey]||"رشتهٔ نظری")+" | پایهٔ "+gradeNames[g];
+ books.forEach((book,i)=>makeBookCard(grid,book,i));
+ $("bookNote").textContent="کتاب‌ها با شناسهٔ رسمی و نسخهٔ متناسب با رشته نمایش داده می‌شوند. وضعیت درس‌نامهٔ هر کتاب نیز جداگانه مشخص شده است.";
 }
 function renderBooks(list){
  const bookGrid=$("bookGrid");bookGrid.innerHTML="";
@@ -189,9 +208,9 @@ function renderGiftedBooks(g){
 }
 if(grade>=10){
 branchPanel.classList.remove("hidden");
-branchInfo.forEach(item=>{const a=document.createElement("a");a.className="branch-btn";a.href="?g="+grade+"&branch="+item.key;a.setAttribute("aria-label","ورود به رشتهٔ "+item.title);const icon=document.createElement("span");icon.className="branch-icon";icon.textContent=item.icon;const text=document.createElement("span");text.innerHTML="<b>"+item.title+"</b><small>"+(item.key==="experimental"?"برای دیدن زیست‌شناسی، شیمی، فیزیک و ریاضی کلیک کن":item.desc)+"</small>";a.append(icon,text);$("branchGrid").appendChild(a)});
-if(branch&&branchBooks[branch]&&branchBooks[branch][grade]){branchPanel.classList.add("hidden");if(branch==="experimental")renderExperimentalCatalog(grade);else{renderBooks(generalBooks(grade).concat(branchBooks[branch][grade]));$("booksPanel").classList.remove("hidden");$("bookGrid").classList.remove("hidden");$("specialGroup").classList.add("hidden");$("sharedGroup").classList.add("hidden");}}
-else{booksPanel.classList.add("hidden");$("gradeIntro").textContent="یکی از سه رشتهٔ نظری را انتخاب کن."}
+branchInfo.forEach(item=>{const a=document.createElement("a");a.className="branch-btn";a.href="?g="+grade+"&branch="+item.key;a.setAttribute("aria-label","ورود به رشتهٔ "+item.title);const icon=document.createElement("span");icon.className="branch-icon";icon.textContent=item.icon;const text=document.createElement("span");text.innerHTML="<b>"+item.title+"</b><small>"+item.desc+"</small>";a.append(icon,text);$("branchGrid").appendChild(a)});
+if(branch&&window.DanaFarazOfficialCatalog?.streams?.[branch]?.grades?.[grade]){branchPanel.classList.add("hidden");renderOfficialCatalog(grade,branch);}
+else{booksPanel.classList.add("hidden");$("gradeIntro").textContent="یکی از چهار رشتهٔ نظری را انتخاب کن."}
 }else if(gradeNames[grade])renderBooks(generalBooks(grade));
 if((grade>=7&&grade<=9&&!branch)||(grade>=10&&grade<=12&&branch==="experimental"))renderGiftedBooks(grade);
 const buttons=[...document.querySelectorAll("[data-theme-choice]")]; // theme picker is shared across pages
