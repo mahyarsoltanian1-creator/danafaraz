@@ -48,5 +48,5 @@
  add("112216",3,[
   item(5,"مدل سه‌بعدی مارپیچ دوگانهٔ DNA","تغییر در توالی DNA و تنوع اطلاعات وراثتی")
  ]);
- window.DanaFarazGeneratedLessonIllustrations={asset:atlas,panels:6,assignments:8};
+ window.DanaFarazGeneratedLessonIllustrations={asset:atlas,panels:6,assignments:10};
 })();
