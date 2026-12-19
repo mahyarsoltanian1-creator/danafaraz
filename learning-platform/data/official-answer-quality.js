@@ -46,7 +46,7 @@
  function genericSteps(steps){
   if(!Array.isArray(steps)||!steps.length)return true;
   const s=steps.join(" ").toLocaleLowerCase();
-  return /موضوع و داده‌های مهم را مشخص کن|مفهوم یا قاعدهٔ مرتبط را انتخاب کن|رابطهٔ میان داده‌ها و مفهوم را توضیح بده|دیدگاه یا شاهد متن را بیاب|شباهت و تفاوت را منصفانه بررسی کن|نتیجه را با دلیل بیان کن|نتیجه را با شرایط مسئله بسنج|identify the person being described|identify the target word|find the noun|find the base word|find the modal verb|identify the reporting verb|read the whole phrase|read the whole sentence|identify the noun phrase|locate the connector|find the person being described/.test(s);
+  return /موضوع و داده‌های مهم را مشخص کن|مفهوم یا قاعدهٔ مرتبط را انتخاب کن|رابطهٔ میان داده‌ها و مفهوم را توضیح بده|دیدگاه یا شاهد متن را بیاب|شباهت و تفاوت را منصفانه بررسی کن|نتیجه را با دلیل بیان کن|نتیجه را با شرایط مسئله بسنج|موضوع و اصطلاح اصلی را مشخص کن|قرینه یا منبع مرتبط را بررسی کن|رابطهٔ منطقی یا معنایی را توضیح بده|نتیجه را با شرایط درس تطبیق بده|choose one quality|find an action that demonstrates|write a sentence connecting|name the quality|add a concrete action|connect the example to the description|identify the person being described|identify the target word|find the noun|find the base word|find the modal verb|identify the reporting verb|read the whole phrase|read the whole sentence|identify the noun phrase|locate the connector|find the person being described/.test(s);
  }
  function needsRebuild(steps){
   if(!Array.isArray(steps)||!steps.length)return true;
