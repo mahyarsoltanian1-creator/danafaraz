@@ -8,8 +8,8 @@
 *{--rd-focus:rgba(56,189,248,.34)}
 :focus-visible{outline:3px solid var(--rd-focus);outline-offset:3px}
 .brand{gap:12px}
-.brand-mark{width:66px!important;height:66px!important;flex:0 0 66px;border-radius:17px!important;padding:0!important;overflow:hidden;background:transparent!important;box-shadow:0 6px 20px rgba(2,132,199,.18)!important;color:transparent!important;font-size:0!important}
-.brand-mark img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.brand-mark{width:120px!important;height:80px!important;flex:0 0 120px!important;border-radius:10px!important;padding:0!important;overflow:hidden;background:#fff!important;box-shadow:0 5px 16px rgba(2,132,199,.10)!important;color:transparent!important;font-size:0!important}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;background:#fff;border-radius:10px}
 .nav{gap:12px}
 .brand small{line-height:1.6}
 .brand-mark + div{font-weight:900}
@@ -40,7 +40,7 @@
 .rd-modal.open{display:flex}
 .rd-dialog{width:min(460px,100%);max-height:min(90vh,760px);overflow:auto;position:relative;padding:26px;border:1px solid var(--line);border-radius:24px;background:var(--paper);color:var(--ink);box-shadow:0 24px 80px rgba(0,0,0,.28)}
 .rd-dialog-top{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.rd-dialog-logo{width:54px;height:54px;border-radius:14px;object-fit:cover}
+.rd-dialog-logo{width:84px;height:56px;border-radius:10px;object-fit:contain;background:#fff}
 .rd-dialog h2{margin:0;font-size:20px}
 .rd-dialog p{color:var(--muted);font-size:12px;line-height:2}
 .rd-close{position:absolute;left:15px;top:15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:700 19px sans-serif;width:35px;height:35px;cursor:pointer}
@@ -69,7 +69,7 @@
 .rd-continue p{margin:0 0 9px;color:var(--muted);font-size:11px;line-height:1.9}
 .rd-continue a{display:inline-flex;align-items:center;gap:7px;border-radius:11px;padding:8px 14px;background:#0284c7;color:white;font-size:11px;font-weight:800}
 @media(max-width:600px){
- .brand-mark{width:50px!important;height:50px!important;flex-basis:50px}
+ .brand-mark{width:104px!important;height:69px!important;flex-basis:104px}
  .nav{flex-wrap:wrap}
  .rd-account-btn{padding:9px 11px;font-size:11px}
  .rd-dialog{padding:22px 17px}
