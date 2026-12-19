@@ -75,7 +75,7 @@
  ]
  };
  for(const [key,examples] of Object.entries(data)){
-  const pages=window.RahDaneshEnhancements?.[key]?.[0]?.pages;
+  const pages=window.DanaFarazEnhancements?.[key]?.[0]?.pages;
   if(!pages)continue;
   const candidates=[1,3,5,7,8,2,4,6,0,9].filter(i=>pages[i]&&!pages[i].example);
   examples.forEach((ex,i)=>{const index=candidates[i];if(index!==undefined)pages[index].example=ex;});
