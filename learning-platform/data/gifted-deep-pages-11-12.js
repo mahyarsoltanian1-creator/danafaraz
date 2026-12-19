@@ -5,10 +5,10 @@
   const Q=(level,prompt,answer,solution)=>({level,prompt,answer,solution});
   const E=(title,prompt,steps,result)=>({title,prompt,steps,result});
   const set=(key,values)=>{
-    window.RahDaneshEnhancements=window.RahDaneshEnhancements||{};
-    const list=window.RahDaneshEnhancements[key]||[];
+    window.DanaFarazEnhancements=window.DanaFarazEnhancements||{};
+    const list=window.DanaFarazEnhancements[key]||[];
     list[0]={...(list[0]||{}),...values,pages:values.pages};
-    window.RahDaneshEnhancements[key]=list;
+    window.DanaFarazEnhancements[key]=list;
   };
 
   set("11-gifted-math",{
@@ -363,7 +363,7 @@
   });
 
   const lessonSection=(title,body,example,question,answer,solutionSteps)=>({title,body,example,question,answer,solutionSteps,solutionTitle:"حل و استدلال"});
-  const courses=window.RahDaneshCourseContent||{};
+  const courses=window.DanaFarazCourseContent||{};
   if(courses["11-gifted-math"]?.chapters?.[0]){
     courses["11-gifted-math"].chapters[0].sections=[
       lessonSection("هندسهٔ تحلیلی و خط","هر نقطه با یک زوج مرتب شناخته می‌شود و هر خط، رابطه‌ای میان مختصات نقاط خود دارد. شیب خط نسبت تغییر عمودی به افقی است. در خط غیرعمودی می‌توان از y=mx+b استفاده کرد؛ خط عمودی به شکل x=a نوشته می‌شود. در حل مسئله، مختصات، ترتیب تفریق و نوع خط را کنترل کن.","خطی با شیب ۲ از (۳،۱) می‌گذرد؛ معادله‌اش y=۲x−۵ است.","شیب خط گذرنده از (−۱،۴) و (۲،−۲) چیست؟","−۲؛ تغییر y برابر −۶ و تغییر x برابر ۳ است.","−۲−۴=−۶ را حساب می‌کنیم.","۲−(−۱)=۳ را حساب می‌کنیم.","m=−۶/۳=−۲."),
@@ -419,7 +419,7 @@
     "12-gifted-physics":"https://www.roshd.ir/olum/Content/کتاب-فیزیک-۳-پایه-دوازدهم"
   };
   Object.entries(sourceLinks).forEach(([key,url])=>{
-    const item=window.RahDaneshEnhancements?.[key]?.[0];
+    const item=window.DanaFarazEnhancements?.[key]?.[0];
     if(item)item.sourceUrl=url;
   });
   const challengeAdditions={
@@ -431,7 +431,7 @@
     "12-gifted-physics":Q("چالشی","در نمودار سرعت-زمان، مساحت یک بخش زیر محور زمان برابر −۱۲ متر است. معنی علامت منفی چیست؟","جابه‌جایی آن بازه در جهت منفی محور برابر ۱۲ متر است.","مساحت علامت‌دار نمودار v−t جابه‌جایی است؛ علامت منفی جهت جابه‌جایی را با قرارداد محور نشان می‌دهد.")
   };
   Object.entries(challengeAdditions).forEach(([key,q])=>{
-    const pages=window.RahDaneshEnhancements?.[key]?.[0]?.pages;
+    const pages=window.DanaFarazEnhancements?.[key]?.[0]?.pages;
     if(pages?.[9]?.questions)pages[9].questions.push(q);
   });
 
