@@ -1,4 +1,4 @@
-// درس‌نامه‌های تفصیلی ده‌صفحه‌ای استعداد درخشان پایه دهم — مسیر دانش
+// درس‌نامه‌های تفصیلی ده‌صفحه‌ای استعداد درخشان پایه دهم — دانافراز
 // محتوای تألیفی و تکمیلی است؛ تمرین‌ها تازه طراحی شده‌اند و جایگزین کتاب رسمی نیستند.
 (function(){
  const Q=(level,prompt,answer,solution)=>({level,prompt,answer,solution});
@@ -12,10 +12,10 @@
   };
  };
  const put=(key,documentTitle,pages)=>{
-  window.RahDaneshEnhancements=window.RahDaneshEnhancements||{};
-  const list=window.RahDaneshEnhancements[key]||[];
+  window.DanaFarazEnhancements=window.DanaFarazEnhancements||{};
+  const list=window.DanaFarazEnhancements[key]||[];
   list[0]={...(list[0]||{}),documentTitle,documentLabel:"دفتر استعداد درخشان",pages};
-  window.RahDaneshEnhancements[key]=list;
+  window.DanaFarazEnhancements[key]=list;
  };
 
  put("10-gifted-math","درس‌نامهٔ پیشرفتهٔ ریاضی دهم | منطق، گزاره و روش‌های اثبات",[
