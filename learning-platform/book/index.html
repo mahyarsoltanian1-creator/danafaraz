@@ -64,7 +64,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 .chapter-image figcaption{padding:10px 5px 2px;font-size:12px;line-height:2.2;color:var(--muted)}
 .chapter-image .image-caption{color:var(--ink);font-weight:600}
 .chapter-image .image-credit{display:block;font-size:10px}
-.chapter-image a{color:var(--purple);text-decoration:underline}
+.chapter-image a{color:var(--purple);text-decoration:underline}.practice-questions{margin-top:18px;border-right:5px solid #0ea5e9}.practice-question-item{margin:9px 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.practice-question-item summary{cursor:pointer;font-weight:700;line-height:2}.answer-reasoning{margin-top:8px;padding:8px 11px;border-right:3px solid #38bdf8;background:var(--soft);border-radius:8px;font-size:12px;line-height:2.1}
 .lesson-expansion{margin-top:13px;padding:13px 15px;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
 .lesson-expansion strong{display:block;margin-bottom:8px;color:var(--purple);font-size:12px}
 .lesson-expansion p{margin:7px 0;font-size:12px;line-height:2.35}
@@ -905,12 +905,27 @@ const summary=document.createElement("summary");summary.textContent="خودت ر
 const ans=document.createElement("div");ans.className="answer";
 const ansHead=document.createElement("strong");ansHead.textContent="پاسخ و دلیل";
 const ansText=document.createElement("p");ansText.textContent=section.answer||"پاسخ را با توجه به توضیح همین بخش بررسی کن.";
-ans.append(ansHead,ansText);check.append(summary,ans);box.appendChild(check);
+ans.append(ansHead,ansText);if(section.answerExplanation){const why=document.createElement("p");why.className="answer-reasoning";why.textContent="قاعده و دلیل مرتبط: "+section.answerExplanation;ans.appendChild(why);}check.append(summary,ans);box.appendChild(check);
 }
 detail.appendChild(box);
 });
 }else{
 const noContent=document.createElement("div");noContent.className="empty-state";noContent.textContent=course.outlineOnly?"فهرست این فصل ثبت شده است؛ درس‌نامهٔ مفهومی، مثال‌ها و خودآزمایی در مرحلهٔ تکمیل قرار دارند.":"برای این فصل هنوز زیرعنوان‌های تفصیلی ثبت نشده‌اند.";detail.appendChild(noContent);
+}
+if(Array.isArray(extra.practiceQuestions)&&extra.practiceQuestions.length){
+ const practice=document.createElement("section");practice.className="learn-panel practice-questions";
+ const practiceHead=document.createElement("h4");practiceHead.textContent="بانک سؤال تکمیلی و چالشی";practice.appendChild(practiceHead);
+ const practiceIntro=document.createElement("p");practiceIntro.textContent="ابتدا خودت مسئله را حل کن؛ سپس پاسخ تشریحی و دلیل را باز کن.";practice.appendChild(practiceIntro);
+ extra.practiceQuestions.forEach((item,i)=>{
+  const details=document.createElement("details");details.className="practice-question-item";
+  const summary=document.createElement("summary");summary.textContent=(i+1)+" ـ "+item.question+(item.difficulty?" ["+item.difficulty+"]":"");details.appendChild(summary);
+  const answer=document.createElement("div");answer.className="answer";
+  const label=document.createElement("strong");label.textContent="پاسخ تشریحی";answer.appendChild(label);
+  const p=document.createElement("p");p.textContent=item.answer||"";answer.appendChild(p);
+  if(item.explanation){const why=document.createElement("p");why.className="answer-reasoning";why.textContent="دلیل و نکته: "+item.explanation;answer.appendChild(why);}
+  details.appendChild(answer);practice.appendChild(details);
+ });
+ detail.appendChild(practice);
 }
 const secondary=makeLearningPanel("نکات تکمیلی و فرعی",extra.secondaryPoints,"secondary-points");if(secondary)detail.append(secondary);
 const study=makeLearningPanel("مسیر پیشنهادی مطالعه",extra.studyPath,"");if(study)detail.append(study);
