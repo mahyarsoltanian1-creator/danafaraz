@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+<title id="title">اطلس آزمایشگاه، شیمی و فیزیک دانافراز</title>
+<desc id="desc">شش تصویر آموزشی رنگی از ابزار آزمایشگاه، مولکول‌ها، بلور، مدار الکتریکی، آزمایش اپتیک و موج مکانیکی</desc>
+<defs>
+ <linearGradient id="labBg" x2="1" y2="1"><stop stop-color="#e9f4ff"/><stop offset="1" stop-color="#bfd8ef"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".85"/><stop offset=".45" stop-color="#bfe7f3" stop-opacity=".56"/><stop offset="1" stop-color="#75b9d1" stop-opacity=".75"/></linearGradient>
+ <linearGradient id="liquidBlue" x2="0" y2="1"><stop stop-color="#6fd5ed"/><stop offset="1" stop-color="#167ab7"/></linearGradient>
+ <linearGradient id="liquidPink" x2="0" y2="1"><stop stop-color="#ffb6c8"/><stop offset="1" stop-color="#da547f"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#f8fbff"/><stop offset=".35" stop-color="#a7bacb"/><stop offset=".7" stop-color="#edf4fa"/><stop offset="1" stop-color="#71889d"/></linearGradient>
+ <linearGradient id="molO" x2="1" y2="1"><stop stop-color="#ff9991"/><stop offset="1" stop-color="#c93150"/></linearGradient>
+ <linearGradient id="molC" x2="1" y2="1"><stop stop-color="#586a7d"/><stop offset="1" stop-color="#172c42"/></linearGradient>
+ <linearGradient id="molH" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#a4c9e6"/></linearGradient>
+ <linearGradient id="crystal" x2="1" y2="1"><stop stop-color="#c7e8ff"/><stop offset=".55" stop-color="#5ca6d9"/><stop offset="1" stop-color="#3d5fa3"/></linearGradient>
+ <linearGradient id="copper" x2="1"><stop stop-color="#f1bc75"/><stop offset=".5" stop-color="#c46f41"/><stop offset="1" stop-color="#914629"/></linearGradient>
+ <linearGradient id="electric" x2="1" y2="1"><stop stop-color="#fff28a"/><stop offset=".5" stop-color="#ffbd45"/><stop offset="1" stop-color="#ee7849"/></linearGradient>
+ <linearGradient id="prism" x2="1" y2="1"><stop stop-color="#e6fbff" stop-opacity=".85"/><stop offset=".55" stop-color="#78c9e8" stop-opacity=".6"/><stop offset="1" stop-color="#b18ce4" stop-opacity=".72"/></linearGradient>
+ <linearGradient id="wave" x2="0" y2="1"><stop stop-color="#82dcf1"/><stop offset="1" stop-color="#2469a9"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-width="1" opacity=".34"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<!-- LAB GLASSWARE -->
+<g transform="translate(0 0)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="url(#labBg)"/><rect x="14" y="14" width="472" height="472" rx="34" fill="url(#grid)"/>
+ <ellipse cx="250" cy="414" rx="170" ry="22" fill="#355b84" opacity=".2" filter="url(#shadow)"/>
+ <!-- Erlenmeyer flask -->
+ <path d="M100 121 L153 121 L153 201 L205 343 Q214 373 182 381 L78 381 Q48 372 62 341 L111 201 L111 121Z" fill="url(#glass)" stroke="#668da9" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M94 295 L176 295 L204 350 Q213 371 184 376 L79 376 Q55 369 66 346Z" fill="url(#liquidBlue)" opacity=".9"/>
+ <path d="M104 305 C128 298 151 311 174 303" fill="none" stroke="#d7faff" stroke-width="6"/>
+ <path d="M106 119 L156 119 M111 135 L152 135" stroke="#7896ab" stroke-width="6" stroke-linecap="round"/>
+ <path d="M77 332 C90 337 104 339 119 335" fill="none" stroke="#ffffff" stroke-width="3" opacity=".75"/>
+ <!-- beaker -->
+ <path d="M241 126 L350 126 L339 350 Q337 367 321 367 L269 367 Q252 366 250 348Z" fill="url(#glass)" stroke="#6288a5" stroke-width="7"/>
+ <path d="M248 273 L344 273 L339 351 Q337 364 320 364 L270 364 Q253 363 251 348Z" fill="url(#liquidPink)" opacity=".85"/>
+ <path d="M248 273 C275 266 314 281 344 273" fill="none" stroke="#ffe0ec" stroke-width="5"/>
+ <path d="M250 145 L342 145" stroke="#ffffff" stroke-width="4" opacity=".8"/>
+ <g stroke="#64839b" stroke-width="3"><path d="M329 174 l16 0 M327 198 l16 0 M326 222 l16 0"/></g>
+ <!-- test tubes and rack -->
+ <path d="M382 127 L414 127 L410 309 Q409 326 398 326 Q385 326 384 309Z" fill="url(#glass)" stroke="#708da7" stroke-width="5"/>
+ <path d="M384 240 L411 240 L410 310 Q407 325 398 325 Q386 324 385 309Z" fill="#eabf56"/>
+ <path d="M379 127 L417 127" stroke="#6b8498" stroke-width="7" stroke-linecap="round"/>
+ <path d="M359 332 L431 332 L424 360 L366 360Z" fill="url(#metal)" stroke="#77899a" stroke-width="5"/>
+ <path d="M371 332 L378 299 L388 299 L390 332 M400 332 L402 299 L412 299 L417 332" fill="none" stroke="#77899a" stroke-width="5"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#385e7b">LAB GLASSWARE · SOLUTIONS</text>
+</g>
+<!-- MOLECULES -->
+<g transform="translate(500 0)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#e8f4ff"/>
+ <ellipse cx="248" cy="395" rx="162" ry="22" fill="#526f95" opacity=".18" filter="url(#shadow)"/>
+ <!-- bonds -->
+ <g stroke="#6c8ca7" stroke-width="17" stroke-linecap="round">
+  <path d="M150 177 L242 253 L341 158"/>
+  <path d="M160 180 L112 90 M242 253 L294 352 M341 158 L404 90"/>
+  <path d="M242 253 L140 347"/>
+ </g>
+ <g stroke="#dceaf5" stroke-width="5" stroke-linecap="round" opacity=".8">
+  <path d="M150 177 L242 253 L341 158 M160 180 L112 90 M242 253 L294 352 M341 158 L404 90 M242 253 L140 347"/>
+ </g>
+ <!-- atomic spheres with highlights -->
+ <g stroke="#fff" stroke-opacity=".65" stroke-width="5">
+  <circle cx="150" cy="177" r="44" fill="url(#molO)"/><circle cx="242" cy="253" r="47" fill="url(#molC)"/><circle cx="341" cy="158" r="44" fill="url(#molO)"/>
+  <circle cx="112" cy="90" r="25" fill="url(#molH)"/><circle cx="404" cy="90" r="25" fill="url(#molH)"/><circle cx="294" cy="352" r="25" fill="url(#molH)"/><circle cx="140" cy="347" r="25" fill="url(#molH)"/>
+ </g>
+ <g fill="#fff" opacity=".7"><ellipse cx="136" cy="160" rx="13" ry="8" transform="rotate(-25 136 160)"/><ellipse cx="226" cy="235" rx="15" ry="9" transform="rotate(-25 226 235)"/><ellipse cx="328" cy="141" rx="13" ry="8" transform="rotate(-25 328 141)"/></g>
+ <!-- glucose ring inset -->
+ <path d="M75 354 L103 329 L138 340 L150 378 L122 401 L86 389Z" fill="none" stroke="#bb6d9f" stroke-width="8" stroke-linejoin="round"/>
+ <g fill="#e98aad" stroke="#fff" stroke-width="3"><circle cx="75" cy="354" r="10"/><circle cx="103" cy="329" r="10"/><circle cx="138" cy="340" r="10"/><circle cx="150" cy="378" r="10"/><circle cx="122" cy="401" r="10"/><circle cx="86" cy="389" r="10"/></g>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#375d89">MOLECULES · BONDS / STRUCTURES</text>
+</g>
+<!-- CRYSTAL -->
+<g transform="translate(1000 0)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#e7f2ff"/>
+ <ellipse cx="250" cy="408" rx="150" ry="21" fill="#526b96" opacity=".2" filter="url(#shadow)"/>
+ <!-- crystal cluster, faceted real mineral forms -->
+ <g stroke="#315f99" stroke-width="5" stroke-linejoin="round">
+  <path d="M99 315 L123 160 L181 89 L235 167 L211 336 L161 374Z" fill="url(#crystal)"/>
+  <path d="M123 160 L181 89 L183 248 L153 322Z" fill="#b9e8ff"/>
+  <path d="M181 89 L235 167 L183 248Z" fill="#6ba6da"/>
+  <path d="M183 248 L235 167 L211 336 L161 374Z" fill="#467dbd"/>
+  <path d="M213 321 L246 135 L305 57 L350 150 L326 354 L272 390Z" fill="url(#crystal)"/>
+  <path d="M246 135 L305 57 L299 237 L272 390Z" fill="#bdeaff"/>
+  <path d="M305 57 L350 150 L299 237Z" fill="#76bce1"/>
+  <path d="M299 237 L350 150 L326 354 L272 390Z" fill="#4a80bb"/>
+  <path d="M314 324 L361 185 L411 131 L427 230 L384 371Z" fill="#6a91cf"/>
+  <path d="M361 185 L411 131 L391 252 L352 331Z" fill="#c6e7ff"/>
+ </g>
+ <g stroke="#ffffff" stroke-width="5" opacity=".75" fill="none"><path d="M181 89 L183 248 L161 374"/><path d="M305 57 L299 237 L272 390"/><path d="M411 131 L391 252 L384 371"/></g>
+ <path d="M77 376 C156 395 322 397 425 373" fill="none" stroke="#90b4d7" stroke-width="13" stroke-linecap="round"/>
+ <g fill="#d4e5f7" stroke="#7ea2c8" stroke-width="3"><ellipse cx="93" cy="394" rx="20" ry="9"/><ellipse cx="128" cy="402" rx="13" ry="7"/><ellipse cx="404" cy="394" rx="18" ry="8"/></g>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#3e5f8c">CRYSTAL · MINERAL STRUCTURE</text>
+</g>
+<!-- CIRCUIT -->
+<g transform="translate(0 500)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#e9f2f6"/>
+ <rect x="39" y="48" width="422" height="357" rx="25" fill="#243d52" stroke="#516f83" stroke-width="8"/>
+ <rect x="55" y="64" width="390" height="325" rx="17" fill="#1e3244"/>
+ <path d="M55 64 H445 V389 H55Z" fill="url(#grid)" opacity=".4"/>
+ <!-- copper tracks -->
+ <g fill="none" stroke="url(#copper)" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M97 118 H171 V163 H240 V118 H353 V180 H401"/>
+  <path d="M96 334 H166 V292 H243 V343 H364 V294 H409"/>
+  <path d="M130 118 V214 H192 M353 180 V244 H408"/>
+  <path d="M97 334 V250 H173 V216"/>
+ </g>
+ <!-- battery -->
+ <rect x="83" y="210" width="93" height="53" rx="9" fill="#d9e2e8" stroke="#718a9f" stroke-width="5"/>
+ <rect x="96" y="219" width="66" height="35" rx="4" fill="#2f465c"/>
+ <path d="M109 237 h14 M116 230 v14 M140 237 h13" stroke="#f7f5e8" stroke-width="4" stroke-linecap="round"/>
+ <!-- switch -->
+ <circle cx="239" cy="163" r="13" fill="#d9e6ee" stroke="#92a8b7" stroke-width="4"/>
+ <circle cx="307" cy="163" r="13" fill="#d9e6ee" stroke="#92a8b7" stroke-width="4"/>
+ <path d="M239 163 L291 137" stroke="#d8e6e9" stroke-width="9" stroke-linecap="round"/>
+ <!-- bulb -->
+ <path d="M352 190 C328 205 330 239 349 253 C362 264 369 276 369 291 H408 C408 274 418 265 431 250 C452 221 431 188 399 183 C379 180 365 183 352 190Z" fill="#ffefb0" stroke="#d0aa57" stroke-width="5"/>
+ <path d="M369 291 H408 M372 300 H406 M376 309 H402" stroke="#9e9c91" stroke-width="6" stroke-linecap="round"/>
+ <path d="M379 246 C373 230 381 217 392 212 C401 222 408 231 399 246" fill="none" stroke="#ed963f" stroke-width="5"/>
+ <path d="M392 212 L392 193" stroke="#d9a14d" stroke-width="5"/>
+ <!-- resistor and meter -->
+ <path d="M166 292 L183 280 L198 304 L214 280 L230 304 L246 292" fill="none" stroke="#e9a86b" stroke-width="8"/>
+ <rect x="285" y="318" width="73" height="48" rx="9" fill="#c6d9e3" stroke="#6d8494" stroke-width="4"/>
+ <circle cx="320" cy="342" r="15" fill="#f3f5e9" stroke="#7f93a0" stroke-width="3"/>
+ <path d="M320 342 L330 332" stroke="#d45d55" stroke-width="3"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#35546d">ELECTRIC CIRCUIT · COMPONENTS</text>
+</g>
+<!-- OPTICS -->
+<g transform="translate(500 500)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#eef5ff"/>
+ <path d="M52 242 H186" stroke="#f2bc4c" stroke-width="15" stroke-linecap="round"/>
+ <path d="M52 242 H186" stroke="#fff3ac" stroke-width="5" stroke-linecap="round"/>
+ <!-- prism -->
+ <path d="M193 119 L327 242 L193 366Z" fill="url(#prism)" stroke="#6aa6d2" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M211 145 L305 241 L211 339" fill="none" stroke="#ffffff" stroke-width="7" opacity=".8"/>
+ <!-- refraction rays -->
+ <g fill="none" stroke-linecap="round">
+  <path d="M327 242 L442 145" stroke="#e65755" stroke-width="9"/>
+  <path d="M327 242 L446 181" stroke="#ec9a48" stroke-width="9"/>
+  <path d="M327 242 L448 219" stroke="#f1d65b" stroke-width="9"/>
+  <path d="M327 242 L450 258" stroke="#57b96c" stroke-width="9"/>
+  <path d="M327 242 L448 299" stroke="#4aa5d2" stroke-width="9"/>
+  <path d="M327 242 L441 340" stroke="#7367c8" stroke-width="9"/>
+ </g>
+ <!-- light beam shine -->
+ <path d="M59 242 L184 242" stroke="#fff" stroke-width="3" opacity=".7"/>
+ <circle cx="443" cy="145" r="7" fill="#e65755"/><circle cx="446" cy="181" r="7" fill="#ec9a48"/><circle cx="448" cy="219" r="7" fill="#f1d65b"/><circle cx="450" cy="258" r="7" fill="#57b96c"/><circle cx="448" cy="299" r="7" fill="#4aa5d2"/><circle cx="441" cy="340" r="7" fill="#7367c8"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#405f96">OPTICS · PRISM / SPECTRUM</text>
+</g>
+<!-- WAVES -->
+<g transform="translate(1000 500)">
+ <rect x="14" y="14" width="472" height="472" rx="34" fill="#e6f4fb"/>
+ <path d="M45 336 C94 281 129 281 174 336 C218 390 260 390 305 336 C354 278 392 281 449 336 L449 395 L45 395Z" fill="url(#wave)"/>
+ <path d="M45 336 C94 281 129 281 174 336 C218 390 260 390 305 336 C354 278 392 281 449 336" fill="none" stroke="#ffffff" stroke-width="7"/>
+ <path d="M45 355 C94 300 129 300 174 355 C218 409 260 409 305 355 C354 297 392 300 449 355" fill="none" stroke="#6cbfe3" stroke-width="5" opacity=".9"/>
+ <!-- wave direction arrows -->
+ <g stroke="#276a9e" stroke-width="7" stroke-linecap="round" fill="none"><path d="M68 244 H414 M396 226 L414 244 L396 262"/></g>
+ <!-- tuning fork and sound waves -->
+ <path d="M115 100 V211 Q115 235 135 235 Q155 235 155 211 V100" fill="none" stroke="url(#metal)" stroke-width="17" stroke-linecap="round"/>
+ <path d="M115 100 V182 M155 100 V182" stroke="#657f99" stroke-width="5"/>
+ <g fill="none" stroke="#49a1ce" stroke-width="7" stroke-linecap="round">
+  <path d="M176 111 Q220 154 176 197"/>
+  <path d="M194 91 Q264 154 194 217"/>
+  <path d="M215 75 Q300 154 215 234"/>
+ </g>
+ <!-- pendulum for oscillation -->
+ <path d="M333 90 L378 202" stroke="#8b6a51" stroke-width="7"/>
+ <circle cx="378" cy="202" r="26" fill="#e7a95d" stroke="#956336" stroke-width="6"/>
+ <path d="M333 90 Q368 110 390 146" stroke="#cfb49d" stroke-width="2" fill="none"/>
+ <path d="M378 202 L425 90" stroke="#9ab4c9" stroke-width="2" stroke-dasharray="7 7"/>
+ <path d="M378 202 L283 111" stroke="#9ab4c9" stroke-width="2" stroke-dasharray="7 7"/>
+ <text x="250" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#38658a">WAVES · SOUND / OSCILLATION</text>
+</g>
+</svg>
