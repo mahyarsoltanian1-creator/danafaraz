@@ -112,3 +112,12 @@
 
 /* لینک پنل شخصی در پنجرهٔ حساب کاربری */
 .rd-signed-dashboard-link{display:flex;width:100%;margin-top:12px;text-decoration:none;box-sizing:border-box}
+
+
+/* خلاصهٔ صادقانهٔ وضعیت تحصیلی */
+.rd-dash-status-main{padding:16px 18px;border:1px solid var(--rd-brand-line);border-right:5px solid var(--rd-brand);border-radius:16px;background:var(--rd-brand-soft)}
+.rd-dash-status-label{display:block;margin-bottom:6px;color:var(--rd-brand-deep);font-size:11px;font-weight:800}
+.rd-dash-status-title{display:block;color:var(--ink);font-size:15px;font-weight:900;line-height:2}
+.rd-dash-status-date{display:block;margin-top:5px;color:var(--muted);font-size:10px}
+.rd-dash-status-detail{margin:8px 0 0;color:var(--muted);font-size:11px;line-height:2}
+.rd-dash-data-note{margin:12px 0 0;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--muted);font-size:10px;line-height:2.1}

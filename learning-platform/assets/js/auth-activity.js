@@ -396,7 +396,7 @@
     root.replaceChildren();
 
     if (!supabaseClient || !activeSession || !activeSession.user) {
-      var welcome = dashboardCard("پنل شخصی دانش‌آموز", "برای دیدن یادداشت‌ها و سوابق مطالعه، ابتدا وارد حساب کاربری‌ات شو.");
+      var welcome = dashboardCard("وضعیت تحصیلی من", "برای مشاهدهٔ سابقهٔ مطالعه، یادداشت‌ها و فعالیت‌های خودت ابتدا وارد حساب کاربری شو.");
       var login = dashboardEl("button", "rd-primary-btn", "ورود / ثبت‌نام");
       login.type = "button";
       login.addEventListener("click", function () {
@@ -408,15 +408,16 @@
       return;
     }
 
-    var loading = dashboardCard("پنل شخصی دانش‌آموز", "در حال دریافت اطلاعات حساب و سوابق مطالعه...");
+    var loading = dashboardCard("وضعیت تحصیلی من", "در حال دریافت سوابق مطالعه و فعالیت‌های حساب تو...");
     root.appendChild(loading);
 
     var userId = activeSession.user.id;
+    var sevenDaysAgo = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString();
     var results = await Promise.all([
       supabaseClient.from("profiles").select("display_name,created_at").eq("id", userId).maybeSingle(),
-      supabaseClient.from("study_notes").select("note_key,title,body,page_url,updated_at").eq("user_id", userId).order("updated_at", { ascending: false }).limit(8),
-      supabaseClient.from("learning_progress").select("resource_key,title,page_url,last_interaction,last_opened_at,scroll_ratio").eq("user_id", userId).order("last_opened_at", { ascending: false }).limit(8),
-      supabaseClient.from("activity_events").select("event_type,title,page_url,details,created_at").eq("user_id", userId).order("created_at", { ascending: false }).limit(12)
+      supabaseClient.from("study_notes").select("note_key,title,body,page_url,updated_at", { count: "exact" }).eq("user_id", userId).order("updated_at", { ascending: false }).limit(8),
+      supabaseClient.from("learning_progress").select("resource_key,title,page_url,last_interaction,last_opened_at,scroll_ratio", { count: "exact" }).eq("user_id", userId).order("last_opened_at", { ascending: false }).limit(8),
+      supabaseClient.from("activity_events").select("event_type,title,page_url,details,created_at", { count: "exact" }).eq("user_id", userId).gte("created_at", sevenDaysAgo).order("created_at", { ascending: false }).limit(12)
     ]);
 
     var profileResult = results[0], notesResult = results[1], progressResult = results[2], eventsResult = results[3];
@@ -426,21 +427,49 @@
     var events = eventsResult && !eventsResult.error && Array.isArray(eventsResult.data) ? eventsResult.data : [];
     var user = currentUser();
     var displayName = (profile && profile.display_name) || user.name || "دانش‌آموز";
+    var noteCount = notesResult && !notesResult.error && Number.isFinite(notesResult.count) ? notesResult.count : notes.length;
+    var progressCount = progressResult && !progressResult.error && Number.isFinite(progressResult.count) ? progressResult.count : progress.length;
+    var weeklyEventCount = eventsResult && !eventsResult.error && Number.isFinite(eventsResult.count) ? eventsResult.count : events.length;
 
     root.replaceChildren();
 
-    var top = dashboardCard("سلام " + displayName + "، خوش آمدی!", "این صفحه خلاصه‌ای از یادداشت‌ها، مسیرهای مطالعه و فعالیت‌های ثبت‌شده در حساب توست.");
+    var top = dashboardCard("سلام " + displayName + "، خوش آمدی!", "اینجا می‌توانی سابقهٔ مطالعه، یادداشت‌ها و فعالیت‌های ثبت‌شدهٔ خودت را پیگیری کنی.");
     var meta = dashboardEl("div", "rd-dash-meta");
     meta.appendChild(dashboardEl("span", "", user.email || ""));
     if (profile && profile.created_at) meta.appendChild(dashboardEl("span", "", "عضویت از " + dashboardDate(profile.created_at)));
     top.appendChild(meta);
     root.appendChild(top);
 
+    var statusCard = dashboardCard("وضعیت تحصیلی", "آخرین وضعیت ثبت‌شده از فعالیت‌های آموزشی تو.");
+    if (progressResult && progressResult.error) {
+      statusCard.appendChild(dashboardEmpty("دریافت آخرین وضعیت مطالعه با خطا روبه‌رو شد."));
+    } else if (progress.length) {
+      var latest = progress[0];
+      var latestBox = dashboardEl("div", "rd-dash-status-main");
+      latestBox.appendChild(dashboardEl("span", "rd-dash-status-label", "آخرین مسیر مطالعه"));
+      latestBox.appendChild(dashboardEl("strong", "rd-dash-status-title", latest.title || "صفحهٔ آموزشی"));
+      latestBox.appendChild(dashboardEl("small", "rd-dash-status-date", "آخرین ثبت: " + dashboardDate(latest.last_opened_at)));
+      if (latest.last_interaction) {
+        latestBox.appendChild(dashboardEl("p", "rd-dash-status-detail", "آخرین بخش ثبت‌شده: " + latest.last_interaction));
+      }
+      var latestHref = dashboardSafeHref(latest.page_url, true);
+      if (latestHref) {
+        var latestLink = dashboardEl("a", "rd-dash-inline-link", "ادامهٔ مطالعه ←");
+        latestLink.href = latestHref;
+        latestBox.appendChild(latestLink);
+      }
+      statusCard.appendChild(latestBox);
+    } else {
+      statusCard.appendChild(dashboardEmpty("هنوز سابقه‌ای از باز کردن درس‌نامه‌ها در این حساب ثبت نشده است."));
+    }
+    statusCard.appendChild(dashboardEl("p", "rd-dash-data-note", "این اطلاعات بازدید و محل ثبت‌شده در صفحه را نشان می‌دهد؛ به‌تنهایی نمره، تکمیل درس یا میزان تسلط بر مبحث را اندازه‌گیری نمی‌کند."));
+    root.appendChild(statusCard);
+
     var stats = dashboardEl("div", "rd-dash-stats");
     [
-      { number: notes.length, label: "یادداشت‌های اخیر" },
-      { number: progress.length, label: "مسیرهای مطالعه" },
-      { number: events.length, label: "فعالیت‌های اخیر" }
+      { number: progressCount, label: "درس‌نامه‌های دارای سابقه" },
+      { number: noteCount, label: "یادداشت‌های ذخیره‌شده" },
+      { number: weeklyEventCount, label: "فعالیت‌های ۷ روز اخیر" }
     ].forEach(function (item) {
       var stat = dashboardEl("section", "rd-dash-stat");
       stat.appendChild(dashboardEl("strong", "", item.number));
@@ -475,9 +504,9 @@
     }
     grid.appendChild(notesCard);
 
-    var progressCard = dashboardCard("ادامهٔ مطالعه", "آخرین کتاب‌ها و فصل‌هایی که باز کرده‌ای.");
+    var progressCard = dashboardCard("مسیرهای مطالعه", "آخرین درس‌نامه‌ها و محل‌هایی که برای ادامهٔ مطالعه ذخیره شده‌اند.");
     if (progressResult && progressResult.error) {
-      progressCard.appendChild(dashboardEmpty("دریافت پیشرفت مطالعه با خطا روبه‌رو شد."));
+      progressCard.appendChild(dashboardEmpty("دریافت سوابق مطالعه با خطا روبه‌رو شد."));
     } else if (!progress.length) {
       progressCard.appendChild(dashboardEmpty("هنوز مسیر مطالعه‌ای ثبت نشده است."));
     } else {
@@ -497,7 +526,7 @@
     }
     grid.appendChild(progressCard);
 
-    var activityCard = dashboardCard("فعالیت‌های اخیر", "رویدادهایی که هنگام استفاده از دانافراز ثبت شده‌اند.");
+    var activityCard = dashboardCard("فعالیت‌های هفت روز اخیر", "رویدادهایی که در یک هفتهٔ گذشته هنگام استفاده از دانافراز ثبت شده‌اند.");
     var labels = {
       page_opened: "بازدید از صفحه",
       grade_selected: "انتخاب پایه",
@@ -513,7 +542,7 @@
     if (eventsResult && eventsResult.error) {
       activityCard.appendChild(dashboardEmpty("دریافت فعالیت‌ها با خطا روبه‌رو شد."));
     } else if (!events.length) {
-      activityCard.appendChild(dashboardEmpty("هنوز فعالیتی ثبت نشده است."));
+      activityCard.appendChild(dashboardEmpty("در هفت روز گذشته فعالیتی در این حساب ثبت نشده است."));
     } else {
       events.forEach(function (event) {
         var item = dashboardEl("article", "rd-dash-item rd-dash-activity");
