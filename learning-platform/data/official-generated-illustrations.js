@@ -45,5 +45,5 @@
   B(5,"برش عرضی برگ با بافت‌های فتوسنتزکننده","فتوسنتز؛ میان‌برگ و روزنه‌ها"),
   A(2,"یاختهٔ گیاهی با سبزدیسه‌های سبزرنگ","سبزدیسه؛ اندامک انجام فتوسنتز")
  ]);
- window.DanaFarazGeneratedLessonIllustrations={atlases:[atlasA,atlasB],panelsPerAtlas:6,assignments:15};
+ window.DanaFarazGeneratedLessonIllustrations={atlases:[atlasA,atlasB],panelsPerAtlas:6,assignments:14,imageItems:19};
 })();
