@@ -1,4 +1,4 @@
-// درس‌نامه‌های تفصیلی ده‌صفحه‌ای دروس تخصصی و عمومی پایه دهم — مسیر دانش
+// درس‌نامه‌های تفصیلی ده‌صفحه‌ای دروس تخصصی و عمومی پایه دهم — دانافراز
 // متن‌ها تألیفی و تکمیلی‌اند؛ برای مطالعهٔ عمیق، تمرین و خودارزیابی طراحی شده‌اند.
 (function(){
  const Q=(level,prompt,answer,solution)=>({level,prompt,answer,solution});
@@ -12,10 +12,10 @@
   };
  };
  const put=(key,documentTitle,documentLabel,pages)=>{
-  window.RahDaneshEnhancements=window.RahDaneshEnhancements||{};
-  const list=window.RahDaneshEnhancements[key]||[];
+  window.DanaFarazEnhancements=window.DanaFarazEnhancements||{};
+  const list=window.DanaFarazEnhancements[key]||[];
   list[0]={...(list[0]||{}),documentTitle,documentLabel,pages};
-  window.RahDaneshEnhancements[key]=list;
+  window.DanaFarazEnhancements[key]=list;
  };
 
  // ───────────── دروس تخصصی ─────────────
