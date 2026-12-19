@@ -47,6 +47,7 @@ h1{margin:16px 0 9px;font-size:clamp(29px,5vw,48px);line-height:1.55;letter-spac
 <section class="panel hidden" id="giftedPanel"><div class="books-head"><div><h2>کتاب‌های استعداد درخشان</h2><p style="margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.9">مسیر تکمیلی در کنار کتاب درسی؛ با مثال‌های تحلیلی و چالش‌های سطح بالاتر</p></div><span class="nav-tag">مکمل کتاب درسی</span></div><div class="book-grid" id="giftedGrid"></div><div class="note">این درس‌نامه‌ها جایگزین کتاب‌های رسمی نیستند؛ آن‌ها را در کنار آموزش اصلی و به‌صورت مرحله‌ای مطالعه کن.</div></section>
 </main><footer class="wrap">دانافراز <b>✦</b> محیط آموزشی پایه</footer>
 <script src="../data/official-upper-secondary-catalog.js?v=20261219-1"></script>
+<script src="../data/course-catalog-policy.js?v=20261219-1"></script>
 <script>
 (function(){
 const qs=new URLSearchParams(location.search);
@@ -116,6 +117,7 @@ function bookSlug(title,index){
  return "subject-"+index;
 }
 function makeBookCard(grid,bookOrTitle,index){
+ if(window.RahDaneshCatalogPolicy?.isExcludedCourse(bookOrTitle))return;
  const book=typeof bookOrTitle==="string"?{title:bookOrTitle}:bookOrTitle;
  const title=book.title||"کتاب درسی";
  const slug=book.slug||bookSlug(title,index),key=grade+"-"+slug;
