@@ -37,6 +37,7 @@
  const stats={
   courses:Object.keys(courses).length,chapters:0,sections:0,questions:0,
   missingAnswers:0,stepsAdded:0,genericStepsReplaced:0,
+  questionsWithSteps:0,questionsWithoutSteps:0,totalSolutionSteps:0,
   deepPageSolutionsExpanded:0,chapterPageSolutionsExpanded:0,
   chaptersWithoutSections:0,shortExplanations:0,shortSections:0,
   chaptersWithTenPages:0,chaptersWithoutTenPages:0,
@@ -66,6 +67,12 @@
       section.solutionSteps=makeSteps(section,answer);
       section.solutionTitle="پاسخ تشریحی و مسیر استدلال";
       stats.genericStepsReplaced++;
+     }
+     if(answer && Array.isArray(section.solutionSteps)&&section.solutionSteps.length){
+      stats.questionsWithSteps++;
+      stats.totalSolutionSteps+=section.solutionSteps.length;
+     }else if(answer){
+      stats.questionsWithoutSteps++;
      }
     }
    });
