@@ -171,8 +171,8 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <div class="note" id="sourceNote">درس‌نامه‌ها بر اساس منابع آموزشی و PDF رسمی کتاب تکمیل می‌شوند. متن توضیحات با بیان آموزشی مستقل نوشته خواهد شد.</div>
 </section>
 </main><footer class="wrap">دانافراز <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
-<script src="../data/course-content.js?v=20261219-df1"></script>
-<script src="../data/lesson-enhancements.js?v=20261219-df1"></script>
+<script src="../data/course-content.js?v=20261219-chapter-labels-2"></script>
+<script src="../data/lesson-enhancements.js?v=20261219-topic-images-2"></script>
 <script src="../data/grade10-content.js?v=20261219-df1"></script>
 <script src="../data/gifted-grade10-content.js?v=20261219-df1"></script>
 <script src="../data/gifted-grades11-12-content.js?v=20261219-df1"></script>
@@ -705,6 +705,15 @@ const params=new URLSearchParams(location.search);
 params.set("unit",String(index+1));
 location.href=location.pathname+"?"+params.toString();
 }
+function toPersianNumber(value){return String(value).replace(/[0-9]/g,d=>"۰۱۲۳۴۵۶۷۸۹"[Number(d)]);}
+function stripUnitPrefix(title){
+return String(title||"").replace(/^\s*(?:فصل|درس)\s*(?:اول|دوم|سوم|چهارم|پنجم|ششم|هفتم|هشتم|نهم|دهم|یازدهم|دوازدهم|سیزدهم|چهاردهم|پانزدهم|شانزدهم|هفدهم|هجدهم|نوزدهم|بیستم|[0-9۰-۹]+)\s*[:：\-–]\s*/,"");
+}
+function getUnitHeading(chapter,index){
+if(chapter?.isSupplementary)return "مطالعه و مرور";
+const isLesson=course?.unitLabel==="درس" || /^\s*درس\s/.test(chapter?.title||"");
+return (isLesson?"درس ":"فصل ")+toPersianNumber(index+1);
+}
 function renderBookCatalog(){
 chapterList.classList.remove("hidden");
 document.querySelector(".section-heading").classList.remove("hidden");
@@ -715,7 +724,7 @@ const button=document.createElement("button");button.type="button";button.classN
 const sectionCount=chapter.sections?chapter.sections.length:0;
 const pageHint=chapter.page?"صفحهٔ کتاب: "+chapter.page+" · ":"";
 const statusText=pageHint+(sectionCount?sectionCount+" زیرعنوان توضیح‌دار · مثال و خودآزمایی":(course.outlineOnly?"فهرست رسمی فصل ثبت شده؛ درس‌نامه در حال تکمیل":"محتوای تفصیلی این فصل در حال آماده‌سازی"));
-button.innerHTML="<span>"+(chapter.isSupplementary?"مطالعه و مرور":(course.unitLabel || "فصل")+" "+(index+1))+" · "+chapter.title+"</span><small>"+statusText+"</small>";
+button.innerHTML="<span>"+getUnitHeading(chapter,index)+(chapter.isSupplementary?"":" · ")+stripUnitPrefix(chapter.title)+"</span><small>"+statusText+"</small>";
 button.addEventListener("click",()=>openUnitPage(index));
 chapterList.appendChild(button);
 });
@@ -736,8 +745,9 @@ params.delete("unit");
 const back=document.createElement("a");back.className="back-link";back.href=location.pathname+"?"+params.toString();back.textContent="← بازگشت به فهرست کتاب";
 document.querySelector(".course-breadcrumb").append(document.createTextNode("  ←  "),back);
 const chapter=course.chapters[index];
-const unitLabel=chapter.isSupplementary?"مطالعه و مرور":(course.unitLabel==="درس"?"درس "+(index+1):"فصل "+(index+1));
-document.getElementById("bookIntro").textContent=unitLabel+" · "+chapter.title+(chapter.page?" · صفحهٔ "+chapter.page:"")+(course.outlineOnly?" · سرفصل رسمی؛ درس‌نامه در حال تکمیل":" · توضیحات چندبخشی، مثال و خودآزمایی");
+const unitLabel=getUnitHeading(chapter,index);
+const cleanTitle=stripUnitPrefix(chapter.title);
+document.getElementById("bookIntro").textContent=unitLabel+(chapter.isSupplementary?"":" · "+cleanTitle)+(chapter.page?" · صفحهٔ "+chapter.page:"")+(course.outlineOnly?" · سرفصل رسمی؛ درس‌نامه در حال تکمیل":" · توضیحات چندبخشی، مثال و خودآزمایی");
 document.title="دانافراز | "+course.name+" | "+unitLabel;
 renderDetail(chapter,index);
 }
@@ -759,11 +769,14 @@ return box;
 function makeChapterImage(image){
 if(!image||!image.src)return null;
 const fig=document.createElement("figure");fig.className="chapter-image";
-if(Number.isInteger(image.panel)&&image.panel>=0&&image.panel<6){
+const columns=Number.isInteger(image.columns)&&image.columns>0?image.columns:3;
+const rows=Number.isInteger(image.rows)&&image.rows>0?image.rows:2;
+if(Number.isInteger(image.panel)&&image.panel>=0&&image.panel<columns*rows){
 const panel=document.createElement("div");panel.className="chapter-image-panel";panel.setAttribute("role","img");panel.setAttribute("aria-label",image.alt||"تصویر آموزشی");
-const col=image.panel%3,row=Math.floor(image.panel/3);
+const col=image.panel%columns,row=Math.floor(image.panel/columns);
 panel.style.backgroundImage='url("'+image.src.replace(/["']/g,"")+'")';
-panel.style.backgroundPosition=(col*50)+"% "+(row*100)+"%";
+panel.style.backgroundSize=(columns*100)+"% "+(rows*100)+"%";
+panel.style.backgroundPosition=(columns===1?0:col*100/(columns-1))+"% "+(rows===1?0:row*100/(rows-1))+"%";
 fig.appendChild(panel);
 }else{
 const img=document.createElement("img");img.src=image.src;img.alt=image.alt||"تصویر آموزشی";img.loading="lazy";img.decoding="async";fig.appendChild(img);
@@ -846,8 +859,8 @@ detail.innerHTML="";
 const codeEnhancement=officialCodeCourse?(window.DanaFarazOfficialCodeEnhancements||{})[officialCode]?.[index]:null;
 const extra=codeEnhancement || (window.DanaFarazEnhancements||{})[key]?.[index] || {};
 const kind=document.createElement("div");kind.className="unit-kind";
-kind.textContent=chapter.isSupplementary?"بخش مطالعه و مرور":(course.unitLabel==="درس"?"درس "+(index+1):"فصل "+(index+1));
-const h=document.createElement("h3");h.textContent=chapter.title;
+kind.textContent=getUnitHeading(chapter,index);
+const h=document.createElement("h3");h.textContent=stripUnitPrefix(chapter.title);
 detail.append(kind,h);
 const intro=document.createElement("section");intro.className="chapter-intro";
 const introHead=document.createElement("h4");introHead.textContent="نگاه کلی به "+(course.unitLabel==="درس"?"درس":"فصل");
