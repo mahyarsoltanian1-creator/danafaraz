@@ -60,6 +60,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 .learn-panel.common-errors{border-right:5px solid #d59a68}
 .chapter-image{margin:18px 0;padding:12px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
 .chapter-image img{display:block;width:100%;max-height:430px;object-fit:contain;border-radius:12px;background:#f8fbff}
+.chapter-image-panel{display:block;width:100%;aspect-ratio:1/1;border-radius:12px;background-color:#f8fbff;background-repeat:no-repeat;background-size:300% 200%}
 .chapter-image figcaption{padding:10px 5px 2px;font-size:12px;line-height:2.2;color:var(--muted)}
 .chapter-image .image-caption{color:var(--ink);font-weight:600}
 .chapter-image .image-credit{display:block;font-size:10px}
@@ -748,10 +749,18 @@ return box;
 function makeChapterImage(image){
 if(!image||!image.src)return null;
 const fig=document.createElement("figure");fig.className="chapter-image";
+if(Number.isInteger(image.panel)&&image.panel>=0&&image.panel<6){
+const panel=document.createElement("div");panel.className="chapter-image-panel";panel.setAttribute("role","img");panel.setAttribute("aria-label",image.alt||"تصویر آموزشی");
+const col=image.panel%3,row=Math.floor(image.panel/3);
+panel.style.backgroundImage='url("'+image.src.replace(/["']/g,"")+'")';
+panel.style.backgroundPosition=(col*50)+"% "+(row*100)+"%";
+fig.appendChild(panel);
+}else{
 const img=document.createElement("img");img.src=image.src;img.alt=image.alt||"تصویر آموزشی";img.loading="lazy";img.decoding="async";fig.appendChild(img);
+}
 const cap=document.createElement("figcaption");
 const desc=document.createElement("div");desc.className="image-caption";desc.textContent=image.caption||image.alt||"تصویر آموزشی";cap.appendChild(desc);
-const credit=document.createElement("small");credit.className="image-credit";credit.textContent="پدیدآورنده: "+(image.credit||"نامشخص")+" · مجوز: "+(image.license||"شرایط منبع را ببینید");cap.appendChild(credit);
+const credit=document.createElement("small");credit.className="image-credit";credit.textContent="پدیدآورنده: "+(image.credit||"دانافراز")+" · مجوز: "+(image.license||"تصویرسازی اختصاصی دانافراز");cap.appendChild(credit);
 if(image.source){const link=document.createElement("a");link.href=image.source;link.target="_blank";link.rel="noopener noreferrer";link.textContent="صفحهٔ منبع و اطلاعات مجوز";cap.appendChild(link);}
 fig.appendChild(cap);return fig;
 }
@@ -838,7 +847,7 @@ const objectives=makeLearningPanel("هدف‌های یادگیری",extra.object
 const prereq=makeLearningPanel("پیش‌نیازهای این فصل",extra.prerequisites,"");
 if(prereq)detail.append(prereq);
 if(chapter.diagram){const visual=makeDiagram(chapter.diagram);if(visual)detail.append(visual);}
-const imageBox=makeChapterImage(extra.image);if(imageBox)detail.append(imageBox);
+const imageItems=[];if(extra.image)imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images);imageItems.forEach(image=>{const imageBox=makeChapterImage(image);if(imageBox)detail.append(imageBox);});
 const keyPoints=makeLearningPanel("نکات کلیدی",extra.keyPoints,"key-points");if(keyPoints)detail.append(keyPoints);
 const deep=makeLearningParagraphs("شرح تکمیلی و پیوند مفاهیم",extra.deepDive,"");if(deep)detail.append(deep);
 const deepPages=renderDeepLessonPages(extra);if(deepPages)detail.append(deepPages);
