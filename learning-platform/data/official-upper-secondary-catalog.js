@@ -1451,7 +1451,7 @@ window.DanaFarazOfficialCatalog = {
             "code": "112242",
             "title": "جریان شناسی اندیشه های معاصر ایران (اجرای آزمایشی)",
             "grade": 12,
-            "slug": "book-112242"
+            "slug": "current-thought"
           },
           {
             "nid": "14380",
