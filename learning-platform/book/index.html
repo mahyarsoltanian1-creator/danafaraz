@@ -182,6 +182,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <script src="../data/gifted-deep-pages-grade10.js?v=20261204-4"></script>
 <script src="../data/grade10-regular-deep-pages.js?v=20261204-4"></script>
 <script src="../data/grade10-deep-examples.js?v=20261204-3"></script>
+<script src="../data/official-grade10-outlines.js?v=20261219-1"></script>
 <script>
 (function(){
 const qs=new URLSearchParams(location.search),grade=Number(qs.get("g")),slug=qs.get("b")||"",title=qs.get("t")||"کتاب درسی",branch=qs.get("branch")||"";
@@ -193,9 +194,12 @@ document.getElementById("crumbGrade").textContent="پایهٔ "+(names[grade]||"
 document.getElementById("crumbGrade").href="../grades/?g="+grade+(branch?"&branch="+encodeURIComponent(branch):"");
 document.getElementById("backGrade").href="../grades/?g="+grade+(branch?"&branch="+encodeURIComponent(branch):"");
 const key=grade+"-"+slug;
-const course=(window.RahDaneshCourseContent || {})[key];
 const officialCode=qs.get("code")||"";
 const officialBranchNames={experimental:"علوم تجربی",math:"ریاضی‌فیزیک",humanities:"علوم انسانی",maaref:"علوم و معارف اسلامی"};
+let course=(window.RahDaneshCourseContent || {})[key];
+if(!course && officialCode && window.DanaFarazOfficialOutlines?.[officialCode]){
+ course=window.DanaFarazOfficialOutlines[officialCode];
+}
 if(officialCode){
  const sourceMeta=document.createElement("div");sourceMeta.className="note";
  sourceMeta.textContent="کد رسمی کتاب: "+officialCode+" · رشته: "+(officialBranchNames[branch]||"شاخهٔ نظری")+" · منبع: پایگاه رسمی کتاب‌های درسی آموزش‌وپرورش";
@@ -676,7 +680,8 @@ detail.classList.add("hidden");
 course.chapters.forEach((chapter,index)=>{
 const button=document.createElement("button");button.type="button";button.className="chapter-btn";
 const sectionCount=chapter.sections?chapter.sections.length:0;
-const statusText=sectionCount?sectionCount+" زیرعنوان توضیح‌دار · مثال و خودآزمایی":(course.outlineOnly?"فهرست فصل ثبت شده؛ درس‌نامه در حال تکمیل":"محتوای تفصیلی این فصل در حال آماده‌سازی");
+const pageHint=chapter.page?"صفحهٔ کتاب: "+chapter.page+" · ":"";
+const statusText=pageHint+(sectionCount?sectionCount+" زیرعنوان توضیح‌دار · مثال و خودآزمایی":(course.outlineOnly?"فهرست رسمی فصل ثبت شده؛ درس‌نامه در حال تکمیل":"محتوای تفصیلی این فصل در حال آماده‌سازی"));
 button.innerHTML="<span>"+(chapter.isSupplementary?"مطالعه و مرور":(course.unitLabel || "فصل")+" "+(index+1))+" · "+chapter.title+"</span><small>"+statusText+"</small>";
 button.addEventListener("click",()=>openUnitPage(index));
 chapterList.appendChild(button);
@@ -699,7 +704,7 @@ const back=document.createElement("a");back.className="back-link";back.href=loca
 document.querySelector(".course-breadcrumb").append(document.createTextNode("  ←  "),back);
 const chapter=course.chapters[index];
 const unitLabel=chapter.isSupplementary?"مطالعه و مرور":(course.unitLabel==="درس"?"درس "+(index+1):"فصل "+(index+1));
-document.getElementById("bookIntro").textContent=unitLabel+" · "+chapter.title+" · توضیحات چندبخشی، مثال و خودآزمایی";
+document.getElementById("bookIntro").textContent=unitLabel+" · "+chapter.title+(chapter.page?" · صفحهٔ "+chapter.page:"")+(course.outlineOnly?" · سرفصل رسمی؛ درس‌نامه در حال تکمیل":" · توضیحات چندبخشی، مثال و خودآزمایی");
 document.title="دانافراز | "+course.name+" | "+unitLabel;
 renderDetail(chapter,index);
 }
