@@ -10,8 +10,8 @@
   return (piece||s).slice(0,max).trim();
  }
  function makeSteps(section,answer){
-  const body=firstThought(section.body||section.explanation,220);
-  const example=firstThought(section.example,190);
+  const body=firstThought(section.body||section.explanation,380);
+  const example=firstThought(section.example,300);
   const result=clean(answer);
   const steps=[];
   if(body)steps.push("۱. مبنای مفهومی: "+body);
