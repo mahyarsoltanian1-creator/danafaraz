@@ -271,6 +271,38 @@ def target_per_section(course_id: str) -> int:
     return 1
 
 
+def build_search_queries(translated: str, hint: str) -> list[str]:
+    """Build short, topic-focused Commons searches instead of one long AND query."""
+    words = [
+        word for word in re.findall(r"[a-z0-9]+", translated.lower())
+        if len(word) > 2 and word not in STOPWORDS
+    ]
+    hint_words = [
+        word for word in re.findall(r"[a-z0-9]+", hint.lower())
+        if len(word) > 2 and word not in STOPWORDS
+    ]
+    if not words:
+        words = hint_words[:]
+
+    variants: list[list[str]] = [
+        words[-3:],
+        words[-2:],
+        words[:2] + words[-1:],
+        words[-1:],
+        words[-2:-1],
+        words[-2:] + hint_words[:1],
+        words[-1:] + hint_words[:2],
+        hint_words[:1],
+        hint_words[1:2],
+    ]
+    queries: list[str] = []
+    for variant in variants:
+        query = " ".join(dict.fromkeys(variant)).strip()
+        if query and query not in queries:
+            queries.append(query)
+    return queries[:9]
+
+
 def safe_cell(value: str) -> str:
     return clean_html(value).replace("|", "／").replace("\n", " ")[:180]
 
@@ -332,17 +364,36 @@ def main() -> int:
                     warnings.append("Translation unavailable: " + course_id + " / " + section_title)
                     continue
                 relevant_terms = tokens(translated)
-                query = " ".join(translated.split()[:12])
-                if len(relevant_terms) < 2:
-                    query = (query + " " + " ".join(hint.split()[:3])).strip()
-
+                search_queries = build_search_queries(translated, hint)
+                candidates: list[dict] = []
+                candidate_hashes: set[str] = set()
+                search_errors: list[str] = []
                 try:
-                    candidates = commons_candidates(query, relevant_terms)
+                    for query in search_queries:
+                        found = commons_candidates(query, relevant_terms)
+                        for candidate in found:
+                            fingerprint = candidate.get("sha1") or candidate["source"]
+                            if fingerprint not in candidate_hashes:
+                                candidate_hashes.add(fingerprint)
+                                candidates.append(candidate)
+                        if len(candidates) >= max(10, target_count * 5):
+                            break
                 except Exception as exc:
+                    search_errors.append(str(exc)[:160])
+                if not candidates and search_errors:
                     warnings.append(
-                        "Commons search failed: " + course_id + " / " + section_title + " / " + str(exc)[:160]
+                        "Commons search failed: " + course_id + " / " + section_title
+                        + " / " + " | ".join(search_errors[:2])
                     )
                     continue
+                candidates.sort(
+                    key=lambda item: (
+                        item["score"],
+                        min(item["width"], item["height"]),
+                        item["width"] * item["height"],
+                    ),
+                    reverse=True,
+                )
 
                 selected = current[:]
                 author_set = {
