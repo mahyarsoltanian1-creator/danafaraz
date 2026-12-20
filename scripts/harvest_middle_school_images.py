@@ -282,6 +282,122 @@ def subject_hint(course_id: str) -> str:
     return "education learning"
 
 
+def candidate_topic_is_relevant(
+    course_id: str, translated_topic: str, source_title: str, description: str
+) -> bool:
+    """Reject weak keyword matches and obvious subject mismatches before display."""
+    source = (str(source_title or "") + " " + str(description or "")).lower()
+    corpus = tokens(source)
+    identifier = course_id.lower()
+    topic = tokens(translated_topic)
+
+    if "arabic" in identifier:
+        if (
+            re.search(r"arabic", source)
+            and re.search(r"letter|letters|alphabet|letterform|glyph", source)
+            and re.search(r"letter|letters|alphabet|sound|sounds|pronunciation|حروف", translated_topic, re.I)
+        ):
+            return True
+
+    if "science" in identifier and (
+        "food nutrient group chart" in source_title.lower()
+        or ("nutrient" in source and "food group" in source)
+    ):
+        if re.search(r"nutrient|nutrition|food", translated_topic, re.I):
+            return True
+
+    if "math" in identifier:
+        # Sets of numbers is a direct visual for the real-number set lesson.
+        if (
+            re.search(r"sets? of numbers?", source)
+            and re.search(r"real numbers?|number sets?|sets of numbers?", translated_topic, re.I)
+        ):
+            return True
+        # These are almost always unrelated to school mathematics, even when a
+        # broad word such as "line", "circle", "power", or "root" happens to match.
+        if re.search(
+            r"\b(train|railway|railroad|locomotive|metro|station|bios|chipset|"
+            r"laptop|thinkpad|motherboard|pci express|root port|wildfire|"
+            r"forest fire|pine barrens|building|house|construction site)\b",
+            source,
+        ):
+            return False
+        math_cues = {
+            "algebra", "equation", "equations", "polygon", "polygons",
+            "quadrilateral", "quadrilaterals", "triangle", "triangles",
+            "symmetry", "geometry", "vector", "vectors", "coordinate",
+            "coordinates", "slope", "factor", "factors", "prime", "sieve",
+            "fraction", "fractions", "rational", "irrational", "integer",
+            "integers", "natural", "real", "sets", "set", "exponent",
+            "exponents", "radical", "radicals", "square root", "root",
+            "roots", "parabola", "function", "functions", "probability",
+            "statistics", "data", "interior", "exterior", "external",
+            "angle", "angles", "circle", "circles", "diameter", "radius",
+            "circumference", "matrix", "matrices", "graph", "graphs",
+            "theorem", "congruent", "congruence", "calculation",
+        }
+        if not (math_cues & corpus):
+            return False
+
+    if "social" in identifier:
+        if any(term in translated_topic.lower() for term in ("tourism", "tourist", "گردشگری")):
+            tourism_cues = {
+                "tourism", "tourist", "travel", "visitor", "visitors",
+                "destination", "destinations", "attraction", "attractions",
+                "sightseeing", "heritage", "landmark", "landmarks",
+                "museum", "museums", "hotel", "hotels", "hospitality",
+                "recreation", "journey", "trip", "itinerary",
+            }
+            if not (tourism_cues & corpus):
+                return False
+            if re.search(r"\b(piigs|pigs|sovereign debt|eurozone debt)\b", source):
+                return False
+
+    if "science" in identifier and any(term in translated_topic.lower() for term in ("solar", "wind", "hydro", "renewable")):
+        energy_cues = {
+            "solar", "wind", "hydro", "hydropower", "renewable",
+            "renewables", "turbine", "turbines", "photovoltaic",
+            "electricity", "energy", "geothermal", "biomass",
+        }
+        if not (energy_cues & corpus):
+            return False
+
+    # Ignore broad words that can produce accidental hits in Commons metadata.
+    weak = {
+        "the", "and", "for", "from", "with", "into", "about", "this",
+        "that", "lesson", "chapter", "section", "unit", "book", "study",
+        "image", "photo", "picture", "diagram", "model", "example",
+        "basic", "introduction", "review", "general", "overview",
+        "number", "numbers", "line", "lines", "power", "system",
+        "systems", "world", "life", "material", "materials", "matter",
+        "energy", "resource", "resources", "property", "properties",
+        "circle", "angle", "angles", "area", "shape", "shapes",
+    }
+    strong_topic = topic - weak
+    if strong_topic:
+        overlap = strong_topic & corpus
+        required = 2 if len(strong_topic) >= 4 else 1
+        if len(overlap) < required:
+            return False
+    return True
+
+
+def append_credit_row(rows: list[str], course: dict, chapter_title: str, section_title: str, image: dict) -> None:
+    if not all(image.get(field) for field in ("localPath", "credit", "license", "source")):
+        return
+    rows.append(
+        "| {} | {} | {} | {} | {} | {} | [منبع]({}) |".format(
+            safe_cell(str(course.get("name", ""))),
+            safe_cell(chapter_title),
+            safe_cell(section_title),
+            image.get("localPath", ""),
+            safe_cell(image.get("credit", "")),
+            safe_cell(image.get("license", "")),
+            image.get("source", ""),
+        )
+    )
+
+
 def target_per_section(course_id: str) -> int:
     if any(key in course_id for key in ("science", "math", "social")):
         return 2
@@ -339,20 +455,44 @@ def main() -> int:
                 course_sections += 1
                 total_sections += 1
                 current = list(section.get("visuals") or [])
-                for image in current:
-                    if image.get("sourceTitle") and not image.get("imageTitleTranslated"):
-                        translated_image_title = translate_image_title(image["sourceTitle"])
-                        if translated_image_title:
-                            image["caption"] = f"{translated_image_title}؛ تصویر مرتبط با «{section_title}»."
-                            image["labelsFa"] = [{"en": str(image["sourceTitle"])[:140], "fa": translated_image_title[:140]}]
-                            image["imageTitleTranslated"] = True
+                source_language = "ar|en" if ("arabic" in course_id or "quran" in course_id) else "fa|en"
+                translated = translate_title(chapter_title + "، " + section_title, source_language)
+
+                # Keep only images whose title/description supports this lesson.
+                # If translation is temporarily unavailable, preserve current
+                # images rather than deleting usable material without evidence.
+                if translated:
+                    valid_current = []
+                    for image in current:
+                        title = image.get("sourceTitle")
+                        description = image.get("sourceDescription", "")
+                        if title and not candidate_topic_is_relevant(course_id, translated, title, description):
+                            warnings.append(
+                                "Removed off-topic current image: "
+                                + course_id + " / " + section_title + " / " + str(title)
+                            )
+                            if image.get("sha1"):
+                                used_sha1.discard(image["sha1"])
+                            continue
+                        if title and not image.get("imageTitleTranslated"):
+                            translated_image_title = translate_image_title(title)
+                            if translated_image_title:
+                                image["caption"] = f"{translated_image_title}؛ تصویر مرتبط با «{section_title}»."
+                                image["labelsFa"] = [{"en": str(title)[:140], "fa": translated_image_title[:140]}]
+                                image["imageTitleTranslated"] = True
+                        valid_current.append(image)
+                        append_credit_row(credit_rows, course, chapter_title, section_title, image)
+                    current = valid_current
+                    section["visuals"] = current
+                else:
+                    for image in current:
+                        append_credit_row(credit_rows, course, chapter_title, section_title, image)
+
                 target_count = target_per_section(course_id)
                 if len(current) >= target_count:
                     total_reused += len(current)
                     continue
 
-                source_language = "ar|en" if ("arabic" in course_id or "quran" in course_id) else "fa|en"
-                translated = translate_title(chapter_title + "، " + section_title, source_language)
                 if not translated:
                     warnings.append("Translation unavailable: " + course_id + " / " + section_title)
                     continue
@@ -377,6 +517,14 @@ def main() -> int:
                 for candidate in candidates:
                     if len(selected) >= target_count:
                         break
+                    if not candidate_topic_is_relevant(
+                        course_id, translated, candidate.get("title", ""), candidate.get("description", "")
+                    ):
+                        warnings.append(
+                            "Rejected weak or off-topic Commons match: "
+                            + course_id + " / " + section_title + " / " + candidate.get("title", "")
+                        )
+                        continue
                     sha1 = candidate.get("sha1") or candidate["source"]
                     if sha1 in used_sha1:
                         continue
@@ -442,17 +590,7 @@ def main() -> int:
                         author_set.add(author)
                     course_added += 1
                     total_added += 1
-                    credit_rows.append(
-                        "| {} | {} | {} | {} | {} | {} | [منبع]({}) |".format(
-                            safe_cell(course_name),
-                            safe_cell(chapter_title),
-                            safe_cell(section_title),
-                            local_path,
-                            safe_cell(candidate["artist"]),
-                            safe_cell(candidate["license"]),
-                            candidate["source"],
-                        )
-                    )
+                    append_credit_row(credit_rows, course, chapter_title, section_title, image_record)
                     time.sleep(0.08)
 
                 section["visuals"] = selected
