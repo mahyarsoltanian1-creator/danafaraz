@@ -120,11 +120,11 @@ def tokenize(value: str) -> set[str]:
 
 
 def looks_like_image(data: bytes, mime: str) -> bool:
-    head = data[:1200].lstrip(b"\\xef\\xbb\\xbf \\r\\n\\t").lower()
+    head = data[:1200].lstrip(b"\xef\xbb\xbf \r\n\t").lower()
     if mime == "image/jpeg":
-        return data.startswith(b"\\xff\\xd8\\xff")
+        return data.startswith(b"\xff\xd8\xff")
     if mime == "image/png":
-        return data.startswith(b"\\x89PNG\\r\\n\\x1a\\n")
+        return data.startswith(b"\x89PNG\r\n\x1a\n")
     if mime == "image/gif":
         return data.startswith((b"GIF87a", b"GIF89a"))
     if mime == "image/webp":
