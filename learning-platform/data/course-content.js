@@ -77,30 +77,7 @@ window.DanaFarazCourseContent =
             "question": "چرا عدد ۱ را اول نمی‌نامیم؟",
             "answer": "چون فقط یک شمارندهٔ مثبت دارد.",
             "answerExplanation": "شمارندهٔ یک عدد طبیعی، عددی است که آن عدد بر آن بخش‌پذیر باشد.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch02_s01_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch02_s01_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «یادآوری عددهای اول» از فصل «عددهای اول» در کتاب «ریاضی هشتم»",
-                "caption": "آتش‌سوزی در منطقه پاین بارنز نیوجرسی (154217 - wide oli2 20250423 lrg)؛ تصویر مرتبط با «یادآوری عددهای اول».",
-                "sourceTitle": "New Jersey Pine Barrens Ablaze (154217 - wide oli2 20250423 lrg).jpg",
-                "sourceDescription": "Wildland fires have long been integral to New Jersey’s Pinelands, or Pine Barrens. These highly flammable coastal forests host pitch pines and other trees that thrive with occasional burns. Yet with hundreds of thousands of people living within these coastal forests, burns can shift rapidly from rejuvenating ecosystems to destroying infrastructure and threatening human life, particularly during droughts. A fire that began in a wildlife management area near Waretown on April 22, 2025, offered a stark reminder of this delicate balance. Within two days, the fire had grown into one of the largest fires New Jersey has seen in decades. The OLI-2 (Operational Land Imager-2) on Landsat 9 captured images of the Jones Road fire on April 23. In the natural-color scene (left), thick smoke obscures the fire’s mark on the land below. The burned area is evident in the false-color image (right) showing ",
-                "credit": "NASA Earth Observatory images by Wanmei Liang, using Landsat data from the U.S. Geological Survey. Story by Adam Voiland.",
-                "license": "Public domain",
-                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-                "source": "https://commons.wikimedia.org/wiki/File:New_Jersey_Pine_Barrens_Ablaze_(154217_-_wide_oli2_20250423_lrg).jpg",
-                "searchTitleEn": "Prime numbers, a reminder of prime numbers",
-                "labelsFa": [
-                  {
-                    "en": "New Jersey Pine Barrens Ablaze (154217 - wide oli2 20250423 lrg).jpg",
-                    "fa": "آتش‌سوزی در منطقه پاین بارنز نیوجرسی (154217 - wide oli2 20250423 lrg)"
-                  }
-                ],
-                "sha1": "a373ef291944d31638725a5403595e5a5d52a8d4",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           },
           {
             "title": "تعیین عددهای اول",
@@ -109,30 +86,7 @@ window.DanaFarazCourseContent =
             "question": "برای رد اول بودن یک عدد چه چیزی کافی است؟",
             "answer": "پیدا کردن یک شمارندهٔ مثبت غیر از ۱ و خود عدد کافی است.",
             "answerExplanation": "برای آزمودن اول بودن عدد n، کافی است مقسوم‌علیه‌های اول تا جذر n را بررسی کنیم؛",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch02_s02_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch02_s02_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «تعیین عددهای اول» از فصل «عددهای اول» در کتاب «ریاضی هشتم»",
-                "caption": "شماره تلفن‌ها در ایتالیا در حال تغییر هستند (5086995)؛ تصویر مرتبط با «تعیین عددهای اول».",
-                "sourceTitle": "Phone numbers in Italy are changing (5086995).jpg",
-                "sourceDescription": "U.S. Army Garrison Italy website is hosting a “What’s My Number?” page to help government officers determine their new phone numbers. Cstomers will be able to type in a current phone number, and the new phone number will be shown. The link for the page is https://home.army.mil/italy/index.php/contact/phonebook-1/whats-my-number . (Graphic created from USAG Italy website https://home.army.mil/italy )",
-                "credit": "U.S. Army USAG-V by James Brooks",
-                "license": "Public domain",
-                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-                "source": "https://commons.wikimedia.org/wiki/File:Phone_numbers_in_Italy_are_changing_(5086995).jpg",
-                "searchTitleEn": "Prime numbers, determining prime numbers",
-                "labelsFa": [
-                  {
-                    "en": "Phone numbers in Italy are changing (5086995).jpg",
-                    "fa": "شماره تلفن‌ها در ایتالیا در حال تغییر هستند (5086995)"
-                  }
-                ],
-                "imageTitleTranslated": true,
-                "sha1": "1b53b1b816e212f612369945309c96275c6fe089",
-                "afterSentence": 0
-              }
-            ]
+            "visuals": []
           }
         ],
         "example": "عدد ۸۴ را تجزیه می‌کنیم: ‎۸۴ = ۲×۲×۳×۷‎. برای بررسی اول بودن ۹۷، فقط عددهای اول تا جذر ۹۷ (کمتر از ۱۰) را بررسی می‌کنیم؛ ۹۷ بر ۲، ۳، ۵ و ۷ بخش‌پذیر نیست، پس اول است.",
@@ -335,28 +289,6 @@ window.DanaFarazCourseContent =
             "answer": "۷۰ درجه.",
             "answerExplanation": "در هر چندضلعی محدب، مجموع زاویه‌های خارجی هم‌جهت ۳۶۰ درجه می‌شود؛",
             "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s05_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s05_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «زاویه‌های خارجی» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "خانه ادوارد از تراس دیسکاوری (36438464276)؛ تصویر مرتبط با «زاویه‌های خارجی».",
-                "sourceTitle": "Edward House from the Discovery Terrace (36438464276).jpg",
-                "sourceDescription": "Edward House in the Jewellery Quarter, with the Greek Orthodox Cathedral behind it. Construction site and crane seen from the Discovery Terrace at the Library of Birmingham. The Greek Orthodox Cathedral is Grade II listed. Greek Orthodox Cathedral Listing Text SP 0587 SE BIRMINGHAM ARTHUR PLACE 27/10141 Greek Orthodox Cathedral II Catholic Apostolic church, now Greek Orthodox Cathedral. 1873, by Julius Alfred Chatwin; additions of1898 and 1900. English bond brown bricks with blue brick bands and diapering and terracotta dressings. Steeply-pitched plain tile roof with moulded terracotta coping to gable-ends with corbelled kneelers and apex crosses. PLAN: 8-bay nave with low aisles; apsidal chancel; apsidal baptistry at west end; south chapel; circular chapter house, cloister and porch on north west corner; vestry on north side. The vestry, chapter house and cloister were added circa 1900.",
-                "credit": "Elliott Brown from Birmingham, United Kingdom",
-                "license": "CC BY-SA 2.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Edward_House_from_the_Discovery_Terrace_(36438464276).jpg",
-                "searchTitleEn": "Polygons, exterior angles",
-                "labelsFa": [
-                  {
-                    "en": "Edward House from the Discovery Terrace (36438464276).jpg",
-                    "fa": "خانه ادوارد از تراس دیسکاوری (36438464276)"
-                  }
-                ],
-                "sha1": "7f697c92080b1c25fe56fa45741c11dddcad02bb",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s05_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s05_02.webp",
@@ -708,28 +640,6 @@ window.DanaFarazCourseContent =
             "answerExplanation": "توان روشی کوتاه برای نمایش ضرب تکراری یک عدد در خودش است.",
             "visuals": [
               {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
-                "caption": "ThinkPad T430 1vyrain BIOS - پیشرفته - پورت ریشه PCI Express 1 (چیپست پل جنوبی pcie power acpi)؛ تصویر مرتبط با «توان».",
-                "sourceTitle": "ThinkPad T430 1vyrain BIOS - Advanced - PCI Express Root Port 1 (southbridge chipset pcie power acpi).webp",
-                "sourceDescription": "Photo of the 1vyrain custom UEFI BIOS setup utility on a Lenovo ThinkPad T430, showing the unlocked Advanced → PCI Express Root Port 1 (PCI Express Root Port 1) menu (hidden in the stock Lenovo BIOS). Depicts the PCI Express Root Port 1 submenu (opened from SB PCI Express Config) under the unlocked 1vyrain Advanced tab, with the top-level PCI Express Root Port 1 toggle selected and set to Enabled. This submenu enables or disables PCH PCIe Root Port 1 and exposes its link speed (PCIe Speed), Active State Power Management (ASPM), HOT PLUG capability (Enabled), PCIe error reporting flags (URR, FER, NFER, CER, SEFE, SENFE, SECE), and Power Management Event routing (PME Interrupt and PME SCI). Disabling an unused port saves power, while keeping it enabled with HOT PLUG and PME SCI active supports hot-pluggable PCIe devices and ACPI wake signaling. Compared to the stock Lenovo ThinkPad T430 BI",
-                "credit": "Vitaly Zdanevich",
-                "license": "CC BY 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:ThinkPad_T430_1vyrain_BIOS_-_Advanced_-_PCI_Express_Root_Port_1_(southbridge_chipset_pcie_power_acpi).webp",
-                "searchTitleEn": "Power and root, power",
-                "labelsFa": [
-                  {
-                    "en": "ThinkPad T430 1vyrain BIOS - Advanced - PCI Express Root Port 1 (southbridge chipset pcie power acpi).webp",
-                    "fa": "ThinkPad T430 1vyrain BIOS - پیشرفته - پورت ریشه PCI Express 1 (چیپست پل جنوبی pcie power acpi)"
-                  }
-                ],
-                "sha1": "ca9bbc648c7ed3e12d918a1080b7bf111aa52244",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
@@ -750,6 +660,28 @@ window.DanaFarazCourseContent =
                 "sha1": "f48069d486b5aa1591f5fe8253f2647fc5d37040",
                 "afterSentence": 2,
                 "imageTitleTranslated": true
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
+                "caption": "آکورد پاور با نت اصلی روی سیم دوم گیتار - نت اصلی روی سیم دوم گیتار؛ تصویر مرتبط با «توان».",
+                "sourceTitle": "Power chord con fondamentale sulla 2a corda chitarra - root on 2nd string guitar.JPG",
+                "sourceDescription": "Power chord root on 2nd string guitar",
+                "credit": "Elenaf",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Power_chord_con_fondamentale_sulla_2a_corda_chitarra_-_root_on_2nd_string_guitar.JPG",
+                "searchTitleEn": "Power and root, power",
+                "labelsFa": [
+                  {
+                    "en": "Power chord con fondamentale sulla 2a corda chitarra - root on 2nd string guitar.JPG",
+                    "fa": "آکورد پاور با نت اصلی روی سیم دوم گیتار - نت اصلی روی سیم دوم گیتار"
+                  }
+                ],
+                "imageTitleTranslated": true,
+                "sha1": "c17dd1185ac6de584401e1a6ea443b08dc597cb2",
+                "afterSentence": 2
               }
             ]
           },
@@ -873,52 +805,7 @@ window.DanaFarazCourseContent =
             "question": "اگر فاصلهٔ مرکز تا خط از شعاع کمتر باشد، خط چند نقطهٔ مشترک با دایره دارد؟",
             "answer": "دو نقطه.",
             "answerExplanation": "دایره مجموعهٔ نقاطی است که از نقطه‌ای ثابت به نام مرکز فاصلهٔ برابر دارند.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s01_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s01_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «خط و دایره» از فصل «دایره» در کتاب «ریاضی هشتم»",
-                "caption": "خط دایره‌ای داخلی خیابان برانزویک شمالی مارس 2023 1؛ تصویر مرتبط با «خط و دایره».",
-                "sourceTitle": "Inner Circle Line Brunswick Street North March 2023 1.jpg",
-                "sourceDescription": "Former railway crossing of the Inner Circle Line at Brunswick Street North, Fitzroy North. The railway line is now a shared path.",
-                "credit": "Marcnut1996",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Inner_Circle_Line_Brunswick_Street_North_March_2023_1.jpg",
-                "searchTitleEn": "Circle, line, and circle",
-                "labelsFa": [
-                  {
-                    "en": "Inner Circle Line Brunswick Street North March 2023 1.jpg",
-                    "fa": "خط دایره‌ای داخلی خیابان برانزویک شمالی مارس 2023 1"
-                  }
-                ],
-                "sha1": "6ac917ab8f473cbc42c37f19cb5355da204773ca",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s01_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s01_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «خط و دایره» از فصل «دایره» در کتاب «ریاضی هشتم»",
-                "caption": "نمای داخلی قطار خط دایره‌ای؛ تصویر مرتبط با «خط و دایره».",
-                "sourceTitle": "Circle Line train interior.jpg",
-                "sourceDescription": "Circle line train",
-                "credit": "APK",
-                "license": "CC BY 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Circle_Line_train_interior.jpg",
-                "searchTitleEn": "Circle, line, and circle",
-                "labelsFa": [
-                  {
-                    "en": "Circle Line train interior.jpg",
-                    "fa": "نمای داخلی قطار خط دایره‌ای"
-                  }
-                ],
-                "sha1": "b9cca794054ad4bffbd07ff0b1619b63b727ea51",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           },
           {
             "title": "زاویه‌های مرکزی",
@@ -7642,28 +7529,6 @@ window.DanaFarazCourseContent =
                 "sha1": "789da7d7ac8c77da885e58ce1f1ab1789359b076",
                 "afterSentence": 0,
                 "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/7_science_ch12_s01_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch12_s01_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «مواد مغذی در غذا» از فصل «سفرهٔ سلامت» در کتاب «علوم تجربی هفتم»",
-                "caption": "روش بهبود یافته پخت برنج برای حداکثر کردن حذف آرسنیک با حفظ عناصر مغذی؛ تصویر مرتبط با «مواد مغذی در غذا».",
-                "sourceTitle": "Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements.jpg",
-                "sourceDescription": "Highlights from the study: \" Parboiled and absorbed (PBA) method removed 54% & 73% iAs from brown & white rice. Washing and pre-soaking prior to absorption cooking reduced iAs in white rice only. PBA raised MOE by 3.7 and 2.2 times for white and brown rice, respectively. Brown rice retained more nutrients than white rice under absorption methods. Absorption methods preserved micronutrient such as Zn in brown & white rice. \"",
-                "credit": "Authors of the study: Manoj Menon, Wanrong Dong, Xumin Chen, Joseph Hufton, Edward J. Rhodes",
-                "license": "CC BY 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Improved_rice_cooking_approach_to_maximise_arsenic_removal_while_preserving_nutrient_elements.jpg",
-                "searchTitleEn": "Healthy diet, nutrients in food",
-                "labelsFa": [
-                  {
-                    "en": "Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements.jpg",
-                    "fa": "روش بهبود یافته پخت برنج برای حداکثر کردن حذف آرسنیک با حفظ عناصر مغذی"
-                  }
-                ],
-                "sha1": "3b364d1a55c2ad8de6b9132fd689f468e19986e8",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
               }
             ]
           },
@@ -7674,7 +7539,30 @@ window.DanaFarazCourseContent =
             "question": "کدام گروه غذایی در ساخت و ترمیم بافت‌ها نقش مهمی دارد؟",
             "answer": "پروتئین‌ها.",
             "answerExplanation": "این مواد در غذاهای گوناگون وجود دارند و هر کدام در بدن وظایف متفاوتی انجام می‌دهند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch12_s02_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch12_s02_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «کربوهیدرات، چربی و پروتئین» از فصل «سفرهٔ سلامت» در کتاب «علوم تجربی هفتم»",
+                "caption": "فراوانی غذاهای خوشمزه در اروپای سالم؛ تصویر مرتبط با «کربوهیدرات، چربی و پروتئین».",
+                "sourceTitle": "Tasty Food Abundance in Healthy Europe.png",
+                "sourceDescription": "Free picture of tasty food abundance in the healthy heart of Europe. This tasty photo was created for you by the cooking, best friend epSos.de and it can be used for free, if you link epSos.de as the original author of the image. The tasty food abundance and the colourful reds of the food are very accessible in Europe, because European people are cooking more often and eating foods that are fresh from around the world. An easy dinner in europe can be boughts ina ny self-respected supermarket for grocery supplies. Local European food is healthy, if it was cooked fresh and from raw ingredients. A healthy diet of testy food is very easy and cheap to hav ein Europe. The diversity in the European supermarkets from Germany, Italy, Spain and France is very good. The central location of Europe is very beneficial for the food on the table. The European food basket can contain the taste health fro",
+                "credit": "epSos.de",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tasty_Food_Abundance_in_Healthy_Europe.png",
+                "searchTitleEn": "Healthy diet, carbohydrates, fats, and proteins",
+                "labelsFa": [
+                  {
+                    "en": "Tasty Food Abundance in Healthy Europe.png",
+                    "fa": "فراوانی غذاهای خوشمزه در اروپای سالم"
+                  }
+                ],
+                "imageTitleTranslated": true,
+                "sha1": "368aa1da239df899bfc42aae1a6aa5b341eae68e",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "ویتامین‌ها، مواد معدنی و آب",
@@ -9985,30 +9873,7 @@ window.DanaFarazCourseContent =
             "question": "آیا ورقه‌های سنگ‌کره در طول یک سال جابه‌جایی بزرگی دارند؟",
             "answer": "خیر؛ حرکت آن‌ها بسیار آهسته است، اما در زمان زمین‌شناختی اثر چشمگیری دارد.",
             "title": "ساختار زمین و ورقه‌ها",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/9_science_ch06_s01_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/9_science_ch06_s01_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «ساختار زمین و ورقه‌ها» از فصل «فصل 6: زمین‌ساخت ورقه‌ای» در کتاب «علوم تجربی نهم»",
-                "caption": "ساختار تکتونیکی کراتون آمریکای شمالی؛ تصویر مرتبط با «ساختار زمین و ورقه‌ها».",
-                "sourceTitle": "Tectonic structure North American craton.svg",
-                "sourceDescription": "Tectonic subdivisions in the North American craton. Platform areas where the craton is exposed are hatched. This map is based on Hoffman (1988), Williams et al. (1991), and Gorbatschev and Bogdanova (1993), except that it is updated with information from more recent sources, especially for the platform areas and the extreme margins in the Canadian Arctic, the Yukon, Alaska, and Greenland. Greenland is shown in a position before the opening of the Labrador Sea and Baffin Bay around 60 million years ago, based on St-Onge et al. (2009). Complete list of sources used to create this map: .mw-parser-output .smallcaps{font-variant:small-caps} Aspler, L.B.; Pikington, M. and Miles, W.F. , 2003 : Interpretations of Precambrian basement based on recent aeromagnetic data, Mackenzie Valley, Northwest Territories , Current Research 2003-C2, Geological Survey of Canada, PDF Bogdanova, S.V.; Bingen, B.",
-                "credit": "Woudloper",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Tectonic_structure_North_American_craton.svg",
-                "searchTitleEn": "Chapter 6: Plate Tectonics, Earth's Structure, and Plates",
-                "labelsFa": [
-                  {
-                    "en": "Tectonic structure North American craton.svg",
-                    "fa": "ساختار تکتونیکی کراتون آمریکای شمالی"
-                  }
-                ],
-                "sha1": "99f66f577c084bf765a54a2329bb01d6de5ab6d8",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           },
           {
             "body": "در مرز واگرا ورقه‌ها از هم دور می‌شوند؛ در مرز همگرا به هم نزدیک می‌شوند و ممکن است یکی به زیر دیگری فرو رود؛ در مرز امتدادلغز، ورقه‌ها در کنار هم می‌لغزند. نوع مرز بر شکل زمین و رخدادهای زمین‌شناختی اثر دارد. بررسی الگوی زمین‌لرزه‌ها و آتشفشان‌ها به شناخت مرز ورقه‌ها کمک می‌کند.",
@@ -11737,29 +11602,7 @@ window.DanaFarazCourseContent =
             "example": "بازدید از یک موزه با رعایت مقررات و احترام به آثار تاریخی نمونه‌ای از گردشگری فرهنگی است.",
             "question": "گردشگری پایدار چه ویژگی‌ای دارد؟",
             "answer": "به اقتصاد محلی کمک می‌کند و هم‌زمان محیط، فرهنگ و منابع مقصد را حفظ می‌کند.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/7_social_ch08_s01_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_social_ch08_s01_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «درس ۱۵: گردشگری چیست؟» از فصل «فصل 8: گردشگری در ایران» در کتاب «مطالعات اجتماعی هفتم»",
-                "caption": "نمای تصویری از «PIIGS Mk 4 map.png»؛ برای بررسی مفهوم «درس ۱۵: گردشگری چیست؟» در این بخش.",
-                "sourceTitle": "PIIGS Mk 4 map.png",
-                "sourceDescription": "I modified a copy of the map 'File:Commonwealth games 1998 medal winners.PNG' by Commons user Roke . It replaces my map 'File:PIGS Mk 3 map.png' which became defective would not update, when I uploaded the updated image. I added Antarctica to it.-- Snow storm in Eastern Asia ( talk ) 15:03, 4 June 2010 (UTC) The map's time frame is from 1st January 2007 to 1st July 31 2010. Sorry about the length, I have globalized it. The price of Nickel boomed in the late 1990s, then the price of nickel imploded from around $51,000 /£36,700 per metric ton in the May of 2007 to about $11,550/£8,300 per metric ton in the January of 2009. Prices were only just starting to recover as of January 2010, but most of Australia's nickel mines had gone bankrupt by then. As the price for high grade nickel sulphate ore recovered in 2010, so did the Australian mining industry. By late 2010 both Iceland , the UK , th",
-                "credit": "The original uploader was Snow storm in Eastern Asia at English Wikipedia .",
-                "license": "CC BY 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png",
-                "searchTitleEn": "Chapter 8: Tourism in Iran, Lesson 15: What is tourism?",
-                "labelsFa": [
-                  {
-                    "en": "Chapter 8: Tourism in Iran, Lesson 15: What is tourism?",
-                    "fa": "درس ۱۵: گردشگری چیست؟"
-                  }
-                ],
-                "sha1": "4650f0dff0520e570d28a61436b698021614f9d3",
-                "afterSentence": 0
-              }
-            ]
+            "visuals": []
           },
           {
             "title": "درس ۱۶: جاذبه‌های گردشگری ایران",
