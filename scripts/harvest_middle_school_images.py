@@ -35,7 +35,7 @@ USER_AGENT = (
     "(educational open-media integration; https://github.com/mahyarsoltanian1-creator/welcome-demo)"
 )
 MAX_DOWNLOAD_BYTES = 5 * 1024 * 1024
-ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif"}
+ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif", "image/svg+xml"}
 STOPWORDS = {
     "the", "and", "for", "with", "from", "into", "about", "this", "that", "their",
     "lesson", "chapter", "image", "photo", "picture", "educational", "school",
@@ -89,6 +89,45 @@ SOCIAL_GEOGRAPHY_QUERY_OVERRIDES = {
         (2, 1): "Endangered ecosystems biodiversity habitat conservation forest coral reef",
         (3, 0): "World population density distribution map population geography",
     },
+}
+
+# Hand-reviewed Wikimedia Commons sources for grade 8 geography.
+# Persian captions are supplied locally; no external translation API is needed.
+SOCIAL_GEOGRAPHY_FILE_OVERRIDES = {
+    "8-social": {
+        (8, 0): [
+            ("Asia - mapa físico con relieve (Atlas Abierto).png", "نقشهٔ ناهمواری‌های آسیا؛ رشته‌کوه‌ها، فلات‌ها، رودها و ژرفای دریاها"),
+            ("DEMTibet.png", "مدل ارتفاعی فلات تبت و رشته‌کوه هیمالیا در آسیای مرکزی و جنوبی"),
+        ],
+        (8, 1): [
+            ("Population density, Asia, 2023.svg", "نقشهٔ تراکم جمعیت در قارهٔ آسیا در سال ۲۰۲۳"),
+            ("Populous Asia (physical, political, population) with legend.jpg", "نقشهٔ ترکیبی آسیا؛ ویژگی‌های طبیعی، مرزهای سیاسی و پراکندگی جمعیت"),
+        ],
+        (9, 0): [
+            ("Iran relief location map.jpg", "جایگاه فلات ایران در پیوند با آناتولی، هندوکش و نواحی پیرامونی جنوب غربی آسیا"),
+            ("Zagros Mountains Forest Steppe Ecoregion - Relief Map.png", "نقشهٔ ناهمواری و پهنهٔ بوم‌شناختی رشته‌کوه زاگرس"),
+        ],
+        (9, 1): [
+            ("Iran Physiography.jpg", "نقشهٔ ناهمواری‌ها و واحدهای طبیعی ایران"),
+            ("Iran Pop Density 2017.svg", "نقشهٔ پراکندگی و تراکم جمعیت استان‌های ایران؛ داده‌های سال ۱۳۹۵"),
+        ],
+        (10, 0): [
+            ("Maury Geography 101A Europe relief.jpg", "نقشهٔ برجستگی‌ها و ناهمواری‌های قارهٔ اروپا (نقشهٔ تاریخی؛ مناسبِ نمایش ناهمواری‌ها، نه مرزهای سیاسی امروز)"),
+            ("Population density, Europe, 2024.svg", "نقشهٔ تراکم جمعیت در کشورهای اروپا در سال ۲۰۲۴"),
+        ],
+        (10, 1): [
+            ("Physical Map of Africa.svg", "نقشهٔ طبیعی آفریقا با نام عوارض جغرافیایی"),
+            ("Map of Africa (physical, political, population) with legend.jpg", "نقشهٔ ترکیبی آفریقا؛ ناهمواری‌ها، کشورهای سیاسی و پراکندگی جمعیت"),
+        ],
+        (11, 0): [
+            ("América físico-político.jpg", "نقشهٔ فیزیکی ـ سیاسی قارهٔ آمریکا"),
+            ("North America laea relief location map.jpg", "نقشهٔ برجستگی و ناهمواری‌های آمریکای شمالی"),
+        ],
+        (11, 1): [
+            ("Australia relief map.jpg", "نقشهٔ ناهمواری‌های استرالیا و مرز ایالت‌های آن"),
+            ("Oceania satellite map.jpg", "تصویر ماهواره‌ای اقیانوسیه؛ خشکی‌ها و ژرفای بستر اقیانوس"),
+        ],
+    }
 }
 
 SOCIAL_GEOGRAPHY_REGION_TERMS = {
@@ -346,6 +385,53 @@ def commons_candidates(query: str, relevant_terms: set[str]) -> list[dict]:
         reverse=True,
     )
     return found
+
+
+def commons_file_candidate(file_title: str) -> dict | None:
+    """Load one hand-selected Commons file and verify its reuse licence."""
+    params = {
+        "action": "query", "format": "json", "titles": "File:" + file_title,
+        "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime|sha1",
+        "iiextmetadatafilter": "Artist|Credit|ImageDescription|LicenseShortName|LicenseUrl",
+        "iiurlwidth": "1100", "maxlag": "5",
+    }
+    payload = request_json(COMMONS_API + "?" + urllib.parse.urlencode(params))
+    pages = (payload.get("query") or {}).get("pages") or {}
+    for page in pages.values():
+        if "missing" in page:
+            return None
+        infos = page.get("imageinfo") or []
+        if not infos:
+            return None
+        info = infos[0]
+        mime = str(info.get("mime", "")).lower()
+        if mime not in ALLOWED_MIME:
+            return None
+        image_url = info.get("thumburl") if mime == "image/svg+xml" else (info.get("thumburl") or info.get("url"))
+        if not image_url:
+            return None
+        width, height = int(info.get("width", 0) or 0), int(info.get("height", 0) or 0)
+        if min(width, height) < 280:
+            return None
+        meta = info.get("extmetadata") or {}
+        allowed, license_name, license_url = license_info(meta)
+        if not allowed:
+            return None
+        title = str(page.get("title", "")).replace("File:", "", 1)
+        description = clean_html(meta.get("ImageDescription"))
+        artist = clean_html(meta.get("Artist")) or clean_html(meta.get("Credit"))
+        if any(term in " ".join((title, description, artist)).lower() for term in BLOCKED):
+            return None
+        source_url = info.get("descriptionurl")
+        if not source_url:
+            return None
+        return {"title": title, "description": description[:900],
+                "artist": artist or "Wikimedia Commons contributor", "mime": mime,
+                "width": width, "height": height, "sha1": info.get("sha1", ""),
+                "image_url": image_url, "source": source_url, "license": license_name,
+                "license_url": license_url, "score": 999}
+    return None
+
 
 
 def download_as_webp(image_url: str, destination: Path) -> bool:
@@ -656,13 +742,34 @@ def main() -> int:
                 if len(relevant_terms) < 2:
                     query = (query + " " + " ".join(hint.split()[:3])).strip()
 
+                preferred_specs = SOCIAL_GEOGRAPHY_FILE_OVERRIDES.get(course_id, {}).get(
+                    (chapter_index, section_index), []
+                )
+                preferred_candidates = []
+                for file_title, caption_fa in preferred_specs:
+                    try:
+                        candidate = commons_file_candidate(file_title)
+                    except Exception as exc:
+                        warnings.append("Exact Commons lookup failed: " + file_title + " / " + str(exc)[:140])
+                        candidate = None
+                    if candidate:
+                        candidate["curatedCaptionFa"] = caption_fa
+                        candidate["curatedExact"] = True
+                        preferred_candidates.append(candidate)
+                    else:
+                        warnings.append("Curated Commons source unavailable or licence rejected: " + file_title)
+
                 try:
-                    candidates = commons_candidates(query, relevant_terms)
+                    candidates = preferred_candidates[:]
+                    if len(candidates) < target_count:
+                        candidates.extend(commons_candidates(query, relevant_terms))
                 except Exception as exc:
                     warnings.append(
                         "Commons search failed: " + course_id + " / " + section_title + " / " + str(exc)[:160]
                     )
-                    continue
+                    candidates = preferred_candidates[:]
+                    if not candidates:
+                        continue
 
                 selected = current[:]
                 author_set = {
@@ -672,7 +779,7 @@ def main() -> int:
                 for candidate in candidates:
                     if len(selected) >= target_count:
                         break
-                    if not candidate_topic_is_relevant(
+                    if not candidate.get("curatedExact") and not candidate_topic_is_relevant(
                         course_id, translated, candidate.get("title", ""), candidate.get("description", "")
                     ):
                         warnings.append(
@@ -706,7 +813,7 @@ def main() -> int:
 
                     local_path = destination.relative_to(ROOT).as_posix()
                     relative_src = "../assets/images/lesson-library/middle-school/" + file_name
-                    translated_image_title = translate_image_title(candidate["title"])
+                    translated_image_title = candidate.get("curatedCaptionFa") or translate_image_title(candidate["title"])
                     body = str(section.get("body", ""))
                     sentence_parts = [
                         part.strip()

@@ -933,7 +933,7 @@ const objectives=makeLearningPanel("هدف‌های یادگیری",extra.object
 const prereq=makeLearningPanel("پیش‌نیازهای این فصل",extra.prerequisites,"");
 if(prereq)detail.append(prereq);
 if(chapter.diagram){const visual=makeDiagram(chapter.diagram);if(visual)detail.append(visual);}
-const imageItems=[];if(extra.image&&!extra.image.generatedIllustration)imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images.filter(image=>image&&!image.generatedIllustration));
+const isAtlasFallbackImage=image=>!!image&&(image.generatedIllustration===true||/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||"")));\nconst imageItems=[];if(extra.image&&!isAtlasFallbackImage(extra.image))imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images.filter(image=>image&&!isAtlasFallbackImage(image)));
 const imageAssignments=new Map();
 const sectionList=Array.isArray(chapter.sections)?chapter.sections:[];
 const imageWords=value=>String(value||"").toLowerCase().replace(/[^\u0600-\u06FFa-z0-9]+/gi," ").split(/\s+/).filter(word=>word.length>2);
@@ -982,9 +982,9 @@ head.append(no,sh);
 box.appendChild(head);
 const sectionExtra=extra.sections?.[i];
 const sectionExtraVisuals=[];
-if(sectionExtra?.image&&!sectionExtra.image.generatedIllustration)sectionExtraVisuals.push(sectionExtra.image);
-if(Array.isArray(sectionExtra?.images))sectionExtraVisuals.push(...sectionExtra.images.filter(image=>image&&!image.generatedIllustration));
-const routedVisuals=[...(Array.isArray(section.visuals)?section.visuals.filter(image=>image&&!image.generatedIllustration):[]),...(imageAssignments.get(i)||[]),...sectionExtraVisuals.filter(image=>image&&!image.generatedIllustration)];
+if(sectionExtra?.image&&!isAtlasFallbackImage(sectionExtra.image))sectionExtraVisuals.push(sectionExtra.image);
+if(Array.isArray(sectionExtra?.images))sectionExtraVisuals.push(...sectionExtra.images.filter(image=>image&&!isAtlasFallbackImage(image)));
+const routedVisuals=[...(Array.isArray(section.visuals)?section.visuals.filter(image=>image&&!isAtlasFallbackImage(image)):[]),...(imageAssignments.get(i)||[]),...sectionExtraVisuals.filter(image=>!isAtlasFallbackImage(image))];
 const sectionWithVisuals=routedVisuals.length?{...section,visuals:routedVisuals}:section;
 appendSectionBodyWithVisuals(box,sectionWithVisuals);
 if(sectionExtra){
