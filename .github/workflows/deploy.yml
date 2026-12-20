@@ -32,11 +32,19 @@ jobs:
         run: python3 scripts/harvest_middle_school_images.py
       - name: Download open-licensed geography images for grades 10–12
         run: python3 scripts/harvest_secondary_geography_images.py
+      - name: Setup Node.js for curriculum topic extraction
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Extract real secondary lesson section titles
+        run: node scripts/extract_secondary_lesson_topics.js "$RUNNER_TEMP/secondary-curriculum-topics.json"
+      - name: Download open-licensed images for secondary curriculum lesson topics
+        run: python3 scripts/harvest_secondary_curriculum_images.py "$RUNNER_TEMP/secondary-curriculum-topics.json"
       - name: Save downloaded images and their source register
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add learning-platform/data/course-content.js learning-platform/data/lesson-image-credit-register-8-science.md learning-platform/data/lesson-image-credit-register-middle-school.md learning-platform/data/lesson-image-credit-register-secondary-geography.md learning-platform/data/secondary-geography-image-packs.js learning-platform/assets/images/lesson-library/8-science learning-platform/assets/images/lesson-library/middle-school learning-platform/assets/images/lesson-library/secondary-geography
+          git add -A learning-platform/data learning-platform/assets/images/lesson-library
           if ! git diff --cached --quiet; then
             git commit -m "Add locally stored open-licensed grade 8 science images"
             git push origin HEAD:main
