@@ -490,14 +490,49 @@ window.DanaFarazCourseContent =
             "example": "آب مقطر مادهٔ خالصِ ترکیبی است، اما آب دریا مخلوطی از آب و نمک‌ها و مواد حل‌شده است.",
             "question": "آیا آب‌نمک را مادهٔ خالص می‌نامیم؟",
             "answer": "خیر؛ از آب و نمک تشکیل شده و مخلوط است.",
-            "answerExplanation": "مادهٔ خالص از یک نوع ماده تشکیل شده و در نمونهٔ مورد بررسی ترکیب یکنواختی دارد."
+            "answerExplanation": "مادهٔ خالص از یک نوع ماده تشکیل شده و در نمونهٔ مورد بررسی ترکیب یکنواختی دارد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s01-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s01-01.jpg",
+                "alt": "مادهٔ خالص و مخلوط — Pentylenetetrazol substance photo.jpg",
+                "caption": "نمای تصویری مرتبط با «مادهٔ خالص و مخلوط»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Pentylenetetrazol substance photo.jpg",
+                "sourceDescription": "Photo of Pentylenetetrazol , pure",
+                "credit": "Rillke",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Pentylenetetrazol_substance_photo.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Pure substance",
+                    "fa": "مادهٔ خالص"
+                  },
+                  {
+                    "en": "Element",
+                    "fa": "عنصر"
+                  },
+                  {
+                    "en": "Compound",
+                    "fa": "ترکیب"
+                  },
+                  {
+                    "en": "Mixture",
+                    "fa": "مخلوط"
+                  }
+                ],
+                "sha1": "1a61d025cd789bb538b08ebb1c22a4425370ec7e",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "مخلوط همگن و ناهمگن",
             "body": "در مخلوط همگن، اجزا در سراسر نمونه به‌طور یکنواخت پخش شده‌اند و با چشم به‌سادگی از هم تشخیص داده نمی‌شوند؛ محلول آب و نمک نمونه‌ای از آن است. در مخلوط ناهمگن، ترکیب در همهٔ قسمت‌ها یکسان نیست و ممکن است ذرات یا لایه‌های جدا دیده شوند؛ آب و روغن نمونه‌ای روشن است. یکنواختی را باید در کل نمونه بررسی کرد، نه فقط از ظاهر یک قسمت کوچک نتیجه گرفت. گاهی مخلوطی در نگاه اول یکنواخت به نظر می‌رسد، اما با گذشت زمان اجزایش جدا می‌شوند.",
             "example": "آب و شکر پس از حل شدن کامل، محلول همگن می‌سازند؛ آب و شن مخلوط ناهمگن است.",
             "question": "در لیوان آب و روغن، چرا دو لایه دیده می‌شود؟",
-            "answer": "زیرا دو مایع با هم مخلوط همگن تشکیل نمی‌دهند و در دو لایه قرار می‌گیرند."
+            "answer": "زیرا دو مایع با هم مخلوط همگن تشکیل نمی‌دهند و در دو لایه قرار می‌گیرند.",
+            "visuals": []
           },
           {
             "title": "محلول و حلالیت",
@@ -505,7 +540,8 @@ window.DanaFarazCourseContent =
             "example": "اگر به آب، شکر اضافه کنیم و هم بزنیم، بلورهای شکر به‌تدریج در آب پخش می‌شوند و محلول شیرین تشکیل می‌شود.",
             "question": "در محلول آب‌نمک، کدام ماده حلال است؟",
             "answer": "آب؛ نمک حل‌شونده است.",
-            "answerExplanation": "محلول مخلوط همگنی است که در آن یک یا چند ماده به نام حل‌شونده در ماده‌ای به نام حلال پخش می‌شود."
+            "answerExplanation": "محلول مخلوط همگنی است که در آن یک یا چند ماده به نام حل‌شونده در ماده‌ای به نام حلال پخش می‌شود.",
+            "visuals": []
           },
           {
             "title": "روش‌های جداسازی",
@@ -513,7 +549,8 @@ window.DanaFarazCourseContent =
             "example": "برای جدا کردن شن از آب، صاف‌کردن مناسب است؛ برای به‌دست‌آوردن نمک از آب‌نمک، می‌توان آب را تبخیر کرد.",
             "question": "برای جدا کردن برادهٔ آهن از ماسه از چه ویژگی استفاده می‌کنیم؟",
             "answer": "از خاصیت مغناطیسی آهن و یک آهن‌ربا استفاده می‌کنیم.",
-            "answerExplanation": "روش جداسازی را بر اساس تفاوت ویژگی‌های فیزیکی اجزا انتخاب می‌کنیم."
+            "answerExplanation": "روش جداسازی را بر اساس تفاوت ویژگی‌های فیزیکی اجزا انتخاب می‌کنیم.",
+            "visuals": []
           }
         ],
         "example": "برای جداسازی مخلوط آب، نمک و ماسه، ابتدا با صاف‌کردن می‌توان ماسه را جدا کرد. سپس اگر نمک لازم باشد، آب را تبخیر می‌کنیم؛ اگر آب نیز باید جمع‌آوری شود، تقطیر مناسب‌تر است.",
@@ -542,14 +579,113 @@ window.DanaFarazCourseContent =
             "example": "ذوب شدن یخ تغییر فیزیکی است، زیرا آب مایع همچنان از مولکول‌های آب تشکیل شده است؛ زنگ زدن آهن تغییر شیمیایی است.",
             "question": "سوختن کاغذ از کدام نوع تغییر است؟",
             "answer": "تغییر شیمیایی؛ مواد تازه‌ای مانند خاکستر و گازها پدید می‌آیند.",
-            "answerExplanation": "در تغییر فیزیکی، شکل، اندازه یا حالت ماده عوض می‌شود، اما نوع مادهٔ سازنده تغییر اساسی نمی‌کند."
+            "answerExplanation": "در تغییر فیزیکی، شکل، اندازه یا حالت ماده عوض می‌شود، اما نوع مادهٔ سازنده تغییر اساسی نمی‌کند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s01-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s01-01.png",
+                "alt": "تغییر فیزیکی و شیمیایی — Chemical and physical change after reclamation.png",
+                "caption": "نمای تصویری مرتبط با «تغییر فیزیکی و شیمیایی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Chemical and physical change after reclamation.png",
+                "sourceDescription": "Annotated diagrams show how reclamation affects the groundwater. Modified from Jiao and Post (2019)",
+                "credit": "Gabriel HY Lam",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Chemical_and_physical_change_after_reclamation.png",
+                "labelsFa": [
+                  {
+                    "en": "Physical change",
+                    "fa": "تغییر فیزیکی"
+                  },
+                  {
+                    "en": "Chemical change",
+                    "fa": "تغییر شیمیایی"
+                  },
+                  {
+                    "en": "Melting",
+                    "fa": "ذوب"
+                  },
+                  {
+                    "en": "Rusting",
+                    "fa": "زنگ‌زدگی"
+                  }
+                ],
+                "sha1": "63078521f167cf7f53b3494d9471135045799398",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s01-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s01-02.jpg",
+                "alt": "تغییر فیزیکی و شیمیایی — Microbial influence and physical-chemical destruction of stone.JPG",
+                "caption": "نمای تصویری مرتبط با «تغییر فیزیکی و شیمیایی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Microbial influence and physical-chemical destruction of stone.JPG",
+                "sourceDescription": "Microbial influence and physical-chemical destruction of naturalstone with loss of substance (surface spalling)",
+                "credit": "Lysippos",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Microbial_influence_and_physical-chemical_destruction_of_stone.JPG",
+                "labelsFa": [
+                  {
+                    "en": "Physical change",
+                    "fa": "تغییر فیزیکی"
+                  },
+                  {
+                    "en": "Chemical change",
+                    "fa": "تغییر شیمیایی"
+                  },
+                  {
+                    "en": "Melting",
+                    "fa": "ذوب"
+                  },
+                  {
+                    "en": "Rusting",
+                    "fa": "زنگ‌زدگی"
+                  }
+                ],
+                "sha1": "66412f79a75c187604784073fa95493e79c90ef9",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s01-03.jpg",
+                "alt": "تغییر فیزیکی و شیمیایی — Physical, chemical and biological weathering of a rock - geograph.org.uk - 4979954.jpg",
+                "caption": "نمای تصویری مرتبط با «تغییر فیزیکی و شیمیایی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Physical, chemical and biological weathering of a rock - geograph.org.uk - 4979954.jpg",
+                "sourceDescription": "Physical, chemical and biological weathering of a rock",
+                "credit": "Andrew Diack",
+                "license": "CC BY-SA 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Physical,_chemical_and_biological_weathering_of_a_rock_-_geograph.org.uk_-_4979954.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Physical change",
+                    "fa": "تغییر فیزیکی"
+                  },
+                  {
+                    "en": "Chemical change",
+                    "fa": "تغییر شیمیایی"
+                  },
+                  {
+                    "en": "Melting",
+                    "fa": "ذوب"
+                  },
+                  {
+                    "en": "Rusting",
+                    "fa": "زنگ‌زدگی"
+                  }
+                ],
+                "sha1": "22320e90f17e0ed665c5e1365b1eaccb15c88a4b",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "نشانه‌های تغییر شیمیایی",
             "body": "تولید گاز، تشکیل رسوب، تغییر رنگ یا بو و آزاد یا جذب شدن انرژی می‌توانند نشانه‌های یک تغییر شیمیایی باشند. با این حال، یک نشانه به‌تنهایی همیشه برای نتیجه‌گیری کافی نیست؛ مثلاً ممکن است گاز از جوشیدن مایع ایجاد شود، بدون آنکه واکنش شیمیایی رخ داده باشد. باید مجموعهٔ شواهد و شرایط آزمایش را بررسی کنیم. تغییر شیمیایی معمولاً با تشکیل مواد تازه همراه است و بازگرداندن مواد آغازین به حالت اول، به‌آسانی ممکن نیست.",
             "example": "وقتی قرص جوشان در آب قرار می‌گیرد، حباب گاز دیده می‌شود؛ این مشاهده می‌تواند یکی از شواهد واکنش شیمیایی باشد.",
             "question": "آیا ایجاد حباب همیشه ثابت می‌کند واکنش شیمیایی رخ داده است؟",
-            "answer": "خیر؛ جوشیدن نیز حباب ایجاد می‌کند. باید شواهد دیگر و شرایط را بررسی کرد."
+            "answer": "خیر؛ جوشیدن نیز حباب ایجاد می‌کند. باید شواهد دیگر و شرایط را بررسی کرد.",
+            "visuals": []
           },
           {
             "title": "واکنش‌دهنده و فرآورده",
@@ -557,14 +693,81 @@ window.DanaFarazCourseContent =
             "example": "در سوختن یک ماده، سوخت و اکسیژن واکنش‌دهنده‌اند و فرآورده‌هایی مانند کربن‌دی‌اکسید و آب ممکن است تشکیل شوند.",
             "question": "در یک واکنش، مواد پیش از پیکان چه نام دارند؟",
             "answer": "واکنش‌دهنده‌ها؛ مواد پس از پیکان فرآورده‌اند.",
-            "answerExplanation": "مواد آغازین یک واکنش شیمیایی را واکنش‌دهنده و مواد حاصل را فرآورده می‌نامیم."
+            "answerExplanation": "مواد آغازین یک واکنش شیمیایی را واکنش‌دهنده و مواد حاصل را فرآورده می‌نامیم.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s03-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s03-01.webp",
+                "alt": "واکنش‌دهنده و فرآورده — Methane-combustion.svg",
+                "caption": "نمای تصویری مرتبط با «واکنش‌دهنده و فرآورده»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Methane-combustion.svg",
+                "sourceDescription": "Visual of how the law of conservation of mass means that there must be same number of atoms of each element for the reactants and the products.",
+                "credit": "Yulo1985",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Methane-combustion.svg",
+                "labelsFa": [
+                  {
+                    "en": "Reactants",
+                    "fa": "واکنش‌دهنده‌ها"
+                  },
+                  {
+                    "en": "Products",
+                    "fa": "فرآورده‌ها"
+                  },
+                  {
+                    "en": "Chemical equation",
+                    "fa": "معادلهٔ شیمیایی"
+                  },
+                  {
+                    "en": "Conservation of mass",
+                    "fa": "پایستگی جرم"
+                  }
+                ],
+                "sha1": "f6958fa8ee05b530b133b7595877500d70b315be",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s03-02.jpg",
+                "alt": "واکنش‌دهنده و فرآورده — EntropyFirstGraph.jpg",
+                "caption": "نمای تصویری مرتبط با «واکنش‌دهنده و فرآورده»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "EntropyFirstGraph.jpg",
+                "sourceDescription": "An entropy-first (statistical) thermodynamics [ 1 ] introductory schematic, starting simply with number of state-choices W for a complex system based on available information. This is used to define uncertainty S (AKA entropy) in either information units and/or in the historical units of joules/kelvin using the equation on Ludwig Boltzmann's tomb. Predictions here are driven by the uncertainty slopes, i.e. the intensive variables (like reciprocal temperature or coldness -∞ ≤ 1/T ≤ +∞) which are defined by taking deriviatives of S with respect to extensive state variables like energy E, volume V, or number of particles N. The bottom row shows elementary applications of each uncertainty slope,",
+                "credit": "P. Fraundorf",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:EntropyFirstGraph.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Reactants",
+                    "fa": "واکنش‌دهنده‌ها"
+                  },
+                  {
+                    "en": "Products",
+                    "fa": "فرآورده‌ها"
+                  },
+                  {
+                    "en": "Chemical equation",
+                    "fa": "معادلهٔ شیمیایی"
+                  },
+                  {
+                    "en": "Conservation of mass",
+                    "fa": "پایستگی جرم"
+                  }
+                ],
+                "sha1": "95d4d25a8cd1f4f011c902994557461ea97a38a1",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "نقش تغییرهای شیمیایی در زندگی",
             "body": "تغییرهای شیمیایی در زندگی هم سودمندند و هم اگر کنترل نشوند، می‌توانند زیان‌آور باشند. پختن غذا، تهیهٔ برخی مواد غذایی به کمک میکروب‌های مفید، تولید دارو و باتری نمونه‌هایی از کاربردهای سودمندند. زنگ‌زدگی، فساد مواد غذایی و آلودگی حاصل از بعضی فرایندهای سوختن نمونه‌هایی از پیامدهای نامطلوب‌اند. شناخت شرایط واکنش به ما کمک می‌کند از تغییرهای مفید بهتر استفاده کنیم و خطرهای آن‌ها را کاهش دهیم. در ارزیابی هر فناوری، فایده و پیامد محیطی را با هم بسنج.",
             "example": "پختن تخم‌مرغ تغییر شیمیایی ایجاد می‌کند و ویژگی‌های مادهٔ غذایی را تغییر می‌دهد؛ ترش شدن شیر نیز نمونه‌ای از تغییر شیمیایی است.",
             "question": "آیا هر تغییر شیمیایی زیان‌آور است؟",
-            "answer": "خیر؛ بسیاری از تغییرهای شیمیایی مانند پخت غذا و تولید برخی فرآورده‌های مفید برای زندگی ضروری‌اند."
+            "answer": "خیر؛ بسیاری از تغییرهای شیمیایی مانند پخت غذا و تولید برخی فرآورده‌های مفید برای زندگی ضروری‌اند.",
+            "visuals": []
           }
         ],
         "example": "ترکیب سرکه و جوش‌شیرین با تولید گاز همراه است و مواد تازه‌ای ایجاد می‌کند؛ بنابراین نمونه‌ای از تغییر شیمیایی است. در مقابل، خرد شدن قند فقط اندازهٔ قطعه‌ها را تغییر می‌دهد و تغییر فیزیکی است.",
@@ -592,14 +795,81 @@ window.DanaFarazCourseContent =
             "body": "اتم واحد بنیادی سازندهٔ مواد است. ماده‌ها از اتم‌ها و مولکول‌ها تشکیل شده‌اند و تفاوت مواد به نوع اتم‌ها و چگونگی پیوند و آرایش آن‌ها مربوط می‌شود. اتم بسیار کوچک است و با چشم دیده نمی‌شود؛ مدل‌های علمی برای نمایش ساختار آن به کار می‌روند. اتم‌ها ممکن است به‌تنهایی یا در کنار اتم‌های دیگر به صورت مولکول و ترکیب ظاهر شوند. هنگام مطالعهٔ مدل اتم، به یاد داشته باش که مدل، نمایش ساده‌شده‌ای از واقعیت است و برای فهم ویژگی‌ها طراحی شده است.",
             "example": "آب از مولکول‌هایی ساخته شده که هر کدام از دو اتم هیدروژن و یک اتم اکسیژن تشکیل می‌شوند.",
             "question": "آیا مولکول آب و اتم اکسیژن یک چیز هستند؟",
-            "answer": "خیر؛ اتم اکسیژن یک ذرهٔ سازنده است، اما مولکول آب از چند اتم تشکیل شده است."
+            "answer": "خیر؛ اتم اکسیژن یک ذرهٔ سازنده است، اما مولکول آب از چند اتم تشکیل شده است.",
+            "visuals": []
           },
           {
             "title": "پروتون، نوترون و الکترون",
             "body": "اتم از هسته و الکترون‌های پیرامون آن تشکیل شده است. در هسته پروتون با بار مثبت و نوترون بدون بار قرار دارد؛ الکترون بار منفی دارد. بیشتر جرم اتم در هسته متمرکز است، درحالی‌که بخش بزرگی از حجم اتم به فضای پیرامون هسته مربوط می‌شود. در اتم خنثی، تعداد پروتون و الکترون برابر است؛ به همین دلیل بارهای مثبت و منفی همدیگر را خنثی می‌کنند. مدل اتم را به صورت لایه‌ها یا ناحیه‌های ساده‌شده نمایش می‌دهند.",
             "example": "اتمی با ۶ پروتون و ۶ الکترون در حالت خنثی است، چون تعداد بارهای مثبت و منفی آن برابر است.",
             "question": "کدام ذره در هسته بار منفی دارد؟",
-            "answer": "هیچ‌کدام؛ پروتون مثبت و نوترون خنثی‌اند. الکترون منفی است و پیرامون هسته قرار دارد."
+            "answer": "هیچ‌کدام؛ پروتون مثبت و نوترون خنثی‌اند. الکترون منفی است و پیرامون هسته قرار دارد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s02-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s02-01.png",
+                "alt": "پروتون، نوترون و الکترون — Electron size comparison.png",
+                "caption": "نمای تصویری مرتبط با «پروتون، نوترون و الکترون»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Electron size comparison.png",
+                "sourceDescription": "Electrons are much smaller than protons or neutrons. How much smaller? If an electron was the mass of a penny, a proton or a neutron would have the mass of a large bowling ball. Specifically, the ratios can be taken as about 3.5 kg/2.5 g = 1400 for the ball and penny, vs a 1823-fold difference for 1 amu/1 electron-mass.",
+                "credit": "File:2005-Penny-Uncirculated-Obverse-cropped.png : US government File:Bowlingball.JPG : en:User:Scl chua Derivative: Adrignola",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Electron_size_comparison.png",
+                "labelsFa": [
+                  {
+                    "en": "Proton",
+                    "fa": "پروتون"
+                  },
+                  {
+                    "en": "Neutron",
+                    "fa": "نوترون"
+                  },
+                  {
+                    "en": "Electron",
+                    "fa": "الکترون"
+                  },
+                  {
+                    "en": "Neutral atom",
+                    "fa": "اتم خنثی"
+                  }
+                ],
+                "sha1": "d964f51fc27ef6be75900efd2006a17c0f0538a6",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s02-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s02-02.webp",
+                "alt": "پروتون، نوترون و الکترون — Helium atom QM.svg",
+                "caption": "نمای تصویری مرتبط با «پروتون، نوترون و الکترون»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Helium atom QM.svg",
+                "sourceDescription": "A depiction of the atomic structure of the helium atom. The darkness of the electron cloud corresponds to the line-of-sight integral over the probability function of the 1s atomic orbital of the electron. The magnified nucleus is schematic, showing protons in red and neutrons in purple. In reality, the nucleus (and the wavefunction of each of the nucleons ) is also spherically symmetric and 1s, and the four particles, each with a different quantum number, like the electrons in the helium atom, are all most likely to be found in the same space, at the exact center of the nucleus. (For more complicated nuclei this is not the case. Thanks to Åke Back.)",
+                "credit": "User:Yzmo",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Helium_atom_QM.svg",
+                "labelsFa": [
+                  {
+                    "en": "Proton",
+                    "fa": "پروتون"
+                  },
+                  {
+                    "en": "Neutron",
+                    "fa": "نوترون"
+                  },
+                  {
+                    "en": "Electron",
+                    "fa": "الکترون"
+                  },
+                  {
+                    "en": "Neutral atom",
+                    "fa": "اتم خنثی"
+                  }
+                ],
+                "sha1": "ee939cf02f5d018aff43fe0a89f15ee7e4dfe45f",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "عدد اتمی و عدد جرمی",
@@ -607,7 +877,8 @@ window.DanaFarazCourseContent =
             "example": "اگر عدد اتمی ۸ و عدد جرمی ۱۶ باشد، اتم ۸ پروتون و ‎۱۶−۸=۸ نوترون دارد.",
             "question": "عدد اتمی عنصری ۱۱ و عدد جرمی آن ۲۳ است؛ چند نوترون دارد؟",
             "answer": "۱۲ نوترون؛ ‎۲۳−۱۱=۱۲.",
-            "answerExplanation": "عدد اتمی برابر تعداد پروتون‌های هسته است و هویت عنصر را تعیین می‌کند."
+            "answerExplanation": "عدد اتمی برابر تعداد پروتون‌های هسته است و هویت عنصر را تعیین می‌کند.",
+            "visuals": []
           },
           {
             "title": "یون و ایزوتوپ",
@@ -615,7 +886,8 @@ window.DanaFarazCourseContent =
             "example": "اتمی که یک الکترون از دست می‌دهد، نسبت به حالت خنثی یک بار مثبت‌تر می‌شود.",
             "question": "اگر یک اتم خنثی دو الکترون بگیرد، چه نوع یونی می‌شود؟",
             "answer": "یون دو بار منفی؛ تعداد الکترون‌ها از پروتون‌ها دو تا بیشتر می‌شود.",
-            "answerExplanation": "اگر اتم الکترون از دست بدهد یا الکترون بگیرد، تعداد بارهای مثبت و منفی آن برابر نمی‌ماند و ذرهٔ باردار به نام یون تشکیل می‌شود."
+            "answerExplanation": "اگر اتم الکترون از دست بدهد یا الکترون بگیرد، تعداد بارهای مثبت و منفی آن برابر نمی‌ماند و ذرهٔ باردار به نام یون تشکیل می‌شود.",
+            "visuals": []
           }
         ],
         "example": "اگر عدد اتمی عنصری ۸ و عدد جرمی آن ۱۶ باشد، اتم آن ۸ پروتون و ۸ نوترون دارد. اگر اتم خنثی باشد، ۸ الکترون هم دارد؛ چون بارهای مثبت و منفی برابرند.",
@@ -644,7 +916,105 @@ window.DanaFarazCourseContent =
             "example": "پیام درد از گیرندهٔ پوست از راه عصب حسی به نخاع یا مغز می‌رسد و پس از پردازش، پاسخ مناسب ایجاد می‌شود.",
             "question": "مغز و نخاع جزو کدام بخش دستگاه عصبی‌اند؟",
             "answer": "دستگاه عصبی مرکزی.",
-            "answerExplanation": "دستگاه عصبی به دو بخش اصلی تقسیم می‌شود: دستگاه عصبی مرکزی و محیطی."
+            "answerExplanation": "دستگاه عصبی به دو بخش اصلی تقسیم می‌شود: دستگاه عصبی مرکزی و محیطی.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s01-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s01-01.jpg",
+                "alt": "دستگاه عصبی مرکزی و محیطی — Glial subtypes of the central and peripheral nervous systems.jpg",
+                "caption": "نمای تصویری مرتبط با «دستگاه عصبی مرکزی و محیطی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Glial subtypes of the central and peripheral nervous systems.jpg",
+                "sourceDescription": "Figure 1. Glial subtypes of the central and peripheral nervous systems. The primary vertebrate glial subtypes can be broken down into the following categories: microglia (schematized in blue), astrocytes (green), oligodendrocytes (yellow), Schwann cells (orange), blood-brain and blood-nerve barrier glia (gray), transition zone glia (pink), soma-associated glial cells (purple), and radial glia (teal). A functional description of each glial subtype is provided below each schematic, followed by a table indicating the orthologous glial cell population in the primary model organisms (C. elegans, Drosophila, zebrafish, rodent) and in human.",
+                "credit": "Lago-Baldaia I, Fernandes VM and Ackerman SD",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Glial_subtypes_of_the_central_and_peripheral_nervous_systems.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Central nervous system",
+                    "fa": "دستگاه عصبی مرکزی"
+                  },
+                  {
+                    "en": "Peripheral nervous system",
+                    "fa": "دستگاه عصبی محیطی"
+                  },
+                  {
+                    "en": "Brain",
+                    "fa": "مغز"
+                  },
+                  {
+                    "en": "Spinal cord",
+                    "fa": "نخاع"
+                  }
+                ],
+                "sha1": "bf765e60b65e21aee2c5f39954fac6ad6bc24e99",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s01-02.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s01-02.png",
+                "alt": "دستگاه عصبی مرکزی و محیطی — Central Nervous System - Peripheral Nervous System - expanded schematic.png",
+                "caption": "نمای تصویری مرتبط با «دستگاه عصبی مرکزی و محیطی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Central Nervous System - Peripheral Nervous System - expanded schematic.png",
+                "sourceDescription": "Central Nervous System - Peripheral Nervous System - expanded schematic",
+                "credit": "David Nascari and Alan Sved",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Central_Nervous_System_-_Peripheral_Nervous_System_-_expanded_schematic.png",
+                "labelsFa": [
+                  {
+                    "en": "Central nervous system",
+                    "fa": "دستگاه عصبی مرکزی"
+                  },
+                  {
+                    "en": "Peripheral nervous system",
+                    "fa": "دستگاه عصبی محیطی"
+                  },
+                  {
+                    "en": "Brain",
+                    "fa": "مغز"
+                  },
+                  {
+                    "en": "Spinal cord",
+                    "fa": "نخاع"
+                  }
+                ],
+                "sha1": "9c764163206b29a4a71c32140d2d7fd92814f09b",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s01-03.jpg",
+                "alt": "دستگاه عصبی مرکزی و محیطی — Prawn - Nervous system.jpg",
+                "caption": "نمای تصویری مرتبط با «دستگاه عصبی مرکزی و محیطی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Prawn - Nervous system.jpg",
+                "sourceDescription": "A prawn's nervous system is made up of the central nervous system, peripheral nervous system, and sympathetic nervous system",
+                "credit": "Kuttykrishnan Photos",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Prawn_-_Nervous_system.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Central nervous system",
+                    "fa": "دستگاه عصبی مرکزی"
+                  },
+                  {
+                    "en": "Peripheral nervous system",
+                    "fa": "دستگاه عصبی محیطی"
+                  },
+                  {
+                    "en": "Brain",
+                    "fa": "مغز"
+                  },
+                  {
+                    "en": "Spinal cord",
+                    "fa": "نخاع"
+                  }
+                ],
+                "sha1": "0fd3d0d02b4749cdb5dd6aacd5aff7bc233e1dd1",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "نورون و پیام عصبی",
@@ -652,7 +1022,8 @@ window.DanaFarazCourseContent =
             "example": "نورون حسی پیام را از گیرندهٔ پوست دریافت و به سوی دستگاه عصبی مرکزی منتقل می‌کند.",
             "question": "کدام بخش نورون معمولاً پیام را از جسم یاخته‌ای دور می‌کند؟",
             "answer": "آکسون.",
-            "answerExplanation": "نورون یا یاختهٔ عصبی واحد اصلی ساختاری و عملکردی دستگاه عصبی است."
+            "answerExplanation": "نورون یا یاختهٔ عصبی واحد اصلی ساختاری و عملکردی دستگاه عصبی است.",
+            "visuals": []
           },
           {
             "title": "مغز و نخاع",
@@ -660,7 +1031,105 @@ window.DanaFarazCourseContent =
             "example": "برای حرکت ارادی دست، پیام‌های حرکتی از مراکز عصبی به ماهیچه‌های مربوط می‌رسند.",
             "question": "نخاع فقط مسیر عبور پیام است یا در برخی پاسخ‌ها نقش پردازشی هم دارد؟",
             "answer": "در برخی پاسخ‌های انعکاسی، نخاع در ایجاد پاسخ سریع نقش دارد.",
-            "answerExplanation": "مغز مرکز مهم پردازش اطلاعات، یادگیری، حافظه و کنترل بسیاری از فعالیت‌هاست."
+            "answerExplanation": "مغز مرکز مهم پردازش اطلاعات، یادگیری، حافظه و کنترل بسیاری از فعالیت‌هاست.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s03-01.jpg",
+                "alt": "مغز و نخاع — PSM V43 D388 Brain and spinal cord.jpg",
+                "caption": "نمای تصویری مرتبط با «مغز و نخاع»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "PSM V43 D388 Brain and spinal cord.jpg",
+                "sourceDescription": "Brain and spinal cord",
+                "credit": "Unknown author Unknown author",
+                "license": "Public domain",
+                "licenseUrl": "",
+                "source": "https://commons.wikimedia.org/wiki/File:PSM_V43_D388_Brain_and_spinal_cord.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Cerebrum",
+                    "fa": "مخ"
+                  },
+                  {
+                    "en": "Cerebellum",
+                    "fa": "مخچه"
+                  },
+                  {
+                    "en": "Brainstem",
+                    "fa": "ساقهٔ مغز"
+                  },
+                  {
+                    "en": "Spinal cord",
+                    "fa": "نخاع"
+                  }
+                ],
+                "sha1": "17036fb7a5eb4347d019a666fecab8428f90dceb",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s03-02.jpg",
+                "alt": "مغز و نخاع — Human brain and spinal cord.jpg",
+                "caption": "نمای تصویری مرتبط با «مغز و نخاع»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Human brain and spinal cord.jpg",
+                "sourceDescription": "Human brain and spinal cord. This is part of the Collections of the National Museum of Health and Medicine.",
+                "credit": "Z22",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Human_brain_and_spinal_cord.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Cerebrum",
+                    "fa": "مخ"
+                  },
+                  {
+                    "en": "Cerebellum",
+                    "fa": "مخچه"
+                  },
+                  {
+                    "en": "Brainstem",
+                    "fa": "ساقهٔ مغز"
+                  },
+                  {
+                    "en": "Spinal cord",
+                    "fa": "نخاع"
+                  }
+                ],
+                "sha1": "5b0219379953702a035098a79d09a734142fdf18",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s03-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s03-03.jpg",
+                "alt": "مغز و نخاع — Human brain frontal (coronal) section description.JPG",
+                "caption": "نمای تصویری مرتبط با «مغز و نخاع»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Human brain frontal (coronal) section description.JPG",
+                "sourceDescription": "Human brain frontal (coronal) section The divisions of the brain are seen here in a Frontal (Coronal) Slice of the brain. Cerebrum Thalamus Mesencephalon - Midbrain Pons Medulla oblongata Medulla spinalis - Spinal cord",
+                "credit": "John A Beal, PhD, Dep't. of Cellular Biology & Anatomy, Louisiana State University Health Sciences Center – Shreveport",
+                "license": "CC BY 2.5",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+                "source": "https://commons.wikimedia.org/wiki/File:Human_brain_frontal_(coronal)_section_description.JPG",
+                "labelsFa": [
+                  {
+                    "en": "Cerebrum",
+                    "fa": "مخ"
+                  },
+                  {
+                    "en": "Cerebellum",
+                    "fa": "مخچه"
+                  },
+                  {
+                    "en": "Brainstem",
+                    "fa": "ساقهٔ مغز"
+                  },
+                  {
+                    "en": "Spinal cord",
+                    "fa": "نخاع"
+                  }
+                ],
+                "sha1": "28fcd8e8762105cb8e0f9fa5964f3345a2dabc71",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "پاسخ انعکاسی",
@@ -668,7 +1137,8 @@ window.DanaFarazCourseContent =
             "example": "عقب کشیدن سریع دست پس از لمس سطح داغ نمونه‌ای از پاسخ انعکاسی است.",
             "question": "در مسیر سادهٔ انعکاسی، کدام نورون پیام را از گیرنده به مرکز عصبی می‌برد؟",
             "answer": "نورون حسی.",
-            "answerExplanation": "در یک مسیر انعکاسی ساده، گیرنده محرک را دریافت می‌کند، نورون حسی پیام را به نخاع می‌برد، ارتباط‌های عصبی پیام را به نورون حرکتی می‌رسانند و اندام پاسخ‌دهنده واکنش نشان می‌دهد."
+            "answerExplanation": "در یک مسیر انعکاسی ساده، گیرنده محرک را دریافت می‌کند، نورون حسی پیام را به نخاع می‌برد، ارتباط‌های عصبی پیام را به نورون حرکتی می‌رسانند و اندام پاسخ‌دهنده واکنش نشان می‌دهد.",
+            "visuals": []
           }
         ],
         "example": "وقتی دست به جسم داغ نزدیک می‌شود، گیرنده‌های پوست پیام را از راه نورون حسی به نخاع می‌فرستند؛ سپس پیام حرکتی به ماهیچه می‌رسد و دست سریع عقب کشیده می‌شود. این نمونه‌ای از پاسخ انعکاسی است.",
@@ -697,7 +1167,117 @@ window.DanaFarazCourseContent =
             "example": "گیرنده‌های نوری شبکیهٔ چشم به نور واکنش نشان می‌دهند و اطلاعات دیداری را به پیام عصبی تبدیل می‌کنند.",
             "question": "گیرندهٔ شنوایی به چه نوع محرکی پاسخ می‌دهد؟",
             "answer": "به ارتعاش‌های صوتی.",
-            "answerExplanation": "اندام‌های حسی دارای گیرنده‌هایی هستند که محرک‌هایی مانند نور، صدا، فشار، دما و مواد شیمیایی را دریافت می‌کنند."
+            "answerExplanation": "اندام‌های حسی دارای گیرنده‌هایی هستند که محرک‌هایی مانند نور، صدا، فشار، دما و مواد شیمیایی را دریافت می‌کنند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s01-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s01-01.jpg",
+                "alt": "اندام‌های حسی — Brain and sensory organs; ten figures showing dissections of Wellcome V0008034ER.jpg",
+                "caption": "نمای تصویری مرتبط با «اندام‌های حسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Brain and sensory organs; ten figures showing dissections of Wellcome V0008034ER.jpg",
+                "sourceDescription": "Brain and sensory organs: ten figures showing dissections of the brain, eye and ear. Line engraving by A. Bell, 1788/1797. Iconographic Collections Keywords: Andrew Bell",
+                "credit": "https://wellcomeimages.org/indexplus/obf_images/d1/fb/852aa325a60d9d1f7897f91f99db.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0008034ER.html Wellcome Collection gallery (2018-03-24): https://wellcomecollection.org/works/dthrhjjf CC-BY-4.0",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Brain_and_sensory_organs;_ten_figures_showing_dissections_of_Wellcome_V0008034ER.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Sight",
+                    "fa": "بینایی"
+                  },
+                  {
+                    "en": "Hearing",
+                    "fa": "شنوایی"
+                  },
+                  {
+                    "en": "Smell",
+                    "fa": "بویایی"
+                  },
+                  {
+                    "en": "Taste",
+                    "fa": "چشایی"
+                  },
+                  {
+                    "en": "Touch",
+                    "fa": "لامسه"
+                  }
+                ],
+                "sha1": "21c4faf515dbd8007c53a1b6d0b519561aded261",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s01-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s01-02.jpg",
+                "alt": "اندام‌های حسی — Brain and sensory organs; ten figures showing dissections of Wellcome V0008029EL.jpg",
+                "caption": "نمای تصویری مرتبط با «اندام‌های حسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Brain and sensory organs; ten figures showing dissections of Wellcome V0008029EL.jpg",
+                "sourceDescription": "Brain and sensory organs: ten figures showing dissections of the brain, eye and ear. Line engraving by A. Bell, 1771/1783. Iconographic Collections Keywords: Andrew Bell",
+                "credit": "https://wellcomeimages.org/indexplus/obf_images/fa/36/6ee92e626a25cc5d4103d3aae2f1.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0008029EL.html Wellcome Collection gallery (2018-03-24): https://wellcomecollection.org/works/kgpeuced CC-BY-4.0",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Brain_and_sensory_organs;_ten_figures_showing_dissections_of_Wellcome_V0008029EL.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Sight",
+                    "fa": "بینایی"
+                  },
+                  {
+                    "en": "Hearing",
+                    "fa": "شنوایی"
+                  },
+                  {
+                    "en": "Smell",
+                    "fa": "بویایی"
+                  },
+                  {
+                    "en": "Taste",
+                    "fa": "چشایی"
+                  },
+                  {
+                    "en": "Touch",
+                    "fa": "لامسه"
+                  }
+                ],
+                "sha1": "117a47e983f86a50e3b1734d6e588c2c6f65f27a",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s01-03.jpg",
+                "alt": "اندام‌های حسی — Human semen liquefaction process.jpg",
+                "caption": "نمای تصویری مرتبط با «اندام‌های حسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Human semen liquefaction process.jpg",
+                "sourceDescription": "Time-lapse sequence showing the natural liquefaction process of human semen over 20 minutes under everyday conditions. A red plastic spoon is used for better visual contrast. Educational & scientific purpose as well as physiological value: This documentation closes a significant gap in freely available visual media. While medical textbooks often describe the liquefaction process only textually, this high-contrast everyday image makes the physiological progression visually comprehensible. It provides a factual, shame-free, and neutral information base for those interested in biology and medicine. Furthermore, the image series documents a key indicator of organic function: the successful and c",
+                "credit": "Penital",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Human_semen_liquefaction_process.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Sight",
+                    "fa": "بینایی"
+                  },
+                  {
+                    "en": "Hearing",
+                    "fa": "شنوایی"
+                  },
+                  {
+                    "en": "Smell",
+                    "fa": "بویایی"
+                  },
+                  {
+                    "en": "Taste",
+                    "fa": "چشایی"
+                  },
+                  {
+                    "en": "Touch",
+                    "fa": "لامسه"
+                  }
+                ],
+                "sha1": "e94c8a7542ffcec474224b0f2842b0429af5b5bb",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "دریافت و تفسیر محرک",
@@ -705,7 +1285,8 @@ window.DanaFarazCourseContent =
             "example": "چشم نور را دریافت می‌کند، اما تشخیص چهره یا خواندن نوشته به پردازش اطلاعات در مغز نیاز دارد.",
             "question": "آیا گیرندهٔ حسی به‌تنهایی معنای کامل محرک را تفسیر می‌کند؟",
             "answer": "خیر؛ گیرنده پیام را دریافت می‌کند و مراکز عصبی آن را پردازش می‌کنند.",
-            "answerExplanation": "گیرنده ابتدا تغییر محیط را دریافت می‌کند و پیام عصبی می‌سازد؛"
+            "answerExplanation": "گیرنده ابتدا تغییر محیط را دریافت می‌کند و پیام عصبی می‌سازد؛",
+            "visuals": []
           },
           {
             "title": "استخوان و مفصل",
@@ -713,7 +1294,8 @@ window.DanaFarazCourseContent =
             "example": "استخوان‌های جمجمه مانند پوششی سخت از مغز محافظت می‌کنند؛ مفصل زانو امکان خم و راست شدن پا را فراهم می‌کند.",
             "question": "محل اتصال دو استخوان چه نام دارد؟",
             "answer": "مفصل.",
-            "answerExplanation": "اسکلت به بدن شکل می‌دهد، از اندام‌های حساس محافظت می‌کند و همراه ماهیچه‌ها حرکت را ممکن می‌سازد."
+            "answerExplanation": "اسکلت به بدن شکل می‌دهد، از اندام‌های حساس محافظت می‌کند و همراه ماهیچه‌ها حرکت را ممکن می‌سازد.",
+            "visuals": []
           },
           {
             "title": "ماهیچه و حرکت",
@@ -721,7 +1303,41 @@ window.DanaFarazCourseContent =
             "example": "برای خم شدن آرنج، ماهیچهٔ دوسر بازویی منقبض می‌شود و ماهیچهٔ سه‌سر بازویی نقش مخالف دارد.",
             "question": "ماهیچه‌ها معمولاً استخوان را هل می‌دهند یا می‌کشند؟",
             "answer": "می‌کشند؛ نیروی انقباض از طریق زردپی به استخوان منتقل می‌شود.",
-            "answerExplanation": "ماهیچه‌ها با انقباض نیرو ایجاد می‌کنند و بیشتر استخوان‌ها را از راه زردپی به حرکت درمی‌آورند."
+            "answerExplanation": "ماهیچه‌ها با انقباض نیرو ایجاد می‌کنند و بیشتر استخوان‌ها را از راه زردپی به حرکت درمی‌آورند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s04-01.jpg",
+                "alt": "ماهیچه و حرکت — 1008 Skeletal Muscle Contraction.jpg",
+                "caption": "نمای تصویری مرتبط با «ماهیچه و حرکت»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "1008 Skeletal Muscle Contraction.jpg",
+                "sourceDescription": "Version 8.25 from the Textbook OpenStax Anatomy and Physiology Published May 18, 2016",
+                "credit": "OpenStax",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:1008_Skeletal_Muscle_Contraction.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Skeletal muscle",
+                    "fa": "ماهیچهٔ اسکلتی"
+                  },
+                  {
+                    "en": "Tendon",
+                    "fa": "زردپی"
+                  },
+                  {
+                    "en": "Contraction",
+                    "fa": "انقباض"
+                  },
+                  {
+                    "en": "Relaxation",
+                    "fa": "انبساط"
+                  }
+                ],
+                "sha1": "86ea61f9cc667f8fdba8e214b3cefcb16b60676e",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "وقتی نور شدید به چشم می‌تابد، اندازهٔ مردمک کاهش می‌یابد تا نور کمتری وارد چشم شود. برای خم کردن آرنج نیز ماهیچه‌های مخالف با انقباض و شل شدن هماهنگ کار می‌کنند.",
@@ -750,7 +1366,117 @@ window.DanaFarazCourseContent =
             "example": "لوزالمعده هورمون‌هایی مانند انسولین را وارد خون می‌کند تا در تنظیم قند خون نقش داشته باشند.",
             "question": "هورمون‌های غدهٔ درون‌ریز از چه راهی به اندام هدف می‌رسند؟",
             "answer": "از راه جریان خون.",
-            "answerExplanation": "غده‌های درون‌ریز هورمون‌ها را مستقیماً وارد خون می‌کنند."
+            "answerExplanation": "غده‌های درون‌ریز هورمون‌ها را مستقیماً وارد خون می‌کنند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s01-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s01-01.webp",
+                "alt": "غده‌های درون‌ریز — Endocrine glands & their hormones.svg",
+                "caption": "نمای تصویری مرتبط با «غده‌های درون‌ریز»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Endocrine glands & their hormones.svg",
+                "sourceDescription": "Created by combining the separate images: https://en.wikipedia.org/wiki/File:Endocrine_central_nervous_en.svg https://en.wikipedia.org/wiki/File:Endocrine_caclcium_en.svg https://en.wikipedia.org/wiki/File:Endocrine_Alimentary_system_en.svg https://en.wikipedia.org/wiki/File:Endocrine_reproductive_system_en.svg Original author of all four: LadyofHats.",
+                "credit": "RWhitwam",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Endocrine_glands_%26_their_hormones.svg",
+                "labelsFa": [
+                  {
+                    "en": "Endocrine gland",
+                    "fa": "غدهٔ درون‌ریز"
+                  },
+                  {
+                    "en": "Pituitary",
+                    "fa": "هیپوفیز"
+                  },
+                  {
+                    "en": "Thyroid",
+                    "fa": "تیروئید"
+                  },
+                  {
+                    "en": "Adrenal gland",
+                    "fa": "فوق‌کلیه"
+                  },
+                  {
+                    "en": "Pancreas",
+                    "fa": "لوزالمعده"
+                  }
+                ],
+                "sha1": "6e66ed7c1d6ad4f0c7314439837a5f16f9643a03",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s01-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s01-02.webp",
+                "alt": "غده‌های درون‌ریز — Ghiandole sistema endocrino umano italiano.svg",
+                "caption": "نمای تصویری مرتبط با «غده‌های درون‌ریز»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Ghiandole sistema endocrino umano italiano.svg",
+                "sourceDescription": "Main glands of the human endocrine system",
+                "credit": "Salvocos",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Ghiandole_sistema_endocrino_umano_italiano.svg",
+                "labelsFa": [
+                  {
+                    "en": "Endocrine gland",
+                    "fa": "غدهٔ درون‌ریز"
+                  },
+                  {
+                    "en": "Pituitary",
+                    "fa": "هیپوفیز"
+                  },
+                  {
+                    "en": "Thyroid",
+                    "fa": "تیروئید"
+                  },
+                  {
+                    "en": "Adrenal gland",
+                    "fa": "فوق‌کلیه"
+                  },
+                  {
+                    "en": "Pancreas",
+                    "fa": "لوزالمعده"
+                  }
+                ],
+                "sha1": "de4f1726fa900ccfe1587c56ad3efea09551c575",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s01-03.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s01-03.png",
+                "alt": "غده‌های درون‌ریز — Endocrine glands.png",
+                "caption": "نمای تصویری مرتبط با «غده‌های درون‌ریز»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Endocrine glands.png",
+                "sourceDescription": "Illustration of some major hormone glands in the human endocrine system. Labels: a, pituitary; b, thyroid; c, adrenal gland; d, hypothalamus; e, pancreas islets; f, ovary",
+                "credit": "TheBartgry",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Endocrine_glands.png",
+                "labelsFa": [
+                  {
+                    "en": "Endocrine gland",
+                    "fa": "غدهٔ درون‌ریز"
+                  },
+                  {
+                    "en": "Pituitary",
+                    "fa": "هیپوفیز"
+                  },
+                  {
+                    "en": "Thyroid",
+                    "fa": "تیروئید"
+                  },
+                  {
+                    "en": "Adrenal gland",
+                    "fa": "فوق‌کلیه"
+                  },
+                  {
+                    "en": "Pancreas",
+                    "fa": "لوزالمعده"
+                  }
+                ],
+                "sha1": "336b6a47b52b129f392cad2253780d75838045a8",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "هورمون‌ها و نقش آن‌ها",
@@ -758,7 +1484,8 @@ window.DanaFarazCourseContent =
             "example": "انسولین بر سلول‌های هدف اثر می‌گذارد و به تنظیم مقدار گلوکز خون کمک می‌کند.",
             "question": "چرا یک هورمون بر همهٔ سلول‌های بدن اثر یکسان ندارد؟",
             "answer": "چون سلول هدف باید گیرندهٔ مناسب آن هورمون را داشته باشد.",
-            "answerExplanation": "هورمون‌ها پیام‌رسان‌های شیمیایی‌اند که با اتصال به گیرنده‌های مناسب، فعالیت سلول هدف را تغییر می‌دهند."
+            "answerExplanation": "هورمون‌ها پیام‌رسان‌های شیمیایی‌اند که با اتصال به گیرنده‌های مناسب، فعالیت سلول هدف را تغییر می‌دهند.",
+            "visuals": []
           },
           {
             "title": "تنظیم فعالیت اندام‌ها",
@@ -766,14 +1493,16 @@ window.DanaFarazCourseContent =
             "example": "تنظیم تدریجی بعضی فعالیت‌های بدن، مانند رشد، با اثر هورمون‌ها انجام می‌شود.",
             "question": "اثر پیام عصبی معمولاً سریع‌تر است یا اثر هورمون؟",
             "answer": "پیام عصبی معمولاً سریع‌تر آغاز می‌شود.",
-            "answerExplanation": "دستگاه هورمونی بسیاری از فعالیت‌های بدن را تنظیم می‌کند؛"
+            "answerExplanation": "دستگاه هورمونی بسیاری از فعالیت‌های بدن را تنظیم می‌کند؛",
+            "visuals": []
           },
           {
             "title": "هماهنگی عصبی و هورمونی",
             "body": "دستگاه عصبی و هورمونی هر دو در تنظیم فعالیت بدن نقش دارند، اما روش انتقال پیام آن‌ها متفاوت است. پیام عصبی از راه نورون‌ها منتقل می‌شود و معمولاً سریع و نسبتاً کوتاه‌اثر است؛ هورمون‌ها با خون جابه‌جا می‌شوند و اغلب اثر گسترده‌تر و ماندگارتری دارند. این دو دستگاه مستقل از هم کار نمی‌کنند؛ مغز می‌تواند فعالیت برخی غده‌ها را تنظیم کند و هورمون‌ها نیز بر فعالیت دستگاه عصبی اثر می‌گذارند.",
             "example": "در موقعیت هیجان‌انگیز، دستگاه عصبی و هورمون‌های غدهٔ فوق‌کلیه می‌توانند به صورت هماهنگ در پاسخ بدن نقش داشته باشند.",
             "question": "یک تفاوت اصلی پیام عصبی و هورمون چیست؟",
-            "answer": "پیام عصبی در مسیر نورونی منتقل می‌شود؛ هورمون از راه خون جابه‌جا می‌شود."
+            "answer": "پیام عصبی در مسیر نورونی منتقل می‌شود؛ هورمون از راه خون جابه‌جا می‌شود.",
+            "visuals": []
           }
         ],
         "example": "پس از خوردن غذا، مقدار گلوکز خون تغییر می‌کند و هورمون‌هایی مانند انسولین در تنظیم آن نقش دارند. هورمون از راه خون منتقل می‌شود، اما فقط سلول‌های دارای گیرندهٔ مناسب به آن پاسخ می‌دهند.",
@@ -801,21 +1530,89 @@ window.DanaFarazCourseContent =
             "body": "زیست‌فناوری به استفاده از جانداران، سلول‌ها یا فرآورده‌های زیستی برای تولید محصول یا حل مسئله گفته می‌شود. انسان از گذشته از مخمرها و باکتری‌ها در تهیهٔ خوراکی‌هایی مانند نان و برخی فرآورده‌های لبنی بهره گرفته است. امروزه زیست‌فناوری از دانش سلول، میکروب و مادهٔ وراثتی استفاده می‌کند. برای شناخت یک نمونه، ابتدا جاندار یا فرآوردهٔ زیستی مورد استفاده و سپس محصول یا مسئلهٔ هدف را مشخص کن.",
             "example": "مخمر در تهیهٔ خمیر نان به کار می‌رود و با فعالیت خود باعث تولید گاز و ورآمدن خمیر می‌شود.",
             "question": "زیست‌فناوری فقط به آزمایش‌های ژنتیکی محدود است؟",
-            "answer": "خیر؛ استفاده از میکروب‌ها، سلول‌ها و آنزیم‌ها در تولید مواد غذایی هم نمونهٔ زیست‌فناوری است."
+            "answer": "خیر؛ استفاده از میکروب‌ها، سلول‌ها و آنزیم‌ها در تولید مواد غذایی هم نمونهٔ زیست‌فناوری است.",
+            "visuals": []
           },
           {
             "title": "استفاده از جانداران و سلول‌ها",
             "body": "در زیست‌فناوری، گاهی از خود جاندار، گاهی از سلول و گاهی از آنزیم یا فرآوردهٔ آن استفاده می‌شود. میکروب‌ها می‌توانند در شرایط کنترل‌شده مواد مفیدی تولید کنند؛ سلول‌ها نیز در پژوهش و برخی فرایندهای پزشکی کاربرد دارند. شناخت نیازهای رشد جانداران، جلوگیری از آلودگی و کنترل شرایط محیطی برای به‌دست‌آوردن محصول مطلوب اهمیت دارد. این حوزه میان زیست‌شناسی، شیمی و فناوری ارتباط برقرار می‌کند.",
             "example": "باکتری‌های مفید در تهیهٔ برخی فرآورده‌های لبنی نقش دارند؛ آن‌ها ترکیبات شیر را تغییر می‌دهند.",
             "question": "در یک فرایند زیستی، چرا کنترل شرایط محیطی مهم است؟",
-            "answer": "زیرا رشد و فعالیت جاندار یا سلول به دما، مواد غذایی و شرایط محیط وابسته است."
+            "answer": "زیرا رشد و فعالیت جاندار یا سلول به دما، مواد غذایی و شرایط محیط وابسته است.",
+            "visuals": []
           },
           {
             "title": "کاربردهای پزشکی و کشاورزی",
             "body": "کاربردهای زیست‌فناوری در پزشکی، کشاورزی، صنایع غذایی و محیط زیست دیده می‌شود. تولید برخی داروها، بهبود روش‌های تشخیص، استفاده از میکروب‌ها در فرایندهای تولید و کمک به اصلاح ویژگی‌های گیاهان از نمونه‌های کاربردی‌اند. هر کاربرد باید با توجه به نیاز، شواهد علمی و ایمنی بررسی شود. یک فناوری ممکن است در شرایطی سودمند باشد، اما برای استفادهٔ گسترده نیاز به آزمون و کنترل دقیق داشته باشد.",
             "example": "تولید برخی پروتئین‌های دارویی با کمک سلول‌های زنده نمونه‌ای از کاربرد زیست‌فناوری در پزشکی است.",
             "question": "یک کاربرد زیست‌فناوری در کشاورزی نام ببر.",
-            "answer": "برای مثال، کمک به تولید گیاهان مقاوم‌تر در برابر بعضی آفت‌ها یا شرایط محیطی."
+            "answer": "برای مثال، کمک به تولید گیاهان مقاوم‌تر در برابر بعضی آفت‌ها یا شرایط محیطی.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s03-01.jpg",
+                "alt": "کاربردهای پزشکی و کشاورزی — Biotech Group medical device manufacturing plant, 2020 Diósd.jpg",
+                "caption": "نمای تصویری مرتبط با «کاربردهای پزشکی و کشاورزی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Biotech Group medical device manufacturing plant, 2020 Diósd.jpg",
+                "sourceDescription": ": Biotech Group medical device manufacturing plant https://www.biotech-medical.com/eng/index_onemoreproject.php - 43-47 Petőfi Sándor Street, Diósd , Pest County , Hungary .",
+                "credit": "Globetrotter19",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Biotech_Group_medical_device_manufacturing_plant,_2020_Di%C3%B3sd.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Vaccine",
+                    "fa": "واکسن"
+                  },
+                  {
+                    "en": "Insulin",
+                    "fa": "انسولین"
+                  },
+                  {
+                    "en": "Tissue culture",
+                    "fa": "کشت بافت"
+                  },
+                  {
+                    "en": "Genetic engineering",
+                    "fa": "مهندسی ژنتیک"
+                  }
+                ],
+                "sha1": "c690c506d124c1d3246d91051ff5efc2651365c8",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s03-02.jpg",
+                "alt": "کاربردهای پزشکی و کشاورزی — Campers Cove, Chatham-Kent, Ontario (21153437513).jpg",
+                "caption": "نمای تصویری مرتبط با «کاربردهای پزشکی و کشاورزی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Campers Cove, Chatham-Kent, Ontario (21153437513).jpg",
+                "sourceDescription": "Chatham-Kent (2011 population 103,671) is a single-tier municipality in Southwestern Ontario, Canada. Mostly rural, its population centres are Chatham, Wallaceburg, Tilbury, Blenheim, Ridgetown, Wheatley and Dresden. The current Municipality of Chatham-Kent was created in 1998 by the merger of Kent County and its municipalities. The Municipality of Chatham-Kent currently consists of the communities of Appledore, Arkwood, Bagnall, Baldoon, Bates Subdivision, Bearline, Beechwood, Blenheim, Botany, Bothwell, Bothwell Station, Bradley, Briarwood Estates, Cedar Springs, Charing Cross, Chatham, Clearville, Coatsworth, Croton, Darrell, Dawn Mills, Dealtown, Dover Centre, Doyles, Dresden, Duart, Eat",
+                "credit": "Ken Lund from Reno, Nevada, USA",
+                "license": "CC BY-SA 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Campers_Cove,_Chatham-Kent,_Ontario_(21153437513).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Vaccine",
+                    "fa": "واکسن"
+                  },
+                  {
+                    "en": "Insulin",
+                    "fa": "انسولین"
+                  },
+                  {
+                    "en": "Tissue culture",
+                    "fa": "کشت بافت"
+                  },
+                  {
+                    "en": "Genetic engineering",
+                    "fa": "مهندسی ژنتیک"
+                  }
+                ],
+                "sha1": "d7c7c10fd29c929c68e98d077609ee8660ebf915",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "پیامدها و ملاحظات اخلاقی",
@@ -823,7 +1620,8 @@ window.DanaFarazCourseContent =
             "example": "پیش از استفادهٔ گسترده از یک محصول زیستی، باید ایمنی آن در شرایط مناسب بررسی و پایش شود.",
             "question": "چرا در ارزیابی یک فناوری فقط به فایدهٔ آن نگاه نمی‌کنیم؟",
             "answer": "چون هزینه، ایمنی و پیامدهای احتمالی نیز بر تصمیم‌گیری اثر دارند.",
-            "answerExplanation": "هر فناوری زیستی باید از نظر فایده، ایمنی، هزینه و پیامدهای احتمالی بررسی شود."
+            "answerExplanation": "هر فناوری زیستی باید از نظر فایده، ایمنی، هزینه و پیامدهای احتمالی بررسی شود.",
+            "visuals": []
           }
         ],
         "example": "مخمر در خمیر نان قندها را در فرایند تخمیر مصرف می‌کند و گاز کربن‌دی‌اکسید تولید می‌شود؛ حباب‌های گاز باعث ورآمدن خمیر می‌شوند. این نمونه‌ای از کاربرد جانداران ریز در تولید غذاست.",
@@ -852,7 +1650,105 @@ window.DanaFarazCourseContent =
             "example": "گیاهی که از دانه رشد می‌کند، پس از بلوغ می‌تواند دانه‌های تازه‌ای بسازد و چرخهٔ نسل را ادامه دهد.",
             "question": "تفاوت اصلی رشد و تولیدمثل چیست؟",
             "answer": "رشد تغییرات فرد موجود است؛ تولیدمثل به ایجاد جاندار جدید می‌انجامد.",
-            "answerExplanation": "هر جاندار در طول زندگی رشد می‌کند و سرانجام توانایی تولید جاندار جدید را پیدا می‌کند."
+            "answerExplanation": "هر جاندار در طول زندگی رشد می‌کند و سرانجام توانایی تولید جاندار جدید را پیدا می‌کند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s01-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s01-01.png",
+                "alt": "اهمیت تولیدمثل — Life cycle in symbiotic and cyst-forming Acantharia.png",
+                "caption": "نمای تصویری مرتبط با «اهمیت تولیدمثل»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Life cycle in symbiotic and cyst-forming Acantharia.png",
+                "sourceDescription": "Hypothetical scenario of the life cycle in symbiotic and cyst-forming Acantharia with shallow and deep reproduction, respectively.",
+                "credit": "Johan Decelle, Patrick Martin, Katsiaryna Paborstava, David W. Pond, Geraint Tarling, Frédéric Mahé, Colomban de Vargas, Richard Lampitt and Fabrice Not",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Life_cycle_in_symbiotic_and_cyst-forming_Acantharia.png",
+                "labelsFa": [
+                  {
+                    "en": "Reproduction",
+                    "fa": "تولیدمثل"
+                  },
+                  {
+                    "en": "Offspring",
+                    "fa": "زاده"
+                  },
+                  {
+                    "en": "Life cycle",
+                    "fa": "چرخهٔ زندگی"
+                  },
+                  {
+                    "en": "Species",
+                    "fa": "گونه"
+                  }
+                ],
+                "sha1": "c8ceaedc1ac50514dde704a2dbf93843df83b7b4",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s01-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s01-02.webp",
+                "alt": "اهمیت تولیدمثل — 04 01 02 life cycle Ascomycota, ascus (M. Piepenbring).svg",
+                "caption": "نمای تصویری مرتبط با «اهمیت تولیدمثل»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "04 01 02 life cycle Ascomycota, ascus (M. Piepenbring).svg",
+                "sourceDescription": "Vectorized version of https://commons.wikimedia.org/wiki/File:04_01_02_life_cycle_Ascomycota,_ascus_(M._Piepenbring).png",
+                "credit": "SiliconProphet",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:04_01_02_life_cycle_Ascomycota,_ascus_(M._Piepenbring).svg",
+                "labelsFa": [
+                  {
+                    "en": "Reproduction",
+                    "fa": "تولیدمثل"
+                  },
+                  {
+                    "en": "Offspring",
+                    "fa": "زاده"
+                  },
+                  {
+                    "en": "Life cycle",
+                    "fa": "چرخهٔ زندگی"
+                  },
+                  {
+                    "en": "Species",
+                    "fa": "گونه"
+                  }
+                ],
+                "sha1": "bb768a153d948e65088d5717c11d1095927c0cca",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s01-03.jpg",
+                "alt": "اهمیت تولیدمثل — Life Cycle (sculpture) Canberra, 2022, 03.jpg",
+                "caption": "نمای تصویری مرتبط با «اهمیت تولیدمثل»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Life Cycle (sculpture) Canberra, 2022, 03.jpg",
+                "sourceDescription": "Life Cycle (sculpture) Canberra, 2022",
+                "credit": "Kgbo",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Life_Cycle_(sculpture)_Canberra,_2022,_03.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Reproduction",
+                    "fa": "تولیدمثل"
+                  },
+                  {
+                    "en": "Offspring",
+                    "fa": "زاده"
+                  },
+                  {
+                    "en": "Life cycle",
+                    "fa": "چرخهٔ زندگی"
+                  },
+                  {
+                    "en": "Species",
+                    "fa": "گونه"
+                  }
+                ],
+                "sha1": "716f573b5f206c0e8a8371f1d957e739b0e624d5",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "تولیدمثل غیرجنسی",
@@ -860,14 +1756,89 @@ window.DanaFarazCourseContent =
             "example": "مخمر می‌تواند با جوانه‌زنی جاندار جدیدی ایجاد کند که از سلول والد منشأ گرفته است.",
             "question": "در تولیدمثل غیرجنسی معمولاً چند والد نقش دارند؟",
             "answer": "معمولاً یک والد.",
-            "answerExplanation": "در تولیدمثل غیرجنسی معمولاً یک والد نقش دارد و ترکیب مادهٔ وراثتیِ والد با فرد جدید بسیار شبیه است."
+            "answerExplanation": "در تولیدمثل غیرجنسی معمولاً یک والد نقش دارد و ترکیب مادهٔ وراثتیِ والد با فرد جدید بسیار شبیه است.",
+            "visuals": []
           },
           {
             "title": "تولیدمثل جنسی",
             "body": "در تولیدمثل جنسی، سلول‌های ویژهٔ تولیدمثلی با هم ترکیب می‌شوند و مادهٔ وراثتی دو والد در نسل جدید کنار هم قرار می‌گیرد. این فرایند می‌تواند تنوع ژنتیکی بیشتری در میان فرزندان ایجاد کند. در گیاهان گل‌دار، گرده‌افشانی انتقال دانهٔ گرده به بخش پذیرندهٔ گل است و با لقاح تفاوت دارد. در جانوران نیز روش‌های تولیدمثل با نوع جاندار و محیط زندگی مرتبط است.",
             "example": "در گیاه گل‌دار، انتقال دانهٔ گرده به کلاله گرده‌افشانی نام دارد؛ لقاح مرحلهٔ جداگانه‌ای پس از آن است.",
             "question": "آیا گرده‌افشانی و لقاح یک فرایندند؟",
-            "answer": "خیر؛ گرده‌افشانی انتقال دانهٔ گرده است و لقاح ترکیب سلول‌های تولیدمثلی را در بر می‌گیرد."
+            "answer": "خیر؛ گرده‌افشانی انتقال دانهٔ گرده است و لقاح ترکیب سلول‌های تولیدمثلی را در بر می‌گیرد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s03-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s03-01.png",
+                "alt": "تولیدمثل جنسی — Foraminifera life cycle.png",
+                "caption": "نمای تصویری مرتبط با «تولیدمثل جنسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Foraminifera life cycle.png",
+                "sourceDescription": "Diagram of the typical life cycle of a foraminifera, showing alternation of generations with the sexually-reproducing gamont and asexually-reproducing agamont. Generations differ in their reproductive modes, size of the proloculus (innermost chamber), overall size, ploidy, and number of chambers. A \"schizont\" phase may also occur, in which a megalospheric generation asexually begets another megalospheric generation. This latter generation may go on to reproduce sexually, or may repeat the schizont cycle. Gametes are typically undifferentiated. It should be noted that this only represents the stereotyped life cycle of foraminifera—there is an astounding amount of diversity in reproductive mod",
+                "credit": "Hayley Orlowski",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Foraminifera_life_cycle.png",
+                "labelsFa": [
+                  {
+                    "en": "Sexual reproduction",
+                    "fa": "تولیدمثل جنسی"
+                  },
+                  {
+                    "en": "Gamete",
+                    "fa": "گامت"
+                  },
+                  {
+                    "en": "Sperm",
+                    "fa": "اسپرم"
+                  },
+                  {
+                    "en": "Egg cell",
+                    "fa": "تخمک"
+                  },
+                  {
+                    "en": "Pollination",
+                    "fa": "گرده‌افشانی"
+                  }
+                ],
+                "sha1": "6153a6ee81fdd89d3ae72810260ac828a12e1643",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s03-02.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s03-02.png",
+                "alt": "تولیدمثل جنسی — PSM V62 D309 Gametes and gametangia of the volvocaceae.png",
+                "caption": "نمای تصویری مرتبط با «تولیدمثل جنسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "PSM V62 D309 Gametes and gametangia of the volvocaceae.png",
+                "sourceDescription": "Gametes and gametangia of the volvocaceae",
+                "credit": "Unknown author Unknown author",
+                "license": "Public domain",
+                "licenseUrl": "",
+                "source": "https://commons.wikimedia.org/wiki/File:PSM_V62_D309_Gametes_and_gametangia_of_the_volvocaceae.png",
+                "labelsFa": [
+                  {
+                    "en": "Sexual reproduction",
+                    "fa": "تولیدمثل جنسی"
+                  },
+                  {
+                    "en": "Gamete",
+                    "fa": "گامت"
+                  },
+                  {
+                    "en": "Sperm",
+                    "fa": "اسپرم"
+                  },
+                  {
+                    "en": "Egg cell",
+                    "fa": "تخمک"
+                  },
+                  {
+                    "en": "Pollination",
+                    "fa": "گرده‌افشانی"
+                  }
+                ],
+                "sha1": "5c39ab92cbb3bef3a628a8b8b33837a01e42db26",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "لقاح و رشد",
@@ -875,7 +1846,45 @@ window.DanaFarazCourseContent =
             "example": "در گیاه گل‌دار، پس از لقاح، تخمک به دانه تبدیل می‌شود و تخمدان معمولاً در تشکیل میوه نقش دارد.",
             "question": "یاختهٔ آغازین پس از لقاح چگونه به جاندار چندسلولی تبدیل می‌شود؟",
             "answer": "با تقسیم‌های پیاپی و سپس تخصصی‌شدن سلول‌ها.",
-            "answerExplanation": "لقاح زمانی رخ می‌دهد که سلول‌های تولیدمثلی با هم ترکیب شوند و یاختهٔ آغازین جاندار جدید تشکیل شود."
+            "answerExplanation": "لقاح زمانی رخ می‌دهد که سلول‌های تولیدمثلی با هم ترکیب شوند و یاختهٔ آغازین جاندار جدید تشکیل شود.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s04-01.jpg",
+                "alt": "لقاح و رشد — EB1911 Flower - ovary of Polygonum convolvulus.jpg",
+                "caption": "نمای تصویری مرتبط با «لقاح و رشد»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "EB1911 Flower - ovary of Polygonum convolvulus.jpg",
+                "sourceDescription": "Ovary of Polygonum convolvulus in longitudinal section during fertilization (see legend below).",
+                "credit": "From Strasburger’s Lehrbuch der Botanik",
+                "license": "Public domain",
+                "licenseUrl": "",
+                "source": "https://commons.wikimedia.org/wiki/File:EB1911_Flower_-_ovary_of_Polygonum_convolvulus.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Fertilization",
+                    "fa": "لقاح"
+                  },
+                  {
+                    "en": "Embryo",
+                    "fa": "رویان"
+                  },
+                  {
+                    "en": "Ovule",
+                    "fa": "تخمک گیاهی"
+                  },
+                  {
+                    "en": "Seed",
+                    "fa": "دانه"
+                  },
+                  {
+                    "en": "Germination",
+                    "fa": "جوانه‌زنی"
+                  }
+                ],
+                "sha1": "9a0fc7fff865082e6ffbde9c01afcb53eb4405fc",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "تولیدمثل غیرجنسی در سیب‌زمینی می‌تواند از راه غده انجام شود و گیاه تازه‌ای به وجود آورد. در تولیدمثل جنسی گیاهان گل‌دار، گرده‌افشانی و سپس لقاح در تشکیل دانه نقش دارند.",
@@ -904,7 +1913,8 @@ window.DanaFarazCourseContent =
             "example": "اگر جسمی چند الکترون بگیرد، بار خالص آن منفی می‌شود؛ اگر الکترون از دست بدهد، مثبت می‌شود.",
             "question": "در باردار شدن معمولی جسم‌ها کدام ذره جابه‌جا می‌شود؟",
             "answer": "الکترون.",
-            "answerExplanation": "جسم‌ها می‌توانند در اثر جابه‌جایی الکترون‌ها باردار شوند؛"
+            "answerExplanation": "جسم‌ها می‌توانند در اثر جابه‌جایی الکترون‌ها باردار شوند؛",
+            "visuals": []
           },
           {
             "title": "جذب و دفع بارها",
@@ -912,7 +1922,8 @@ window.DanaFarazCourseContent =
             "example": "دو جسم با بار مثبت یکدیگر را دفع می‌کنند؛ جسم مثبت و جسم منفی یکدیگر را جذب می‌کنند.",
             "question": "دو جسم با بار ناهم‌نام چه اثری بر هم دارند؟",
             "answer": "یکدیگر را جذب می‌کنند.",
-            "answerExplanation": "بارهای هم‌نام یکدیگر را دفع و بارهای ناهم‌نام یکدیگر را جذب می‌کنند."
+            "answerExplanation": "بارهای هم‌نام یکدیگر را دفع و بارهای ناهم‌نام یکدیگر را جذب می‌کنند.",
+            "visuals": []
           },
           {
             "title": "مدار الکتریکی",
@@ -920,7 +1931,129 @@ window.DanaFarazCourseContent =
             "example": "اگر کلید مدار باز باشد، مسیر قطع است و لامپ روشن نمی‌شود؛ با بستن کلید مسیر کامل می‌شود.",
             "question": "برای برقرار شدن جریان در مدار ساده، مسیر باید چگونه باشد؟",
             "answer": "بسته و پیوسته باشد.",
-            "answerExplanation": "مدار الکتریکی مسیر پیوسته‌ای است که در آن جریان می‌تواند برقرار شود."
+            "answerExplanation": "مدار الکتریکی مسیر پیوسته‌ای است که در آن جریان می‌تواند برقرار شود.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s03-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s03-01.webp",
+                "alt": "مدار الکتریکی — Poynting vectors of DC circuit 1.svg",
+                "caption": "نمای تصویری مرتبط با «مدار الکتریکی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Poynting vectors of DC circuit 1.svg",
+                "sourceDescription": "A simple DC circuit consisting of a battery (V) and a resistor (R) , showing the Poynting vectors ( S, blue arrows) in the space surrounding it, as well as the fields it is derived from, the electric field ( E, red arrows) and the magnetic field ( H, green arrows) . The Poynting vector 𝐏 = 𝐄 × 𝐇 represents the direction and magnitude of the power flow in the electromagnetic field (the length of the vectors shown here are not to scale; only the direction is being shown) In the region of space around the battery, the Poynting vectors are directed outward, indicating that power flows out from the battery into the electromagnetic field. In the region of space around the resistor, the Poynting ve",
+                "credit": "Chetvorno",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Poynting_vectors_of_DC_circuit_1.svg",
+                "labelsFa": [
+                  {
+                    "en": "Circuit",
+                    "fa": "مدار"
+                  },
+                  {
+                    "en": "Battery",
+                    "fa": "باتری"
+                  },
+                  {
+                    "en": "Switch",
+                    "fa": "کلید"
+                  },
+                  {
+                    "en": "Resistor",
+                    "fa": "مقاومت"
+                  },
+                  {
+                    "en": "Series",
+                    "fa": "متوالی"
+                  },
+                  {
+                    "en": "Parallel",
+                    "fa": "موازی"
+                  }
+                ],
+                "sha1": "386af15c24d26ccb734eb2998ca4d6c7e53b0f37",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s03-02.jpg",
+                "alt": "مدار الکتریکی — Basic electric circuit with potentials.jpg",
+                "caption": "نمای تصویری مرتبط با «مدار الکتریکی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Basic electric circuit with potentials.jpg",
+                "sourceDescription": "Electric circuit with voltage source at 12V. Ohmic resistor and internal resistance. Potential rise and fall around the loop.",
+                "credit": "Frankemann",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Basic_electric_circuit_with_potentials.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Circuit",
+                    "fa": "مدار"
+                  },
+                  {
+                    "en": "Battery",
+                    "fa": "باتری"
+                  },
+                  {
+                    "en": "Switch",
+                    "fa": "کلید"
+                  },
+                  {
+                    "en": "Resistor",
+                    "fa": "مقاومت"
+                  },
+                  {
+                    "en": "Series",
+                    "fa": "متوالی"
+                  },
+                  {
+                    "en": "Parallel",
+                    "fa": "موازی"
+                  }
+                ],
+                "sha1": "eb782a59569222a371c8769d8952198b228894a1",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s03-03.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s03-03.png",
+                "alt": "مدار الکتریکی — Circuit diagram of four-power analyzer method for four-wire three-phase networks (no common terminal).png",
+                "caption": "نمای تصویری مرتبط با «مدار الکتریکی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Circuit diagram of four-power analyzer method for four-wire three-phase networks (no common terminal).png",
+                "sourceDescription": "Made with PowerPoint.",
+                "credit": "Alej27",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Circuit_diagram_of_four-power_analyzer_method_for_four-wire_three-phase_networks_(no_common_terminal).png",
+                "labelsFa": [
+                  {
+                    "en": "Circuit",
+                    "fa": "مدار"
+                  },
+                  {
+                    "en": "Battery",
+                    "fa": "باتری"
+                  },
+                  {
+                    "en": "Switch",
+                    "fa": "کلید"
+                  },
+                  {
+                    "en": "Resistor",
+                    "fa": "مقاومت"
+                  },
+                  {
+                    "en": "Series",
+                    "fa": "متوالی"
+                  },
+                  {
+                    "en": "Parallel",
+                    "fa": "موازی"
+                  }
+                ],
+                "sha1": "3c5c5059a4653b91e36a0b375ed608fab775507a",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "جریان و رسانایی",
@@ -928,7 +2061,8 @@ window.DanaFarazCourseContent =
             "example": "سیم مسی مسیر رسانا را فراهم می‌کند و روکش پلاستیکی آن از تماس مستقیم با بخش رسانا جلوگیری می‌کند.",
             "question": "چرا برای روکش سیم برق از مادهٔ عایق استفاده می‌شود؟",
             "answer": "برای کاهش خطر تماس با بخش رسانا و عبور ناخواستهٔ جریان.",
-            "answerExplanation": "جریان الکتریکی به جابه‌جایی منظم بارها در یک مسیر رسانا گفته می‌شود."
+            "answerExplanation": "جریان الکتریکی به جابه‌جایی منظم بارها در یک مسیر رسانا گفته می‌شود.",
+            "visuals": []
           }
         ],
         "example": "اگر کلید مدار باز باشد، مسیر رسانا کامل نیست و جریان برقرار نمی‌شود. با بستن کلید، مدار کامل می‌شود و مصرف‌کننده می‌تواند انرژی الکتریکی را به نور یا گرما تبدیل کند.",
@@ -957,7 +2091,105 @@ window.DanaFarazCourseContent =
             "example": "یک گیرهٔ کاغذ آهنی به آهن‌ربا جذب می‌شود، اما تکه‌ای چوب جذب نمی‌شود.",
             "question": "اگر آهن‌ربا را به دو قطعه تقسیم کنیم، آیا قطب شمال و جنوب را جدا کرده‌ایم؟",
             "answer": "خیر؛ هر قطعه دوباره دارای دو قطب خواهد بود.",
-            "answerExplanation": "آهن‌ربا ناحیه‌ای پیرامون خود ایجاد می‌کند که در آن نیروی مغناطیسی اثر دارد."
+            "answerExplanation": "آهن‌ربا ناحیه‌ای پیرامون خود ایجاد می‌کند که در آن نیروی مغناطیسی اثر دارد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s01-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s01-01.png",
+                "alt": "آهن‌ربا و قطب‌ها — Bar magnet on compass board with field lines.png",
+                "caption": "نمای تصویری مرتبط با «آهن‌ربا و قطب‌ها»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Bar magnet on compass board with field lines.png",
+                "sourceDescription": "A bar magnet resting on a compass board, an educational tool to display the shape of its magnetic field , showing how magnetic field lines are drawn. The board is covered with an array of magnetic \"compasses\" , each consisting of a magnetized steel needle in a plastic bubble which can turn freely. The compass needles turn until they are parallel to the magnetic field of the magnet at each point. It can be seen that the magnet has two locations called poles at either end at which the field is concentrated. By drawing lines which follow the direction of the compass needles (B, blue) , a field line diagram can be constructed. It shows the magnetic field emerges from the north pole of the magnet",
+                "credit": "Original version: Yzarc-pan This version: Chetvorno",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Bar_magnet_on_compass_board_with_field_lines.png",
+                "labelsFa": [
+                  {
+                    "en": "North pole",
+                    "fa": "قطب شمال"
+                  },
+                  {
+                    "en": "South pole",
+                    "fa": "قطب جنوب"
+                  },
+                  {
+                    "en": "Magnet",
+                    "fa": "آهن‌ربا"
+                  },
+                  {
+                    "en": "Compass",
+                    "fa": "قطب‌نما"
+                  }
+                ],
+                "sha1": "9b01287f8e3a9329d44874bcc4c336c30b76ac7f",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s01-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s01-02.webp",
+                "alt": "آهن‌ربا و قطب‌ها — Ironfilings cylindermagnet.svg",
+                "caption": "نمای تصویری مرتبط با «آهن‌ربا و قطب‌ها»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Ironfilings cylindermagnet.svg",
+                "sourceDescription": "Magnetic fields can be visualized with iron filings, that align along the magnetic field direction. Here the magnetic field of a homogeneously magnetized cylindrical bar magnet was accurately computed for the case of vanishing susceptibility ( μ r ≈ 1 ), and the field is shown with simulated randomly placed iron filings. The density of filings is also proportional to the field strength. The field is strongest around the magnetic poles.",
+                "credit": "Geek3",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Ironfilings_cylindermagnet.svg",
+                "labelsFa": [
+                  {
+                    "en": "North pole",
+                    "fa": "قطب شمال"
+                  },
+                  {
+                    "en": "South pole",
+                    "fa": "قطب جنوب"
+                  },
+                  {
+                    "en": "Magnet",
+                    "fa": "آهن‌ربا"
+                  },
+                  {
+                    "en": "Compass",
+                    "fa": "قطب‌نما"
+                  }
+                ],
+                "sha1": "64d3306c8548e991cc51231724e66d3499291e8d",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s01-03.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s01-03.webp",
+                "alt": "آهن‌ربا و قطب‌ها — Forces between bar magnets.svg",
+                "caption": "نمای تصویری مرتبط با «آهن‌ربا و قطب‌ها»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Forces between bar magnets.svg",
+                "sourceDescription": "Two bar magnets showing the forces between them. The forces exerted by magnets are concentrated at two locations on the magnet; the magnet's poles. The north pole (N) and south pole (S) of these bar magnets are at their ends. Like poles attract one another, while unlike poles repel. So the total force and torque of these magnets on one another is given by the 8 vectors shown. The force on the lefthand magnet is equal to the vector sum 𝐅 1 + 𝐅 2 + 𝐅 3 + 𝐅 4 while the force on the righthand one is 𝐅 5 + 𝐅 6 + 𝐅 7 + 𝐅 8 . The magnitude of each force is equal to the product of the pole strength of the two poles, divided by the square of the distance between them.",
+                "credit": "Source file: Geek3 This version: Chetvorno",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Forces_between_bar_magnets.svg",
+                "labelsFa": [
+                  {
+                    "en": "North pole",
+                    "fa": "قطب شمال"
+                  },
+                  {
+                    "en": "South pole",
+                    "fa": "قطب جنوب"
+                  },
+                  {
+                    "en": "Magnet",
+                    "fa": "آهن‌ربا"
+                  },
+                  {
+                    "en": "Compass",
+                    "fa": "قطب‌نما"
+                  }
+                ],
+                "sha1": "a34ff5a80b3966cc851511f2b9655ea3d05f116c",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "نیروی مغناطیسی",
@@ -965,7 +2197,73 @@ window.DanaFarazCourseContent =
             "example": "اگر قطب شمال یک آهن‌ربا را به قطب شمال آهن‌ربای دیگر نزدیک کنیم، دفع رخ می‌دهد.",
             "question": "کدام قطب‌ها یکدیگر را جذب می‌کنند؟",
             "answer": "قطب‌های ناهم‌نام؛ شمال و جنوب.",
-            "answerExplanation": "قطب‌های هم‌نام آهن‌رباها همدیگر را دفع و قطب‌های ناهم‌نام همدیگر را جذب می‌کنند."
+            "answerExplanation": "قطب‌های هم‌نام آهن‌رباها همدیگر را دفع و قطب‌های ناهم‌نام همدیگر را جذب می‌کنند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s02-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s02-01.webp",
+                "alt": "نیروی مغناطیسی — VFPt cylindrical magnets attracting.svg",
+                "caption": "نمای تصویری مرتبط با «نیروی مغناطیسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "VFPt cylindrical magnets attracting.svg",
+                "sourceDescription": "Magnetic field of two ideal cylindrical magnets with their axis of symmetry inside the image plane. Both magnets are aligned on their common axis in the same direction, which creates an attraction force between unlike magnetic poles.",
+                "credit": "Geek3",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:VFPt_cylindrical_magnets_attracting.svg",
+                "labelsFa": [
+                  {
+                    "en": "Magnetic force",
+                    "fa": "نیروی مغناطیسی"
+                  },
+                  {
+                    "en": "Attraction",
+                    "fa": "جاذبه"
+                  },
+                  {
+                    "en": "Repulsion",
+                    "fa": "دافعه"
+                  },
+                  {
+                    "en": "Like poles",
+                    "fa": "قطب‌های هم‌نام"
+                  }
+                ],
+                "sha1": "32c1a29d508f08a609d6778cce706f5c6cdc721e",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s02-02.jpg",
+                "alt": "نیروی مغناطیسی — Feeling magnetic repulsion.JPG",
+                "caption": "نمای تصویری مرتبط با «نیروی مغناطیسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Feeling magnetic repulsion.JPG",
+                "sourceDescription": "Like poles repel eachother (my daughter's hands)",
+                "credit": "Pieter Kuiper",
+                "license": "Public domain",
+                "licenseUrl": "",
+                "source": "https://commons.wikimedia.org/wiki/File:Feeling_magnetic_repulsion.JPG",
+                "labelsFa": [
+                  {
+                    "en": "Magnetic force",
+                    "fa": "نیروی مغناطیسی"
+                  },
+                  {
+                    "en": "Attraction",
+                    "fa": "جاذبه"
+                  },
+                  {
+                    "en": "Repulsion",
+                    "fa": "دافعه"
+                  },
+                  {
+                    "en": "Like poles",
+                    "fa": "قطب‌های هم‌نام"
+                  }
+                ],
+                "sha1": "1830d64b9103cef9ed376d335f65e78a88eb8956",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "میدان مغناطیسی",
@@ -973,7 +2271,105 @@ window.DanaFarazCourseContent =
             "example": "وقتی قطب‌نما را نزدیک آهن‌ربا می‌گذاریم، سوزن آن از راستای قبلی منحرف می‌شود.",
             "question": "قطب‌نما به چه چیزی واکنش نشان می‌دهد؟",
             "answer": "به میدان مغناطیسی.",
-            "answerExplanation": "میدان مغناطیسی ناحیه‌ای است که در آن نیروی مغناطیسی قابل مشاهده است."
+            "answerExplanation": "میدان مغناطیسی ناحیه‌ای است که در آن نیروی مغناطیسی قابل مشاهده است.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s03-01.jpg",
+                "alt": "میدان مغناطیسی — Bar-magnets-attracting-iron-filings max.jpg",
+                "caption": "نمای تصویری مرتبط با «میدان مغناطیسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Bar-magnets-attracting-iron-filings max.jpg",
+                "sourceDescription": "Magnetic field of two attracting bar magnets made visible using iron filings",
+                "credit": "MikeRun , Vera Wurmsdobler",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Bar-magnets-attracting-iron-filings_max.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Magnetic field",
+                    "fa": "میدان مغناطیسی"
+                  },
+                  {
+                    "en": "Field lines",
+                    "fa": "خطوط میدان"
+                  },
+                  {
+                    "en": "Iron filings",
+                    "fa": "براده‌های آهن"
+                  },
+                  {
+                    "en": "Compass needle",
+                    "fa": "عقربهٔ قطب‌نما"
+                  }
+                ],
+                "sha1": "7a952a5ba15e30f9452cbe398b29caaf3b0787c6",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s03-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s03-02.webp",
+                "alt": "میدان مغناطیسی — VFPt cylindermagnet field-representations.svg",
+                "caption": "نمای تصویری مرتبط با «میدان مغناطیسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "VFPt cylindermagnet field-representations.svg",
+                "sourceDescription": "Three different representations of the magnetic field of a cylindrical bar magnet. Left: Iron filings. Center: field lines. Right: compass needles. The shape and direction of the field was accurately computed in all three cases.",
+                "credit": "Geek3",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:VFPt_cylindermagnet_field-representations.svg",
+                "labelsFa": [
+                  {
+                    "en": "Magnetic field",
+                    "fa": "میدان مغناطیسی"
+                  },
+                  {
+                    "en": "Field lines",
+                    "fa": "خطوط میدان"
+                  },
+                  {
+                    "en": "Iron filings",
+                    "fa": "براده‌های آهن"
+                  },
+                  {
+                    "en": "Compass needle",
+                    "fa": "عقربهٔ قطب‌نما"
+                  }
+                ],
+                "sha1": "8440cd2562e3681f31f78f4ed94a2e64fefcc156",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s03-03.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s03-03.png",
+                "alt": "میدان مغناطیسی — Magnetic field of horseshoe magnet.png",
+                "caption": "نمای تصویری مرتبط با «میدان مغناطیسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Magnetic field of horseshoe magnet.png",
+                "sourceDescription": "Photo of magnetic field of a horseshoe magnet . The magnetic field was made visible by sprinkling a layer of iron filings on a sheet of paper laid on top of the magnet. The filings are shaped like tiny needles, and orient themselves with their long axis parallel to the magnetic field at each point. The field pattern is slightly unsymmetrical, showing the magnet's righthand pole is slightly stronger than its left. Alterations to image: Converted to greyscale, increased brightness of high value pixels to eliminate background tint, cropped image rectangular, rotated image 90° CW, used clone tool to replace box with initials 'F. E. A.' in lower left corner.",
+                "credit": "Frank Eugene Austin - image had initials 'F.E.A.' in lower left corner.",
+                "license": "Public domain",
+                "licenseUrl": "",
+                "source": "https://commons.wikimedia.org/wiki/File:Magnetic_field_of_horseshoe_magnet.png",
+                "labelsFa": [
+                  {
+                    "en": "Magnetic field",
+                    "fa": "میدان مغناطیسی"
+                  },
+                  {
+                    "en": "Field lines",
+                    "fa": "خطوط میدان"
+                  },
+                  {
+                    "en": "Iron filings",
+                    "fa": "براده‌های آهن"
+                  },
+                  {
+                    "en": "Compass needle",
+                    "fa": "عقربهٔ قطب‌نما"
+                  }
+                ],
+                "sha1": "6e0bc3cb9934dacefc9b8e538d9501ddfcbbefe6",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "کاربرد آهن‌رباها",
@@ -981,7 +2377,73 @@ window.DanaFarazCourseContent =
             "example": "در برخی زنگ‌های برقی، اثر مغناطیسی جریان برای حرکت دادن یک قطعهٔ فلزی به کار می‌رود.",
             "question": "آیا میدان مغناطیسی فقط به آهن‌ربای دائمی مربوط است؟",
             "answer": "خیر؛ جریان الکتریکی نیز می‌تواند میدان مغناطیسی ایجاد کند.",
-            "answerExplanation": "با عبور جریان از سیم‌پیچ می‌توان میدان مغناطیسی ایجاد کرد و به این ترتیب آهن‌ربای الکتریکی ساخت."
+            "answerExplanation": "با عبور جریان از سیم‌پیچ می‌توان میدان مغناطیسی ایجاد کرد و به این ترتیب آهن‌ربای الکتریکی ساخت.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s04-01.jpg",
+                "alt": "کاربرد آهن‌رباها — Model electromagnetic coil.jpg",
+                "caption": "نمای تصویری مرتبط با «کاربرد آهن‌رباها»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Model electromagnetic coil.jpg",
+                "sourceDescription": "An electromagnetic coil for use in models",
+                "credit": "Anselm Schüler",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Model_electromagnetic_coil.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Electromagnet",
+                    "fa": "آهن‌ربای الکتریکی"
+                  },
+                  {
+                    "en": "Coil",
+                    "fa": "سیم‌پیچ"
+                  },
+                  {
+                    "en": "Iron core",
+                    "fa": "هستهٔ آهنی"
+                  },
+                  {
+                    "en": "Electric bell",
+                    "fa": "زنگ برقی"
+                  }
+                ],
+                "sha1": "06d00d5c47e348d47367c1f380176c4a6cb85040",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch10-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch10-s04-02.jpg",
+                "alt": "کاربرد آهن‌رباها — Coil with ferrite core from dimmer.jpg",
+                "caption": "نمای تصویری مرتبط با «کاربرد آهن‌رباها»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Coil with ferrite core from dimmer.jpg",
+                "sourceDescription": "Coil with ferrite core from a dimmer",
+                "credit": "Pittigrilli",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Coil_with_ferrite_core_from_dimmer.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Electromagnet",
+                    "fa": "آهن‌ربای الکتریکی"
+                  },
+                  {
+                    "en": "Coil",
+                    "fa": "سیم‌پیچ"
+                  },
+                  {
+                    "en": "Iron core",
+                    "fa": "هستهٔ آهنی"
+                  },
+                  {
+                    "en": "Electric bell",
+                    "fa": "زنگ برقی"
+                  }
+                ],
+                "sha1": "ac3186024111337be8500ba734bc2344b60a5a9b",
+                "afterSentence": 2
+              }
+            ]
           }
         ],
         "example": "اگر قطب شمال یک آهن‌ربا را به قطب شمال آهن‌ربای دیگری نزدیک کنیم، آن‌ها همدیگر را دفع می‌کنند؛ اما قطب شمال و جنوب یکدیگر را جذب می‌کنند. قطب‌نما نیز جهت میدان مغناطیسی را نشان می‌دهد.",
@@ -1010,14 +2472,90 @@ window.DanaFarazCourseContent =
             "example": "سنگ نمک از کانی هالیت تشکیل شده است؛ کوارتز نیز کانی فراوانی در پوستهٔ زمین است.",
             "question": "آیا هر سنگ فقط از یک کانی ساخته شده است؟",
             "answer": "خیر؛ بسیاری از سنگ‌ها از چند کانی تشکیل شده‌اند.",
-            "answerExplanation": "کانی ماده‌ای طبیعی، جامد و دارای ترکیب شیمیایی و ساختار بلوری مشخص است."
+            "answerExplanation": "کانی ماده‌ای طبیعی، جامد و دارای ترکیب شیمیایی و ساختار بلوری مشخص است.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s01-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s01-01.jpg",
+                "alt": "کانی چیست؟ — Calcite-Quartz-282311.jpg",
+                "caption": "نمای تصویری مرتبط با «کانی چیست؟»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Calcite-Quartz-282311.jpg",
+                "sourceDescription": "Calcite , Quartz (Var.: Amethyst ) Locality: Idar-Oberstein , Hunsrück Mts, Rhineland-Palatinate , Germany ( Locality at mindat.org ) Size: 17.0 x 12.2 x 8.8 cm. This is a fine, dramatic and probably old large cabinet specimen of calcite on amethyst from the ancient workings of quartz in Idar-Oberstein, used for centuries for carving and lapidary art. Still today, the world center of the highest end of the lapidary crafts is based in Idar-Oberstein, though stone to work on is now imported from elsewhere. This is a striking and beautiful pocket in basalt of lightly hematite-tinted amethyst crystals hosting a dense cluster of glassy, colorless calcite crystals to 2.5 cm. Ex. Richard Hauck Quar",
+                "credit": "Robert M. Lavinsky",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Calcite-Quartz-282311.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Mineral",
+                    "fa": "کانی"
+                  },
+                  {
+                    "en": "Crystal",
+                    "fa": "بلور"
+                  },
+                  {
+                    "en": "Quartz",
+                    "fa": "کوارتز"
+                  },
+                  {
+                    "en": "Calcite",
+                    "fa": "کلسیت"
+                  },
+                  {
+                    "en": "Halite",
+                    "fa": "هالیت"
+                  }
+                ],
+                "sha1": "e3ca698951079d4cbac09422dfda5fabe19e7d11",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "ویژگی‌های شناسایی کانی",
             "body": "برای شناسایی کانی‌ها چند ویژگی را در کنار هم بررسی می‌کنیم. سختی مقاومت کانی در برابر خراش است؛ رنگ خاکه رنگ پودری است که از کشیدن آن روی صفحهٔ مناسب باقی می‌ماند؛ جلا چگونگی بازتاب نور از سطح کانی را نشان می‌دهد. رنگ ظاهری به‌تنهایی معیار قابل اعتمادی نیست، چون ناخالصی‌ها می‌توانند رنگ نمونه را تغییر دهند. استفاده از چند ویژگی مستقل، احتمال اشتباه در شناسایی را کاهش می‌دهد.",
             "example": "ممکن است دو نمونهٔ کانی رنگ ظاهری متفاوت داشته باشند، اما رنگ خاکه و سختی مشابهی نشان دهند.",
             "question": "برای شناسایی کانی چرا فقط به رنگ ظاهری تکیه نمی‌کنیم؟",
-            "answer": "زیرا ناخالصی‌ها می‌توانند رنگ ظاهری را تغییر دهند و چند ویژگی باید هم‌زمان بررسی شود."
+            "answer": "زیرا ناخالصی‌ها می‌توانند رنگ ظاهری را تغییر دهند و چند ویژگی باید هم‌زمان بررسی شود.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s02-01.jpg",
+                "alt": "ویژگی‌های شناسایی کانی — Mineral 6.jpg",
+                "caption": "نمای تصویری مرتبط با «ویژگی‌های شناسایی کانی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Mineral 6.jpg",
+                "sourceDescription": "Subject-Initiative of Free knowledge club,periyar university Google Lens AI overview Confirm AI answers independently if possible This is a raw blue Kyanite specimen featuring long, bladed crystals and significant matrix inclusions. It has been labeled \"M36,\" likely for identification in a collection or sale. Kyanite is valued for its unique anisotropic properties, meaning its hardness varies depending on the crystal direction.",
+                "credit": "கவிக்குமார் ப",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Mineral_6.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Luster",
+                    "fa": "جلا"
+                  },
+                  {
+                    "en": "Cleavage",
+                    "fa": "رخ"
+                  },
+                  {
+                    "en": "Fracture",
+                    "fa": "شکستگی"
+                  },
+                  {
+                    "en": "Streak",
+                    "fa": "رنگ خاکه"
+                  },
+                  {
+                    "en": "Density",
+                    "fa": "چگالی"
+                  }
+                ],
+                "sha1": "259f69674b794ab0838f51ac159502e43a040248",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "سختی و رنگ خاکه",
@@ -1025,7 +2563,41 @@ window.DanaFarazCourseContent =
             "example": "اگر کانی A بتواند روی کانی B خراش ایجاد کند، سختی A از B بیشتر است.",
             "question": "اگر یک کانی روی کانی دیگر خراش ایجاد کند، کدام سخت‌تر است؟",
             "answer": "کانی‌ای که خراش ایجاد کرده است.",
-            "answerExplanation": "سختی کانی را با توانایی آن در خراش دادن یا خراشیده شدن مقایسه می‌کنیم."
+            "answerExplanation": "سختی کانی را با توانایی آن در خراش دادن یا خراشیده شدن مقایسه می‌کنیم.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s03-01.jpg",
+                "alt": "سختی و رنگ خاکه — Calcite-fluorite mineralization in limestone (Columbus Limestone, Middle Devonian; Kelleys Island, Lake Erie, Ohio, USA) 7 (48541499291).jpg",
+                "caption": "نمای تصویری مرتبط با «سختی و رنگ خاکه»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Calcite-fluorite mineralization in limestone (Columbus Limestone, Middle Devonian; Kelleys Island, Lake Erie, Ohio, USA) 7 (48541499291).jpg",
+                "sourceDescription": "Coarsely-crystalline calcite and fluorite in limestone in the Devonian of Ohio, USA. Whitish = calcite (CaCO3) Purplish = fluorite (CaF2) Grayish = limestone matrix Calcium is a common mineral composed of calcium carbonate, CaCO3. It has a nonmetallic luster, is commonly clear to white to yellowish to grayish, has a white streak, a hardness of 3 on the Mohs Hardness Scale, forms hexagonal crystals, and has rhombohedral cleavage. The most diagnostic physical property of calcite is bubbling in acid. The purplish areas are fluorite, which is a halide mineral composed of calcium fluoride, CaF2. Fluorite has a nonmetallic luster and varies in color from clear to purple, bluish, greenish, yellowis",
+                "credit": "James St. John",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Calcite-fluorite_mineralization_in_limestone_(Columbus_Limestone,_Middle_Devonian;_Kelleys_Island,_Lake_Erie,_Ohio,_USA)_7_(48541499291).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Hardness",
+                    "fa": "سختی"
+                  },
+                  {
+                    "en": "Mohs scale",
+                    "fa": "مقیاس موس"
+                  },
+                  {
+                    "en": "Scratch test",
+                    "fa": "آزمون خراش"
+                  },
+                  {
+                    "en": "Streak plate",
+                    "fa": "صفحهٔ رنگ خاکه"
+                  }
+                ],
+                "sha1": "70e83cb875aebf9e4ef43baf12e69ff4e2e0bb51",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "کاربرد کانی‌ها",
@@ -1033,7 +2605,41 @@ window.DanaFarazCourseContent =
             "example": "کوارتز در برخی ابزارهای الکترونیکی و شیشه‌سازی کاربرد دارد؛ سنگ گچ نیز در تولید گچ ساختمانی مصرف می‌شود.",
             "question": "در انتخاب کانی برای یک کاربرد صنعتی، چه چیزهایی مهم‌اند؟",
             "answer": "ویژگی‌های کانی، فراوانی، هزینهٔ استخراج و پیامدهای محیطی.",
-            "answerExplanation": "کانی‌ها به دلیل ویژگی‌های فیزیکی و شیمیایی متفاوت، در کاربردهای گوناگون استفاده می‌شوند."
+            "answerExplanation": "کانی‌ها به دلیل ویژگی‌های فیزیکی و شیمیایی متفاوت، در کاربردهای گوناگون استفاده می‌شوند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s04-01.jpg",
+                "alt": "کاربرد کانی‌ها — Gypsum-Quartz-40046.jpg",
+                "caption": "نمای تصویری مرتبط با «کاربرد کانی‌ها»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Gypsum-Quartz-40046.jpg",
+                "sourceDescription": "Gypsum (Var.: Gypsum ), Quartz Locality: Camp Bird Mine , Ouray , Sneffels District (Mount Sneffels District), Ouray County , Colorado , USA ( Locality at mindat.org ) Sitting on drusy white quartz is a lustrous, well formed, doubly terminated, transparent, crystal of gypsum which is 7 cm in length. It is doubly-terminated and stands out very nicely from the matrix, making it an exceptional example for the locality! I mean, whoever bought a selenite specimen from Ouray for the SELENITE itself, before?! Normally its just associated with a more desirable mineral but here it IS the focal point. There is minor edge bruising, but it is insignificant. 7.8 x 6.4 x 2.1 cm",
+                "credit": "Robert M. Lavinsky",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Gypsum-Quartz-40046.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Ore",
+                    "fa": "سنگ معدن"
+                  },
+                  {
+                    "en": "Graphite",
+                    "fa": "گرافیت"
+                  },
+                  {
+                    "en": "Gypsum",
+                    "fa": "سنگ گچ"
+                  },
+                  {
+                    "en": "Quartz",
+                    "fa": "کوارتز"
+                  }
+                ],
+                "sha1": "5d6d9d84187d667fe10d7805c039a3d2679af308",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "برای بررسی سختی دو کانی، می‌توان دید کدام‌یک روی دیگری خراش ایجاد می‌کند. رنگ خاکه نیز گاهی از رنگ ظاهری دقیق‌تر است؛ بنابراین چند ویژگی باید کنار هم بررسی شوند.",
@@ -1062,14 +2668,125 @@ window.DanaFarazCourseContent =
             "example": "گرانیت نمونه‌ای از سنگ آذرین است؛ ماسه‌سنگ رسوبی و مرمر نمونه‌ای از سنگ دگرگونی است.",
             "question": "سنگ آذرین چگونه تشکیل می‌شود؟",
             "answer": "از سرد شدن و جامد شدن مواد مذاب.",
-            "answerExplanation": "سنگ‌ها از یک یا چند کانی تشکیل می‌شوند و بر اساس فرایند تشکیل به سه گروه اصلی تقسیم می‌شوند."
+            "answerExplanation": "سنگ‌ها از یک یا چند کانی تشکیل می‌شوند و بر اساس فرایند تشکیل به سه گروه اصلی تقسیم می‌شوند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s01-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s01-01.jpg",
+                "alt": "سنگ آذرین — Igneous dike.jpg",
+                "caption": "نمای تصویری مرتبط با «سنگ آذرین»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Igneous dike.jpg",
+                "sourceDescription": "(cut slice) Igneous dikes are planar to irregularly-planar igneous intrusions that cut across country rocks. They can be thin or extremely thick & they can be vertical or obliquely-oriented. The pictures in this photo album (see link below) show dikes of various lithologies: granite, pegmatite, aplite, andesite, basalt/diabase, lamprophyre, clinopyroxene-garnet-oligoclase granulite, minette, rhyolite. In this case, the igneous dike is composed of granite, a felsic, phaneritic, intrusive igneous rock dominated by the minerals quartz and potassium feldspar. Locality: unrecorded",
+                "credit": "James St. John",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Igneous_dike.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Igneous rock",
+                    "fa": "سنگ آذرین"
+                  },
+                  {
+                    "en": "Magma",
+                    "fa": "ماگما"
+                  },
+                  {
+                    "en": "Lava",
+                    "fa": "گدازه"
+                  },
+                  {
+                    "en": "Granite",
+                    "fa": "گرانیت"
+                  },
+                  {
+                    "en": "Basalt",
+                    "fa": "بازالت"
+                  }
+                ],
+                "sha1": "1e33d49bb47b41ed9096a1379dbb637e9fb67274",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s01-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s01-02.jpg",
+                "alt": "سنگ آذرین — Gabbro – The Dark Igneous Rock.jpg",
+                "caption": "نمای تصویری مرتبط با «سنگ آذرین»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Gabbro – The Dark Igneous Rock.jpg",
+                "sourceDescription": "Gabbro is a coarse-grained intrusive igneous rock composed mainly of pyroxene, plagioclase feldspar, and sometimes small amounts of olivine and amphibole. It forms when magma cools slowly deep beneath the Earth’s surface, allowing large crystals to develop. Gabbro is typically dark-colored, dense, and hard, making it suitable for construction, road building, and decorative stone. Its texture and mineral composition distinguish it from lighter igneous rocks like granite, and it is the plutonic equivalent of basalt.",
+                "credit": "Anushka10patel",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Gabbro_%E2%80%93_The_Dark_Igneous_Rock.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Igneous rock",
+                    "fa": "سنگ آذرین"
+                  },
+                  {
+                    "en": "Magma",
+                    "fa": "ماگما"
+                  },
+                  {
+                    "en": "Lava",
+                    "fa": "گدازه"
+                  },
+                  {
+                    "en": "Granite",
+                    "fa": "گرانیت"
+                  },
+                  {
+                    "en": "Basalt",
+                    "fa": "بازالت"
+                  }
+                ],
+                "sha1": "8afc63c228af5800b8995cda513515fa91b2626c",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s01-03.jpg",
+                "alt": "سنگ آذرین — A granite pluton with a soapstone inclusion.jpg",
+                "caption": "نمای تصویری مرتبط با «سنگ آذرین»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "A granite pluton with a soapstone inclusion.jpg",
+                "sourceDescription": "A granite pluton can carry a flotilla of rafted rocks. On this oceanside granite islet are many types of rock xenoliths of all shapes and sizes, from fresh-looking to nearly absorbed. Some are angular basalt boulders, this one is 3 ft or 1 m across.",
+                "credit": "Mike Beauregard from Nunavut, Canada",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:A_granite_pluton_with_a_soapstone_inclusion.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Igneous rock",
+                    "fa": "سنگ آذرین"
+                  },
+                  {
+                    "en": "Magma",
+                    "fa": "ماگما"
+                  },
+                  {
+                    "en": "Lava",
+                    "fa": "گدازه"
+                  },
+                  {
+                    "en": "Granite",
+                    "fa": "گرانیت"
+                  },
+                  {
+                    "en": "Basalt",
+                    "fa": "بازالت"
+                  }
+                ],
+                "sha1": "209aaaa2fd09de10b68f1104fe3a05671b1d14e0",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "سنگ رسوبی",
             "body": "سنگ آذرین درونی هنگامی تشکیل می‌شود که مواد مذاب درون زمین آهسته سرد شوند؛ در این حالت بلورها فرصت رشد بیشتری دارند. سنگ آذرین بیرونی از سرد شدن سریع مواد مذاب در سطح یا نزدیکی سطح زمین شکل می‌گیرد و معمولاً بلورهای ریزتری دارد. اندازه و بافت بلورها سرنخی دربارهٔ سرعت سرد شدن است. این تفاوت نشان می‌دهد شرایط تشکیل چگونه ظاهر سنگ را تغییر می‌دهد.",
             "example": "گرانیت معمولاً بلورهای قابل مشاهده دارد، درحالی‌که بازالت اغلب دانه‌های ریزتری دارد.",
             "question": "چرا سنگ آذرین درونی معمولاً بلورهای درشت‌تری دارد؟",
-            "answer": "زیرا مواد مذاب آهسته‌تر سرد می‌شوند و بلورها زمان بیشتری برای رشد دارند."
+            "answer": "زیرا مواد مذاب آهسته‌تر سرد می‌شوند و بلورها زمان بیشتری برای رشد دارند.",
+            "visuals": []
           },
           {
             "title": "سنگ دگرگونی",
@@ -1077,7 +2794,117 @@ window.DanaFarazCourseContent =
             "example": "ماسه‌سنگ از دانه‌های ماسه‌ای تشکیل می‌شود که در طول زمان به هم پیوند می‌خورند.",
             "question": "وجود لایه‌ها در بعضی سنگ‌ها می‌تواند نشانهٔ کدام گروه باشد؟",
             "answer": "سنگ‌های رسوبی.",
-            "answerExplanation": "سنگ‌های رسوبی از انباشته شدن رسوبات در لایه‌ها و سپس فشرده شدن و به‌هم‌پیوستن آن‌ها به وجود می‌آیند."
+            "answerExplanation": "سنگ‌های رسوبی از انباشته شدن رسوبات در لایه‌ها و سپس فشرده شدن و به‌هم‌پیوستن آن‌ها به وجود می‌آیند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s03-01.jpg",
+                "alt": "سنگ دگرگونی — Metamorphic Rock in 2025.jpg",
+                "caption": "نمای تصویری مرتبط با «سنگ دگرگونی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Metamorphic Rock in 2025.jpg",
+                "sourceDescription": "Metamorphic rocks are formed when existing rocks ,igneous, sedimentary, or even older metamorphic rocks undergo intense heat and pressure deep within the Earth. This process, called metamorphism, changes their mineral structure without melting them completely. Historically, metamorphic rocks such as marble, slate, and schist have been used in ancient temples, sculptures, tools, and early construction due to their durability and beauty. Today, they remain essential in modern life: marble is used in architecture, flooring, and art; slate is popular for roofing tiles, chalkboards, and decorative tiles; and quartzite and gneiss are used in countertops, road construction, and landscaping. These r",
+                "credit": "Anushka10patel",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Metamorphic_Rock_in_2025.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Metamorphic rock",
+                    "fa": "سنگ دگرگونی"
+                  },
+                  {
+                    "en": "Heat",
+                    "fa": "گرما"
+                  },
+                  {
+                    "en": "Pressure",
+                    "fa": "فشار"
+                  },
+                  {
+                    "en": "Marble",
+                    "fa": "مرمر"
+                  },
+                  {
+                    "en": "Slate",
+                    "fa": "سنگ لوح"
+                  }
+                ],
+                "sha1": "41dce8f207665f730a3ba88cdcf6fbf6eb0d2adb",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s03-02.jpg",
+                "alt": "سنگ دگرگونی — Statuarietto White Marble (Apuan Marble Formation, Tertiary metamorphism of Jurassic limestones; Carrara region, Italy) 6 (40899027645).jpg",
+                "caption": "نمای تصویری مرتبط با «سنگ دگرگونی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Statuarietto White Marble (Apuan Marble Formation, Tertiary metamorphism of Jurassic limestones; Carrara region, Italy) 6 (40899027645).jpg",
+                "sourceDescription": "\"Statuarietto White Marble\" - marble from the Tertiary of Italy. In the commercial decorative stone trade, “marble” is used to refer to a wide variety of relatively soft rocks (H = 3 to 5) that will take a fine polish. These include true marbles and rocks that aren’t marbles, such as limestones, tectonic breccias, and serpentinites. The true marbles are calcitic, crystalline-textured metamorphic rocks. They form by intermediate- to high-grade metamorphism of limestones. They have been used for millennia as building and monument stones (e.g., ancient Greek & Roman archaeological sites and Michelangelo’s sculptures). \"Statuarietto White Marble\" is a finely-crystalline, white Italian marble wit",
+                "credit": "James St. John",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Statuarietto_White_Marble_(Apuan_Marble_Formation,_Tertiary_metamorphism_of_Jurassic_limestones;_Carrara_region,_Italy)_6_(40899027645).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Metamorphic rock",
+                    "fa": "سنگ دگرگونی"
+                  },
+                  {
+                    "en": "Heat",
+                    "fa": "گرما"
+                  },
+                  {
+                    "en": "Pressure",
+                    "fa": "فشار"
+                  },
+                  {
+                    "en": "Marble",
+                    "fa": "مرمر"
+                  },
+                  {
+                    "en": "Slate",
+                    "fa": "سنگ لوح"
+                  }
+                ],
+                "sha1": "e90a4a420729cb04d1df42ed66b52815cba6fa74",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s03-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s03-03.jpg",
+                "alt": "سنگ دگرگونی — Perpignan Cathedral second building inscription 1324.jpg",
+                "caption": "نمای تصویری مرتبط با «سنگ دگرگونی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Perpignan Cathedral second building inscription 1324.jpg",
+                "sourceDescription": "Second marble building incription \"LAPIS II\" (1324) in Perpignan Cathedral Ministère de la Culture (France): Base Mémoire: AP66W02908",
+                "credit": "Palauenc05",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Perpignan_Cathedral_second_building_inscription_1324.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Metamorphic rock",
+                    "fa": "سنگ دگرگونی"
+                  },
+                  {
+                    "en": "Heat",
+                    "fa": "گرما"
+                  },
+                  {
+                    "en": "Pressure",
+                    "fa": "فشار"
+                  },
+                  {
+                    "en": "Marble",
+                    "fa": "مرمر"
+                  },
+                  {
+                    "en": "Slate",
+                    "fa": "سنگ لوح"
+                  }
+                ],
+                "sha1": "81e4d5a58039fbf2b515c439f985dcbda3e72f97",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "چرخهٔ سنگ",
@@ -1085,7 +2912,8 @@ window.DanaFarazCourseContent =
             "example": "سنگ آهک می‌تواند در اثر گرما و فشار به مرمر تبدیل شود.",
             "question": "آیا تبدیل یک سنگ به گروه دیگر فقط یک مسیر ثابت دارد؟",
             "answer": "خیر؛ مسیرهای گوناگونی در چرخهٔ سنگ وجود دارد.",
-            "answerExplanation": "سنگ دگرگونی زمانی ایجاد می‌شود که سنگ‌های قبلی در اثر گرما، فشار یا سیالات فعال درون زمین تغییر کنند، بدون آنکه به طور کامل ذوب شوند."
+            "answerExplanation": "سنگ دگرگونی زمانی ایجاد می‌شود که سنگ‌های قبلی در اثر گرما، فشار یا سیالات فعال درون زمین تغییر کنند، بدون آنکه به طور کامل ذوب شوند.",
+            "visuals": []
           }
         ],
         "example": "گرانیت نمونه‌ای از سنگ آذرین است که از سرد شدن مواد مذاب درون زمین تشکیل می‌شود؛ ماسه‌سنگ سنگی رسوبی است؛ و مرمر می‌تواند از دگرگونی سنگ آهک به وجود آید.",
@@ -1114,14 +2942,49 @@ window.DanaFarazCourseContent =
             "example": "آب وارد شکاف سنگ می‌شود؛ هنگام یخ زدن منبسط می‌شود و می‌تواند شکاف را بزرگ‌تر کند.",
             "question": "در هوازدگی فیزیکی آیا الزاماً مادهٔ تازه‌ای تولید می‌شود؟",
             "answer": "خیر؛ بیشتر اندازه و شکل سنگ تغییر می‌کند.",
-            "answerExplanation": "هوازدگی فیزیکی به خرد شدن سنگ به قطعه‌های کوچک‌تر بدون تغییر اساسی ترکیب شیمیایی آن گفته می‌شود."
+            "answerExplanation": "هوازدگی فیزیکی به خرد شدن سنگ به قطعه‌های کوچک‌تر بدون تغییر اساسی ترکیب شیمیایی آن گفته می‌شود.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s01-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s01-01.jpg",
+                "alt": "هوازدگی فیزیکی — Iceland weathering (39083969255).jpg",
+                "caption": "نمای تصویری مرتبط با «هوازدگی فیزیکی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Iceland weathering (39083969255).jpg",
+                "sourceDescription": "The power of physical weathering in iceland. Image credit to Bridget Wade",
+                "credit": "UCL Mathematical & Physical Sciences from London, UK",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Iceland_weathering_(39083969255).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Physical weathering",
+                    "fa": "هوازدگی فیزیکی"
+                  },
+                  {
+                    "en": "Freeze-thaw",
+                    "fa": "یخ‌زدن و ذوب"
+                  },
+                  {
+                    "en": "Crack",
+                    "fa": "ترک"
+                  },
+                  {
+                    "en": "Expansion",
+                    "fa": "انبساط"
+                  }
+                ],
+                "sha1": "614debe017fc7027cf6d1a790421b2e1aa508106",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "هوازدگی شیمیایی",
             "body": "هوازدگی شیمیایی زمانی رخ می‌دهد که مواد سازندهٔ سنگ با آب، اکسیژن یا مواد دیگر واکنش دهند و ترکیب شیمیایی آن‌ها تغییر کند. آب باران می‌تواند برخی کانی‌ها را حل کند یا با آن‌ها واکنش دهد. در محیط‌های مرطوب، بعضی واکنش‌ها سریع‌تر پیش می‌روند. تغییر رنگ برخی سنگ‌ها یا حل شدن مواد معدنی در آب می‌تواند نشانه‌هایی از این نوع هوازدگی باشد.",
             "example": "زنگ زدن مواد آهن‌دار در حضور آب و اکسیژن نمونه‌ای از تغییر شیمیایی است؛ برخی کانی‌ها نیز در آب اسیدی حل می‌شوند.",
             "question": "تفاوت اصلی هوازدگی شیمیایی با فیزیکی چیست؟",
-            "answer": "در شیمیایی ترکیب ماده تغییر می‌کند؛ در فیزیکی عمدتاً اندازه و شکل تغییر می‌کند."
+            "answer": "در شیمیایی ترکیب ماده تغییر می‌کند؛ در فیزیکی عمدتاً اندازه و شکل تغییر می‌کند.",
+            "visuals": []
           },
           {
             "title": "هوازدگی زیستی",
@@ -1129,7 +2992,8 @@ window.DanaFarazCourseContent =
             "example": "ریشهٔ درختی که در شکاف سنگ رشد می‌کند، می‌تواند به مرور شکاف را بزرگ‌تر کند.",
             "question": "هوازدگی زیستی فقط به تغییر شیمیایی مربوط است؟",
             "answer": "خیر؛ ریشه می‌تواند اثر مکانیکی و فیزیکی هم داشته باشد.",
-            "answerExplanation": "ریشهٔ گیاهان هنگام رشد در شکاف سنگ فشار وارد می‌کند و به خرد شدن آن کمک می‌کند؛"
+            "answerExplanation": "ریشهٔ گیاهان هنگام رشد در شکاف سنگ فشار وارد می‌کند و به خرد شدن آن کمک می‌کند؛",
+            "visuals": []
           },
           {
             "title": "عوامل مؤثر بر هوازدگی",
@@ -1137,7 +3001,45 @@ window.DanaFarazCourseContent =
             "example": "ترک خوردن سنگ بر اثر یخ‌زدن آب هوازدگی است؛ حمل ذرات خردشده با رودخانه فرسایش است.",
             "question": "اگر ذرات سنگ از دامنه با جریان آب به پایین‌دست منتقل شوند، چه فرایندی رخ داده است؟",
             "answer": "فرسایش، زیرا مواد جابه‌جا شده‌اند.",
-            "answerExplanation": "شدت هوازدگی به نوع سنگ، آب‌وهوا، مقدار رطوبت، تغییر دما، پوشش گیاهی و زمان بستگی دارد."
+            "answerExplanation": "شدت هوازدگی به نوع سنگ، آب‌وهوا، مقدار رطوبت، تغییر دما، پوشش گیاهی و زمان بستگی دارد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s04-01.jpg",
+                "alt": "عوامل مؤثر بر هوازدگی — River is dying.jpg",
+                "caption": "نمای تصویری مرتبط با «عوامل مؤثر بر هوازدگی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "River is dying.jpg",
+                "sourceDescription": "Climate Change, Deforestation, Upstream Dams and Diversion, Urbanization, Population Pressure are the most acute reason behind the dying situation of a mighty river like Padma. Changes in weather patterns and shifting precipitation regimes have led to reduced rainfall and altered river flow. These changes disrupt the natural balance of water in the river. Unregulated deforestation along the river basin has resulted in soil erosion, siltation, and reduced groundwater recharge. This, in turn, impacts the river's ability to maintain a healthy water flow. Construction of dams and diversion of water for various purposes upstream significantly reduces the water reaching downstream areas, including",
+                "credit": "Asker Ibne Firoz",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:River_is_dying.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Climate",
+                    "fa": "آب‌وهوا"
+                  },
+                  {
+                    "en": "Rainfall",
+                    "fa": "بارندگی"
+                  },
+                  {
+                    "en": "Temperature",
+                    "fa": "دما"
+                  },
+                  {
+                    "en": "Rock composition",
+                    "fa": "ترکیب سنگ"
+                  },
+                  {
+                    "en": "Vegetation",
+                    "fa": "پوشش گیاهی"
+                  }
+                ],
+                "sha1": "91d0f607c7cb83306105542c6203cc8de1040319",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "ترک خوردن سنگ بر اثر یخ‌زدن آب در شکاف آن نمونه‌ای از هوازدگی فیزیکی است. زنگ‌زدن یا واکنش بعضی کانی‌ها با آب و هوا نمونه‌ای از تغییر شیمیایی است؛ انتقال ذرات به وسیلهٔ رودخانه فرسایش نام دارد.",
@@ -1166,7 +3068,8 @@ window.DanaFarazCourseContent =
             "example": "نور چراغ‌قوه در هوای نسبتاً یکنواخت در راستای مستقیم حرکت می‌کند و با قرار گرفتن جسم کدر مسیر آن مسدود می‌شود.",
             "question": "برای دیدن یک جسم غیرنورانی، چه چیزی لازم است؟",
             "answer": "نور باید از جسم بازتاب شود و به چشم برسد.",
-            "answerExplanation": "نور در محیط شفاف و یکنواخت در مسیر مستقیم منتشر می‌شود."
+            "answerExplanation": "نور در محیط شفاف و یکنواخت در مسیر مستقیم منتشر می‌شود.",
+            "visuals": []
           },
           {
             "title": "بازتاب نور",
@@ -1174,7 +3077,8 @@ window.DanaFarazCourseContent =
             "example": "در آینهٔ صاف، پرتو تابش با زاویهٔ ۳۰ درجه نسبت به خط عمود، با همان زاویه بازتاب می‌شود.",
             "question": "زاویهٔ تابش نسبت به چه خطی اندازه‌گیری می‌شود؟",
             "answer": "نسبت به خط عمود بر سطح در نقطهٔ برخورد.",
-            "answerExplanation": "بازتاب زمانی رخ می‌دهد که نور به سطحی برخورد کند و به محیط بازگردد."
+            "answerExplanation": "بازتاب زمانی رخ می‌دهد که نور به سطحی برخورد کند و به محیط بازگردد.",
+            "visuals": []
           },
           {
             "title": "سایه و نیم‌سایه",
@@ -1182,7 +3086,117 @@ window.DanaFarazCourseContent =
             "example": "اگر دست را به چراغ‌قوه نزدیک‌تر کنیم و پرده ثابت باشد، سایهٔ دست معمولاً بزرگ‌تر دیده می‌شود.",
             "question": "نیم‌سایه در چه شرایطی تشکیل می‌شود؟",
             "answer": "وقتی منبع نور گسترده باشد و تنها بخشی از آن توسط جسم مسدود شود.",
-            "answerExplanation": "سایه وقتی تشکیل می‌شود که جسم کدر بخشی از مسیر نور را مسدود کند."
+            "answerExplanation": "سایه وقتی تشکیل می‌شود که جسم کدر بخشی از مسیر نور را مسدود کند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s03-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s03-01.png",
+                "alt": "سایه و نیم‌سایه — Diagram of umbra, penumbra & antumbra ml.png",
+                "caption": "نمای تصویری مرتبط با «سایه و نیم‌سایه»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Diagram of umbra, penumbra & antumbra ml.png",
+                "sourceDescription": "Diagram of umbra, penumbra and antumbra in a two-body system.",
+                "credit": "Qarnos",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Diagram_of_umbra,_penumbra_%26_antumbra_ml.png",
+                "labelsFa": [
+                  {
+                    "en": "Shadow",
+                    "fa": "سایه"
+                  },
+                  {
+                    "en": "Umbra",
+                    "fa": "سایهٔ کامل"
+                  },
+                  {
+                    "en": "Penumbra",
+                    "fa": "نیم‌سایه"
+                  },
+                  {
+                    "en": "Light source",
+                    "fa": "چشمهٔ نور"
+                  },
+                  {
+                    "en": "Screen",
+                    "fa": "پرده"
+                  }
+                ],
+                "sha1": "9d942777036914aafc4bf90c15c7c4eb91134d91",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s03-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s03-02.webp",
+                "alt": "سایه و نیم‌سایه — Total Solar Eclipse Graphics En 01.svg",
+                "caption": "نمای تصویری مرتبط با «سایه و نیم‌سایه»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Total Solar Eclipse Graphics En 01.svg",
+                "sourceDescription": "Graphical representation of the Total en:Solar Eclipse - A total solar eclipse occurs when a portion of the Earth is engulfed in a shadow cast by the Moon which fully blocks (\"occult\") sunlight",
+                "credit": "Sanu N",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Total_Solar_Eclipse_Graphics_En_01.svg",
+                "labelsFa": [
+                  {
+                    "en": "Shadow",
+                    "fa": "سایه"
+                  },
+                  {
+                    "en": "Umbra",
+                    "fa": "سایهٔ کامل"
+                  },
+                  {
+                    "en": "Penumbra",
+                    "fa": "نیم‌سایه"
+                  },
+                  {
+                    "en": "Light source",
+                    "fa": "چشمهٔ نور"
+                  },
+                  {
+                    "en": "Screen",
+                    "fa": "پرده"
+                  }
+                ],
+                "sha1": "f722d9cad7e82c5162c1b07b5b4034ae9eca1fe2",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s03-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s03-03.jpg",
+                "alt": "سایه و نیم‌سایه — Lightsprint-Penumbra-shadows.jpg",
+                "caption": "نمای تصویری مرتبط با «سایه و نیم‌سایه»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Lightsprint-Penumbra-shadows.jpg",
+                "sourceDescription": "Example of Penumbra Shadows in Computer Graphics",
+                "credit": "screenshot of middleware developed by Štěpán Hrbek, who is also the author of this image. I have his agreement to use this image in all Wikipedias",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Lightsprint-Penumbra-shadows.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Shadow",
+                    "fa": "سایه"
+                  },
+                  {
+                    "en": "Umbra",
+                    "fa": "سایهٔ کامل"
+                  },
+                  {
+                    "en": "Penumbra",
+                    "fa": "نیم‌سایه"
+                  },
+                  {
+                    "en": "Light source",
+                    "fa": "چشمهٔ نور"
+                  },
+                  {
+                    "en": "Screen",
+                    "fa": "پرده"
+                  }
+                ],
+                "sha1": "552a77cba05e12405d3cec4b666c2b53d57d9c55",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "تشکیل تصویر",
@@ -1190,7 +3204,8 @@ window.DanaFarazCourseContent =
             "example": "اگر جسمی ۲۰ سانتی‌متر جلوی آینه باشد، تصویر آن ۲۰ سانتی‌متر پشت آینه قرار می‌گیرد.",
             "question": "تصویر آینهٔ تخت مستقیم است یا وارونه؟",
             "answer": "مستقیم است و اندازهٔ آن با جسم برابر است.",
-            "answerExplanation": "در آینهٔ تخت، تصویر مجازی، مستقیم و هم‌اندازهٔ جسم است."
+            "answerExplanation": "در آینهٔ تخت، تصویر مجازی، مستقیم و هم‌اندازهٔ جسم است.",
+            "visuals": []
           }
         ],
         "example": "اگر جسمی کدر میان منبع نور و پرده قرار گیرد، مسیر مستقیم پرتوها را مسدود می‌کند و سایه تشکیل می‌شود. در آینهٔ تخت، تصویر مستقیم و هم‌اندازهٔ جسم است و فاصلهٔ آن تا آینه با فاصلهٔ جسم برابر است.",
@@ -1219,7 +3234,105 @@ window.DanaFarazCourseContent =
             "example": "نی‌ای که در لیوان آب قرار دارد از کنار ظرف خمیده به نظر می‌رسد؛ این ظاهر به شکست نور مربوط است.",
             "question": "اگر نور عمود بر مرز دو محیط بتابد، آیا جهت آن تغییر می‌کند؟",
             "answer": "خیر؛ در تابش عمودی، مسیر تغییر جهت نمی‌دهد.",
-            "answerExplanation": "شکست نور زمانی رخ می‌دهد که نور از یک محیط شفاف به محیط شفاف دیگری وارد شود و سرعت انتشارش تغییر کند؛"
+            "answerExplanation": "شکست نور زمانی رخ می‌دهد که نور از یک محیط شفاف به محیط شفاف دیگری وارد شود و سرعت انتشارش تغییر کند؛",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s01-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s01-01.jpg",
+                "alt": "شکست نور — Refraction of light at a prism. Wellcome M0010893.jpg",
+                "caption": "نمای تصویری مرتبط با «شکست نور»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Refraction of light at a prism. Wellcome M0010893.jpg",
+                "sourceDescription": "Refraction of light at a prism. Rare Books Keywords: Physics; Isaac Newton; Optics",
+                "credit": "https://wellcomeimages.org/indexplus/obf_images/73/61/4de234ba5959d86eb2a5ac261fa4.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0010893.html Wellcome Collection gallery (2018-04-01): https://wellcomecollection.org/works/pe2mhxxs CC-BY-4.0",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Refraction_of_light_at_a_prism._Wellcome_M0010893.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Refraction",
+                    "fa": "شکست نور"
+                  },
+                  {
+                    "en": "Incident ray",
+                    "fa": "پرتو تابش"
+                  },
+                  {
+                    "en": "Refracted ray",
+                    "fa": "پرتو شکسته"
+                  },
+                  {
+                    "en": "Boundary",
+                    "fa": "مرز دو محیط"
+                  }
+                ],
+                "sha1": "324c4aa2a1ed88ff5d9d7ae7b6e068c7cdec310b",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s01-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s01-02.jpg",
+                "alt": "شکست نور — Prism Refraction.jpg",
+                "caption": "نمای تصویری مرتبط با «شکست نور»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Prism Refraction.jpg",
+                "sourceDescription": "Refraction of 532nm laser light through prism.",
+                "credit": "dgdean",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Prism_Refraction.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Refraction",
+                    "fa": "شکست نور"
+                  },
+                  {
+                    "en": "Incident ray",
+                    "fa": "پرتو تابش"
+                  },
+                  {
+                    "en": "Refracted ray",
+                    "fa": "پرتو شکسته"
+                  },
+                  {
+                    "en": "Boundary",
+                    "fa": "مرز دو محیط"
+                  }
+                ],
+                "sha1": "d1b95c0fa9b2ddf63d4c2b38a5a4ec6c01fd6eb6",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s01-03.jpg",
+                "alt": "شکست نور — Refraction at a prism. Wellcome M0010894.jpg",
+                "caption": "نمای تصویری مرتبط با «شکست نور»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Refraction at a prism. Wellcome M0010894.jpg",
+                "sourceDescription": "The light spectrum produced by refraction at a prism. Rare Books Keywords: Physics; Isaac Newton; Optics",
+                "credit": "https://wellcomeimages.org/indexplus/obf_images/c3/96/cc3c17efc75a5a62420d614df220.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0010894.html Wellcome Collection gallery (2018-04-01): https://wellcomecollection.org/works/ycz7bwzj CC-BY-4.0",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Refraction_at_a_prism._Wellcome_M0010894.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Refraction",
+                    "fa": "شکست نور"
+                  },
+                  {
+                    "en": "Incident ray",
+                    "fa": "پرتو تابش"
+                  },
+                  {
+                    "en": "Refracted ray",
+                    "fa": "پرتو شکسته"
+                  },
+                  {
+                    "en": "Boundary",
+                    "fa": "مرز دو محیط"
+                  }
+                ],
+                "sha1": "f2b948c489b09c15c55822539b4c2f6faf26a9fc",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "تغییر مسیر پرتو",
@@ -1227,7 +3340,73 @@ window.DanaFarazCourseContent =
             "example": "نور از هوا وارد شیشه می‌شود و معمولاً به خط عمود نزدیک‌تر می‌شود.",
             "question": "هنگام ورود نور به محیط کندتر، پرتو نسبت به خط عمود چه می‌کند؟",
             "answer": "به خط عمود نزدیک‌تر می‌شود.",
-            "answerExplanation": "وقتی نور وارد محیطی می‌شود که در آن کندتر حرکت می‌کند، پرتو به خط عمود نزدیک‌تر می‌شود؛"
+            "answerExplanation": "وقتی نور وارد محیطی می‌شود که در آن کندتر حرکت می‌کند، پرتو به خط عمود نزدیک‌تر می‌شود؛",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s02-01.jpg",
+                "alt": "تغییر مسیر پرتو — A pencil in water.jpg",
+                "caption": "نمای تصویری مرتبط با «تغییر مسیر پرتو»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "A pencil in water.jpg",
+                "sourceDescription": "A pencil when partially submerged in a glass of water appears to be bent. In this picture there are three different optical mediums ( 1.air, 2.glass, 3.water).The bending is actually observed in two mediums i.e, glass and water due to refraction of light. Refraction occurs first at the glass-air interface and then at the water-glass interface. Here, the pencil appears to be bent more in glass than in water because glass has higher refractive index as compared to water and it's also optically denser than water.",
+                "credit": "ShineÆXLVII",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:A_pencil_in_water.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Normal line",
+                    "fa": "خط عمود"
+                  },
+                  {
+                    "en": "Angle of incidence",
+                    "fa": "زاویهٔ تابش"
+                  },
+                  {
+                    "en": "Angle of refraction",
+                    "fa": "زاویهٔ شکست"
+                  },
+                  {
+                    "en": "Optical density",
+                    "fa": "چگالی نوری"
+                  }
+                ],
+                "sha1": "6b79143d86ad9a3a753b5eab7de03ea7f8c8cffa",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s02-02.jpg",
+                "alt": "تغییر مسیر پرتو — Trapped Light, Refraction Within a Glass Sphere.jpg",
+                "caption": "نمای تصویری مرتبط با «تغییر مسیر پرتو»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Trapped Light, Refraction Within a Glass Sphere.jpg",
+                "sourceDescription": "The image shows a glass sphere illuminated by yellow light and depicted from the opposite direction. From a scientific perspective, the yellow light enters the sphere and undergoes refraction and focusing due to the difference in refractive index between air and glass. This process causes the light to concentrate inside the sphere, making it appear glowing and fascinating.",
+                "credit": "Jalfyn Benging",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Trapped_Light,_Refraction_Within_a_Glass_Sphere.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Normal line",
+                    "fa": "خط عمود"
+                  },
+                  {
+                    "en": "Angle of incidence",
+                    "fa": "زاویهٔ تابش"
+                  },
+                  {
+                    "en": "Angle of refraction",
+                    "fa": "زاویهٔ شکست"
+                  },
+                  {
+                    "en": "Optical density",
+                    "fa": "چگالی نوری"
+                  }
+                ],
+                "sha1": "a2aaf1b92d237009e2f0239697563646863f85b6",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "عدسی و کاربرد آن",
@@ -1235,7 +3414,8 @@ window.DanaFarazCourseContent =
             "example": "عدسی محدب می‌تواند پرتوهای موازی را پس از عبور به یک ناحیهٔ کانونی نزدیک کند.",
             "question": "عدسی واگرا با پرتوهای موازی چه می‌کند؟",
             "answer": "آن‌ها را از هم دور می‌کند.",
-            "answerExplanation": "عدسی جسم شفافی است که دست‌کم یک سطح خمیده دارد و با شکست نور مسیر پرتوها را تغییر می‌دهد."
+            "answerExplanation": "عدسی جسم شفافی است که دست‌کم یک سطح خمیده دارد و با شکست نور مسیر پرتوها را تغییر می‌دهد.",
+            "visuals": []
           },
           {
             "title": "تصویر در ابزارهای نوری",
@@ -1243,7 +3423,81 @@ window.DanaFarazCourseContent =
             "example": "ذره‌بین وقتی جسم در فاصلهٔ مناسب از عدسی همگرا قرار گیرد، تصویر مجازی و بزرگ‌تر ایجاد می‌کند.",
             "question": "برای تعیین محل تصویر به جای حدس زدن، چه روشی به کار می‌بریم؟",
             "answer": "رسم پرتوهای اصلی و بررسی محل برخورد یا امتداد آن‌ها.",
-            "answerExplanation": "ابزارهای نوری مانند ذره‌بین، عینک، دوربین و میکروسکوپ با شکست نور تصویر می‌سازند."
+            "answerExplanation": "ابزارهای نوری مانند ذره‌بین، عینک، دوربین و میکروسکوپ با شکست نور تصویر می‌سازند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s04-01.jpg",
+                "alt": "تصویر در ابزارهای نوری — OCI Multi-Lens Array Fiber Disconnection (GSFC 20221031 PACE 076536).jpeg",
+                "caption": "نمای تصویری مرتبط با «تصویر در ابزارهای نوری»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "OCI Multi-Lens Array Fiber Disconnection (GSFC 20221031 PACE 076536).jpeg",
+                "sourceDescription": "Engineer, Joe Thomes, disconnects the Multi-Lens Array fibers from the Ocean Color Instrument (OCI) in the thermal vacuum chamber after successful thermal testing. OCI is a highly advanced optical spectrometer that will be used to measure properties of light over portions of the electromagnetic spectrum. It will enable continuous measurement of light at finer wavelength resolution than previous NASA satellite sensors, extending key system ocean color data records for climate studies. OCI is PACE's (Plankton, Aerosol, Cloud, ocean Ecosystem) primary sensor built at Goddard Space Flight Center in Greenbelt, MD.",
+                "credit": "NASA Goddard Space Flight Center / DESIREE STOVER/NASA",
+                "license": "Public domain",
+                "licenseUrl": "",
+                "source": "https://commons.wikimedia.org/wiki/File:OCI_Multi-Lens_Array_Fiber_Disconnection_(GSFC_20221031_PACE_076536).jpeg",
+                "labelsFa": [
+                  {
+                    "en": "Magnifying glass",
+                    "fa": "ذره‌بین"
+                  },
+                  {
+                    "en": "Microscope",
+                    "fa": "میکروسکوپ"
+                  },
+                  {
+                    "en": "Telescope",
+                    "fa": "تلسکوپ"
+                  },
+                  {
+                    "en": "Camera",
+                    "fa": "دوربین"
+                  },
+                  {
+                    "en": "Image",
+                    "fa": "تصویر"
+                  }
+                ],
+                "sha1": "cbaad672dceda6028a3f7841f3b937becadd5643",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s04-02.jpg",
+                "alt": "تصویر در ابزارهای نوری — Double-lens burning apparatus, Ehrenfried Walther von Tschirnhaus, Kieslingswalde (today Slawonice, Poland), c. 1690 - Mathematisch-Physikalischer Salon, Dresden - DSC08133.JPG",
+                "caption": "نمای تصویری مرتبط با «تصویر در ابزارهای نوری»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
+                "sourceTitle": "Double-lens burning apparatus, Ehrenfried Walther von Tschirnhaus, Kieslingswalde (today Slawonice, Poland), c. 1690 - Mathematisch-Physikalischer Salon, Dresden - DSC08133.JPG",
+                "sourceDescription": "Exhibit in the Mathematisch-Physikalischer Salon (Zwinger), Dresden, Germany. This artwork is old enough so that it is in the public domain. Photography was permitted in the museum without restriction.",
+                "credit": "Daderot",
+                "license": "Public domain",
+                "licenseUrl": "",
+                "source": "https://commons.wikimedia.org/wiki/File:Double-lens_burning_apparatus,_Ehrenfried_Walther_von_Tschirnhaus,_Kieslingswalde_(today_Slawonice,_Poland),_c._1690_-_Mathematisch-Physikalischer_Salon,_Dresden_-_DSC08133.JPG",
+                "labelsFa": [
+                  {
+                    "en": "Magnifying glass",
+                    "fa": "ذره‌بین"
+                  },
+                  {
+                    "en": "Microscope",
+                    "fa": "میکروسکوپ"
+                  },
+                  {
+                    "en": "Telescope",
+                    "fa": "تلسکوپ"
+                  },
+                  {
+                    "en": "Camera",
+                    "fa": "دوربین"
+                  },
+                  {
+                    "en": "Image",
+                    "fa": "تصویر"
+                  }
+                ],
+                "sha1": "c516330c379ee0c1f9fbcc24a6649af9523f4c3b",
+                "afterSentence": 2
+              }
+            ]
           }
         ],
         "example": "نی‌ای که بخشی از آن در آب است از کنار ظرف شکسته یا خمیده به نظر می‌رسد؛ این پدیده به شکست نور هنگام عبور از آب به هوا مربوط است. عدسی نیز با شکست نور می‌تواند پرتوها را همگرا یا واگرا کند.",
