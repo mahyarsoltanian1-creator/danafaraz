@@ -200,7 +200,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <script src="../data/official-lesson-refinement.js?v=20261219-4"></script>
 <script src="../data/official-grade10-minority-provisional.js?v=20261219-3"></script>
 <script src="../data/official-pack-coverage.js?v=20261219-3"></script>
-<script src="../data/official-generated-illustrations.js?v=20261220-complete-secondary-image-maps-1"></script>
+<script src="../data/official-generated-illustrations.js?v=20261220-specific-generated-assets-2"></script>
 <script src="../data/secondary-geography-image-packs.js?v=20261220-geography-source-images-1"></script>
 <script src="../data/secondary-curriculum-image-packs.js?v=20261220-topic-matched-commons-images-1"></script>
 
@@ -769,7 +769,7 @@ paragraphs.forEach(value=>{const p=document.createElement("p");p.textContent=val
 return box;
 }
 function makeChapterImage(image,showLabels=true){
-if(!image||!image.src||image.generatedIllustration===true||/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||"")))return null;
+if(!image||!image.src||/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||"")))return null;
 const fig=document.createElement("figure");fig.className="chapter-image";
 const columns=Number.isInteger(image.columns)&&image.columns>0?image.columns:3;
 const rows=Number.isInteger(image.rows)&&image.rows>0?image.rows:2;
@@ -933,7 +933,7 @@ const objectives=makeLearningPanel("هدف‌های یادگیری",extra.object
 const prereq=makeLearningPanel("پیش‌نیازهای این فصل",extra.prerequisites,"");
 if(prereq)detail.append(prereq);
 if(chapter.diagram){const visual=makeDiagram(chapter.diagram);if(visual)detail.append(visual);}
-const isBlockedImageFallback=image=>!!image&&(image.generatedIllustration===true||/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||"")));
+const isBlockedImageFallback=image=>!!image&&/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||""));
 const imageItems=[];if(extra.image&&!isBlockedImageFallback(extra.image))imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images.filter(image=>image&&!isBlockedImageFallback(image)));
 const imageAssignments=new Map();
 const sectionList=Array.isArray(chapter.sections)?chapter.sections:[];
