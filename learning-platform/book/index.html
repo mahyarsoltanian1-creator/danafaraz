@@ -783,8 +783,13 @@ const img=document.createElement("img");img.src=image.src;img.alt=image.alt||"ت
 }
 const cap=document.createElement("figcaption");
 const desc=document.createElement("div");desc.className="image-caption";desc.textContent=image.caption||image.alt||"تصویر آموزشی";cap.appendChild(desc);
-const credit=document.createElement("small");credit.className="image-credit";credit.textContent="پدیدآورنده: "+(image.credit||"دانافراز")+" · مجوز: "+(image.license||"تصویرسازی اختصاصی دانافراز");cap.appendChild(credit);
-if(image.source){const link=document.createElement("a");link.href=image.source;link.target="_blank";link.rel="noopener noreferrer";link.textContent="صفحهٔ منبع و اطلاعات مجوز";cap.appendChild(link);}
+const credit=document.createElement("small");credit.className="image-credit";credit.textContent="پدیدآورنده: "+(image.credit||"مسیر دانش");cap.appendChild(credit);
+const license=document.createElement("small");license.className="image-credit";
+license.appendChild(document.createTextNode("مجوز: "));
+if(image.licenseUrl){const licenseLink=document.createElement("a");licenseLink.href=image.licenseUrl;licenseLink.target="_blank";licenseLink.rel="noopener noreferrer";licenseLink.textContent=image.license||"مشاهدهٔ مجوز";license.appendChild(licenseLink);}
+else{license.appendChild(document.createTextNode(image.license||"اطلاعات مجوز موجود نیست"));}
+cap.appendChild(license);
+if(image.source){const link=document.createElement("a");link.href=image.source;link.target="_blank";link.rel="noopener noreferrer";link.textContent="مشاهدهٔ صفحهٔ اصلی تصویر";cap.appendChild(link);}
 fig.appendChild(cap);return fig;
 }
 
