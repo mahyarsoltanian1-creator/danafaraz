@@ -107,7 +107,7 @@ def candidate_matches(candidate: dict, region_terms: tuple[str, ...], topic_cues
 def main() -> int:
     catalog = assignment_object(CATALOG_PATH, "window.DanaFarazOfficialCatalog")
     grade10 = assignment_object(GRADE10_PATH, "window.DanaFarazOfficialOutlines")
-    upper = assignment_object(UPPER_PATH, "window.DanaFarazOfficialUpperSecondaryOutlines")
+    upper = assignment_object(UPPER_PATH, "window.DanaFarazUpperSecondaryOutlines")
     outlines = {**grade10, **upper}
     catalog_by_code = {}
     for stream in (catalog.get("streams") or {}).values():
