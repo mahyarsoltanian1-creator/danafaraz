@@ -79,6 +79,16 @@ jobs:
                   "Arabic letter Seen with three dots.svg",
                   "Arabic letter Seen with three dots above and below, a letterform for language learning."
               ),
+              (
+                  True, "9-math", "real numbers and number sets",
+                  "Sets of numbers-ar.svg",
+                  "Diagram of number sets and their relation to the real numbers."
+              ),
+              (
+                  True, "7-science", "nutrients in food",
+                  "Food Nutrient Group Chart.png",
+                  "A food nutrient group chart showing food groups and nutrition."
+              ),
           ]
 
           failures = []
