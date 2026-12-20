@@ -327,7 +327,7 @@ def main() -> int:
                     total_reused += len(current)
                     continue
 
-                translated = translate_title(course_name + "، " + chapter_title + "، " + section_title)
+                translated = translate_title(chapter_title + "، " + section_title)
                 if not translated:
                     warnings.append("Translation unavailable: " + course_id + " / " + section_title)
                     continue
