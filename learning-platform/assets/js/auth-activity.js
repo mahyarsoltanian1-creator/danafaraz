@@ -59,6 +59,10 @@
     }
     return guest;
   }
+  function isAnonymousAuthUser(user) {
+    return !!user && user.is_anonymous === true;
+  }
+  function upgradePendingKey(userId) { return "email-upgrade-pending:" + userId; }
   function currentUser() {
     if (activeSession && activeSession.user) {
       var u = activeSession.user;
@@ -66,10 +70,115 @@
         id: u.id,
         name: (u.user_metadata && (u.user_metadata.display_name || u.user_metadata.full_name)) || u.email || "کاربر",
         email: u.email || "",
-        guest: false
+        guest: isAnonymousAuthUser(u)
       };
     }
     return guestProfile();
+  }
+  function migrateLocalGuestData(fromId, toId) {
+    if (!fromId || !toId || fromId === toId) return;
+    var moves = [
+      { from: STORE + "note:" + fromId + ":", to: STORE + "note:" + toId + ":" },
+      { from: STORE + "progress:" + fromId + ":", to: STORE + "progress:" + toId + ":" },
+      { from: STORE + "last-progress:" + fromId, to: STORE + "last-progress:" + toId },
+      { from: STORE + "events:" + fromId, to: STORE + "events:" + toId }
+    ];
+    try {
+      for (var i = localStorage.length - 1; i >= 0; i--) {
+        var oldKey = localStorage.key(i);
+        if (!oldKey) continue;
+        var move = moves.find(function (item) { return oldKey.indexOf(item.from) === 0; });
+        if (!move) continue;
+        var newKey = move.to + oldKey.slice(move.from.length);
+        if (localStorage.getItem(newKey) === null) {
+          localStorage.setItem(newKey, localStorage.getItem(oldKey));
+        }
+        localStorage.removeItem(oldKey);
+      }
+    } catch (error) {}
+  }
+  async function syncLocalDataForUser(userId) {
+    if (!supabaseClient || !activeSession || !activeSession.user || !userId) return;
+    var notePrefix = STORE + "note:" + userId + ":";
+    var progressPrefix = STORE + "progress:" + userId + ":";
+    var notes = [];
+    var progress = [];
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var key = localStorage.key(i);
+        if (!key) continue;
+        if (key.indexOf(notePrefix) === 0) {
+          var body = "";
+          try { body = JSON.parse(localStorage.getItem(key)); } catch (ignored) {}
+          if (typeof body === "string") {
+            var noteKey = key.slice(notePrefix.length);
+            notes.push({
+              user_id: userId,
+              note_key: noteKey,
+              page_url: new URL(noteKey, location.origin).href,
+              title: document.title || "یادداشت آموزشی",
+              body: body
+            });
+          }
+        } else if (key.indexOf(progressPrefix) === 0) {
+          try {
+            var item = JSON.parse(localStorage.getItem(key));
+            if (item && item.resource_key) progress.push(Object.assign({ user_id: userId }, item));
+          } catch (ignored) {}
+        }
+      }
+    } catch (error) {}
+    if (notes.length) {
+      var noteResult = await supabaseClient.from("study_notes").upsert(notes, { onConflict: "user_id,note_key" });
+      if (noteResult.error) return;
+    }
+    if (progress.length) {
+      var progressResult = await supabaseClient.from("learning_progress").upsert(progress, { onConflict: "user_id,resource_key" });
+      if (progressResult.error) return;
+    }
+    var events = safeRead("events:" + userId, []);
+    var syncedCount = Number(safeRead("synced-event-count:" + userId, 0)) || 0;
+    while (Array.isArray(events) && syncedCount < events.length) {
+      var batch = events.slice(syncedCount, syncedCount + 40);
+      var rows = batch.map(function (item) {
+        return {
+          user_id: userId,
+          display_name: item.display_name || currentUser().name,
+          event_type: item.event_type || "page_opened",
+          resource_key: item.resource_key || "",
+          title: item.title || "",
+          page_url: item.page_url || "",
+          details: item.details || {},
+          client_timezone: item.client_timezone || "",
+          client_occurred_at: item.client_occurred_at || null
+        };
+      });
+      var eventResult = await supabaseClient.from("activity_events").insert(rows);
+      if (eventResult.error) return;
+      syncedCount += batch.length;
+      safeWrite("synced-event-count:" + userId, syncedCount);
+    }
+  }
+  var upgradeRefreshInFlight = false;
+  function refreshPendingUpgradeSession() {
+    if (!supabaseClient || !activeSession || !activeSession.user ||
+        !safeRead(upgradePendingKey(activeSession.user.id), false) || upgradeRefreshInFlight) return;
+    upgradeRefreshInFlight = true;
+    window.setTimeout(async function () {
+      try {
+        var refreshed = await supabaseClient.auth.refreshSession();
+        if (refreshed && refreshed.data && refreshed.data.session) {
+          activeSession = refreshed.data.session;
+        }
+        if (activeSession && activeSession.user && !isAnonymousAuthUser(activeSession.user)) {
+          await syncLocalDataForUser(activeSession.user.id);
+        }
+      } catch (error) {}
+      upgradeRefreshInFlight = false;
+      updateAccountButton();
+      updateAccountModal();
+      loadDashboard();
+    }, 0);
   }
   function isCloudReady() {
     return typeof CONFIG.supabaseUrl === "string" &&
@@ -433,6 +542,18 @@
       root.appendChild(welcome);
       return;
     }
+    if (isAnonymousAuthUser(activeSession.user)) {
+      var limited = dashboardCard("پنل شخصی با تأیید ایمیل فعال می‌شود", "در حالت بدون ایمیل می‌توانی درس‌ها را بخوانی و یادداشت‌ها را روی همین مرورگر نگه داری. برای مشاهدهٔ گزارش فعالیت‌ها و همگام‌سازی سوابق بین دستگاه‌ها، ایمیلت را تأیید کن.");
+      var upgrade = dashboardEl("button", "rd-primary-btn", "تکمیل حساب با ایمیل");
+      upgrade.type = "button";
+      upgrade.addEventListener("click", function () {
+        var accountButton = document.getElementById("rdAccountBtn");
+        if (accountButton) accountButton.click();
+      });
+      limited.appendChild(upgrade);
+      root.appendChild(limited);
+      return;
+    }
 
     var loading = dashboardCard("وضعیت تحصیلی من", "در حال دریافت سوابق مطالعه و فعالیت‌های حساب تو...");
     root.appendChild(loading);
@@ -616,6 +737,7 @@
     if (!button) return;
     var user = currentUser();
     if (activeSession && !user.guest) button.textContent = user.name;
+    else if (activeSession && user.guest) button.textContent = "حساب محدود";
     else button.textContent = "ورود / ثبت‌نام";
     button.title = activeSession ? "حساب کاربری" : "ورود یا ایجاد حساب کاربری";
     var dashboardLink = document.getElementById("rdDashboardLink");
@@ -680,11 +802,32 @@
           '<label class="rd-field">گذرواژه<input id="rdPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="حداقل ۸ نویسه"></label>' +
           '<div id="rdAuthMessage" class="rd-auth-message" role="status"></div>' +
           '<button id="rdAuthSubmit" class="rd-primary-btn" type="submit" style="width:100%">ورود به حساب</button>' +
-          '<button id="rdResendConfirmation" class="rd-secondary-btn" type="button" style="display:none;margin-top:8px">ارسال دوبارهٔ ایمیل تأیید</button>' +
+          '<button id="rdResendConfirmation" class="rd-secondary-btn" type="button" style="display:none;margin-top:8px">ارسال دوبارهٔ ایمیل فعال‌سازی</button>' +
         '</form>' +
         '<div class="rd-user-card" id="rdSignedIn" hidden></div>' +
-        '<div class="rd-cloud-hint" id="rdCloudHint">حساب ابری پس از اتصال پروژهٔ Supabase فعال می‌شود. در حال حاضر یادداشت و ادامهٔ مطالعه در همین مرورگر ذخیره می‌شود.</div>' +
-        '<div class="rd-guest-box" id="rdGuestBox"><label class="rd-field">نام نمایشی مهمان<input id="rdGuestName" maxlength="80" placeholder="نامی که کنار فعالیت‌هایت ثبت شود"></label><button class="rd-secondary-btn" id="rdContinueGuest" type="button">ادامه به‌عنوان مهمان در این مرورگر</button></div>' +
+        '<section class="rd-user-card" id="rdUpgradeBox" hidden>' +
+          '<div id="rdUpgradeEmailStage">' +
+            '<strong>فعال‌کردن امکانات بیشتر</strong>' +
+            '<p>با تأیید ایمیل، حسابت دائمی می‌شود؛ می‌توانی سوابق را بین دستگاه‌ها همگام کنی و اعلان‌های مهم آموزشی و به‌روزرسانی‌ها را دریافت کنی.</p>' +
+            '<form id="rdUpgradeEmailForm">' +
+              '<label class="rd-field">نشانی ایمیل<input id="rdUpgradeEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>' +
+              '<div id="rdUpgradeMessage" class="rd-auth-message" role="status"></div>' +
+              '<button class="rd-primary-btn" type="submit" style="width:100%">ارسال پیوند تأیید ایمیل</button>' +
+            '</form>' +
+          '</div>' +
+          '<div id="rdUpgradePasswordStage" hidden>' +
+            '<strong>ایمیلت تأیید شد!</strong>' +
+            '<p>برای اینکه بعداً بتوانی در دستگاه دیگری وارد همین حساب شوی، یک گذرواژه بساز.</p>' +
+            '<form id="rdUpgradePasswordForm">' +
+              '<label class="rd-field">گذرواژهٔ جدید<input id="rdNewPassword" type="password" minlength="8" required autocomplete="new-password" placeholder="حداقل ۸ نویسه"></label>' +
+              '<label class="rd-field">تکرار گذرواژه<input id="rdConfirmPassword" type="password" minlength="8" required autocomplete="new-password" placeholder="تکرار گذرواژه"></label>' +
+              '<div id="rdPasswordMessage" class="rd-auth-message" role="status"></div>' +
+              '<button class="rd-primary-btn" type="submit" style="width:100%">ذخیرهٔ گذرواژه و فعال‌سازی حساب</button>' +
+            '</form>' +
+          '</div>' +
+        '</section>' +
+        '<div class="rd-cloud-hint" id="rdCloudHint">می‌توانی بدون ایمیل هم وارد شوی و از درس‌نامه‌ها استفاده کنی. امکانات حساب دائمی با تأیید ایمیل فعال می‌شوند.</div>' +
+        '<div class="rd-guest-box" id="rdGuestBox"><p>بدون ایمیل هم می‌توانی ادامه بدهی؛ این حساب محدود فقط روی همین مرورگر قابل بازیابی است.</p><label class="rd-field">نام نمایشی (اختیاری)<input id="rdGuestName" maxlength="80" placeholder="نامی که در سایت نمایش داده شود"></label><button class="rd-secondary-btn" id="rdContinueGuest" type="button">ادامه بدون ایمیل (حساب محدود)</button></div>' +
         '<button class="rd-secondary-btn" id="rdSignOut" type="button" hidden>خروج از حساب</button>' +
       '</section>';
     document.body.appendChild(modal);
@@ -694,14 +837,9 @@
     document.getElementById("rdTabSignUp").addEventListener("click", function () { setAuthMode("signup"); });
     document.getElementById("rdAuthForm").addEventListener("submit", submitAuth);
     document.getElementById("rdResendConfirmation").addEventListener("click", resendSignupConfirmation);
-    document.getElementById("rdContinueGuest").addEventListener("click", function () {
-      var guest = guestProfile();
-      var name = document.getElementById("rdGuestName").value.trim();
-      if (name) guest.name = name;
-      safeWrite("guest-profile", guest);
-      closeAccountModal();
-      updateAccountButton();
-    });
+    document.getElementById("rdUpgradeEmailForm").addEventListener("submit", submitUpgradeEmail);
+    document.getElementById("rdUpgradePasswordForm").addEventListener("submit", submitUpgradePassword);
+    document.getElementById("rdContinueGuest").addEventListener("click", startLimitedSession);
     document.getElementById("rdSignOut").addEventListener("click", async function () {
       if (supabaseClient) {
         var result = await supabaseClient.auth.signOut();
@@ -729,39 +867,70 @@
     var form = document.getElementById("rdAuthForm");
     var tabs = document.querySelector(".rd-tabs");
     var signed = document.getElementById("rdSignedIn");
+    var upgradeBox = document.getElementById("rdUpgradeBox");
+    var emailStage = document.getElementById("rdUpgradeEmailStage");
+    var passwordStage = document.getElementById("rdUpgradePasswordStage");
     var signOut = document.getElementById("rdSignOut");
     var guestBox = document.getElementById("rdGuestBox");
     var hint = document.getElementById("rdCloudHint");
     if (!form) return;
     var user = currentUser();
     var cloudConfigured = !!supabaseClient;
-    if (activeSession && !user.guest) {
+    var hasSession = !!(activeSession && activeSession.user);
+    var isAnonymous = hasSession && isAnonymousAuthUser(activeSession.user);
+    var pendingUpgrade = hasSession && safeRead(upgradePendingKey(activeSession.user.id), false);
+    if (hasSession && !isAnonymous) {
       form.hidden = true;
       tabs.hidden = true;
       guestBox.hidden = true;
       hint.hidden = true;
       signed.hidden = false;
+      upgradeBox.hidden = !!pendingUpgrade ? false : true;
+      emailStage.hidden = true;
+      passwordStage.hidden = !pendingUpgrade;
       signOut.hidden = false;
       signed.innerHTML = "";
       var strong = document.createElement("strong");
       strong.textContent = user.name;
       var email = document.createElement("span");
-      email.textContent = user.email;
+      email.textContent = (user.email || "") + " · ایمیل تأییدشده";
       var dashboardAction = document.createElement("a");
       dashboardAction.className = "rd-dashboard-link rd-signed-dashboard-link";
       dashboardAction.href = new URL("../dashboard/", assetRoot).href;
       dashboardAction.textContent = "مشاهدهٔ مشخصات و فعالیت‌ها";
       signed.append(strong, email, dashboardAction);
+    } else if (isAnonymous) {
+      form.hidden = true;
+      tabs.hidden = true;
+      guestBox.hidden = true;
+      hint.hidden = true;
+      signed.hidden = false;
+      upgradeBox.hidden = false;
+      emailStage.hidden = false;
+      passwordStage.hidden = true;
+      signOut.hidden = true;
+      signed.innerHTML = "";
+      var anonName = document.createElement("strong");
+      anonName.textContent = user.name + " · حساب محدود";
+      var anonInfo = document.createElement("span");
+      anonInfo.textContent = "درس‌نامه‌ها و یادداشت‌های محلی در دسترس‌اند؛ با تأیید ایمیل، سوابق حساب حفظ و امکانات بیشتر فعال می‌شوند.";
+      signed.append(anonName, anonInfo);
+      if (pendingUpgrade) {
+        message(document.getElementById("rdUpgradeMessage"), "پیوند تأیید به ایمیلت فرستاده شده است. آن را در همین مرورگر باز کن تا همین حساب ارتقا پیدا کند.", false);
+      } else {
+        message(document.getElementById("rdUpgradeMessage"), "", false);
+      }
     } else {
       form.hidden = false;
       tabs.hidden = false;
       guestBox.hidden = false;
       hint.hidden = false;
       signed.hidden = true;
+      upgradeBox.hidden = true;
       signOut.hidden = true;
       hint.textContent = cloudConfigured
-        ? "حساب ابری آماده است. با ورود یا ثبت‌نام، فعالیت‌ها و یادداشت‌ها بین دستگاه‌ها همگام می‌شوند."
-        : "ورود و ثبت‌نام ابری هنوز پیکربندی نشده است. می‌توانی فعلاً مهمان بمانی؛ یادداشت‌ها فقط روی همین مرورگر نگه‌داری می‌شوند.";
+        ? "می‌توانی با ایمیل ثبت‌نام کنی یا بدون ایمیل وارد حالت محدود شوی. امکانات کامل پس از تأیید ایمیل فعال می‌شوند."
+        : "اتصال حساب کاربری هنوز آماده نیست. می‌توانی از محتوای آموزشی استفاده کنی؛ یادداشت‌ها در همین مرورگر نگه‌داری می‌شوند.";
       setAuthMode(authMode);
     }
     var guestName = document.getElementById("rdGuestName");
@@ -800,11 +969,145 @@
       if (/rate.?limit|too many|over_email_send_rate_limit/i.test(errorText)) {
         message(status, "محدودیت ارسال ایمیل فعال شده است. فعلاً درخواست تازه نزن و بعداً دوباره امتحان کن.", true);
       } else {
-        message(status, "ارسال دوباره انجام نشد: " + errorText, true);
+        message(status, friendlyAuthError(result.error), true);
       }
     } else {
-      message(status, "درخواست ارسال دوباره ثبت شد. صندوق ورودی و پوشهٔ هرزنامه را بررسی کن.", false);
+      message(status, "پیوند فعال‌سازی به ایمیلت فرستاده شد. صندوق ورودی و پوشهٔ هرزنامه را بررسی کن.", false);
     }
+  }
+
+  function friendlyAuthError(error) {
+    var raw = error && error.message ? String(error.message) : "";
+    if (/invalid login credentials|invalid email or password/i.test(raw)) return "ایمیل یا گذرواژه درست نیست.";
+    if (/user already registered|email_exists|already been registered/i.test(raw)) return "این ایمیل قبلاً برای حسابی ثبت شده است. از بخش ورود استفاده کن.";
+    if (/rate.?limit|too many|over_email_send_rate_limit/i.test(raw)) return "تعداد درخواست‌ها زیاد شده است. کمی بعد دوباره امتحان کن.";
+    if (/email not confirmed|email_not_confirmed/i.test(raw)) return "ابتدا ایمیلت را از پیوند ارسال‌شده تأیید کن.";
+    if (/anonymous_provider_disabled|anonymous sign.?ins.*disabled/i.test(raw)) return "ورود بدون ایمیل هنوز در تنظیمات حساب فعال نشده است.";
+    if (/weak password|password should be/i.test(raw)) return "گذرواژه ضعیف است؛ یک گذرواژهٔ قوی‌تر با دست‌کم ۸ نویسه انتخاب کن.";
+    if (/invalid email|email address is invalid/i.test(raw)) return "نشانی ایمیل معتبر نیست.";
+    return "عملیات انجام نشد. اطلاعات را بررسی کن و دوباره تلاش کن.";
+  }
+
+  async function startLimitedSession() {
+    var status = document.getElementById("rdAuthMessage");
+    var button = document.getElementById("rdContinueGuest");
+    var oldGuest = guestProfile();
+    var displayName = (document.getElementById("rdGuestName").value || "").trim() || "دانش‌آموز";
+    if (!supabaseClient) {
+      message(status, "اتصال حساب موقت هنوز آماده نیست. فعلاً از درس‌ها استفاده کن و بعداً دوباره امتحان کن.", true);
+      return;
+    }
+    button.disabled = true;
+    button.textContent = "در حال ورود...";
+    var result;
+    try {
+      result = await supabaseClient.auth.signInAnonymously({
+        options: { data: { display_name: displayName } }
+      });
+    } catch (error) {
+      result = { error: error };
+    }
+    button.disabled = false;
+    button.textContent = "ادامه بدون ایمیل (حساب محدود)";
+    if (result && result.error) {
+      message(status, friendlyAuthError(result.error), true);
+      return;
+    }
+    if (!result || !result.data || !result.data.session || !result.data.user) {
+      message(status, "ورود بدون ایمیل کامل نشد. دوباره تلاش کن.", true);
+      return;
+    }
+    migrateLocalGuestData(oldGuest.id, result.data.user.id);
+    safeWrite("guest-profile", { id: result.data.user.id, name: displayName, guest: true });
+    activeSession = result.data.session;
+    updateAccountButton();
+    updateAccountModal();
+    closeAccountModal();
+    loadContinueCard();
+  }
+
+  async function submitUpgradeEmail(event) {
+    event.preventDefault();
+    var status = document.getElementById("rdUpgradeMessage");
+    var emailInput = document.getElementById("rdUpgradeEmail");
+    var email = emailInput.value.trim();
+    var user = activeSession && activeSession.user;
+    if (!supabaseClient || !user || !isAnonymousAuthUser(user)) {
+      message(status, "برای تکمیل حساب، ابتدا وارد حالت محدود شو.", true);
+      return;
+    }
+    if (!email || !emailInput.checkValidity()) {
+      message(status, "یک نشانی ایمیل معتبر وارد کن.", true);
+      emailInput.focus();
+      return;
+    }
+    var button = document.querySelector("#rdUpgradeEmailForm button[type=submit]");
+    button.disabled = true;
+    button.textContent = "در حال ارسال...";
+    var result;
+    try {
+      result = await supabaseClient.auth.updateUser(
+        { email: email },
+        { emailRedirectTo: window.location.origin + "/welcome-demo/learning-platform/" }
+      );
+    } catch (error) {
+      result = { error: error };
+    }
+    button.disabled = false;
+    button.textContent = "ارسال پیوند تأیید ایمیل";
+    if (result && result.error) {
+      message(status, friendlyAuthError(result.error), true);
+      return;
+    }
+    safeWrite(upgradePendingKey(user.id), true);
+    message(status, "پیوند تأیید برایت فرستاده شد. آن را در همین مرورگر باز کن؛ با این کار حساب موقت و سوابق فعلی‌ات حفظ می‌شود.", false);
+  }
+
+  async function submitUpgradePassword(event) {
+    event.preventDefault();
+    var status = document.getElementById("rdPasswordMessage");
+    var password = document.getElementById("rdNewPassword").value;
+    var confirm = document.getElementById("rdConfirmPassword").value;
+    var user = activeSession && activeSession.user;
+    if (!supabaseClient || !user || isAnonymousAuthUser(user)) {
+      message(status, "ابتدا پیوند تأیید ایمیل را باز کن.", true);
+      return;
+    }
+    if (password.length < 8) {
+      message(status, "گذرواژه باید دست‌کم ۸ نویسه داشته باشد.", true);
+      return;
+    }
+    if (password !== confirm) {
+      message(status, "دو گذرواژه با هم یکسان نیستند.", true);
+      return;
+    }
+    var button = document.querySelector("#rdUpgradePasswordForm button[type=submit]");
+    button.disabled = true;
+    button.textContent = "در حال ذخیره...";
+    var result;
+    try {
+      result = await supabaseClient.auth.updateUser({ password: password });
+    } catch (error) {
+      result = { error: error };
+    }
+    button.disabled = false;
+    button.textContent = "ذخیرهٔ گذرواژه و فعال‌سازی حساب";
+    if (result && result.error) {
+      message(status, friendlyAuthError(result.error), true);
+      return;
+    }
+    var userId = user.id;
+    try { localStorage.removeItem(STORE + upgradePendingKey(userId)); } catch (ignored) {}
+    try {
+      var refreshed = await supabaseClient.auth.refreshSession();
+      if (refreshed && refreshed.data && refreshed.data.session) activeSession = refreshed.data.session;
+    } catch (ignored) {}
+    await syncLocalDataForUser(userId);
+    updateAccountButton();
+    updateAccountModal();
+    loadDashboard();
+    flushEvents();
+    message(status, "حسابت فعال شد. از این پس می‌توانی در دستگاه‌های دیگر هم وارد شوی.", false);
   }
 
   async function submitAuth(event) {
@@ -837,7 +1140,7 @@
         }
       });
       if (!result.error && !result.data.session) {
-        message(status, "ثبت‌نام انجام شد. ایمیلت را برای تأیید حساب بررسی کن؛ سپس وارد شو.", false);
+        message(status, "ثبت‌نام انجام شد. برای فعال‌کردن حساب، پیوندی را که به ایمیلت فرستاده‌ایم باز کن؛ سپس با ایمیل و گذرواژه وارد شو.", false);
       }
     } else {
       result = await supabaseClient.auth.signInWithPassword({ email: email, password: password });
@@ -845,9 +1148,14 @@
     submit.disabled = false;
     submit.textContent = authMode === "signup" ? "ساخت حساب کاربری" : "ورود به حساب";
     if (result && result.error) {
-      message(status, result.error.message || "ورود انجام نشد؛ اطلاعات را بررسی کن.", true);
+      message(status, friendlyAuthError(result.error), true);
     } else if (result && result.data && result.data.session) {
+      var oldGuest = guestProfile();
       activeSession = result.data.session;
+      if (activeSession.user && !isAnonymousAuthUser(activeSession.user)) {
+        migrateLocalGuestData(oldGuest.id, activeSession.user.id);
+        await syncLocalDataForUser(activeSession.user.id);
+      }
       updateAccountButton();
       updateAccountModal();
       closeAccountModal();
@@ -876,6 +1184,7 @@
         updateAccountButton();
         updateAccountModal();
         loadDashboard();
+        refreshPendingUpgradeSession();
         if (activeSession) {
           flushEvents();
           saveProgress();
@@ -887,6 +1196,7 @@
       updateAccountButton();
       updateAccountModal();
       loadDashboard();
+      refreshPendingUpgradeSession();
       if (activeSession) {
         flushEvents();
         saveProgress();
