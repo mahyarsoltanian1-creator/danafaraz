@@ -46,10 +46,14 @@
         "compound"
       ],
       "manualFiles": [
-        "Copper Sulfate Crystal.jpg"
+        "Copper Sulfate Crystal.jpg",
+        "NatCopper.jpg",
+        "Copper (Element - 29).jpg"
       ],
       "manualCaptions": {
-        "Copper Sulfate Crystal.jpg": "بلور سولفات مس؛ نمونه‌ای از یک ترکیب خالص با ساختار بلوری."
+        "Copper Sulfate Crystal.jpg": "بلور سولفات مس؛ نمونه‌ای از یک ترکیب خالص با ساختار بلوری.",
+        "NatCopper.jpg": "نمونهٔ مس طبیعی؛ مس یک عنصر و مادهٔ خالص است.",
+        "Copper (Element - 29).jpg": "نمونهٔ عنصر مس در جدول تناوبی و شکل عنصری آن."
       }
     },
     {
@@ -89,10 +93,12 @@
         "mixture"
       ],
       "manualFiles": [
-        "Immiscible.jpg"
+        "Immiscible.jpg",
+        "Oil and water.jpg"
       ],
       "manualCaptions": {
-        "Immiscible.jpg": "دو مایع امتزاج‌ناپذیرِ آب و روغن؛ نمونه‌ای از مخلوط ناهمگن."
+        "Immiscible.jpg": "دو مایع امتزاج‌ناپذیرِ آب و روغن؛ نمونه‌ای از مخلوط ناهمگن.",
+        "Oil and water.jpg": "نمونهٔ آب و روغن که به دو لایهٔ جدا تقسیم می‌شوند؛ مخلوط ناهمگن."
       }
     },
     {
@@ -314,7 +320,13 @@
         "products",
         "combustion",
         "equation"
-      ]
+      ],
+      "manualFiles": [
+        "Chemical reaction.jpg"
+      ],
+      "manualCaptions": {
+        "Chemical reaction.jpg": "نمای واکنش شیمیایی و تبدیل واکنش‌دهنده‌ها به فرآورده‌ها."
+      }
     },
     {
       "chapterIndex": 1,
@@ -354,10 +366,12 @@
         "chemistry"
       ],
       "manualFiles": [
-        "Burning-candle.jpg"
+        "Burning-candle.jpg",
+        "Fresh Yeast Breads.jpg"
       ],
       "manualCaptions": {
-        "Burning-candle.jpg": "سوختن شمع؛ نمونه‌ای از تغییر شیمیایی در زندگی روزمره."
+        "Burning-candle.jpg": "سوختن شمع؛ نمونه‌ای از تغییر شیمیایی در زندگی روزمره.",
+        "Fresh Yeast Breads.jpg": "نان تهیه‌شده با کمک مخمر؛ نمونه‌ای از کاربرد تغییرهای شیمیایی و تخمیر در زندگی."
       }
     },
     {
@@ -507,10 +521,12 @@
         "electron"
       ],
       "manualFiles": [
-        "Carbon-14.svg"
+        "Carbon-14.svg",
+        "Ionic States.jpg"
       ],
       "manualCaptions": {
-        "Carbon-14.svg": "نمودار ایزوتوپ کربن-۱۴ و تعداد پروتون‌ها و نوترون‌های هسته."
+        "Carbon-14.svg": "نمودار ایزوتوپ کربن-۱۴ و تعداد پروتون‌ها و نوترون‌های هسته.",
+        "Ionic States.jpg": "مقایسهٔ اتم خنثی، یون مثبت و یون منفی بر پایهٔ گرفتن یا از دست دادن الکترون."
       }
     },
     {
@@ -590,7 +606,15 @@
         "dendrite",
         "axon",
         "synapse"
-      ]
+      ],
+      "manualFiles": [
+        "Blausen 0657 MultipolarNeuron.png",
+        "Simple neuron scheme.svg"
+      ],
+      "manualCaptions": {
+        "Blausen 0657 MultipolarNeuron.png": "نورون چندقطبی با دندریت‌ها، جسم یاخته‌ای، آکسون و پایانه‌های عصبی.",
+        "Simple neuron scheme.svg": "طرح ساختار نورون و مسیر پیام از دندریت تا آکسون و پایانهٔ عصبی."
+      }
     },
     {
       "chapterIndex": 3,
@@ -722,7 +746,13 @@
         "nose",
         "tongue",
         "skin"
-      ]
+      ],
+      "manualFiles": [
+        "Anatomy of the ear.jpg"
+      ],
+      "manualCaptions": {
+        "Anatomy of the ear.jpg": "ساختار گوش انسان و بخش‌های بیرونی، میانی و درونی آن."
+      }
     },
     {
       "chapterIndex": 4,
@@ -767,10 +797,12 @@
         "cones"
       ],
       "manualFiles": [
-        "Diagram of the visual pathway.png"
+        "Diagram of the visual pathway.png",
+        "Auditory pathway.svg"
       ],
       "manualCaptions": {
-        "Diagram of the visual pathway.png": "مسیر بینایی از شبکیه و عصب بینایی تا بخش‌های پردازش‌کننده در مغز."
+        "Diagram of the visual pathway.png": "مسیر بینایی از شبکیه و عصب بینایی تا بخش‌های پردازش‌کننده در مغز.",
+        "Auditory pathway.svg": "مسیر پیام شنوایی از حلزون گوش تا بخش شنوایی مغز."
       }
     },
     {
@@ -816,11 +848,13 @@
       ],
       "manualFiles": [
         "Knee anatomy.svg",
-        "909 Types of Synovial Joints esp.jpg"
+        "909 Types of Synovial Joints esp.jpg",
+        "Human skeleton front en.svg"
       ],
       "manualCaptions": {
         "Knee anatomy.svg": "ساختار مفصل زانو و جایگاه استخوان‌ها، غضروف و رباط‌ها.",
-        "909 Types of Synovial Joints esp.jpg": "نمای اسکلت و شش نوع مفصل زلالی؛ زیرنویس اصلی اسپانیایی است و راهنمای فارسی کنار آن می‌آید."
+        "909 Types of Synovial Joints esp.jpg": "نمای اسکلت و شش نوع مفصل زلالی؛ زیرنویس اصلی اسپانیایی است و راهنمای فارسی کنار آن می‌آید.",
+        "Human skeleton front en.svg": "نمای روبه‌روی اسکلت انسان و استخوان‌های اصلی بدن."
       }
     },
     {
@@ -859,7 +893,13 @@
         "tendon",
         "biceps",
         "triceps"
-      ]
+      ],
+      "manualFiles": [
+        "Biceps Brachii Muscle Contraction.jpg"
+      ],
+      "manualCaptions": {
+        "Biceps Brachii Muscle Contraction.jpg": "ساختار ماهیچهٔ دوسر بازویی و چگونگی انقباض آن برای حرکت ساعد."
+      }
     },
     {
       "chapterIndex": 5,
@@ -976,7 +1016,13 @@
         "feedback",
         "glucose",
         "regulation"
-      ]
+      ],
+      "manualFiles": [
+        "Homeostasis of blood sugar feedback diagram.svg"
+      ],
+      "manualCaptions": {
+        "Homeostasis of blood sugar feedback diagram.svg": "تنظیم قند خون با همکاری هورمون‌ها و سازوکار بازخورد منفی."
+      }
     },
     {
       "chapterIndex": 5,
@@ -1054,10 +1100,14 @@
         "culture"
       ],
       "manualFiles": [
-        "Bacterial cell culture on agar plate (Microscope conformation).jpg"
+        "Bacterial cell culture on agar plate (Microscope conformation).jpg",
+        "Petri Dish (NIH BioArt 404).png",
+        "Bioreactor vessel.jpg"
       ],
       "manualCaptions": {
-        "Bacterial cell culture on agar plate (Microscope conformation).jpg": "تصویر ظرف کشت حاوی محیط آگار؛ نمونه‌ای از محیط رشد ریزجانداران در پژوهش زیستی."
+        "Bacterial cell culture on agar plate (Microscope conformation).jpg": "تصویر ظرف کشت حاوی محیط آگار؛ نمونه‌ای از محیط رشد ریزجانداران در پژوهش زیستی.",
+        "Petri Dish (NIH BioArt 404).png": "ظرف کشت پتری برای نگهداری و مطالعهٔ سلول‌ها و ریزجانداران.",
+        "Bioreactor vessel.jpg": "زیست‌راکتور؛ ظرف کنترل‌شده برای رشد سلول‌ها یا ریزجانداران در زیست‌فناوری."
       }
     },
     {
@@ -1098,10 +1148,12 @@
         "culture"
       ],
       "manualFiles": [
-        "Plant tissue culture.jpg"
+        "Plant tissue culture.jpg",
+        "Bacteria on agar plate.jpg"
       ],
       "manualCaptions": {
-        "Plant tissue culture.jpg": "کشت بافت گیاهی در محیط آزمایشگاهی؛ روشی برای تکثیر و مطالعهٔ سلول‌های گیاهی."
+        "Plant tissue culture.jpg": "کشت بافت گیاهی در محیط آزمایشگاهی؛ روشی برای تکثیر و مطالعهٔ سلول‌های گیاهی.",
+        "Bacteria on agar plate.jpg": "کلنی‌های باکتری روی محیط کشت جامد؛ نمونه‌ای از استفاده از جانداران میکروسکوپی."
       }
     },
     {
@@ -1142,7 +1194,15 @@
         "insulin",
         "vaccine",
         "crop"
-      ]
+      ],
+      "manualFiles": [
+        "Insulin biosynthesis.svg",
+        "Plant micropropagation.jpg"
+      ],
+      "manualCaptions": {
+        "Insulin biosynthesis.svg": "طرح کلی تولید انسولین در یاخته‌ها؛ نمونه‌ای از کاربرد زیست‌فناوری پزشکی.",
+        "Plant micropropagation.jpg": "تکثیر ریزازدیادی گیاهان در محیط کشت؛ نمونه‌ای از کاربرد زیست‌فناوری کشاورزی."
+      }
     },
     {
       "chapterIndex": 6,
@@ -1182,10 +1242,12 @@
         "biotechnology"
       ],
       "manualFiles": [
-        "GMO maize test.jpg"
+        "GMO maize test.jpg",
+        "Genetically modified maize field.jpg"
       ],
       "manualCaptions": {
-        "GMO maize test.jpg": "نمونه‌ای از آزمون ذرت تغییر‌یافتهٔ ژنتیکی؛ تصویری برای گفت‌وگو دربارهٔ کاربردها و ملاحظات زیست‌فناوری."
+        "GMO maize test.jpg": "نمونه‌ای از آزمون ذرت تغییر‌یافتهٔ ژنتیکی؛ تصویری برای گفت‌وگو دربارهٔ کاربردها و ملاحظات زیست‌فناوری.",
+        "Genetically modified maize field.jpg": "نمونه‌ای از کشت محصول تغییر‌یافتهٔ ژنتیکی برای گفت‌وگو دربارهٔ فایده‌ها و ملاحظات اخلاقی."
       }
     },
     {
@@ -1227,7 +1289,13 @@
         "ascomycota",
         "foraminifera",
         "acantharia"
-      ]
+      ],
+      "manualFiles": [
+        "Monarch life-cycle.jpg"
+      ],
+      "manualCaptions": {
+        "Monarch life-cycle.jpg": "چرخهٔ زندگی پروانهٔ مونارک از تخم تا حشرهٔ بالغ؛ نمونه‌ای از اهمیت تولیدمثل در تداوم گونه."
+      }
     },
     {
       "chapterIndex": 7,
@@ -1316,7 +1384,15 @@
         "sperm",
         "egg",
         "pollination"
-      ]
+      ],
+      "manualFiles": [
+        "Flower fertilisation diagram.svg",
+        "Bee Pollination.jpg"
+      ],
+      "manualCaptions": {
+        "Flower fertilisation diagram.svg": "گرده‌افشانی و لقاح در گل و رسیدن سلول جنسی نر به تخمک.",
+        "Bee Pollination.jpg": "زنبور در حال گرده‌افشانی گل؛ یکی از مراحل تولیدمثل جنسی در گیاهان گل‌دار."
+      }
     },
     {
       "chapterIndex": 7,
@@ -1518,10 +1594,12 @@
         "conductivity"
       ],
       "manualFiles": [
-        "Electrical insulator.jpg"
+        "Electrical insulator.jpg",
+        "Copper wires.JPG"
       ],
       "manualCaptions": {
-        "Electrical insulator.jpg": "مقره‌های برق؛ نمونه‌ای از مواد نارسانا در سامانه‌های الکتریکی."
+        "Electrical insulator.jpg": "مقره‌های برق؛ نمونه‌ای از مواد نارسانا در سامانه‌های الکتریکی.",
+        "Copper wires.JPG": "سیم‌های مسی؛ نمونه‌ای از رساناهای الکتریکی پرکاربرد."
       }
     },
     {
@@ -1757,7 +1835,13 @@
         "cleavage",
         "streak",
         "identification"
-      ]
+      ],
+      "manualFiles": [
+        "Pyrite, calcite.JPG"
+      ],
+      "manualCaptions": {
+        "Pyrite, calcite.JPG": "نمونه‌های بلوری پیریت و کلسیت؛ مقایسهٔ ظاهر و جلای دو کانی."
+      }
     },
     {
       "chapterIndex": 10,
@@ -1794,7 +1878,13 @@
         "hardness",
         "scratch",
         "streak"
-      ]
+      ],
+      "manualFiles": [
+        "Mohs-Hardness-Graph.svg"
+      ],
+      "manualCaptions": {
+        "Mohs-Hardness-Graph.svg": "مقیاس سختی موس برای مقایسهٔ سختی کانی‌ها."
+      }
     },
     {
       "chapterIndex": 10,
@@ -1832,7 +1922,13 @@
         "gypsum",
         "graphite",
         "industry"
-      ]
+      ],
+      "manualFiles": [
+        "A showcase about the applications of quartz.jpg"
+      ],
+      "manualCaptions": {
+        "A showcase about the applications of quartz.jpg": "نمونه‌هایی از کاربردهای کوارتز در فناوری و زندگی روزمره."
+      }
     },
     {
       "chapterIndex": 11,
@@ -1916,7 +2012,13 @@
         "limestone",
         "fossil",
         "strata"
-      ]
+      ],
+      "manualFiles": [
+        "Mudstone sandstone layers.jpg"
+      ],
+      "manualCaptions": {
+        "Mudstone sandstone layers.jpg": "لایه‌های سنگ رسوبی؛ نمونه‌ای از تشکیل سنگ بر اثر انباشته شدن رسوبات."
+      }
     },
     {
       "chapterIndex": 11,
@@ -2047,7 +2149,13 @@
         "thaw",
         "frost",
         "wedging"
-      ]
+      ],
+      "manualFiles": [
+        "Mechanical weathering.png"
+      ],
+      "manualCaptions": {
+        "Mechanical weathering.png": "هوازدگی فیزیکی و خرد شدن سنگ بر اثر یخ‌زدن آب در شکاف‌ها."
+      }
     },
     {
       "chapterIndex": 12,
@@ -2125,10 +2233,14 @@
         "moss"
       ],
       "manualFiles": [
-        "Lichen weathering.jpg"
+        "Lichen weathering.jpg",
+        "Ficus roots weathering.jpg",
+        "Ficus on rock.jpg"
       ],
       "manualCaptions": {
-        "Lichen weathering.jpg": "اثر گلسنگ بر سطح سنگ؛ نمونه‌ای از هوازدگی زیستی."
+        "Lichen weathering.jpg": "اثر گلسنگ بر سطح سنگ؛ نمونه‌ای از هوازدگی زیستی.",
+        "Ficus roots weathering.jpg": "ریشه‌های گیاه فیکوس که در شکاف سنگ رشد کرده‌اند؛ نمونهٔ هوازدگی زیستی.",
+        "Ficus on rock.jpg": "رشد گیاه روی سنگ و اثر ریشه‌ها بر خرد شدن تدریجی آن."
       }
     },
     {
@@ -2211,10 +2323,14 @@
         "ray"
       ],
       "manualFiles": [
-        "Pinhole Camera Diagram.png"
+        "Pinhole Camera Diagram.png",
+        "Straight line propagation of light.svg",
+        "Light rays straight line experiment.jpg"
       ],
       "manualCaptions": {
-        "Pinhole Camera Diagram.png": "ساختار دوربین سوراخ‌سوزنی و تشکیل تصویر با حرکت نور در مسیر مستقیم."
+        "Pinhole Camera Diagram.png": "ساختار دوربین سوراخ‌سوزنی و تشکیل تصویر با حرکت نور در مسیر مستقیم.",
+        "Straight line propagation of light.svg": "نمایش انتشار نور در مسیر مستقیم در یک محیط شفاف و یکنواخت.",
+        "Light rays straight line experiment.jpg": "آزمایش انتشار مستقیم نور و تشکیل سایه پشت جسم کدر."
       }
     },
     {
@@ -2456,11 +2572,15 @@
       ],
       "manualFiles": [
         "Convex lens - perfect.svg",
-        "Convex lens diagram.svg"
+        "Convex lens diagram.svg",
+        "Divergent lens diagram with focus point.png",
+        "Lens focus diagram.svg"
       ],
       "manualCaptions": {
         "Convex lens - perfect.svg": "تمرکز پرتوهای موازی به‌وسیلهٔ عدسی همگرا در نقطهٔ کانونی.",
-        "Convex lens diagram.svg": "نمودار عدسی همگرا و مسیر پرتوهای نور."
+        "Convex lens diagram.svg": "نمودار عدسی همگرا و مسیر پرتوهای نور.",
+        "Divergent lens diagram with focus point.png": "مسیر پرتوها در عدسی واگرا و محل کانون مجازی آن.",
+        "Lens focus diagram.svg": "مسیر پرتوهای نوری در عدسی و جایگاه کانون."
       }
     },
     {
