@@ -429,7 +429,8 @@
      processed.add(code);
      const key=String(book.grade||"")+"-"+String(book.slug||"");
      const course=catalogCourses[key];
-     const chapters=Array.isArray(course?.chapters)?course.chapters:[];
+     if(window.DanaFarazOfficialCodeCourses?.[code]||!course||course.outlineOnly)continue;
+     const chapters=Array.isArray(course.chapters)?course.chapters:[]; 
      if(!chapters.length)continue;
      const existing=Array.isArray(packs[code])?packs[code]:[];
      packs[code]=chapters.map((chapter,index)=>{
