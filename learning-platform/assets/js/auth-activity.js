@@ -90,8 +90,34 @@
         var move = moves.find(function (item) { return oldKey.indexOf(item.from) === 0; });
         if (!move) continue;
         var newKey = move.to + oldKey.slice(move.from.length);
-        if (localStorage.getItem(newKey) === null) {
-          localStorage.setItem(newKey, localStorage.getItem(oldKey));
+        var oldValue = localStorage.getItem(oldKey);
+        var newValue = localStorage.getItem(newKey);
+        if (newValue === null) {
+          localStorage.setItem(newKey, oldValue);
+        } else if (oldKey.indexOf(STORE + "events:" + fromId) === 0) {
+          var oldEvents = [], newEvents = [];
+          try { oldEvents = JSON.parse(oldValue) || []; } catch (ignored) {}
+          try { newEvents = JSON.parse(newValue) || []; } catch (ignored) {}
+          var seen = new Set();
+          var merged = oldEvents.concat(newEvents).filter(function (item) {
+            var key = item && (item.id || item.local_id || JSON.stringify(item));
+            if (seen.has(key)) return false;
+            seen.add(key);
+            return true;
+          });
+          localStorage.setItem(newKey, JSON.stringify(merged));
+        } else if (oldKey.indexOf(STORE + "progress:" + fromId + ":") === 0 ||
+                   oldKey.indexOf(STORE + "last-progress:" + fromId) === 0) {
+          var oldProgress = null, newProgress = null;
+          try { oldProgress = JSON.parse(oldValue); } catch (ignored) {}
+          try { newProgress = JSON.parse(newValue); } catch (ignored) {}
+          var oldTime = oldProgress && Date.parse(oldProgress.last_opened_at || "");
+          var newTime = newProgress && Date.parse(newProgress.last_opened_at || "");
+          if (oldProgress && (!newProgress || (Number.isFinite(oldTime) && (!Number.isFinite(newTime) || oldTime > newTime)))) {
+            localStorage.setItem(newKey, oldValue);
+          }
+        } else if (oldValue && oldValue !== '""') {
+          localStorage.setItem(newKey, oldValue);
         }
         localStorage.removeItem(oldKey);
       }
@@ -134,9 +160,8 @@
     if (preferenceRaw !== null) {
       var preference = false;
       try { preference = JSON.parse(preferenceRaw) === true; } catch (ignored) {}
-      var preferenceResult = await supabaseClient.from("profiles")
+      await supabaseClient.from("profiles")
         .update({ product_updates_opt_in: preference }).eq("id", userId);
-      if (preferenceResult.error) return;
     }
     if (notes.length) {
       var noteResult = await supabaseClient.from("study_notes").upsert(notes, { onConflict: "user_id,note_key" });
@@ -907,7 +932,7 @@
       var strong = document.createElement("strong");
       strong.textContent = user.name;
       var email = document.createElement("span");
-      email.textContent = (user.email || "") + " · ایمیل تأییدشده";
+      email.textContent = (user.email || "") + (activeSession.user.email_confirmed_at ? " · ایمیل تأییدشده" : " · حساب کاربری");
       var dashboardAction = document.createElement("a");
       dashboardAction.className = "rd-dashboard-link rd-signed-dashboard-link";
       dashboardAction.href = new URL("../dashboard/", assetRoot).href;
@@ -1139,30 +1164,34 @@
     var submit = document.getElementById("rdAuthSubmit");
     submit.disabled = true;
     submit.textContent = "در حال بررسی...";
-    if (authMode === "signup") {
-      var displayName = document.getElementById("rdDisplayName").value.trim();
-      if (!displayName) {
-        message(status, "نام و نام خانوادگی را وارد کن.", true);
-        submit.disabled = false;
-        submit.textContent = "ساخت حساب کاربری";
-        return;
-      }
-      result = await supabaseClient.auth.signUp({
-        email: email,
-        password: password,
-        options: {
-          data: {
-            display_name: displayName,
-            product_updates_opt_in: !!document.getElementById("rdSignupUpdatesOptIn").checked
-          },
-          emailRedirectTo: window.location.origin + "/welcome-demo/learning-platform/"
+    try {
+      if (authMode === "signup") {
+        var displayName = document.getElementById("rdDisplayName").value.trim();
+        if (!displayName) {
+          message(status, "نام و نام خانوادگی را وارد کن.", true);
+          submit.disabled = false;
+          submit.textContent = "ساخت حساب کاربری";
+          return;
         }
-      });
-      if (!result.error && !result.data.session) {
-        message(status, "ثبت‌نام انجام شد. برای فعال‌کردن حساب، پیوندی را که به ایمیلت فرستاده‌ایم باز کن؛ سپس با ایمیل و گذرواژه وارد شو.", false);
+        result = await supabaseClient.auth.signUp({
+          email: email,
+          password: password,
+          options: {
+            data: {
+              display_name: displayName,
+              product_updates_opt_in: !!document.getElementById("rdSignupUpdatesOptIn").checked
+            },
+            emailRedirectTo: window.location.origin + "/welcome-demo/learning-platform/"
+          }
+        });
+        if (!result.error && !result.data.session) {
+          message(status, "ثبت‌نام انجام شد. برای فعال‌کردن حساب، پیوندی را که به ایمیلت فرستاده‌ایم باز کن؛ سپس با ایمیل و گذرواژه وارد شو.", false);
+        }
+      } else {
+        result = await supabaseClient.auth.signInWithPassword({ email: email, password: password });
       }
-    } else {
-      result = await supabaseClient.auth.signInWithPassword({ email: email, password: password });
+    } catch (error) {
+      result = { error: error };
     }
     submit.disabled = false;
     submit.textContent = authMode === "signup" ? "ساخت حساب کاربری" : "ورود به حساب";
