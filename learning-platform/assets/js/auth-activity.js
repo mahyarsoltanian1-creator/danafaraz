@@ -790,8 +790,10 @@
     var updatesWrap = document.getElementById("rdSignupUpdatesWrap");
     var emailInput = document.getElementById("rdEmail");
     var passwordInput = document.getElementById("rdPassword");
+    var noEmailButton = document.getElementById("rdContinueWithoutEmail");
     if (emailInput) emailInput.required = authMode === "signin";
     if (passwordInput) passwordInput.required = authMode === "signin" || !!(emailInput && emailInput.value.trim());
+    if (noEmailButton) noEmailButton.hidden = authMode !== "signup" || !!(emailInput && emailInput.value.trim());
     if (resend) resend.style.display = authMode === "signup" ? "block" : "none";
     if (updatesWrap) updatesWrap.hidden = authMode !== "signup";
     if (signIn) signIn.classList.toggle("active", authMode === "signin");
@@ -844,6 +846,7 @@
           '<label class="rd-consent" id="rdSignupUpdatesWrap" hidden><input id="rdSignupUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های دانافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
           '<div id="rdAuthMessage" class="rd-auth-message" role="status"></div>' +
           '<button id="rdAuthSubmit" class="rd-primary-btn" type="submit" style="width:100%">ورود به حساب</button>' +
+          '<button id="rdContinueWithoutEmail" class="rd-secondary-btn" type="button" style="margin-top:8px" hidden>ادامه بدون ایمیل (حساب محدود)</button>' +
           '<button id="rdResendConfirmation" class="rd-secondary-btn" type="button" style="display:none;margin-top:8px">ارسال دوبارهٔ ایمیل فعال‌سازی</button>' +
         '</form>' +
         '<div class="rd-user-card" id="rdSignedIn" hidden></div>' +
@@ -881,7 +884,22 @@
     document.getElementById("rdAuthForm").addEventListener("submit", submitAuth);
     document.getElementById("rdEmail").addEventListener("input", function () {
       var passwordInput = document.getElementById("rdPassword");
+      var noEmailButton = document.getElementById("rdContinueWithoutEmail");
       passwordInput.required = authMode === "signin" || !!this.value.trim();
+      if (noEmailButton) noEmailButton.hidden = authMode !== "signup" || !!this.value.trim();
+    });
+    document.getElementById("rdContinueWithoutEmail").addEventListener("click", async function () {
+      var name = document.getElementById("rdDisplayName").value.trim();
+      if (!name) {
+        message(document.getElementById("rdAuthMessage"), "ابتدا نام و نام خانوادگی را وارد کن.", true);
+        document.getElementById("rdDisplayName").focus();
+        return;
+      }
+      this.disabled = true;
+      this.textContent = "در حال ساخت حساب محدود...";
+      await startLimitedSession(name);
+      this.disabled = false;
+      this.textContent = "ادامه بدون ایمیل (حساب محدود)";
     });
     document.getElementById("rdResendConfirmation").addEventListener("click", resendSignupConfirmation);
     document.getElementById("rdUpgradeEmailForm").addEventListener("submit", submitUpgradeEmail);
