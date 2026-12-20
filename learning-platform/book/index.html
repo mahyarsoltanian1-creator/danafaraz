@@ -793,7 +793,7 @@ cap.appendChild(license);
 if(image.source){const link=document.createElement("a");link.href=image.source;link.target="_blank";link.rel="noopener noreferrer";link.textContent="مشاهدهٔ صفحهٔ اصلی تصویر";cap.appendChild(link);}
 if(showLabels&&Array.isArray(image.labelsFa)&&image.labelsFa.length){
  const legend=document.createElement("div");legend.className="image-label-translations";
- const legendTitle=document.createElement("strong");legendTitle.textContent="عنوان اصلی تصویر و ترجمهٔ فارسی آن";legend.appendChild(legendTitle);
+ const legendTitle=document.createElement("strong");legendTitle.textContent="واژه‌ها و عنوان تصویر: انگلیسی و معادل فارسی";legend.appendChild(legendTitle);
  const list=document.createElement("ul");
  image.labelsFa.forEach(item=>{const li=document.createElement("li");li.textContent=(item.en||"")+(item.en?" ← ":"")+item.fa;list.appendChild(li);});
  legend.appendChild(list);cap.appendChild(legend);
