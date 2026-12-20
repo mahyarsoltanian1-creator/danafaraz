@@ -69,7 +69,7 @@ grade10 = geography["assignment_object"](
     geography["GRADE10_PATH"], "window.DanaFarazOfficialOutlines"
 )
 upper = geography["assignment_object"](
-    geography["UPPER_PATH"], "window.DanaFarazOfficialUpperSecondaryOutlines"
+    geography["UPPER_PATH"], "window.DanaFarazUpperSecondaryOutlines"
 )
 outlines = {**grade10, **upper}
 for code, chapter_index, section_index, title_fa, *_ in topics:
