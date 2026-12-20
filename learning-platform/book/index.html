@@ -937,17 +937,28 @@ const sectionList=Array.isArray(chapter.sections)?chapter.sections:[];
 const imageWords=value=>String(value||"").toLowerCase().replace(/[^\u0600-\u06FFa-z0-9]+/gi," ").split(/\s+/).filter(word=>word.length>2);
 const imageStopwords=new Set(["برای","های","است","این","آن","یک","از","در","به","با","که","را","و","یا","روی","تا","می","شود","the","and","for","with","from","into","this","that","its","are"]);
 const sectionTerms=sectionList.map(section=>new Set(imageWords((section.title||"")+" "+(section.body||"").slice(0,700)).filter(word=>!imageStopwords.has(word))));
-imageItems.forEach((image,imageIndex)=>{
+imageItems.forEach(image=>{
  let target=Number.isInteger(image.sectionIndex)?image.sectionIndex:-1;
- if(target<0&&image.sectionTitle){target=sectionList.findIndex(section=>String(section.title||"").trim()===String(image.sectionTitle).trim());}
+ if(target<0&&image.sectionTitle){
+  target=sectionList.findIndex(section=>String(section.title||"").trim()===String(image.sectionTitle).trim());
+ }
+ // Never distribute an unassigned chapter image to an arbitrary section.
+ // For legacy packs without explicit routing, require at least two meaningful
+ // matching words with one unique best destination.
  if(target<0&&sectionList.length){
   const imageTermList=imageWords([image.alt,image.caption,image.sourceTitle,...(image.labelsFa||[]).flatMap(item=>[item.en,item.fa])].filter(Boolean).join(" "));
-  let bestScore=0;
-  sectionTerms.forEach((terms,index)=>{const score=imageTermList.reduce((sum,word)=>sum+(terms.has(word)?1:0),0);if(score>bestScore){bestScore=score;target=index;}});
+  let bestScore=0,secondScore=0,bestIndex=-1;
+  sectionTerms.forEach((terms,index)=>{
+   const score=imageTermList.reduce((sum,word)=>sum+(terms.has(word)?1:0),0);
+   if(score>bestScore){secondScore=bestScore;bestScore=score;bestIndex=index;}
+   else if(score>secondScore){secondScore=score;}
+  });
+  if(bestScore>=2&&bestScore>secondScore)target=bestIndex;
  }
- if(target<0||target>=sectionList.length)target=sectionList.length?imageIndex%sectionList.length:-1;
- if(target>=0){if(!imageAssignments.has(target))imageAssignments.set(target,[]);imageAssignments.get(target).push(image);}
- else {const imageBox=makeChapterImage(image);if(imageBox)detail.append(imageBox);}
+ if(target>=0&&target<sectionList.length){
+  if(!imageAssignments.has(target))imageAssignments.set(target,[]);
+  imageAssignments.get(target).push(image);
+ }
 });
 const keyPoints=makeLearningPanel("نکات کلیدی",extra.keyPoints,"key-points");if(keyPoints)detail.append(keyPoints);
 const deep=makeLearningParagraphs("شرح تکمیلی و پیوند مفاهیم",extra.deepDive,"");if(deep)detail.append(deep);
