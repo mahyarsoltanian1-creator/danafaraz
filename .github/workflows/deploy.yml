@@ -24,13 +24,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
-      - name: Download and place open-licensed lesson images
+      - name: Install image optimization dependency
+        run: python3 -m pip install --quiet Pillow
+      - name: Download and place open-licensed grade 8 science images
         run: python3 scripts/harvest_science_images.py
+      - name: Add topic-matched images to middle-school lessons
+        run: python3 scripts/harvest_middle_school_images.py
       - name: Save downloaded images and their source register
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add learning-platform/data/course-content.js learning-platform/data/lesson-image-credit-register-8-science.md learning-platform/assets/images/lesson-library/8-science
+          git add learning-platform/data/course-content.js learning-platform/data/lesson-image-credit-register-8-science.md learning-platform/data/lesson-image-credit-register-middle-school.md learning-platform/assets/images/lesson-library/8-science learning-platform/assets/images/lesson-library/middle-school
           if ! git diff --cached --quiet; then
             git commit -m "Add locally stored open-licensed grade 8 science images"
             git push origin HEAD:main
