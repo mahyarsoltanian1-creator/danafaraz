@@ -101,17 +101,17 @@ print("Verified no arbitrary fallback routing remains.")
 parse_google = harvester["parse_google_translation"]
 assert parse_google([[["Sun", "خورشید"], ["and", "و"], ["Earth", "زمین"]], None]) == "Sun and Earth"
 
-cache = harvester["_TRANSLATION_CACHE"]
-cache.clear()
-harvester["_MYMEMORY_RATE_LIMITED"] = True
+translate_cached = harvester["translate_cached"]
+translator_globals = translate_cached.__globals__
+translator_globals["_TRANSLATION_CACHE"].clear()
+translator_globals["_MYMEMORY_RATE_LIMITED"] = True
 calls = []
 def fake_translation_request(url, attempts=1, timeout=14):
     calls.append(url)
     if "tl=en" in url:
         return [[["sun", "خورشید"]], None, "fa"]
     return [[["خورشید", "sun"]], None, "en"]
-harvester["request_json"] = fake_translation_request
-translate_cached = harvester["translate_cached"]
+translator_globals["request_json"] = fake_translation_request
 assert translate_cached("خورشید", "fa|en") == "sun"
 assert translate_cached("خورشید", "fa|en") == "sun"
 assert len(calls) == 1, "Cached translation performed duplicate requests"
