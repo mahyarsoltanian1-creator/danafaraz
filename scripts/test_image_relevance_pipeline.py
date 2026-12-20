@@ -17,6 +17,11 @@ geography = runpy.run_path(
 
 candidate_matches = geography["candidate_matches"]
 topics = geography["TOPICS"]
+science = runpy.run_path(
+    str(ROOT / "scripts/harvest_science_images.py"),
+    run_name="grade8_science_relevance_test",
+)
+blocked_science_image = science["is_blocked_topic"]
 
 checks = [
     (
@@ -91,3 +96,16 @@ assert "if(!image)return;" in illustrations
 assert "generatedIllustration:true" in illustrations
 assert "image&&!image.generatedIllustration" in renderer
 print("Verified no arbitrary fallback routing remains.")
+
+# Guard against known false matches and advanced/off-topic images in science.
+for bad in (
+    "Chemical and physical change after reclamation.png",
+    "EntropyFirstGraph.jpg",
+    "Laron syndrome 01.jpg",
+    "Reinterpreting Electric Current: tetrons",
+    "Circuit diagram of four-power analyzer method",
+    "Tectonic structure North American craton.svg",
+    "Improved rice cooking approach to maximise arsenic removal",
+):
+    assert blocked_science_image(bad), f"Known off-topic science image was not blocked: {bad}"
+print("Verified known misleading science images are blocked.")
