@@ -147,7 +147,7 @@ def is_ai_generated(*values: str) -> bool:
 
 def is_blocked_topic(*values: str) -> bool:
     text = " ".join(values).lower()
-    markers = ("semen", "pentylenetetrazol", "cocaine", "methamphetamine", "heroin")
+    markers = ("semen", "pentylenetetrazol", "cocaine", "methamphetamine", "heroin", "prawn")
     return any(marker in text for marker in markers)
 
 
