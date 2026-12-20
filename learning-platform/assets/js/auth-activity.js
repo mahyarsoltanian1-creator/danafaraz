@@ -835,7 +835,7 @@
         '<div class="rd-tabs"><button id="rdTabSignIn" type="button" class="active">ورود</button><button id="rdTabSignUp" type="button">ثبت‌نام</button></div>' +
         '<form id="rdAuthForm">' +
           '<label class="rd-field" id="rdNameWrap" hidden>نام و نام خانوادگی<input id="rdDisplayName" autocomplete="name" maxlength="80" placeholder="مثلاً احمد آبکیان"></label>' +
-          '<label class="rd-field">ایمیل<input id="rdEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>' +
+          '<label class="rd-field">ایمیل (اختیاری)<input id="rdEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>' +
           '<label class="rd-field">گذرواژه<input id="rdPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="حداقل ۸ نویسه"></label>' +
           '<label class="rd-consent" id="rdSignupUpdatesWrap" hidden><input id="rdSignupUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های دانافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
           '<div id="rdAuthMessage" class="rd-auth-message" role="status"></div>' +
