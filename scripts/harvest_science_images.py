@@ -180,7 +180,7 @@ def science_visual_dedupe_keys(image: dict) -> set[str]:
     if source:
         keys.add("source:" + source)
     title = str(image.get("sourceTitle") or "").lower()
-    title = re.sub(r"\\.(svg|png|jpe?g|webp|gif)$", "", title)
+    title = re.sub(r"\.(svg|png|jpe?g|webp|gif)$", "", title)
     words = re.findall(r"[a-z0-9]+", title)
     suffixes = {"de", "en", "edit", "edited", "copy", "final", "version", "rev"}
     while words and (words[-1] in suffixes or words[-1].isdigit()):
