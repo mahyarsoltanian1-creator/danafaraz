@@ -339,6 +339,13 @@ def main() -> int:
                 course_sections += 1
                 total_sections += 1
                 current = list(section.get("visuals") or [])
+                for image in current:
+                    if image.get("sourceTitle") and not image.get("imageTitleTranslated"):
+                        translated_image_title = translate_image_title(image["sourceTitle"])
+                        if translated_image_title:
+                            image["caption"] = f"{translated_image_title}؛ تصویر مرتبط با «{section_title}»."
+                            image["labelsFa"] = [{"en": str(image["sourceTitle"])[:140], "fa": translated_image_title[:140]}]
+                            image["imageTitleTranslated"] = True
                 target_count = target_per_section(course_id)
                 if len(current) >= target_count:
                     total_reused += len(current)
@@ -425,6 +432,7 @@ def main() -> int:
                             [{"en": candidate["title"][:140], "fa": translated_image_title[:140]}]
                             if translated_image_title else []
                         ),
+                        "imageTitleTranslated": bool(translated_image_title),
                         "sha1": candidate["sha1"],
                         "afterSentence": after_sentence,
                     }
