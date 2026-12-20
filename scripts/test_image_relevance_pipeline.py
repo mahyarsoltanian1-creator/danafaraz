@@ -103,7 +103,7 @@ assert "image&&!image.generatedIllustration" not in renderer
 
 # Generic chapter atlas tiles must not leak into lesson visuals.
 enhancements = (ROOT / "learning-platform/data/lesson-enhancements.js").read_text(encoding="utf-8")
-assert not __import__("re").search(r'"src"\\s*:\\s*"[^"]*atlas[^"]*\\.svg', enhancements, __import__("re").I), (
+assert not __import__("re").search(r'"src"\s*:\s*"[^"]*atlas[^"]*\.svg', enhancements, __import__("re").I), (
     "Generic atlas images remain in lesson enhancements"
 )
 
@@ -111,7 +111,7 @@ assert not __import__("re").search(r'"src"\\s*:\\s*"[^"]*atlas[^"]*\\.svg', enha
 curated = harvester["SOCIAL_GEOGRAPHY_FILE_OVERRIDES"]["8-social"]
 assert len(curated) == 8, f"Expected eight geography sections, got {len(curated)}"
 assert sum(len(items) for items in curated.values()) == 16
-assert all(any("\\u0600" <= ch <= "\\u06FF" for ch in caption) for items in curated.values() for _, caption in items)
+assert all(any(0x0600 <= ord(ch) <= 0x06FF for ch in caption) for items in curated.values() for _, caption in items)
 print("Verified generic atlas tiles are removed and 16 curated geography images are mapped.")
 print("Verified no arbitrary fallback routing remains.")
 
