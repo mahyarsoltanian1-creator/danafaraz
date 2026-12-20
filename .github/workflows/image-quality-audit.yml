@@ -1,0 +1,92 @@
+name: Validate middle-school Commons image relevance
+
+on:
+  push:
+    branches:
+      - commons-image-quality-audit-20261220
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  image-quality-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install image processing dependency
+        run: python -m pip install --quiet Pillow
+      - name: Check Python syntax
+        run: python -m py_compile scripts/harvest_middle_school_images.py
+      - name: Test relevant and off-topic Commons matches
+        run: |
+          python - <<'PY'
+          import runpy
+
+          ns = runpy.run_path("scripts/harvest_middle_school_images.py", run_name="image_quality_audit_test")
+          relevant = ns["candidate_topic_is_relevant"]
+
+          cases = [
+              (
+                  False, "8-math", "prime numbers",
+                  "New Jersey Pine Barrens Ablaze (154217 - wide oli2 20250423 lrg).jpg",
+                  "Wildland fires have long been integral to New Jersey's Pinelands. These coastal forests host pitch pines."
+              ),
+              (
+                  False, "8-math", "external angles",
+                  "Edward House from the Discovery Terrace.jpg",
+                  "A building and construction site with a crane in a city street."
+              ),
+              (
+                  False, "8-math", "powers and roots",
+                  "ThinkPad T430 BIOS Advanced PCI Express Root Port 1.webp",
+                  "Photo of a laptop custom UEFI BIOS setup utility and chipset menu."
+              ),
+              (
+                  False, "8-math", "line and circle",
+                  "Circle Line train interior.jpg",
+                  "Interior of a train on a metropolitan railway line."
+              ),
+              (
+                  False, "7-social", "tourism in Iran",
+                  "PIIGS Mk 4 map.png",
+                  "Map of Commonwealth games medal winners and European economic countries."
+              ),
+              (
+                  True, "8-math", "regular polygons and symmetry",
+                  "Regular polygon angles and symmetry.svg",
+                  "Diagram showing regular polygons, exterior angles and their symmetry axes."
+              ),
+              (
+                  True, "8-math", "unit vectors and coordinates",
+                  "Vector cartesian components.svg",
+                  "Showing conventions for using unit vectors on a 3D Cartesian coordinate system."
+              ),
+              (
+                  True, "7-science", "solar wind and hydro renewable energy",
+                  "Renewable electricity from solar wind and hydropower.svg",
+                  "Chart comparing renewable electricity generation from solar, wind and hydro power."
+              ),
+              (
+                  True, "7-arabic", "Arabic letter names and sounds",
+                  "Arabic letter Seen with three dots.svg",
+                  "Arabic letter Seen with three dots above and below, a letterform for language learning."
+              ),
+          ]
+
+          failures = []
+          for expected, course_id, topic, title, description in cases:
+              actual = relevant(course_id, topic, title, description)
+              print(("PASS" if actual == expected else "FAIL"), course_id, topic, "=>", actual)
+              if actual != expected:
+                  failures.append((course_id, topic, expected, actual, title))
+
+          if failures:
+              raise SystemExit(f"Image relevance audit failed: {failures}")
+          print(f"All {len(cases)} image relevance checks passed.")
+          PY
