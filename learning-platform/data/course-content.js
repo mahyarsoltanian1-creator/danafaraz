@@ -2272,42 +2272,6 @@ window.DanaFarazCourseContent =
                 "afterSentence": 2
               },
               {
-                "src": "../assets/images/lesson-library/8-science/ch05-s03-02.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s03-02.jpg",
-                "alt": "تصویر علمی مرتبط با «استخوان و مفصل» از فصل «حس و حرکت»",
-                "caption": "نمای اسکلت و شش نوع مفصل زلالی؛ زیرنویس اصلی اسپانیایی است و راهنمای فارسی کنار آن می‌آید.",
-                "sourceTitle": "909 Types of Synovial Joints esp.jpg",
-                "sourceDescription": "Esquema en el que se representa el esqueleto humano y los seis tipos de articulaciones sinoviales.",
-                "credit": "OpenStax College",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:909_Types_of_Synovial_Joints_esp.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Skeleton",
-                    "fa": "اسکلت"
-                  },
-                  {
-                    "en": "Joint",
-                    "fa": "مفصل"
-                  },
-                  {
-                    "en": "Cartilage",
-                    "fa": "غضروف"
-                  },
-                  {
-                    "en": "Ligament",
-                    "fa": "رباط"
-                  },
-                  {
-                    "en": "Bone",
-                    "fa": "استخوان"
-                  }
-                ],
-                "sha1": "896f37c1f627de6b6246929be9787e0f8d25f250",
-                "afterSentence": 2
-              },
-              {
                 "src": "../assets/images/lesson-library/8-science/ch05-s03-03.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s03-03.webp",
                 "alt": "تصویر علمی مرتبط با «استخوان و مفصل» از فصل «حس و حرکت»",
@@ -2341,6 +2305,42 @@ window.DanaFarazCourseContent =
                   }
                 ],
                 "sha1": "e2475bb11c83f8e73fc7641b16707333c0eb42c5",
+                "afterSentence": 3
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s03-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s03-03.jpg",
+                "alt": "تصویر علمی مرتبط با «استخوان و مفصل» از فصل «حس و حرکت»",
+                "caption": "نمای اسکلت و شش نوع مفصل زلالی؛ زیرنویس اصلی اسپانیایی است و راهنمای فارسی کنار آن می‌آید.",
+                "sourceTitle": "909 Types of Synovial Joints esp.jpg",
+                "sourceDescription": "Esquema en el que se representa el esqueleto humano y los seis tipos de articulaciones sinoviales.",
+                "credit": "OpenStax College",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:909_Types_of_Synovial_Joints_esp.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Skeleton",
+                    "fa": "اسکلت"
+                  },
+                  {
+                    "en": "Joint",
+                    "fa": "مفصل"
+                  },
+                  {
+                    "en": "Cartilage",
+                    "fa": "غضروف"
+                  },
+                  {
+                    "en": "Ligament",
+                    "fa": "رباط"
+                  },
+                  {
+                    "en": "Bone",
+                    "fa": "استخوان"
+                  }
+                ],
+                "sha1": "896f37c1f627de6b6246929be9787e0f8d25f250",
                 "afterSentence": 3
               }
             ]
@@ -2703,6 +2703,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "942038f4765b28f69316b3dd16c35db917d8b11b",
                 "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s03-03.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s03-03.png",
+                "alt": "تصویر علمی مرتبط با «تنظیم فعالیت اندام‌ها» از فصل «تنظیم هورمونی»",
+                "caption": "نمودار تغییرات گلوکز، انسولین و گلوکاگون؛ نمونه‌ای از تنظیم هورمونیِ قند خون.",
+                "sourceTitle": "Daily changes in glucose, insulin, and glucagon.png",
+                "sourceDescription": "daily changes in glucose, insulin, and glucagon",
+                "credit": "David Nascari and Alan Sved",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Daily_changes_in_glucose,_insulin,_and_glucagon.png",
+                "labelsFa": [
+                  {
+                    "en": "Homeostasis",
+                    "fa": "هم‌ایستایی"
+                  },
+                  {
+                    "en": "Negative feedback",
+                    "fa": "بازخورد منفی"
+                  },
+                  {
+                    "en": "Blood glucose",
+                    "fa": "قند خون"
+                  },
+                  {
+                    "en": "Regulation",
+                    "fa": "تنظیم"
+                  }
+                ],
+                "sha1": "3d22eeca1fbf39c01bd2a475345eda47b2611b74",
+                "afterSentence": 3
               }
             ]
           },
@@ -2870,6 +2902,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "5f788c99736ac4dd8e57f5bb3e1542e09e9a70c6",
                 "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s01-03.jpg",
+                "alt": "تصویر علمی مرتبط با «زیست‌فناوری چیست؟» از فصل «الفبای زیست‌فناوری»",
+                "caption": "پژوهشگر در مرکز پژوهش کشاورزی در حال توضیح فناوری کشت بافت؛ نمونه‌ای از زیست‌فناوری.",
+                "sourceTitle": "Biotechnology.jpg",
+                "sourceDescription": "A scientist at Holetta Agricultural Research Center, Addis Ababa, Ethiopia, explains the benefits of tissue culture technology.",
+                "credit": "Gkamadi",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Biotechnology.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Biotechnology",
+                    "fa": "زیست‌فناوری"
+                  },
+                  {
+                    "en": "Cell culture",
+                    "fa": "کشت سلولی"
+                  },
+                  {
+                    "en": "Microscope",
+                    "fa": "میکروسکوپ"
+                  },
+                  {
+                    "en": "Laboratory",
+                    "fa": "آزمایشگاه"
+                  }
+                ],
+                "sha1": "4452d7963fd4438ca3724e3bd469e89a041bacdb",
+                "afterSentence": 3
               }
             ]
           },
@@ -3058,6 +3122,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "94f7a6fcda951b854e91770c31af1180a7664f08",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s04-02.jpg",
+                "alt": "تصویر علمی مرتبط با «پیامدها و ملاحظات اخلاقی» از فصل «الفبای زیست‌فناوری»",
+                "caption": "نمونه‌ای از ذرت Bt در کشاورزی؛ تصویر برای بررسی کاربردها و ملاحظات محصولات تغییر‌یافتهٔ ژنتیکی.",
+                "sourceTitle": "Btcornafrica.jpg",
+                "sourceDescription": "In an effort to reduce corn stem-borer infestations, corporate and public researchers partner to develop local [transgenic] Bt (Bacillus thuringiensis) corn varieties suitable for Kenya.",
+                "credit": "Dave Hoisington/CIMMYT",
+                "license": "CC BY 2.5",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+                "source": "https://commons.wikimedia.org/wiki/File:Btcornafrica.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Bioethics",
+                    "fa": "اخلاق زیستی"
+                  },
+                  {
+                    "en": "Biosafety",
+                    "fa": "ایمنی زیستی"
+                  },
+                  {
+                    "en": "Risk assessment",
+                    "fa": "ارزیابی خطر"
+                  },
+                  {
+                    "en": "Genetically modified organism",
+                    "fa": "جاندار تغییر ژنتیکی‌یافته"
+                  }
+                ],
+                "sha1": "d80d6edc7fd5c6f1f38e6c59a1a833251648e929",
+                "afterSentence": 2
               }
             ]
           }
@@ -5127,6 +5223,70 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "614debe017fc7027cf6d1a790421b2e1aa508106",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s01-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s01-02.jpg",
+                "alt": "تصویر علمی مرتبط با «هوازدگی فیزیکی» از فصل «هوازدگی»",
+                "caption": "هوازدگی یخ‌زدگی در سنگ؛ آب در شکاف‌ها یخ می‌زند و به خرد شدن سنگ کمک می‌کند.",
+                "sourceTitle": "Weathering freeze thaw action iceland.jpg",
+                "sourceDescription": "Freeze-thaw weathering of a rock in southern Iceland",
+                "credit": "Till Niermann",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Weathering_freeze_thaw_action_iceland.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Physical weathering",
+                    "fa": "هوازدگی فیزیکی"
+                  },
+                  {
+                    "en": "Freeze-thaw",
+                    "fa": "یخ‌زدن و ذوب"
+                  },
+                  {
+                    "en": "Crack",
+                    "fa": "ترک"
+                  },
+                  {
+                    "en": "Expansion",
+                    "fa": "انبساط"
+                  }
+                ],
+                "sha1": "2043da5f17451eb6153b63e569f110e3a26053e2",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s01-03.jpg",
+                "alt": "تصویر علمی مرتبط با «هوازدگی فیزیکی» از فصل «هوازدگی»",
+                "caption": "آسیب بتن بر اثر یخ‌زدگی و انبساط آب؛ نمونه‌ای از هوازدگی فیزیکی.",
+                "sourceTitle": "BétonDégradéParGelGlaceF Lamiot.jpg",
+                "sourceDescription": "bloc de mauvais béton (ciment + gravier) qui a éclaté suite à exposition au gel en bordure de canal dans la zone périodiquement exondée. Les jours précédents, la partie gauche était comme la partie droite, couverte d'algues vertes (hiver 2009, en aval de Lille, sur la Deûle canalisée / Rive droite",
+                "credit": "F Lamiot",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:B%C3%A9tonD%C3%A9grad%C3%A9ParGelGlaceF_Lamiot.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Physical weathering",
+                    "fa": "هوازدگی فیزیکی"
+                  },
+                  {
+                    "en": "Freeze-thaw",
+                    "fa": "یخ‌زدن و ذوب"
+                  },
+                  {
+                    "en": "Crack",
+                    "fa": "ترک"
+                  },
+                  {
+                    "en": "Expansion",
+                    "fa": "انبساط"
+                  }
+                ],
+                "sha1": "79deba4456d17327034d2da09007e80332728cd0",
+                "afterSentence": 3
               }
             ]
           },
@@ -5137,38 +5297,6 @@ window.DanaFarazCourseContent =
             "question": "تفاوت اصلی هوازدگی شیمیایی با فیزیکی چیست؟",
             "answer": "در شیمیایی ترکیب ماده تغییر می‌کند؛ در فیزیکی عمدتاً اندازه و شکل تغییر می‌کند.",
             "visuals": [
-              {
-                "src": "../assets/images/lesson-library/8-science/ch13-s02-01.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s02-01.jpg",
-                "alt": "تصویر علمی مرتبط با «هوازدگی شیمیایی» از فصل «هوازدگی»",
-                "caption": "نمای علمی مرتبط با «هوازدگی شیمیایی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
-                "sourceTitle": "Brabazon (Meath) memorial, Lancaster Gate, West face.jpg",
-                "sourceDescription": "West face of the Meath memorial, Lancaster Gate, executed by the sculptor Joseph Hermon Cawthra in 1934 and erected in honour of Reginald Brabazon,12th Earl of Meath. The West face is labelled ‘East’ to indicate that, in contemplating it, the viewer is looking eastward i.e. in the direction of Marble Arch.The memorial is carved out of Portland limestone and is, alas, succumbing slowly to chemical weathering by acid rain. This is particularly evident in the figure of the young boy seated at ease on the summit, and, more unfortunately for historians of British imperialism, in the shallowly-incised inscriptions, which are gradually becoming illegible. The inscription on the West face reads \"Dut",
-                "credit": "Flobbadob",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Brabazon_(Meath)_memorial,_Lancaster_Gate,_West_face.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Chemical weathering",
-                    "fa": "هوازدگی شیمیایی"
-                  },
-                  {
-                    "en": "Oxidation",
-                    "fa": "اکسایش"
-                  },
-                  {
-                    "en": "Dissolution",
-                    "fa": "انحلال"
-                  },
-                  {
-                    "en": "Acid rain",
-                    "fa": "باران اسیدی"
-                  }
-                ],
-                "sha1": "d117f463911b676ce03661439371af89a95c4c81",
-                "afterSentence": 0
-              },
               {
                 "src": "../assets/images/lesson-library/8-science/ch13-s02-02.jpg",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s02-02.jpg",
@@ -5199,6 +5327,38 @@ window.DanaFarazCourseContent =
                   }
                 ],
                 "sha1": "1a26b029d5767ef9d20075c1954754ace7a5fd72",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s02-02.jpg",
+                "alt": "تصویر علمی مرتبط با «هوازدگی شیمیایی» از فصل «هوازدگی»",
+                "caption": "هوازدگی شیمیایی سنگ آهک در نروژ؛ نمونهٔ انحلال و تغییر شیمیایی سنگ.",
+                "sourceTitle": "Kalkfjellforvitring.jpg",
+                "sourceDescription": "Chemical weathering in limestone. Kongsberg, Norway.",
+                "credit": "User:Mahlum",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Kalkfjellforvitring.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Chemical weathering",
+                    "fa": "هوازدگی شیمیایی"
+                  },
+                  {
+                    "en": "Oxidation",
+                    "fa": "اکسایش"
+                  },
+                  {
+                    "en": "Dissolution",
+                    "fa": "انحلال"
+                  },
+                  {
+                    "en": "Acid rain",
+                    "fa": "باران اسیدی"
+                  }
+                ],
+                "sha1": "49012475b8676d0abd82d79bb5978926e22bd2ce",
                 "afterSentence": 2
               }
             ]
@@ -5284,44 +5444,7 @@ window.DanaFarazCourseContent =
             "question": "اگر ذرات سنگ از دامنه با جریان آب به پایین‌دست منتقل شوند، چه فرایندی رخ داده است؟",
             "answer": "فرسایش، زیرا مواد جابه‌جا شده‌اند.",
             "answerExplanation": "شدت هوازدگی به نوع سنگ، آب‌وهوا، مقدار رطوبت، تغییر دما، پوشش گیاهی و زمان بستگی دارد.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/8-science/ch13-s04-01.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s04-01.jpg",
-                "alt": "عوامل مؤثر بر هوازدگی — River is dying.jpg",
-                "caption": "نمای تصویری مرتبط با «عوامل مؤثر بر هوازدگی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "River is dying.jpg",
-                "sourceDescription": "Climate Change, Deforestation, Upstream Dams and Diversion, Urbanization, Population Pressure are the most acute reason behind the dying situation of a mighty river like Padma. Changes in weather patterns and shifting precipitation regimes have led to reduced rainfall and altered river flow. These changes disrupt the natural balance of water in the river. Unregulated deforestation along the river basin has resulted in soil erosion, siltation, and reduced groundwater recharge. This, in turn, impacts the river's ability to maintain a healthy water flow. Construction of dams and diversion of water for various purposes upstream significantly reduces the water reaching downstream areas, including",
-                "credit": "Asker Ibne Firoz",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:River_is_dying.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Climate",
-                    "fa": "آب‌وهوا"
-                  },
-                  {
-                    "en": "Rainfall",
-                    "fa": "بارندگی"
-                  },
-                  {
-                    "en": "Temperature",
-                    "fa": "دما"
-                  },
-                  {
-                    "en": "Rock composition",
-                    "fa": "ترکیب سنگ"
-                  },
-                  {
-                    "en": "Vegetation",
-                    "fa": "پوشش گیاهی"
-                  }
-                ],
-                "sha1": "91d0f607c7cb83306105542c6203cc8de1040319",
-                "afterSentence": 0
-              }
-            ]
+            "visuals": []
           }
         ],
         "example": "ترک خوردن سنگ بر اثر یخ‌زدن آب در شکاف آن نمونه‌ای از هوازدگی فیزیکی است. زنگ‌زدن یا واکنش بعضی کانی‌ها با آب و هوا نمونه‌ای از تغییر شیمیایی است؛ انتقال ذرات به وسیلهٔ رودخانه فرسایش نام دارد.",
@@ -5383,6 +5506,70 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "832fc27353c80ce1e39831db2dd941cc3468b96b",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s01-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s01-02.jpg",
+                "alt": "تصویر علمی مرتبط با «انتشار نور» از فصل «نور و ویژگی‌های آن»",
+                "caption": "پرتو لیزر در بخار آب؛ نمونه‌ای تصویری برای مشاهدهٔ مسیر انتشار نور.",
+                "sourceTitle": "Туман и лазер.JPG",
+                "sourceDescription": "Laser beam goes through ultrasonic water vapor",
+                "credit": "SombraDeAcero",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BC%D0%B0%D0%BD_%D0%B8_%D0%BB%D0%B0%D0%B7%D0%B5%D1%80.JPG",
+                "labelsFa": [
+                  {
+                    "en": "Light source",
+                    "fa": "چشمهٔ نور"
+                  },
+                  {
+                    "en": "Ray",
+                    "fa": "پرتو"
+                  },
+                  {
+                    "en": "Straight-line propagation",
+                    "fa": "انتشار مستقیم"
+                  },
+                  {
+                    "en": "Opaque object",
+                    "fa": "جسم کدر"
+                  }
+                ],
+                "sha1": "868ebecd4c786b711c5808bcd98d7327d9254a8f",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s01-03.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s01-03.webp",
+                "alt": "تصویر علمی مرتبط با «انتشار نور» از فصل «نور و ویژگی‌های آن»",
+                "caption": "پرتوهای لیزر در دود دیده می‌شوند؛ ذرات معلق مسیر نور را آشکار می‌کنند.",
+                "sourceTitle": "Laser LY-RGBW01 internals optical table shining in smoke PC301993.webp",
+                "sourceDescription": "Laser LY-RGBW01: optical table, lasers are shining, beam is visible in smoke. On the bottom right corner — a side-effect, beams are going to the top (to be absorbed by cover) because of bad adjustment of the whole optical system.",
+                "credit": "Alexey Vazhnov",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Laser_LY-RGBW01_internals_optical_table_shining_in_smoke_PC301993.webp",
+                "labelsFa": [
+                  {
+                    "en": "Light source",
+                    "fa": "چشمهٔ نور"
+                  },
+                  {
+                    "en": "Ray",
+                    "fa": "پرتو"
+                  },
+                  {
+                    "en": "Straight-line propagation",
+                    "fa": "انتشار مستقیم"
+                  },
+                  {
+                    "en": "Opaque object",
+                    "fa": "جسم کدر"
+                  }
+                ],
+                "sha1": "5f9d9e447432845fba6b58bc3dc88ee81885d68a",
+                "afterSentence": 3
               }
             ]
           },
@@ -5394,42 +5581,6 @@ window.DanaFarazCourseContent =
             "answer": "نسبت به خط عمود بر سطح در نقطهٔ برخورد.",
             "answerExplanation": "بازتاب زمانی رخ می‌دهد که نور به سطحی برخورد کند و به محیط بازگردد.",
             "visuals": [
-              {
-                "src": "../assets/images/lesson-library/8-science/ch14-s02-01.gif",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s02-01.gif",
-                "alt": "تصویر علمی مرتبط با «بازتاب نور» از فصل «نور و ویژگی‌های آن»",
-                "caption": "نمای علمی مرتبط با «بازتاب نور»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
-                "sourceTitle": "Schematic of Grazing Incidence, X-Ray Telescope.gif",
-                "sourceDescription": "This cross section through four nested pairs of mirrors illustrates the principle of grazing incidence reflection and focusing of X-rays. Two reflections are required to make an image. The grazing angles range from about 3.5 degrees for the outer pair to about 2 degrees for the inner pair.",
-                "credit": "NASA/SAO",
-                "license": "Public domain",
-                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-                "source": "https://commons.wikimedia.org/wiki/File:Schematic_of_Grazing_Incidence,_X-Ray_Telescope.gif",
-                "labelsFa": [
-                  {
-                    "en": "Incident ray",
-                    "fa": "پرتو تابش"
-                  },
-                  {
-                    "en": "Reflected ray",
-                    "fa": "پرتو بازتاب"
-                  },
-                  {
-                    "en": "Normal line",
-                    "fa": "خط عمود"
-                  },
-                  {
-                    "en": "Angle of incidence",
-                    "fa": "زاویهٔ تابش"
-                  },
-                  {
-                    "en": "Angle of reflection",
-                    "fa": "زاویهٔ بازتاب"
-                  }
-                ],
-                "sha1": "9d11498b338836b168da76f1a0ba94964b057a92",
-                "afterSentence": 0
-              },
               {
                 "src": "../assets/images/lesson-library/8-science/ch14-s02-02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s02-02.webp",
@@ -5464,6 +5615,42 @@ window.DanaFarazCourseContent =
                   }
                 ],
                 "sha1": "9cedc7b557ed45eb8982882f7cb5baa1df201d8e",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s02-02.jpg",
+                "alt": "تصویر علمی مرتبط با «بازتاب نور» از فصل «نور و ویژگی‌های آن»",
+                "caption": "ابزار نمایشی قانون بازتاب که تفاوت بازتاب از آینه‌های تخت، کاو و کوژ را نشان می‌دهد.",
+                "sourceTitle": "Law of Reflection Demonstration Apparatus.jpg",
+                "sourceDescription": "A hands-on exhibit showing how convex, concave and flat mirrors reflect light differently. Visitors rotate the wheel to compare image formation, direction of reflected rays and the behaviour of light on various mirror surfaces.",
+                "credit": "Aliva Sahoo",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Law_of_Reflection_Demonstration_Apparatus.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Incident ray",
+                    "fa": "پرتو تابش"
+                  },
+                  {
+                    "en": "Reflected ray",
+                    "fa": "پرتو بازتاب"
+                  },
+                  {
+                    "en": "Normal line",
+                    "fa": "خط عمود"
+                  },
+                  {
+                    "en": "Angle of incidence",
+                    "fa": "زاویهٔ تابش"
+                  },
+                  {
+                    "en": "Angle of reflection",
+                    "fa": "زاویهٔ بازتاب"
+                  }
+                ],
+                "sha1": "91b6491c7b55e00df82958e70f5c61b248196f59",
                 "afterSentence": 2
               }
             ]
