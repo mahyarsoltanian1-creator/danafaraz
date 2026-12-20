@@ -32,7 +32,7 @@ USER_AGENT = (
     "(educational open-media integration; https://github.com/mahyarsoltanian1-creator/welcome-demo)"
 )
 MAX_DOWNLOAD_BYTES = 5 * 1024 * 1024
-ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif", "image/svg+xml"}
+ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif"}
 STOPWORDS = {
     "the", "and", "for", "with", "from", "into", "about", "this", "that", "their",
     "lesson", "chapter", "image", "photo", "picture", "educational", "school",
@@ -118,8 +118,8 @@ def request_json(url: str, attempts: int = 3, timeout: int = 25) -> dict:
     raise RuntimeError("Request failed: " + str(last_error))
 
 
-def translate_title(text: str) -> str:
-    query = urllib.parse.urlencode({"q": text[:450], "langpair": "fa|en"})
+def translate_title(text: str, langpair: str = "fa|en") -> str:
+    query = urllib.parse.urlencode({"q": text[:450], "langpair": langpair})
     url = MYMEMORY_API + "?" + query
     try:
         payload = request_json(url, attempts=2, timeout=18)
@@ -128,6 +128,23 @@ def translate_title(text: str) -> str:
             return translated
     except Exception as exc:
         print("Translation warning:", str(exc)[:180], flush=True)
+    return ""
+
+
+def translate_image_title(text: str) -> str:
+    """Translate the Commons image title so English titles have a Persian label."""
+    cleaned = re.sub(r"\.(jpe?g|png|webp|gif|svg)$", "", str(text), flags=re.I)
+    cleaned = cleaned.replace("_", " ").strip()
+    if not cleaned:
+        return ""
+    query = urllib.parse.urlencode({"q": cleaned[:450], "langpair": "en|fa"})
+    try:
+        payload = request_json(MYMEMORY_API + "?" + query, attempts=2, timeout=18)
+        translated = clean_html((payload.get("responseData") or {}).get("translatedText"))
+        if translated and re.search(r"[\u0600-\u06FF]", translated):
+            return translated
+    except Exception as exc:
+        print("Image-title translation warning:", str(exc)[:160], flush=True)
     return ""
 
 
@@ -322,12 +339,20 @@ def main() -> int:
                 course_sections += 1
                 total_sections += 1
                 current = list(section.get("visuals") or [])
+                for image in current:
+                    if image.get("sourceTitle") and not image.get("imageTitleTranslated"):
+                        translated_image_title = translate_image_title(image["sourceTitle"])
+                        if translated_image_title:
+                            image["caption"] = f"{translated_image_title}؛ تصویر مرتبط با «{section_title}»."
+                            image["labelsFa"] = [{"en": str(image["sourceTitle"])[:140], "fa": translated_image_title[:140]}]
+                            image["imageTitleTranslated"] = True
                 target_count = target_per_section(course_id)
                 if len(current) >= target_count:
                     total_reused += len(current)
                     continue
 
-                translated = translate_title(chapter_title + "، " + section_title)
+                source_language = "ar|en" if ("arabic" in course_id or "quran" in course_id) else "fa|en"
+                translated = translate_title(chapter_title + "، " + section_title, source_language)
                 if not translated:
                     warnings.append("Translation unavailable: " + course_id + " / " + section_title)
                     continue
@@ -378,6 +403,7 @@ def main() -> int:
 
                     local_path = destination.relative_to(ROOT).as_posix()
                     relative_src = "../assets/images/lesson-library/middle-school/" + file_name
+                    translated_image_title = translate_image_title(candidate["title"])
                     body = str(section.get("body", ""))
                     sentence_parts = [
                         part.strip()
@@ -391,8 +417,9 @@ def main() -> int:
                         "localPath": local_path,
                         "alt": f"تصویر آموزشی مرتبط با «{section_title}» از فصل «{chapter_title}» در کتاب «{course_name}»",
                         "caption": (
-                            f"نمای تصویری از «{safe_cell(candidate['title'])}»؛ "
-                            f"برای بررسی مفهوم «{section_title}» در این بخش."
+                            f"{translated_image_title}؛ تصویر مرتبط با «{section_title}»."
+                            if translated_image_title else
+                            f"تصویر مرتبط با «{section_title}»؛ عنوان اصلی در منبع: {safe_cell(candidate['title'])}."
                         ),
                         "sourceTitle": candidate["title"],
                         "sourceDescription": candidate["description"],
@@ -401,7 +428,11 @@ def main() -> int:
                         "licenseUrl": candidate["license_url"],
                         "source": candidate["source"],
                         "searchTitleEn": translated[:180],
-                        "labelsFa": [{"en": translated[:120], "fa": section_title}],
+                        "labelsFa": (
+                            [{"en": candidate["title"][:140], "fa": translated_image_title[:140]}]
+                            if translated_image_title else []
+                        ),
+                        "imageTitleTranslated": bool(translated_image_title),
                         "sha1": candidate["sha1"],
                         "afterSentence": after_sentence,
                     }
