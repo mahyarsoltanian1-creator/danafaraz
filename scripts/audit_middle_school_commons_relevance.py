@@ -58,20 +58,22 @@ known_bad_results = {
     ]
     for term in known_bad_terms
 }
-missing_known_bad = [
+known_bad_still_relevant = [
     term for term, matches in known_bad_results.items()
-    if not matches or any(match["relevant"] for match in matches)
+    if any(match["relevant"] for match in matches)
 ]
 rejected = [row for row in rows if not row["relevant"]]
 accepted = [row for row in rows if row["relevant"]]
+known_bad_absent = [term for term, matches in known_bad_results.items() if not matches]
 
 print(json.dumps({
     "auditedCommonsImages": len(rows),
     "retainedAsTopicRelevant": len(accepted),
     "flaggedForRemovalOrReplacement": len(rejected),
-    "knownOffTopicExamplesRejected": len(known_bad_terms) - len(missing_known_bad),
+    "knownOffTopicExamplesAbsentOrRejected": len(known_bad_terms) - len(known_bad_still_relevant),
+    "knownOffTopicExamplesAlreadyRemovedFromData": known_bad_absent,
     "rejectedExamples": rejected,
 }, ensure_ascii=False, indent=2))
 
-if missing_known_bad:
-    raise SystemExit("Some known off-topic Commons images were not rejected: " + repr(missing_known_bad))
+if known_bad_still_relevant:
+    raise SystemExit("Known off-topic Commons images are still mapped as relevant: " + repr(known_bad_still_relevant))
