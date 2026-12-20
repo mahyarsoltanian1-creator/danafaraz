@@ -56,6 +56,51 @@ SUBJECT_HINTS = {
     "religion": "religion culture architecture mosque",
 }
 
+# Queries are written against the exact lesson topic to avoid relying on a
+# machine translation of Persian book headings for geography sections.
+SOCIAL_GEOGRAPHY_QUERY_OVERRIDES = {
+    "7-social": {
+        (4, 0): "Iran geographic location map neighboring countries Caspian Sea Persian Gulf",
+        (4, 1): "Iran physical relief map Alborz Zagros mountains central plateau",
+        (5, 0): "Iran climate zones precipitation temperature map",
+        (5, 1): "Iran protected habitats wetlands forests deserts wildlife ecosystems",
+        (7, 0): "Iran tourism historic monuments natural attractions travel destinations",
+        (7, 1): "Iran UNESCO heritage sites cultural landscapes tourism",
+    },
+    "8-social": {
+        (8, 0): "Asia physical geography relief map Himalaya Tibetan Plateau Gobi Desert rivers",
+        (8, 1): "Asia population density urbanization agriculture industry economic geography map",
+        (9, 0): "Southwest Asia physical geography relief map Zagros Anatolia Arabian Peninsula",
+        (9, 1): "Iran Southwest Asia political map Persian Gulf Strait of Hormuz countries",
+        (10, 0): "Europe physical geography relief map Alps rivers climate regions",
+        (10, 1): "Africa physical geography relief map Sahara Nile Congo basin climate vegetation",
+        (11, 0): "North America South America physical relief geography map Rocky Mountains Andes",
+        (11, 1): "Australia Oceania physical geography map islands Great Barrier Reef",
+    },
+    "9-social": {
+        (0, 0): "Earth planet satellite photograph continents oceans globe",
+        (0, 1): "Earth rotation revolution day night seasons orbit educational diagram",
+        (1, 0): "Earth physical relief map mountains plains ocean basins landforms",
+        (1, 1): "Earth water cycle atmosphere hydrosphere ocean currents climate map",
+        (2, 0): "World terrestrial biomes distribution map tundra forest desert savanna",
+        (2, 1): "Endangered ecosystems biodiversity habitat conservation forest coral reef",
+        (3, 0): "World population density distribution map population geography",
+    },
+}
+
+SOCIAL_GEOGRAPHY_REGION_TERMS = {
+    "asia": {"asia", "asian", "himalaya", "tibetan"},
+    "southwest": {"southwest", "west", "iran", "middle", "arabian", "persian", "gulf"},
+    "europe": {"europe", "european", "alps"},
+    "africa": {"africa", "african", "sahara", "nile"},
+    "north": {"north", "america", "american", "rocky"},
+    "south": {"south", "america", "andes"},
+    "oceania": {"australia", "oceania", "pacific"},
+    "iran": {"iran", "iranian", "persian", "zagros", "alborz"},
+    "earth": {"earth", "planet", "globe", "terrestrial"},
+}
+
+
 
 def clean_html(value: Any) -> str:
     if isinstance(value, dict):
@@ -340,6 +385,51 @@ def candidate_topic_is_relevant(
             return False
 
     if "social" in identifier:
+        # Geographic lesson pictures must refer to the named region and show a
+        # geographic feature, map, population/settlement pattern or ecosystem.
+        lowered_topic = translated_topic.lower()
+        geography_topic = any(term in lowered_topic for term in (
+            "geography", "physical map", "relief map", "population density",
+            "climate map", "biomes", "earth rotation", "oceania", "continents",
+            "southwest asia", "asia", "europe", "africa", "north america",
+            "south america", "iran geographic", "iran physical", "iran climate",
+            "جغرافیا", "آسیا", "اروپا", "افریقا", "آمریکا", "اقیانوسیه"
+        ))
+        if geography_topic:
+            if "southwest" in lowered_topic:
+                region_key = "southwest"
+            elif "north america" in lowered_topic:
+                region_key = "north"
+            elif "south america" in lowered_topic:
+                region_key = "south"
+            elif "oceania" in lowered_topic or "australia" in lowered_topic:
+                region_key = "oceania"
+            elif "europe" in lowered_topic:
+                region_key = "europe"
+            elif "africa" in lowered_topic:
+                region_key = "africa"
+            elif "iran" in lowered_topic:
+                region_key = "iran"
+            elif "asia" in lowered_topic:
+                region_key = "asia"
+            else:
+                region_key = "earth"
+            region_terms = SOCIAL_GEOGRAPHY_REGION_TERMS[region_key]
+            if not (region_terms & corpus):
+                return False
+            geographic_cues = {
+                "map", "maps", "geography", "geographic", "physical", "relief",
+                "topographic", "topography", "terrain", "mountain", "mountains",
+                "plateau", "plateaus", "desert", "deserts", "river", "rivers",
+                "climate", "population", "density", "urban", "urbanization",
+                "agriculture", "industry", "economic", "economy", "biome",
+                "biomes", "ecosystem", "ecosystems", "habitat", "biodiversity",
+                "rotation", "revolution", "orbit", "globe", "satellite",
+                "settlement", "settlements", "ocean", "oceans", "island", "islands",
+                "iran", "zagros", "alborz", "himalaya", "gobi", "nile"
+            }
+            if not (geographic_cues & corpus):
+                return False
         if any(term in translated_topic.lower() for term in ("tourism", "tourist", "گردشگری")):
             tourism_cues = {
                 "tourism", "tourist", "travel", "visitor", "visitors",
@@ -456,7 +546,15 @@ def main() -> int:
                 total_sections += 1
                 current = list(section.get("visuals") or [])
                 source_language = "ar|en" if ("arabic" in course_id or "quran" in course_id) else "fa|en"
-                translated = translate_title(chapter_title + "، " + section_title, source_language)
+                current = list(section.get("visuals") or [])
+                override = SOCIAL_GEOGRAPHY_QUERY_OVERRIDES.get(course_id, {}).get((chapter_index, section_index))
+                saved_topic = next(
+                    (str(image.get("searchTitleEn") or "") for image in current if image.get("searchTitleEn")),
+                    "",
+                )
+                translated = override or saved_topic or translate_title(
+                    chapter_title + "، " + section_title, source_language
+                )
 
                 # Keep only images whose title/description supports this lesson.
                 # If translation is temporarily unavailable, preserve current
