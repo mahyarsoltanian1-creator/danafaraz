@@ -338,9 +338,11 @@
   const book=String(meta.title||"");
   const topic=String(chapter?.title||"");
   if(/lab|آزمایشگاه/.test(slug+" "+book)){
+   if(!has(/آزمایش|اندازه.?گیری|مشاهده|تجربه|ابزار/))return null;
    return item("../assets/images/secondary-chemistry-physics-atlas.svg","تصویر ابزارهای آزمایشگاهی برای "+topic,"آزمایشگاه، ابزار اندازه‌گیری و مشاهدهٔ علمی",0);
   }
   if(/entrepreneurship|کارآفرینی/.test(slug+" "+book)){
+   if(!has(/بازار|تولید|کارآفرینی|کسب|طرح|مالی|مشتری|فروش/))return null;
    return item("../assets/images/secondary-family-skills-atlas.svg","برنامه‌ریزی و کارآفرینی برای "+topic,"برنامه‌ریزی مالی، تولید و تصمیم‌گیری مسئولانه",3);
   }
   const words=(book+" "+topic).toLowerCase();
@@ -360,58 +362,70 @@
     const panel=has(/شش|تنفس/)?0:has(/چشم/)?1:has(/کلیه/)?2:has(/گوارش/)?3:has(/گل/)?4:5;
     return make("secondary-anatomy-atlas.svg",panel,"ساختار اندام زیستی مرتبط با "+topic,"ساختار و کارکرد اندام زیستی");
    }
-   const panel=/هورمون|غدد/.test(words)?1:/ایمنی/.test(words)?2:/حرکت|ماهیچه|استخوان/.test(words)?0:/تولیدمثل|گیاه/.test(words)?4:5;
+   const panel=/هورمون|غدد/.test(words)?1:/ایمنی/.test(words)?2:/حرکت|ماهیچه|استخوان/.test(words)?0:/تولیدمثل|گیاه/.test(words)?4:-1;
+   if(panel<0)return null;
    return make("secondary-biology2-atlas.svg",panel,"تصویر تکمیلی زیست‌شناسی دربارهٔ "+topic,"ساختار و فرایندهای زیستی");
   }
   if(/chemistry|شیمی/.test(slug+" "+book)){
-   const panel=has(/آزمایش|اندازه.?گیری|آزمایشگاه/)?0:has(/مولکول|پیوند|واکنش|ترکیب/)?1:has(/بلور|کانی|جامد|عنصر/)?2:1;
+   const panel=has(/آزمایش|اندازه.?گیری|آزمایشگاه/)?0:has(/مولکول|پیوند|واکنش|ترکیب/)?1:has(/بلور|کانی|جامد|عنصر/)?2:-1;
+   if(panel<0)return null;
    return make("secondary-chemistry-physics-atlas.svg",panel,"تصویر علمی شیمی دربارهٔ "+topic,
     panel===0?"ابزار آزمایشگاهی و مشاهدهٔ علمی":panel===1?"مدل مولکولی و پیوندهای شیمیایی":"بلورها و ساختار مواد");
   }
   if(/physics|فیزیک/.test(slug+" "+book)){
-   const panel=has(/الکتریسیته|بار الکتریکی|الکتروستاتیک/)?0:has(/مغناطیس|آهنربا/)?1:has(/القای|جریان متناوب/)?2:has(/حرکت|نیرو|تکانه|کار و انرژی/)?3:has(/گرما|دما|ترمودینامیک/)?4:has(/اتم|هسته|کوانتوم/)?5:index%6;
+   const panel=has(/الکتریسیته|بار الکتریکی|الکتروستاتیک/)?0:has(/مغناطیس|آهنربا/)?1:has(/القای|جریان متناوب/)?2:has(/حرکت|نیرو|تکانه|کار و انرژی/)?3:has(/گرما|دما|ترمودینامیک/)?4:has(/اتم|هسته|کوانتوم/)?5:-1;
+   if(panel<0)return null;
    return make("secondary-physics-atlas.svg",panel,"تصویر آموزشی فیزیک دربارهٔ "+topic,
     ["الکتریسیتهٔ ساکن و بار الکتریکی","مغناطیس و میدان مغناطیسی","القای الکترومغناطیسی","حرکت، نیرو و انرژی","گرما و ترمودینامیک","ساختار اتم"][panel]);
   }
   if(/math|geometry|statistics|calculus|آمار|ریاضی|هندسه|حسابان|گسسته/.test(slug+" "+book)){
-   const panel=has(/مثلث|هندسه|چندضلعی|دایره/)?1:has(/مثلثات|زاویه/)?2:has(/مشتق|حد|پیوستگی/)?3:has(/آمار|داده|احتمال|شمارش/)?(has(/احتمال|شمارش/)?5:4):0;
+   const panel=has(/مثلث|هندسه|چندضلعی|دایره/)?1:has(/مثلثات|زاویه/)?2:has(/مشتق|حد|پیوستگی/)?3:has(/آمار|داده|احتمال|شمارش/)?(has(/احتمال|شمارش/)?5:4):-1;
+   if(panel<0)return null;
    return make("secondary-mathematics-atlas.svg",panel,"نمای تصویری ریاضی دربارهٔ "+topic,
     ["تابع و نمودار","ساخت هندسی و تشابه مثلث‌ها","دایرهٔ مثلثاتی","مشتق و خط مماس","آمار و توزیع داده‌ها","درخت احتمال"][panel]);
   }
   if(/defense|آمادگی دفاعی/.test(slug+" "+book)){
+   if(!has(/ایمنی|بحران|امداد|پدافند|امنیت|مدیریت خطر|خطرات/))return null;
    return make("secondary-humanities-atlas.svg",4,"جامعه و مسئولیت شهروندی مرتبط با "+topic,"زندگی اجتماعی، آمادگی و مسئولیت جمعی");
   }
   if(/english|english-workbook|زبان انگلیسی/.test(slug+" "+book)){
-   const panel=has(/گفت.?وگو|شنیدن|مکالمه|conversation|listening|speaking/)?1:(index%2===0?0:5);
+   const panel=has(/گفت.?وگو|شنیدن|مکالمه|conversation|listening|speaking/)?1:has(/واژه|لغت|خواندن|متن|کتاب|vocabulary|reading/)?5:-1;
+   if(panel<0)return null;
    return make("middle-school-language-atlas.svg",panel,"تصویر آموزشی زبان انگلیسی دربارهٔ "+topic,
     panel===1?"کلاس، گفت‌وگو و تمرین زبان":"کتاب، واژه‌ها و خواندن متن");
   }
   if(/arabic|عربی/.test(slug+" "+book)){
-   const panel=has(/مکالمه|گفت.?وگو|تعارف|سفر|موقعیت/)?2:(index%2===0?0:1);
+   const panel=has(/مکالمه|گفت.?وگو|تعارف|سفر|موقعیت/)?2:has(/واژه|لغت|خواندن|متن|کتاب|حروف|قواعد|ترجمه/)?0:-1;
+   if(panel<0)return null;
    return make("middle-school-language-atlas.svg",panel,"تصویر آموزشی زبان عربی دربارهٔ "+topic,
     panel===2?"گفت‌وگو و ارتباط":"کتاب و یادگیری زبان عربی");
   }
   if(/quran|قرآن/.test(slug+" "+book)){
-   const panel=has(/قرائت|عبادت|دعا|نیایش/)?3:0;
+   const panel=has(/قرائت|عبادت|دعا|نیایش/)?3:has(/آیه|قرآن|متن|سوره|خواندن/)?0:-1;
+   if(panel<0)return null;
    return make("secondary-islamic-culture-atlas.svg",panel,"نسخه و فضای فرهنگی مرتبط با "+topic,
     panel===3?"فضای نیایش و عبادت":"نسخهٔ خطی و خواندن متن");
   }
   if(/religion|دین|معارف|احکام|عقاید|اسلام|اخلاق اسلامی/.test(slug+" "+book)){
-   const panel=has(/اخلاق|مسئولیت|همکاری|جامعه/)?4:has(/قرآن|متن|آیه/)?0:has(/عبادت|نماز|نیایش/)?3:1;
+   const panel=has(/اخلاق|مسئولیت|همکاری|جامعه/)?4:has(/قرآن|متن|آیه/)?0:has(/عبادت|نماز|نیایش/)?3:has(/تاریخ|مسجد|تمدن|میراث|معماری/)?1:-1;
+   if(panel<0)return null;
    return make("secondary-islamic-culture-atlas.svg",panel,"میراث فرهنگی و آموزشی مرتبط با "+topic,
     panel===4?"همیاری اجتماعی و مسئولیت اخلاقی":panel===3?"فضای نیایش و عبادت":panel===0?"نسخهٔ خطی و خواندن متن":"معماری و میراث فرهنگی دینی");
   }
   if(/family|مهارت|سبک زندگی|سلامت|بهداشت|روان‌شناسی/.test(slug+" "+book)){
-   const panel=has(/هیجان|احساس|خشم/)?1:has(/مالی|هزینه|اقتصاد/)?3:has(/اختلاف|گفت.?وگو/)?4:has(/هدف|برنامه/)?5:0;
+   const panel=has(/هیجان|احساس|خشم/)?1:has(/مالی|هزینه|اقتصاد/)?3:has(/اختلاف|گفت.?وگو/)?4:has(/هدف|برنامه/)?5:has(/همکاری|خانواده|روابط/)?0:-1;
+   if(panel<0)return null;
    return make("secondary-family-skills-atlas.svg",panel,"مهارت زندگی مرتبط با "+topic,
     ["گفت‌وگوی خانوادگی","شناخت و مدیریت هیجان","همکاری روزمره","برنامه‌ریزی مالی","حل اختلاف","برنامه‌ریزی هدفمند"][panel]);
   }
   if(/english|literature|writing|persian|فارسی|نگارش|ادبی|زبان|هنر|art/.test(slug+" "+book)){
-   const panel=has(/شعر|متن|نویسنده|ادبیات|کتاب/)?1:has(/گفت.?وگو|زبان|ارتباط/)?4:0;
+   const panel=has(/شعر|متن|نویسنده|ادبیات|کتاب/)?1:has(/گفت.?وگو|زبان|ارتباط/)?4:-1;
+   if(panel<0)return null;
    return make("secondary-humanities-atlas.svg",panel,"کتاب، متن و میراث ادبی مرتبط با "+topic,
     panel===1?"نسخه‌های خطی و منابع ادبی":"زندگی اجتماعی و ارتباط فرهنگی");
   }
-  const panel=has(/جغرافیا|زمین|ناحیه|آب و هوا|محیط زیست/)?2:has(/اقتصاد|بازار|تولید|کارآفرینی/)?3:has(/جامعه|فرهنگ|هویت|رسانه/)?4:has(/روان|اندیشه|منطق|فلسفه/)?5:has(/تاریخ|تمدن|ایران|جهان/)?0:1;
+  const panel=has(/جغرافیا|زمین|ناحیه|آب و هوا|محیط زیست/)?2:has(/اقتصاد|بازار|تولید|کارآفرینی/)?3:has(/جامعه|فرهنگ|هویت|رسانه/)?4:has(/روان|اندیشه|منطق|فلسفه/)?5:has(/تاریخ|تمدن|ایران|جهان/)?0:-1;
+  if(panel<0)return null;
   return make("secondary-humanities-atlas.svg",panel,"تصویر علوم انسانی مرتبط با "+topic,
    ["میراث تاریخی و معماری","اسناد تاریخی و نسخه‌های خطی","جغرافیای طبیعی و انسانی","اقتصاد و بازار","زندگی اجتماعی و فرهنگ","روان‌شناسی و استدلال"][panel]);
  }
@@ -423,7 +437,8 @@
    packs[code]=chapters.map((chapter,index)=>{
     const current=existing[index]||{};
     if(current.image||(Array.isArray(current.images)&&current.images.length))return current;
-    return {...current,images:[outlineImage(code,chapter,index)]};
+    const image=outlineImage(code,chapter,index);
+    return image?{...current,images:[image]}:current;
    });
   });
  }
@@ -449,7 +464,8 @@
      packs[code]=chapters.map((chapter,index)=>{
       const current=existing[index]||{};
       if(current.image||(Array.isArray(current.images)&&current.images.length))return current;
-      return {...current,images:[outlineImage(code,chapter,index)]};
+      const image=outlineImage(code,chapter,index);
+    return image?{...current,images:[image]}:current;
      });
     }
    }
@@ -481,6 +497,7 @@
        if(current.image||(Array.isArray(current.images)&&current.images.length))return current;
        const sectionTitle=String(section.title||"");
        const image=outlineImage(code,{title:String(chapter.title||"")+" — "+sectionTitle},sectionIndex);
+       if(!image)return current;
        image.sectionIndex=sectionIndex;
        image.sectionTitle=sectionTitle;
        return {...current,images:[image]};
