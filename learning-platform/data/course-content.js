@@ -491,40 +491,7 @@ window.DanaFarazCourseContent =
             "question": "آیا آب‌نمک را مادهٔ خالص می‌نامیم؟",
             "answer": "خیر؛ از آب و نمک تشکیل شده و مخلوط است.",
             "answerExplanation": "مادهٔ خالص از یک نوع ماده تشکیل شده و در نمونهٔ مورد بررسی ترکیب یکنواختی دارد.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/8-science/ch01-s01-01.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s01-01.jpg",
-                "alt": "مادهٔ خالص و مخلوط — Pentylenetetrazol substance photo.jpg",
-                "caption": "نمای تصویری مرتبط با «مادهٔ خالص و مخلوط»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Pentylenetetrazol substance photo.jpg",
-                "sourceDescription": "Photo of Pentylenetetrazol , pure",
-                "credit": "Rillke",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Pentylenetetrazol_substance_photo.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Pure substance",
-                    "fa": "مادهٔ خالص"
-                  },
-                  {
-                    "en": "Element",
-                    "fa": "عنصر"
-                  },
-                  {
-                    "en": "Compound",
-                    "fa": "ترکیب"
-                  },
-                  {
-                    "en": "Mixture",
-                    "fa": "مخلوط"
-                  }
-                ],
-                "sha1": "1a61d025cd789bb538b08ebb1c22a4425370ec7e",
-                "afterSentence": 0
-              }
-            ]
+            "visuals": []
           },
           {
             "title": "مخلوط همگن و ناهمگن",
@@ -796,7 +763,104 @@ window.DanaFarazCourseContent =
             "example": "آب از مولکول‌هایی ساخته شده که هر کدام از دو اتم هیدروژن و یک اتم اکسیژن تشکیل می‌شوند.",
             "question": "آیا مولکول آب و اتم اکسیژن یک چیز هستند؟",
             "answer": "خیر؛ اتم اکسیژن یک ذرهٔ سازنده است، اما مولکول آب از چند اتم تشکیل شده است.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s01-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s01-01.webp",
+                "alt": "تصویر علمی مرتبط با «ساختار اتم» از فصل «از درون اتم چه خبر؟»",
+                "caption": "نمای علمی مرتبط با «ساختار اتم»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Helium atom QM.svg",
+                "sourceDescription": "A depiction of the atomic structure of the helium atom. The darkness of the electron cloud corresponds to the line-of-sight integral over the probability function of the 1s atomic orbital of the electron. The magnified nucleus is schematic, showing protons in red and neutrons in purple. In reality, the nucleus (and the wavefunction of each of the nucleons ) is also spherically symmetric and 1s, and the four particles, each with a different quantum number, like the electrons in the helium atom, are all most likely to be found in the same space, at the exact center of the nucleus. (For more complicated nuclei this is not the case. Thanks to Åke Back.)",
+                "credit": "User:Yzmo",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Helium_atom_QM.svg",
+                "labelsFa": [
+                  {
+                    "en": "Nucleus",
+                    "fa": "هسته"
+                  },
+                  {
+                    "en": "Electron cloud",
+                    "fa": "ابر الکترونی"
+                  },
+                  {
+                    "en": "Atom",
+                    "fa": "اتم"
+                  },
+                  {
+                    "en": "Model",
+                    "fa": "مدل"
+                  }
+                ],
+                "sha1": "ee939cf02f5d018aff43fe0a89f15ee7e4dfe45f",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s01-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s01-02.webp",
+                "alt": "تصویر علمی مرتبط با «ساختار اتم» از فصل «از درون اتم چه خبر؟»",
+                "caption": "نمای علمی مرتبط با «ساختار اتم»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Helium atom QM DE.svg",
+                "sourceDescription": "A depiction of the atomic structure of the helium atom. The darkness of the electron cloud corresponds to the line-of-sight integral over the probability function of the 1s atomic orbital of the electron. The magnified nucleus is schematic, showing protons in pink and neutrons in purple. In reality, the nucleus (and the wavefunction of each of the nucleons ) is also spherically symmetric and 1s, and the four particles, each with a different quantum number, like the electrons in the helium atom, are all most likely to be found in the same space, at the exact center of the nucleus. (For more complicated nuclei this is not the case.Thanks to Åke Back.)",
+                "credit": "Helium_atom_QM.svg : User:Yzmo derivative work: Cepheiden ( talk )",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Helium_atom_QM_DE.svg",
+                "labelsFa": [
+                  {
+                    "en": "Nucleus",
+                    "fa": "هسته"
+                  },
+                  {
+                    "en": "Electron cloud",
+                    "fa": "ابر الکترونی"
+                  },
+                  {
+                    "en": "Atom",
+                    "fa": "اتم"
+                  },
+                  {
+                    "en": "Model",
+                    "fa": "مدل"
+                  }
+                ],
+                "sha1": "d16f0ae670960ec0ef28db777163c7837e028072",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s01-03.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s01-03.webp",
+                "alt": "تصویر علمی مرتبط با «ساختار اتم» از فصل «از درون اتم چه خبر؟»",
+                "caption": "نمای علمی مرتبط با «ساختار اتم»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Helium atom QM edit 1.svg",
+                "sourceDescription": "A depiction of the atomic structure of the helium atom. The darkness of the electron cloud corresponds to the line-of-sight integral over the probability function of the 1s atomic orbital of the electron. The magnified nucleus is schematic, showing protons in pink and neutrons in purple. In reality, the nucleus (and the wave function of each of the nucleons ) is also spherically symmetric and 1s, and the four particles, each with a different quantum number, like the electrons in the helium atom, are all most likely to be found in the same space, at the exact centre of the nucleus. (For more complicated nuclei this is not the case. Thanks to Åke Back). This version requested at Wikipedia's Il",
+                "credit": "Fred the Oyster",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Helium_atom_QM_edit_1.svg",
+                "labelsFa": [
+                  {
+                    "en": "Nucleus",
+                    "fa": "هسته"
+                  },
+                  {
+                    "en": "Electron cloud",
+                    "fa": "ابر الکترونی"
+                  },
+                  {
+                    "en": "Atom",
+                    "fa": "اتم"
+                  },
+                  {
+                    "en": "Model",
+                    "fa": "مدل"
+                  }
+                ],
+                "sha1": "a85d36e745aa0be8c0fc77c5d63532bcc6249de8",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "پروتون، نوترون و الکترون",
@@ -878,7 +942,104 @@ window.DanaFarazCourseContent =
             "question": "عدد اتمی عنصری ۱۱ و عدد جرمی آن ۲۳ است؛ چند نوترون دارد؟",
             "answer": "۱۲ نوترون؛ ‎۲۳−۱۱=۱۲.",
             "answerExplanation": "عدد اتمی برابر تعداد پروتون‌های هسته است و هویت عنصر را تعیین می‌کند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s03-01.jpg",
+                "alt": "تصویر علمی مرتبط با «عدد اتمی و عدد جرمی» از فصل «از درون اتم چه خبر؟»",
+                "caption": "نمای علمی مرتبط با «عدد اتمی و عدد جرمی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "WORLD OF THE ELEMENTS.jpg",
+                "sourceDescription": "This 2025 poster infographic showcases an up-to-date periodic table of the elements, visualizing all 118 currently known chemical elements, from hydrogen to oganesson. Included are many of their characteristics and properties, such as atomic weight, melting and boiling points, density, electron structure, crystal structure, mohs hardness, spectral emission lines, oxidation states and more. On this periodic table, you will find photographs and illustrations pertaining to each element, if possible showing it in its pure state; in case of many radioactive elements, minerals containing trace quantities of them. Surrounding it, you will find a lot of useful information, including the origins of v",
+                "credit": "Martin Vargic / Halcyonmaps",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:WORLD_OF_THE_ELEMENTS.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Atomic number",
+                    "fa": "عدد اتمی"
+                  },
+                  {
+                    "en": "Mass number",
+                    "fa": "عدد جرمی"
+                  },
+                  {
+                    "en": "Isotope",
+                    "fa": "ایزوتوپ"
+                  },
+                  {
+                    "en": "Neutron",
+                    "fa": "نوترون"
+                  }
+                ],
+                "sha1": "fbcef183b942d1b3ed3d1d925b10d915741b5ee6",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s03-02.jpg",
+                "alt": "تصویر علمی مرتبط با «عدد اتمی و عدد جرمی» از فصل «از درون اتم چه خبر؟»",
+                "caption": "نمای علمی مرتبط با «عدد اتمی و عدد جرمی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Periodic Table Name Symbol Atomic Number and Mass.jpg",
+                "sourceDescription": "A periodic table",
+                "credit": "Christinelmiller",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Periodic_Table_Name_Symbol_Atomic_Number_and_Mass.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Atomic number",
+                    "fa": "عدد اتمی"
+                  },
+                  {
+                    "en": "Mass number",
+                    "fa": "عدد جرمی"
+                  },
+                  {
+                    "en": "Isotope",
+                    "fa": "ایزوتوپ"
+                  },
+                  {
+                    "en": "Neutron",
+                    "fa": "نوترون"
+                  }
+                ],
+                "sha1": "80a801fdafc8fa9722dc09d583729d9d05ba3ef9",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s03-03.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s03-03.webp",
+                "alt": "تصویر علمی مرتبط با «عدد اتمی و عدد جرمی» از فصل «از درون اتم چه خبر؟»",
+                "caption": "نمای علمی مرتبط با «عدد اتمی و عدد جرمی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Periodic Table Of Elements.svg",
+                "sourceDescription": "This periodic table of elements is color-coded to distinguish metals, nonmetals, and metalloids. Atomic number, symbol, name, and average atomic mass are shown. It contains updates from 2016. IUPAC named 4 new elements on June 8, 2016 (Niohonium, Moscovium, Tennessine, AND Oganesson).",
+                "credit": "Dmarcus100",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Periodic_Table_Of_Elements.svg",
+                "labelsFa": [
+                  {
+                    "en": "Atomic number",
+                    "fa": "عدد اتمی"
+                  },
+                  {
+                    "en": "Mass number",
+                    "fa": "عدد جرمی"
+                  },
+                  {
+                    "en": "Isotope",
+                    "fa": "ایزوتوپ"
+                  },
+                  {
+                    "en": "Neutron",
+                    "fa": "نوترون"
+                  }
+                ],
+                "sha1": "7de582ccb142e3952975320a5d0744313d833ab8",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "یون و ایزوتوپ",
@@ -1023,7 +1184,80 @@ window.DanaFarazCourseContent =
             "question": "کدام بخش نورون معمولاً پیام را از جسم یاخته‌ای دور می‌کند؟",
             "answer": "آکسون.",
             "answerExplanation": "نورون یا یاختهٔ عصبی واحد اصلی ساختاری و عملکردی دستگاه عصبی است.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s02-01.jpg",
+                "alt": "تصویر علمی مرتبط با «نورون و پیام عصبی» از فصل «تنظیم عصبی»",
+                "caption": "نمای علمی مرتبط با «نورون و پیام عصبی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "American malacological bulletin (1988) (18157487991).jpg",
+                "sourceDescription": "Title : American malacological bulletin Identifier : americanmal6719881990amer ( find matches ) Year : 1983 ( 1980s ) Authors : American Malacological Union Subjects : Mollusks ; Mollusks Publisher : (Hattiesburg, Miss. ?) : (American Malacological Union) Contributing Library : Smithsonian Libraries Digitizing Sponsor : Biodiversity Heritage Library View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: 134 AMER. MALAC. BULL. 6(1) (1988) Text Appearing After Image: Fig. 5. Cross section through the girdle, ve",
+                "credit": "Internet Archive Book Images",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:American_malacological_bulletin_(1988)_(18157487991).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Dendrite",
+                    "fa": "دندریت"
+                  },
+                  {
+                    "en": "Cell body / Soma",
+                    "fa": "جسم یاخته‌ای"
+                  },
+                  {
+                    "en": "Axon",
+                    "fa": "آکسون"
+                  },
+                  {
+                    "en": "Myelin sheath",
+                    "fa": "غلاف میلین"
+                  },
+                  {
+                    "en": "Synapse",
+                    "fa": "سیناپس"
+                  }
+                ],
+                "sha1": "3929b98fd1a45556d24bdcb19c20c461f663739d",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s02-02.jpg",
+                "alt": "تصویر علمی مرتبط با «نورون و پیام عصبی» از فصل «تنظیم عصبی»",
+                "caption": "نمای علمی مرتبط با «نورون و پیام عصبی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Chiton epidermis TEM.jpg",
+                "sourceDescription": "Title : \"Sense Organs in the Girdle of Chiton olivaceus (Mollusca: Polyplacophora)\", American Malacological Bulletin Identifier : americanmal6719881990amer ( find matches ) Year : 1983 ( 1980s ) Authors : Franz Peter Fischer, Brigitte Eisensamer, Christina Miltz, Ingrid Singer, American Malacological Union Subjects : Mollusks ; Mollusks Publisher : (Hattiesburg, Miss. ?) : (American Malacological Union) Contributing Library : Smithsonian Libraries Digitizing Sponsor : Biodiversity Heritage Library View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version",
+                "credit": "Franz Peter Fischer, Brigitte Eisensamer, Christina Miltz, Ingrid Singer, Internet Archive Book Images",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Chiton_epidermis_TEM.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Dendrite",
+                    "fa": "دندریت"
+                  },
+                  {
+                    "en": "Cell body / Soma",
+                    "fa": "جسم یاخته‌ای"
+                  },
+                  {
+                    "en": "Axon",
+                    "fa": "آکسون"
+                  },
+                  {
+                    "en": "Myelin sheath",
+                    "fa": "غلاف میلین"
+                  },
+                  {
+                    "en": "Synapse",
+                    "fa": "سیناپس"
+                  }
+                ],
+                "sha1": "764511701ca5aab178b708f085ae9035c40f3183",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "مغز و نخاع",
@@ -1042,7 +1276,7 @@ window.DanaFarazCourseContent =
                 "sourceDescription": "Brain and spinal cord",
                 "credit": "Unknown author Unknown author",
                 "license": "Public domain",
-                "licenseUrl": "",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
                 "source": "https://commons.wikimedia.org/wiki/File:PSM_V43_D388_Brain_and_spinal_cord.jpg",
                 "labelsFa": [
                   {
@@ -1240,42 +1474,6 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "117a47e983f86a50e3b1734d6e588c2c6f65f27a",
                 "afterSentence": 2
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch05-s01-03.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s01-03.jpg",
-                "alt": "اندام‌های حسی — Human semen liquefaction process.jpg",
-                "caption": "نمای تصویری مرتبط با «اندام‌های حسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Human semen liquefaction process.jpg",
-                "sourceDescription": "Time-lapse sequence showing the natural liquefaction process of human semen over 20 minutes under everyday conditions. A red plastic spoon is used for better visual contrast. Educational & scientific purpose as well as physiological value: This documentation closes a significant gap in freely available visual media. While medical textbooks often describe the liquefaction process only textually, this high-contrast everyday image makes the physiological progression visually comprehensible. It provides a factual, shame-free, and neutral information base for those interested in biology and medicine. Furthermore, the image series documents a key indicator of organic function: the successful and c",
-                "credit": "Penital",
-                "license": "CC0",
-                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-                "source": "https://commons.wikimedia.org/wiki/File:Human_semen_liquefaction_process.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Sight",
-                    "fa": "بینایی"
-                  },
-                  {
-                    "en": "Hearing",
-                    "fa": "شنوایی"
-                  },
-                  {
-                    "en": "Smell",
-                    "fa": "بویایی"
-                  },
-                  {
-                    "en": "Taste",
-                    "fa": "چشایی"
-                  },
-                  {
-                    "en": "Touch",
-                    "fa": "لامسه"
-                  }
-                ],
-                "sha1": "e94c8a7542ffcec474224b0f2842b0429af5b5bb",
-                "afterSentence": 3
               }
             ]
           },
@@ -1485,7 +1683,72 @@ window.DanaFarazCourseContent =
             "question": "چرا یک هورمون بر همهٔ سلول‌های بدن اثر یکسان ندارد؟",
             "answer": "چون سلول هدف باید گیرندهٔ مناسب آن هورمون را داشته باشد.",
             "answerExplanation": "هورمون‌ها پیام‌رسان‌های شیمیایی‌اند که با اتصال به گیرنده‌های مناسب، فعالیت سلول هدف را تغییر می‌دهند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s02-01.jpg",
+                "alt": "تصویر علمی مرتبط با «هورمون‌ها و نقش آن‌ها» از فصل «تنظیم هورمونی»",
+                "caption": "نمای علمی مرتبط با «هورمون‌ها و نقش آن‌ها»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Insulin + glucagon signaling simplification.jpg",
+                "sourceDescription": "Simplified diagram of insulin and glucagon signaling in the fed and fasted states. The fed state occurs when the body consumes carbohydrates, and those sugars make their way into the blood stream creating elevated blood-glucose concentration pushing the body into hyperglycemia. This state triggers the release of insulin from the pancreas, which can trigger the uptake of glucose from the blood stream in various cell types and is able to travel to hepatocytes (liver cells) to activate glycogenesis so as to store the glucose as glycogen for later use. Both of these processes lowers blood-glucose concentration, returning the body to blood-glucose homeostasis. The fasted state occurs in periods w",
+                "credit": "Tbell4L",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Insulin_%2B_glucagon_signaling_simplification.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Hormone",
+                    "fa": "هورمون"
+                  },
+                  {
+                    "en": "Insulin",
+                    "fa": "انسولین"
+                  },
+                  {
+                    "en": "Glucagon",
+                    "fa": "گلوکاگون"
+                  },
+                  {
+                    "en": "Adrenaline",
+                    "fa": "آدرنالین"
+                  }
+                ],
+                "sha1": "39e551565a6ddb27ef6f09052a6146249a74b312",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s02-02.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s02-02.png",
+                "alt": "تصویر علمی مرتبط با «هورمون‌ها و نقش آن‌ها» از فصل «تنظیم هورمونی»",
+                "caption": "نمای علمی مرتبط با «هورمون‌ها و نقش آن‌ها»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Liver Tissue PFK-2 Regulation.png",
+                "sourceDescription": "Diagram depicts how liver tissue PFK-2 is differentially controlled in response to hormonal signaling. Concentrations of hormones insulin and glucagon prompt different enzyme pathways that phosphorylate/dephosphorylate PFK-2 to shift the active domain. Upon domain activity stabilization, fructose-2,6-bisphosphate is either produced or degraded, which impacts rate of glycolysis.",
+                "credit": "Kedrosolan",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Liver_Tissue_PFK-2_Regulation.png",
+                "labelsFa": [
+                  {
+                    "en": "Hormone",
+                    "fa": "هورمون"
+                  },
+                  {
+                    "en": "Insulin",
+                    "fa": "انسولین"
+                  },
+                  {
+                    "en": "Glucagon",
+                    "fa": "گلوکاگون"
+                  },
+                  {
+                    "en": "Adrenaline",
+                    "fa": "آدرنالین"
+                  }
+                ],
+                "sha1": "19546939f5cdb849eeb84f4879ae1ab94f04eb73",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "تنظیم فعالیت اندام‌ها",
@@ -1494,7 +1757,72 @@ window.DanaFarazCourseContent =
             "question": "اثر پیام عصبی معمولاً سریع‌تر است یا اثر هورمون؟",
             "answer": "پیام عصبی معمولاً سریع‌تر آغاز می‌شود.",
             "answerExplanation": "دستگاه هورمونی بسیاری از فعالیت‌های بدن را تنظیم می‌کند؛",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s03-01.jpg",
+                "alt": "تصویر علمی مرتبط با «تنظیم فعالیت اندام‌ها» از فصل «تنظیم هورمونی»",
+                "caption": "نمای علمی مرتبط با «تنظیم فعالیت اندام‌ها»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Homeostasis de la glucemia por retroalimentación negativa.jpg",
+                "sourceDescription": "Glucose level regulation by negative feedback",
+                "credit": "Cristina busch",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Homeostasis_de_la_glucemia_por_retroalimentaci%C3%B3n_negativa.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Homeostasis",
+                    "fa": "هم‌ایستایی"
+                  },
+                  {
+                    "en": "Negative feedback",
+                    "fa": "بازخورد منفی"
+                  },
+                  {
+                    "en": "Blood glucose",
+                    "fa": "قند خون"
+                  },
+                  {
+                    "en": "Regulation",
+                    "fa": "تنظیم"
+                  }
+                ],
+                "sha1": "67dfa4ae886e0d8de0134270acdfe4720fabde1f",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s03-02.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s03-02.png",
+                "alt": "تصویر علمی مرتبط با «تنظیم فعالیت اندام‌ها» از فصل «تنظیم هورمونی»",
+                "caption": "نمای علمی مرتبط با «تنظیم فعالیت اندام‌ها»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Homeostasis of blood sugar.png",
+                "sourceDescription": "Symptoms of low blood sugar we experience when it records lower than normal levels. It affects the human physical and nervous energy, given that glucose is the source of energy for the body.",
+                "credit": "Christinelmiller",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Homeostasis_of_blood_sugar.png",
+                "labelsFa": [
+                  {
+                    "en": "Homeostasis",
+                    "fa": "هم‌ایستایی"
+                  },
+                  {
+                    "en": "Negative feedback",
+                    "fa": "بازخورد منفی"
+                  },
+                  {
+                    "en": "Blood glucose",
+                    "fa": "قند خون"
+                  },
+                  {
+                    "en": "Regulation",
+                    "fa": "تنظیم"
+                  }
+                ],
+                "sha1": "942038f4765b28f69316b3dd16c35db917d8b11b",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "هماهنگی عصبی و هورمونی",
@@ -1502,7 +1830,40 @@ window.DanaFarazCourseContent =
             "example": "در موقعیت هیجان‌انگیز، دستگاه عصبی و هورمون‌های غدهٔ فوق‌کلیه می‌توانند به صورت هماهنگ در پاسخ بدن نقش داشته باشند.",
             "question": "یک تفاوت اصلی پیام عصبی و هورمون چیست؟",
             "answer": "پیام عصبی در مسیر نورونی منتقل می‌شود؛ هورمون از راه خون جابه‌جا می‌شود.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s04-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s04-01.png",
+                "alt": "تصویر علمی مرتبط با «هماهنگی عصبی و هورمونی» از فصل «تنظیم هورمونی»",
+                "caption": "نمای علمی مرتبط با «هماهنگی عصبی و هورمونی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Https www.frontiersin.org files Articles 1130689 xml-images fendo-14-1130689-g001.png",
+                "sourceDescription": "Overview of microbiota-gut-brain axis. Bidirectional communication mechanisms of the MGB axis include endocrine, neural, metabolic and immune system pathways. The hypothalamic-pituitary-adrenal axis is a major neuro-endocrine system responding to stress with the release of corticotrophin-releasing hormone (CRH) from the hypothalamus, and the subsequent release of ACTH from the pituitary, then cortisol from the adrenal cortex. Cortisol reaches target tissues through the circulation, modulates the immune system, and impacts on GM composition and gut permeability. The GM in turn is able to influence the stress response (for e.g., the HPA axis can be activated in response to increased circulatin",
+                "credit": "Jodi Rusch, Bryan Layden et Lara Dugas",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Https_www.frontiersin.org_files_Articles_1130689_xml-images_fendo-14-1130689-g001.png",
+                "labelsFa": [
+                  {
+                    "en": "Hypothalamus",
+                    "fa": "هیپوتالاموس"
+                  },
+                  {
+                    "en": "Pituitary gland",
+                    "fa": "غدهٔ هیپوفیز"
+                  },
+                  {
+                    "en": "Nervous control",
+                    "fa": "کنترل عصبی"
+                  },
+                  {
+                    "en": "Hormonal control",
+                    "fa": "کنترل هورمونی"
+                  }
+                ],
+                "sha1": "4fc8ddec30d9f959d092e3bb9fc28f2050f281aa",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "پس از خوردن غذا، مقدار گلوکز خون تغییر می‌کند و هورمون‌هایی مانند انسولین در تنظیم آن نقش دارند. هورمون از راه خون منتقل می‌شود، اما فقط سلول‌های دارای گیرندهٔ مناسب به آن پاسخ می‌دهند.",
@@ -1579,38 +1940,6 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "c690c506d124c1d3246d91051ff5efc2651365c8",
                 "afterSentence": 0
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch07-s03-02.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s03-02.jpg",
-                "alt": "کاربردهای پزشکی و کشاورزی — Campers Cove, Chatham-Kent, Ontario (21153437513).jpg",
-                "caption": "نمای تصویری مرتبط با «کاربردهای پزشکی و کشاورزی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Campers Cove, Chatham-Kent, Ontario (21153437513).jpg",
-                "sourceDescription": "Chatham-Kent (2011 population 103,671) is a single-tier municipality in Southwestern Ontario, Canada. Mostly rural, its population centres are Chatham, Wallaceburg, Tilbury, Blenheim, Ridgetown, Wheatley and Dresden. The current Municipality of Chatham-Kent was created in 1998 by the merger of Kent County and its municipalities. The Municipality of Chatham-Kent currently consists of the communities of Appledore, Arkwood, Bagnall, Baldoon, Bates Subdivision, Bearline, Beechwood, Blenheim, Botany, Bothwell, Bothwell Station, Bradley, Briarwood Estates, Cedar Springs, Charing Cross, Chatham, Clearville, Coatsworth, Croton, Darrell, Dawn Mills, Dealtown, Dover Centre, Doyles, Dresden, Duart, Eat",
-                "credit": "Ken Lund from Reno, Nevada, USA",
-                "license": "CC BY-SA 2.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Campers_Cove,_Chatham-Kent,_Ontario_(21153437513).jpg",
-                "labelsFa": [
-                  {
-                    "en": "Vaccine",
-                    "fa": "واکسن"
-                  },
-                  {
-                    "en": "Insulin",
-                    "fa": "انسولین"
-                  },
-                  {
-                    "en": "Tissue culture",
-                    "fa": "کشت بافت"
-                  },
-                  {
-                    "en": "Genetic engineering",
-                    "fa": "مهندسی ژنتیک"
-                  }
-                ],
-                "sha1": "d7c7c10fd29c929c68e98d077609ee8660ebf915",
-                "afterSentence": 2
               }
             ]
           },
@@ -1715,38 +2044,6 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "bb768a153d948e65088d5717c11d1095927c0cca",
                 "afterSentence": 2
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch08-s01-03.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s01-03.jpg",
-                "alt": "اهمیت تولیدمثل — Life Cycle (sculpture) Canberra, 2022, 03.jpg",
-                "caption": "نمای تصویری مرتبط با «اهمیت تولیدمثل»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Life Cycle (sculpture) Canberra, 2022, 03.jpg",
-                "sourceDescription": "Life Cycle (sculpture) Canberra, 2022",
-                "credit": "Kgbo",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Life_Cycle_(sculpture)_Canberra,_2022,_03.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Reproduction",
-                    "fa": "تولیدمثل"
-                  },
-                  {
-                    "en": "Offspring",
-                    "fa": "زاده"
-                  },
-                  {
-                    "en": "Life cycle",
-                    "fa": "چرخهٔ زندگی"
-                  },
-                  {
-                    "en": "Species",
-                    "fa": "گونه"
-                  }
-                ],
-                "sha1": "716f573b5f206c0e8a8371f1d957e739b0e624d5",
-                "afterSentence": 3
               }
             ]
           },
@@ -1769,14 +2066,14 @@ window.DanaFarazCourseContent =
               {
                 "src": "../assets/images/lesson-library/8-science/ch08-s03-01.png",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s03-01.png",
-                "alt": "تولیدمثل جنسی — Foraminifera life cycle.png",
-                "caption": "نمای تصویری مرتبط با «تولیدمثل جنسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Foraminifera life cycle.png",
-                "sourceDescription": "Diagram of the typical life cycle of a foraminifera, showing alternation of generations with the sexually-reproducing gamont and asexually-reproducing agamont. Generations differ in their reproductive modes, size of the proloculus (innermost chamber), overall size, ploidy, and number of chambers. A \"schizont\" phase may also occur, in which a megalospheric generation asexually begets another megalospheric generation. This latter generation may go on to reproduce sexually, or may repeat the schizont cycle. Gametes are typically undifferentiated. It should be noted that this only represents the stereotyped life cycle of foraminifera—there is an astounding amount of diversity in reproductive mod",
-                "credit": "Hayley Orlowski",
-                "license": "CC0",
-                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-                "source": "https://commons.wikimedia.org/wiki/File:Foraminifera_life_cycle.png",
+                "alt": "تصویر علمی مرتبط با «تولیدمثل جنسی» از فصل «تولیدمثل در جانداران»",
+                "caption": "نمای علمی مرتبط با «تولیدمثل جنسی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "XBio illustration – Gamete.png",
+                "sourceDescription": "A haploid cell used for sexual reproduction. The fusion of a male gamete (sperm) and a female gamete (egg) during fertilization leads to the development of a diploid organism.",
+                "credit": "explorebiology",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Gamete.png",
                 "labelsFa": [
                   {
                     "en": "Sexual reproduction",
@@ -1799,44 +2096,8 @@ window.DanaFarazCourseContent =
                     "fa": "گرده‌افشانی"
                   }
                 ],
-                "sha1": "6153a6ee81fdd89d3ae72810260ac828a12e1643",
+                "sha1": "141c91ebd767c57db556f3874fb0e7a5ea9c56d1",
                 "afterSentence": 0
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch08-s03-02.png",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s03-02.png",
-                "alt": "تولیدمثل جنسی — PSM V62 D309 Gametes and gametangia of the volvocaceae.png",
-                "caption": "نمای تصویری مرتبط با «تولیدمثل جنسی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "PSM V62 D309 Gametes and gametangia of the volvocaceae.png",
-                "sourceDescription": "Gametes and gametangia of the volvocaceae",
-                "credit": "Unknown author Unknown author",
-                "license": "Public domain",
-                "licenseUrl": "",
-                "source": "https://commons.wikimedia.org/wiki/File:PSM_V62_D309_Gametes_and_gametangia_of_the_volvocaceae.png",
-                "labelsFa": [
-                  {
-                    "en": "Sexual reproduction",
-                    "fa": "تولیدمثل جنسی"
-                  },
-                  {
-                    "en": "Gamete",
-                    "fa": "گامت"
-                  },
-                  {
-                    "en": "Sperm",
-                    "fa": "اسپرم"
-                  },
-                  {
-                    "en": "Egg cell",
-                    "fa": "تخمک"
-                  },
-                  {
-                    "en": "Pollination",
-                    "fa": "گرده‌افشانی"
-                  }
-                ],
-                "sha1": "5c39ab92cbb3bef3a628a8b8b33837a01e42db26",
-                "afterSentence": 2
               }
             ]
           },
@@ -1857,7 +2118,7 @@ window.DanaFarazCourseContent =
                 "sourceDescription": "Ovary of Polygonum convolvulus in longitudinal section during fertilization (see legend below).",
                 "credit": "From Strasburger’s Lehrbuch der Botanik",
                 "license": "Public domain",
-                "licenseUrl": "",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
                 "source": "https://commons.wikimedia.org/wiki/File:EB1911_Flower_-_ovary_of_Polygonum_convolvulus.jpg",
                 "labelsFa": [
                   {
@@ -1883,6 +2144,42 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "9a0fc7fff865082e6ffbde9c01afcb53eb4405fc",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s04-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s04-02.webp",
+                "alt": "تصویر علمی مرتبط با «لقاح و رشد» از فصل «تولیدمثل در جانداران»",
+                "caption": "نمای علمی مرتبط با «لقاح و رشد»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Plant Fertilization Cycle.svg",
+                "sourceDescription": "1) Sporophyte; 2)Anther; 3) Ovule; 4) Ovary; 5) Microspore Mother Cell; 6) Megaspore Mother Cell; 7) Microspore; 8) Megaspore; 9) Pollen Grain (Male Gametophyte); 10) Embryo Sac (Mature Female Gametophyte); 11) Seed; 12) Endosperm (3n); 13) Mature Seed; I) diploid (2n); II) haploid (n); III) Meiosis; IV) Mitosis; V) Pollination; VI) Double Fertilization; The reproductive cycle in flowering plants is a case of alternation of generations and begins with the development of both the male and female gametophytes. The male gametophytes are produced when the microspore mother cell in the pollen sacs of the anther goes through meiosis and produces four microspores (pollen). The female gametophyte is",
+                "credit": "TheLAW14",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Plant_Fertilization_Cycle.svg",
+                "labelsFa": [
+                  {
+                    "en": "Fertilization",
+                    "fa": "لقاح"
+                  },
+                  {
+                    "en": "Embryo",
+                    "fa": "رویان"
+                  },
+                  {
+                    "en": "Ovule",
+                    "fa": "تخمک گیاهی"
+                  },
+                  {
+                    "en": "Seed",
+                    "fa": "دانه"
+                  },
+                  {
+                    "en": "Germination",
+                    "fa": "جوانه‌زنی"
+                  }
+                ],
+                "sha1": "33123178341096351903a2895f1636e807f5a56c",
+                "afterSentence": 2
               }
             ]
           }
@@ -1914,7 +2211,104 @@ window.DanaFarazCourseContent =
             "question": "در باردار شدن معمولی جسم‌ها کدام ذره جابه‌جا می‌شود؟",
             "answer": "الکترون.",
             "answerExplanation": "جسم‌ها می‌توانند در اثر جابه‌جایی الکترون‌ها باردار شوند؛",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s01-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s01-01.webp",
+                "alt": "تصویر علمی مرتبط با «بار الکتریکی» از فصل «الکتریسیته»",
+                "caption": "نمای علمی مرتبط با «بار الکتریکی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Electric field lines of two unequal opposite point charges.svg",
+                "sourceDescription": "This is an approximation of the electric field lines around two very unequal charges. It is drawn by hand in PowerPoint without any field calculations. The concepts guiding its construction are: 1. A null point exists slightly to the right of the negative charge where the two fields cancel and the resultant field reverses direction. 2. The centre of charge is slightly to the left of the large positive charge. 3. At a large distance all escaping field lines will have asymptotes that pass through the centre of charge.",
+                "credit": "PhysicsEtc",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Electric_field_lines_of_two_unequal_opposite_point_charges.svg",
+                "labelsFa": [
+                  {
+                    "en": "Electric charge",
+                    "fa": "بار الکتریکی"
+                  },
+                  {
+                    "en": "Positive",
+                    "fa": "مثبت"
+                  },
+                  {
+                    "en": "Negative",
+                    "fa": "منفی"
+                  },
+                  {
+                    "en": "Electroscope",
+                    "fa": "برق‌نما"
+                  }
+                ],
+                "sha1": "1c64299ea7bcf2501fa92cf23cd3afcee79641d4",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s01-02.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s01-02.png",
+                "alt": "تصویر علمی مرتبط با «بار الکتریکی» از فصل «الکتریسیته»",
+                "caption": "نمای علمی مرتبط با «بار الکتریکی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Hall effect.png",
+                "sourceDescription": "Shows the Hall effect for different directions of electric current and magnetic field. Legend: Electrons (not conventional current !) Hall element, or Hall sensor Magnets Magnetic field Power source In drawing \"A\", the Hall element takes on a negative charge at the top edge (symbolised by the blue color) and positive at the lower edge (red color). In \"B\" and \"C\", either the electric current or the magnetic field is reversed, causing the polarization to reverse. Reversing both current and magnetic field (drawing \"D\") causes the Hall element to again assume a negative charge at the upper edge. Rendered using POV-Ray . The scene description \"code\" shown below supports rendering all of the four ",
+                "credit": "Peo",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Hall_effect.png",
+                "labelsFa": [
+                  {
+                    "en": "Electric charge",
+                    "fa": "بار الکتریکی"
+                  },
+                  {
+                    "en": "Positive",
+                    "fa": "مثبت"
+                  },
+                  {
+                    "en": "Negative",
+                    "fa": "منفی"
+                  },
+                  {
+                    "en": "Electroscope",
+                    "fa": "برق‌نما"
+                  }
+                ],
+                "sha1": "3f3734f9b9dada51508d5c14d2e0262f3c04e17d",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s01-03.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s01-03.webp",
+                "alt": "تصویر علمی مرتبط با «بار الکتریکی» از فصل «الکتریسیته»",
+                "caption": "نمای علمی مرتبط با «بار الکتریکی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Electric-dipole-field-lines-and-equipotential-lines.svg",
+                "sourceDescription": "Field of a positive and a negative point charge (field lines and equipotential lines)",
+                "credit": "File:VFPt charges plus minus.svg : Geek3 / derivative work: MikeRun",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Electric-dipole-field-lines-and-equipotential-lines.svg",
+                "labelsFa": [
+                  {
+                    "en": "Electric charge",
+                    "fa": "بار الکتریکی"
+                  },
+                  {
+                    "en": "Positive",
+                    "fa": "مثبت"
+                  },
+                  {
+                    "en": "Negative",
+                    "fa": "منفی"
+                  },
+                  {
+                    "en": "Electroscope",
+                    "fa": "برق‌نما"
+                  }
+                ],
+                "sha1": "e478274feb30ed1519c9b27aec1660918e783694",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "جذب و دفع بارها",
@@ -1923,7 +2317,72 @@ window.DanaFarazCourseContent =
             "question": "دو جسم با بار ناهم‌نام چه اثری بر هم دارند؟",
             "answer": "یکدیگر را جذب می‌کنند.",
             "answerExplanation": "بارهای هم‌نام یکدیگر را دفع و بارهای ناهم‌نام یکدیگر را جذب می‌کنند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s02-01.jpg",
+                "alt": "تصویر علمی مرتبط با «جذب و دفع بارها» از فصل «الکتریسیته»",
+                "caption": "نمای علمی مرتبط با «جذب و دفع بارها»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Geometric representation of covalent bonding via mutual valence shell filling (“shared wall” model) in carbon monoxide ( , top) and carbon dioxide ( , bottom). In , displacement of the shared electron cloud toward the shar.jpg",
+                "sourceDescription": "Reinterpreting Electric Current: Within this framework, electric current is not the flow of whole electrons, but the sequential emission of individual peripheral tetrons (Figure 1, top right). The loss of an entire electron from an atomic shell would inevitably collapse the atom’s spatial geometry and transmute its chemical identity (for example, turning helium into hydrogen). In contrast, when a dipole electron emits a single tetron, the parent electron remains anchored within the atomic shell, preserving the atom’s volume and chemical properties. Having lost one tetron, the electron acquires a slight local positive imbalance and, via Coulombic attraction, immediately captures an incoming t",
+                "credit": "Чукічев Дмитро Віталійович",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Geometric_representation_of_covalent_bonding_via_mutual_valence_shell_filling_(%E2%80%9Cshared_wall%E2%80%9D_model)_in_carbon_monoxide_(_,_top)_and_carbon_dioxide_(_,_bottom)._In_,_displacement_of_the_shared_electron_cloud_toward_the_shar.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Attraction",
+                    "fa": "جاذبه"
+                  },
+                  {
+                    "en": "Repulsion",
+                    "fa": "دافعه"
+                  },
+                  {
+                    "en": "Like charges",
+                    "fa": "بارهای هم‌نام"
+                  },
+                  {
+                    "en": "Unlike charges",
+                    "fa": "بارهای ناهم‌نام"
+                  }
+                ],
+                "sha1": "4bc1e615b604bd0e5bb940628667ed5078afec05",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s02-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s02-02.webp",
+                "alt": "تصویر علمی مرتبط با «جذب و دفع بارها» از فصل «الکتریسیته»",
+                "caption": "نمای علمی مرتبط با «جذب و دفع بارها»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Pith ball electroscope operating principle.svg",
+                "sourceDescription": "Diagram showing how a pith-ball electroscope works. The molecules (yellow ovals) that make up the pith ball (A) consist of positive charges (atomic nuclei) and negative charges (electrons) close together. Bringing a charged object (B) near the pith ball causes these charges to separate slightly. If the object has a positive charge, the electrons ( – ) in the molecules will be attracted to it, and will move to the side of the molecule near the object. The nuclei ( + ) will be repelled and will move to the side of the molecule away from it. This is called polarization . Since the electrons are now closer to the external charge than the nuclei (C) their attraction is stronger than the repulsion",
+                "credit": "Chetvorno",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Pith_ball_electroscope_operating_principle.svg",
+                "labelsFa": [
+                  {
+                    "en": "Attraction",
+                    "fa": "جاذبه"
+                  },
+                  {
+                    "en": "Repulsion",
+                    "fa": "دافعه"
+                  },
+                  {
+                    "en": "Like charges",
+                    "fa": "بارهای هم‌نام"
+                  },
+                  {
+                    "en": "Unlike charges",
+                    "fa": "بارهای ناهم‌نام"
+                  }
+                ],
+                "sha1": "3d2cebf73a43d99116c502eddb1afafbab1c480a",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "مدار الکتریکی",
@@ -2240,7 +2699,7 @@ window.DanaFarazCourseContent =
                 "sourceDescription": "Like poles repel eachother (my daughter's hands)",
                 "credit": "Pieter Kuiper",
                 "license": "Public domain",
-                "licenseUrl": "",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
                 "source": "https://commons.wikimedia.org/wiki/File:Feeling_magnetic_repulsion.JPG",
                 "labelsFa": [
                   {
@@ -2346,7 +2805,7 @@ window.DanaFarazCourseContent =
                 "sourceDescription": "Photo of magnetic field of a horseshoe magnet . The magnetic field was made visible by sprinkling a layer of iron filings on a sheet of paper laid on top of the magnet. The filings are shaped like tiny needles, and orient themselves with their long axis parallel to the magnetic field at each point. The field pattern is slightly unsymmetrical, showing the magnet's righthand pole is slightly stronger than its left. Alterations to image: Converted to greyscale, increased brightness of high value pixels to eliminate background tint, cropped image rectangular, rotated image 90° CW, used clone tool to replace box with initials 'F. E. A.' in lower left corner.",
                 "credit": "Frank Eugene Austin - image had initials 'F.E.A.' in lower left corner.",
                 "license": "Public domain",
-                "licenseUrl": "",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
                 "source": "https://commons.wikimedia.org/wiki/File:Magnetic_field_of_horseshoe_magnet.png",
                 "labelsFa": [
                   {
@@ -2596,6 +3055,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "70e83cb875aebf9e4ef43baf12e69ff4e2e0bb51",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s03-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s03-02.webp",
+                "alt": "تصویر علمی مرتبط با «سختی و رنگ خاکه» از فصل «کانی‌ها»",
+                "caption": "نمای علمی مرتبط با «سختی و رنگ خاکه»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Scratch hardness and specific gravity of mineral gemstones.svg",
+                "sourceDescription": "Comparison of published Mohs scratch-hardness ranks and specific-gravity ranges for selected mineral gemstones. The Mohs scale is ordinal. Specific gravity is the density ratio relative to water.",
+                "credit": "Unknown author Unknown author",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Scratch_hardness_and_specific_gravity_of_mineral_gemstones.svg",
+                "labelsFa": [
+                  {
+                    "en": "Hardness",
+                    "fa": "سختی"
+                  },
+                  {
+                    "en": "Mohs scale",
+                    "fa": "مقیاس موس"
+                  },
+                  {
+                    "en": "Scratch test",
+                    "fa": "آزمون خراش"
+                  },
+                  {
+                    "en": "Streak plate",
+                    "fa": "صفحهٔ رنگ خاکه"
+                  }
+                ],
+                "sha1": "8ab3b9024de33a0d5cca778c896caec1537003ab",
+                "afterSentence": 2
               }
             ]
           },
@@ -2786,7 +3277,44 @@ window.DanaFarazCourseContent =
             "example": "گرانیت معمولاً بلورهای قابل مشاهده دارد، درحالی‌که بازالت اغلب دانه‌های ریزتری دارد.",
             "question": "چرا سنگ آذرین درونی معمولاً بلورهای درشت‌تری دارد؟",
             "answer": "زیرا مواد مذاب آهسته‌تر سرد می‌شوند و بلورها زمان بیشتری برای رشد دارند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s02-01.jpg",
+                "alt": "تصویر علمی مرتبط با «سنگ رسوبی» از فصل «سنگ‌ها»",
+                "caption": "نمای علمی مرتبط با «سنگ رسوبی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Lithostrotion genevievensis (fluoritized colonial rugose coral) (Mississippian; near Cave-in-Rock, Illinois, USA) 2 (35585892430).jpg",
+                "sourceDescription": "Lithostrotion genevievensis Easton, 1957 - fluoritized fossil coral colony from Illinois, USA. This species is often misidentified as Lithostrotion harmodites Milne-Edwards & Haime, 1851. Purple = fluorite (CaF2 - calcium fluoride) The fluorite-replaced fossil shown above is from a Mississippi Valley-type deposit in southern Illinois. Commonly abbreviated \"MVT\", Mississippi Valley-type deposits are named for a series of mineral deposits that occur in non-deformed platform sedimentary rocks along the Upper Mississippi River Valley, USA. Many specific minerals occur in MVT deposits, but are dominated by galena, sphalerite, barite, and fluorite. These minerals occur in caves and karst, paleokar",
+                "credit": "James St. John",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Lithostrotion_genevievensis_(fluoritized_colonial_rugose_coral)_(Mississippian;_near_Cave-in-Rock,_Illinois,_USA)_2_(35585892430).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Sedimentary rock",
+                    "fa": "سنگ رسوبی"
+                  },
+                  {
+                    "en": "Sediment",
+                    "fa": "رسوب"
+                  },
+                  {
+                    "en": "Layer",
+                    "fa": "لایه"
+                  },
+                  {
+                    "en": "Fossil",
+                    "fa": "سنگواره"
+                  },
+                  {
+                    "en": "Sandstone",
+                    "fa": "ماسه‌سنگ"
+                  }
+                ],
+                "sha1": "d9a23d64d281d65239047da2503715b47bf5e9b4",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "سنگ دگرگونی",
@@ -2984,7 +3512,72 @@ window.DanaFarazCourseContent =
             "example": "زنگ زدن مواد آهن‌دار در حضور آب و اکسیژن نمونه‌ای از تغییر شیمیایی است؛ برخی کانی‌ها نیز در آب اسیدی حل می‌شوند.",
             "question": "تفاوت اصلی هوازدگی شیمیایی با فیزیکی چیست؟",
             "answer": "در شیمیایی ترکیب ماده تغییر می‌کند؛ در فیزیکی عمدتاً اندازه و شکل تغییر می‌کند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s02-01.jpg",
+                "alt": "تصویر علمی مرتبط با «هوازدگی شیمیایی» از فصل «هوازدگی»",
+                "caption": "نمای علمی مرتبط با «هوازدگی شیمیایی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Brabazon (Meath) memorial, Lancaster Gate, West face.jpg",
+                "sourceDescription": "West face of the Meath memorial, Lancaster Gate, executed by the sculptor Joseph Hermon Cawthra in 1934 and erected in honour of Reginald Brabazon,12th Earl of Meath. The West face is labelled ‘East’ to indicate that, in contemplating it, the viewer is looking eastward i.e. in the direction of Marble Arch.The memorial is carved out of Portland limestone and is, alas, succumbing slowly to chemical weathering by acid rain. This is particularly evident in the figure of the young boy seated at ease on the summit, and, more unfortunately for historians of British imperialism, in the shallowly-incised inscriptions, which are gradually becoming illegible. The inscription on the West face reads \"Dut",
+                "credit": "Flobbadob",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Brabazon_(Meath)_memorial,_Lancaster_Gate,_West_face.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Chemical weathering",
+                    "fa": "هوازدگی شیمیایی"
+                  },
+                  {
+                    "en": "Oxidation",
+                    "fa": "اکسایش"
+                  },
+                  {
+                    "en": "Dissolution",
+                    "fa": "انحلال"
+                  },
+                  {
+                    "en": "Acid rain",
+                    "fa": "باران اسیدی"
+                  }
+                ],
+                "sha1": "d117f463911b676ce03661439371af89a95c4c81",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s02-02.jpg",
+                "alt": "تصویر علمی مرتبط با «هوازدگی شیمیایی» از فصل «هوازدگی»",
+                "caption": "نمای علمی مرتبط با «هوازدگی شیمیایی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Weathered limestone (20125209969).jpg",
+                "sourceDescription": "Waipu Caves Chemical weathering occurs when rocks are broken down by a chemical change. Rainwater can become slightly acidic by absorbing carbon dioxide in the atmosphere and this reacts with the mineral grains in the rock giving rise to new minerals and salts. The degree of chemical weathering depends on the type of rock for example limestone is more readily chemically weathered than granite. Other factors such as temperature also play a role as the chemical reactions occur more quickly in areas of high temperatures. Acid rain is also a contributor to chemical weathering. When fossil fuels such as coal, gas and gasoline are burnt they release oxides sulphur, carbon and nitrogen into the atm",
+                "credit": "Bernard Spragg. NZ from Christchurch, New Zealand",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Weathered_limestone_(20125209969).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Chemical weathering",
+                    "fa": "هوازدگی شیمیایی"
+                  },
+                  {
+                    "en": "Oxidation",
+                    "fa": "اکسایش"
+                  },
+                  {
+                    "en": "Dissolution",
+                    "fa": "انحلال"
+                  },
+                  {
+                    "en": "Acid rain",
+                    "fa": "باران اسیدی"
+                  }
+                ],
+                "sha1": "1a26b029d5767ef9d20075c1954754ace7a5fd72",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "هوازدگی زیستی",
@@ -3078,7 +3671,44 @@ window.DanaFarazCourseContent =
             "question": "زاویهٔ تابش نسبت به چه خطی اندازه‌گیری می‌شود؟",
             "answer": "نسبت به خط عمود بر سطح در نقطهٔ برخورد.",
             "answerExplanation": "بازتاب زمانی رخ می‌دهد که نور به سطحی برخورد کند و به محیط بازگردد.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s02-01.gif",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s02-01.gif",
+                "alt": "تصویر علمی مرتبط با «بازتاب نور» از فصل «نور و ویژگی‌های آن»",
+                "caption": "نمای علمی مرتبط با «بازتاب نور»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Schematic of Grazing Incidence, X-Ray Telescope.gif",
+                "sourceDescription": "This cross section through four nested pairs of mirrors illustrates the principle of grazing incidence reflection and focusing of X-rays. Two reflections are required to make an image. The grazing angles range from about 3.5 degrees for the outer pair to about 2 degrees for the inner pair.",
+                "credit": "NASA/SAO",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Schematic_of_Grazing_Incidence,_X-Ray_Telescope.gif",
+                "labelsFa": [
+                  {
+                    "en": "Incident ray",
+                    "fa": "پرتو تابش"
+                  },
+                  {
+                    "en": "Reflected ray",
+                    "fa": "پرتو بازتاب"
+                  },
+                  {
+                    "en": "Normal line",
+                    "fa": "خط عمود"
+                  },
+                  {
+                    "en": "Angle of incidence",
+                    "fa": "زاویهٔ تابش"
+                  },
+                  {
+                    "en": "Angle of reflection",
+                    "fa": "زاویهٔ بازتاب"
+                  }
+                ],
+                "sha1": "9d11498b338836b168da76f1a0ba94964b057a92",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "سایه و نیم‌سایه",
@@ -3205,7 +3835,80 @@ window.DanaFarazCourseContent =
             "question": "تصویر آینهٔ تخت مستقیم است یا وارونه؟",
             "answer": "مستقیم است و اندازهٔ آن با جسم برابر است.",
             "answerExplanation": "در آینهٔ تخت، تصویر مجازی، مستقیم و هم‌اندازهٔ جسم است.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s04-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s04-01.png",
+                "alt": "تصویر علمی مرتبط با «تشکیل تصویر» از فصل «نور و ویژگی‌های آن»",
+                "caption": "نمای علمی مرتبط با «تشکیل تصویر»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "DCRA ray diagram.png",
+                "sourceDescription": "A ray diagram of a dihedral corner reflector array (DCRA) showing image formation. Diverging rays from a point source (object) located on one side of the plate pass through the array, undergo two sequential internal reflections within the L-shaped micro-mirror cells, and converge to form a real image at a plane-symmetric position on the opposite side of the plate.",
+                "credit": "Akiraleoi",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:DCRA_ray_diagram.png",
+                "labelsFa": [
+                  {
+                    "en": "Plane mirror",
+                    "fa": "آینهٔ تخت"
+                  },
+                  {
+                    "en": "Virtual image",
+                    "fa": "تصویر مجازی"
+                  },
+                  {
+                    "en": "Object distance",
+                    "fa": "فاصلهٔ جسم"
+                  },
+                  {
+                    "en": "Image distance",
+                    "fa": "فاصلهٔ تصویر"
+                  },
+                  {
+                    "en": "Lateral inversion",
+                    "fa": "وارونگی جانبی"
+                  }
+                ],
+                "sha1": "9d3250773f6453141873b9cf2110b01540a950df",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s04-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s04-02.webp",
+                "alt": "تصویر علمی مرتبط با «تشکیل تصویر» از فصل «نور و ویژگی‌های آن»",
+                "caption": "نمای علمی مرتبط با «تشکیل تصویر»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Plane mirror.svg",
+                "sourceDescription": "Rays reflected by a plane mirror.",
+                "credit": "AnyFile",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Plane_mirror.svg",
+                "labelsFa": [
+                  {
+                    "en": "Plane mirror",
+                    "fa": "آینهٔ تخت"
+                  },
+                  {
+                    "en": "Virtual image",
+                    "fa": "تصویر مجازی"
+                  },
+                  {
+                    "en": "Object distance",
+                    "fa": "فاصلهٔ جسم"
+                  },
+                  {
+                    "en": "Image distance",
+                    "fa": "فاصلهٔ تصویر"
+                  },
+                  {
+                    "en": "Lateral inversion",
+                    "fa": "وارونگی جانبی"
+                  }
+                ],
+                "sha1": "41e4ef54dc8f1339a2511b090d3d0d33b656a5f5",
+                "afterSentence": 2
+              }
+            ]
           }
         ],
         "example": "اگر جسمی کدر میان منبع نور و پرده قرار گیرد، مسیر مستقیم پرتوها را مسدود می‌کند و سایه تشکیل می‌شود. در آینهٔ تخت، تصویر مستقیم و هم‌اندازهٔ جسم است و فاصلهٔ آن تا آینه با فاصلهٔ جسم برابر است.",
@@ -3434,7 +4137,7 @@ window.DanaFarazCourseContent =
                 "sourceDescription": "Engineer, Joe Thomes, disconnects the Multi-Lens Array fibers from the Ocean Color Instrument (OCI) in the thermal vacuum chamber after successful thermal testing. OCI is a highly advanced optical spectrometer that will be used to measure properties of light over portions of the electromagnetic spectrum. It will enable continuous measurement of light at finer wavelength resolution than previous NASA satellite sensors, extending key system ocean color data records for climate studies. OCI is PACE's (Plankton, Aerosol, Cloud, ocean Ecosystem) primary sensor built at Goddard Space Flight Center in Greenbelt, MD.",
                 "credit": "NASA Goddard Space Flight Center / DESIREE STOVER/NASA",
                 "license": "Public domain",
-                "licenseUrl": "",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
                 "source": "https://commons.wikimedia.org/wiki/File:OCI_Multi-Lens_Array_Fiber_Disconnection_(GSFC_20221031_PACE_076536).jpeg",
                 "labelsFa": [
                   {
@@ -3470,7 +4173,7 @@ window.DanaFarazCourseContent =
                 "sourceDescription": "Exhibit in the Mathematisch-Physikalischer Salon (Zwinger), Dresden, Germany. This artwork is old enough so that it is in the public domain. Photography was permitted in the museum without restriction.",
                 "credit": "Daderot",
                 "license": "Public domain",
-                "licenseUrl": "",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
                 "source": "https://commons.wikimedia.org/wiki/File:Double-lens_burning_apparatus,_Ehrenfried_Walther_von_Tschirnhaus,_Kieslingswalde_(today_Slawonice,_Poland),_c._1690_-_Mathematisch-Physikalischer_Salon,_Dresden_-_DSC08133.JPG",
                 "labelsFa": [
                   {
