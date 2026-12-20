@@ -8,6 +8,8 @@
  const credit="تصویرسازی اختصاصی دانافراز";
  const license="تصویرسازی برداری اختصاصی آموزشی";
  function item(src,alt,caption,panel){
+  // Generic atlas spritesheets are not sufficiently specific for lesson placement.
+  if(!src||/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(src)))return null;
   const value={src,alt,caption,credit,license,generatedIllustration:true};
   if(Number.isInteger(panel))value.panel=panel;
   return value;
@@ -20,7 +22,9 @@
  function add(code,chapterIndex,images){
   const list=packs[code];
   if(!Array.isArray(list)||!list[chapterIndex])return;
-  list[chapterIndex].images=images;
+  const kept=(Array.isArray(images)?images:[]).filter(image=>image&&image.src);
+  if(kept.length)list[chapterIndex].images=kept;
+  else delete list[chapterIndex].images;
  }
  // زیست‌شناسی دهم: یاخته، گوارش، تنفس، گردش مواد، دفع و گیاهان
  add("110216",0,[
@@ -44,9 +48,6 @@
   direct("dna-double-helix.webp","مدل سه‌بعدی رنگی مارپیچ دوگانهٔ DNA","ساختار DNA و جفت‌شدن بازهای آلی"),
   direct("animal-cell.webp","یاختهٔ جانوری با هسته و اندامک‌ها","هستهٔ یاخته؛ جایگاه مادهٔ وراثتی")
  ]);
- add("112216",1,[direct("dna-double-helix.webp","مارپیچ دوگانهٔ DNA","جریان اطلاعات ژنتیکی و نقش DNA")]);
- add("112216",2,[direct("dna-double-helix.webp","ساختار DNA و جفت‌بازهای مکمل","انتقال اطلاعات وراثتی در نسل‌ها")]);
- add("112216",3,[direct("dna-double-helix.webp","مارپیچ دوگانهٔ DNA","تغییر در توالی DNA و تنوع وراثتی")]);
  add("112216",5,[
   B(5,"برش عرضی برگ با بافت‌های فتوسنتزکننده","فتوسنتز؛ میان‌برگ و روزنه‌ها"),
   direct("plant-cell.webp","یاختهٔ گیاهی با سبزدیسه‌های سبزرنگ","سبزدیسه؛ اندامک انجام فتوسنتز")
@@ -513,163 +514,7 @@
  }
  fillOfficialCodeSectionImages();
 
- function middleSchoolSectionAtlasImage(courseId,chapter,section,chapterIndex,sectionIndex){
-  const grade=Number(String(courseId).slice(0,1));
-  const title=(String(chapter?.title||"")+" "+String(section?.title||"")).toLowerCase();
-  const make=(file,panel,columns,rows,caption)=>({
-   src:"../assets/images/"+file,
-   panel,columns,rows,
-   alt:"تصویر آموزشی "+String(section?.title||chapter?.title||"")+" در کتاب "+String(courseId),
-   caption:caption+"؛ مرتبط با «"+String(section?.title||chapter?.title||"")+"».",
-   credit:"تصویرسازی آموزشی اختصاصی مسیر دانش",
-   license:"تصویرسازی برداری اختصاصی آموزشی",
-   generatedIllustration:true,
-   afterSentence:0
-  });
-  const has=(pattern)=>pattern.test(title);
-
-  if(/science/.test(courseId)){
-   const file="middle-school-science"+(grade===7?7:grade===8?8:9)+"-atlas.svg";
-   let panel;
-   if(grade===8){
-    panel=has(/مخلوط|جداساز|صاف.?کردن|تبخیر/)?0:
-     has(/تغییر شیمیایی|واکنش|سوختن|زنگ.?زدن/)?1:
-     has(/اتم|پروتون|نوترون|الکترون/)?2:
-     has(/عصب|نورون|پیام عصبی|مغز/)?3:
-     has(/حس|چشم|گوش|ماهیچه|استخوان|حرکت/)?4:
-     has(/هورمون|غده|تنظیم هورمونی/)?5:
-     has(/زیست.?فناوری|میکروب|تخمیر|زیست.?راکتور/)?6:
-     has(/تولیدمثل|گرده|بذر|لقاح/)?7:
-     has(/الکتریسیته|مدار|بار الکتریکی/)?8:
-     has(/مغناطیس|آهن.?ربا|قطب/)?9:
-     has(/کانی|بلور|رخ/)?10:
-     has(/سنگ|چرخه سنگ/)?11:
-     has(/هوازدگی|فرسایش/)?12:
-     has(/شکست نور|عدسی|بازتاب|سایه|پرتو|نور/)?(has(/شکست|عدسی/)?14:13):-1;
-    const labels=["مخلوط و جداسازی مواد","تغییرهای شیمیایی","ساختار اتم","تنظیم عصبی","حس و حرکت","تنظیم هورمونی","زیست‌فناوری","تولیدمثل","الکتریسیته","مغناطیس","کانی‌ها","سنگ‌ها","هوازدگی","نور","شکست نور"];
-    if(panel<0)return null;
-    return make(file,panel,5,3,labels[panel]);
-   }
-   if(grade===9){
-    panel=has(/پیوند|رفتار اتم|ذره|مولکول/)?1:
-     has(/ماده|مواد|فلز|کاربرد/)?0:
-     has(/آلودگی|محیط.?زیست|بازیافت/)?2:
-     has(/حرکت|مسافت|زمان|تندی/)?3:
-     has(/نیرو|تعادل|اصطکاک/)?4:
-     has(/زمین.?ساخت|ورقه|گسل/)?5:
-     has(/فسیل|گذشته زمین/)?6:
-     has(/فشار/)?7:
-     has(/ماشین|اهرم|قرقره|سطح شیب/)?8:
-     has(/فضا|منظومه|خورشید|سیاره/)?9:
-     has(/جاندار|تنوع|رده.?بندی/)?10:
-     has(/گیاه|برگ|گل|فتوسنتز/)?11:
-     has(/بی.?مهره|حشره|بندپا/)?12:
-     has(/مهره.?دار|ماهی|پرنده|پستاندار/)?13:
-     has(/بوم.?سازگان|همزیستی|زیست.?بوم/)?14:-1;
-    const labels=["مواد و نقش آن‌ها","رفتار اتم‌ها","محیط بهتر","حرکت","نیرو","زمین‌ساخت ورقه‌ای","آثار گذشتهٔ زمین","فشار","ماشین‌ها","فضا","گوناگونی جانداران","دنیای گیاهان","بی‌مهرگان","مهره‌داران","با هم زیستن"];
-    if(panel<0)return null;
-    return make(file,panel,5,3,labels[panel]);
-   }
-   panel=has(/تفکر|پرسش|فرضیه|آزمون|تجربه/)?0:
-    has(/اندازه|یکا|ترازو|دماسنج/)?1:
-    has(/اتم|ذره|عنصر/)?2:
-    has(/ماده|ویژگی|کاربرد مواد/)?3:
-    has(/معدن|فلز|سنگ/)?4:
-    has(/چرخه آب|بارش|تبخیر|ابر/)?5:
-    has(/آب زیرزمینی|آبخوان|نفوذ/)?6:
-    has(/انرژی و تبدیل|کار و انرژی/)?7:
-    has(/منابع انرژی|خورشید|باد|سوخت/)?8:
-    has(/گرما|دما|حرارت/)?9:
-    has(/یاخته|سلول|بافت/)?10:
-    has(/غذا|گوارش|هضم/)?11:
-    has(/گردش مواد|خون|قلب/)?12:
-    has(/تنفس|تبادل گاز|محیط داخلی/)?13:-1;
-   const labels=["تفکر و تجربه","اندازه‌گیری","اتم‌ها","مواد پیرامون ما","از معدن تا خانه","سفر آب روی زمین","سفر آب درون زمین","انرژی و تبدیل‌های آن","منابع انرژی","گرما","یاخته و سازمان‌بندی","سفر غذا","گردش مواد","تبادل با محیط","جانداران و محیط"];
-   if(panel<0)return null;
-    return make(file,panel,5,3,labels[panel]);
-  }
-
-  if(/math/.test(courseId)){
-   const panel=has(/عدد|گویا|صحیح|کسر|محور/)?0:
-    has(/اول|تجزیه|عامل/)?1:
-    has(/جبر|معادله|نامعادله/)?2:
-    has(/چندضلعی|زاویه|دایره|تقارن/)?3:
-    has(/بردار|مختصات|جهت|اندازه بردار/)?4:
-    has(/مثلث|فیثاغورس|وتر/)?5:
-    has(/توان|جذر|ریشه/)?6:
-    has(/آمار|احتمال|داده|نمودار|شمارش/)?7:-1;
-   const labels=["عددهای صحیح و گویا","عددهای اول و تجزیه","جبر و معادله","چندضلعی‌ها و دایره","بردار و مختصات","مثلث و فیثاغورس","توان و جذر","آمار و احتمال"];
-   if(panel<0)return null;
-   return make("middle-school-math-atlas-v2.svg",panel,4,2,labels[panel]);
-  }
-
-  if(/social/.test(courseId)){
-   if(has(/کانی|سنگ|چرخه.?آب|بارش|آبخوان|آب زیرزمینی|فرسایش|هوازدگی|زیست.?بوم|گونه|تنوع زیستی/)){
-    const panel=has(/کانی|سنگ/)?1:has(/چرخه آب|بارش|آب و هوا/)?2:has(/آبخوان|آب زیرزمینی/)?3:has(/فرسایش|هوازدگی/)?4:has(/زیست.?بوم|گونه|تنوع/)?5:0;
-    const labels=["زمین پویا و ساختار زمین","کانی‌ها و سنگ‌ها","چرخهٔ آب","آب‌های زیرزمینی","هوازدگی و فرسایش","زیست‌بوم و تنوع"];
-    return make("middle-school-earth-atlas.svg",panel,3,2,labels[panel]);
-   }
-   if(has(/آسیا|اروپا|افریقا|آمریکا|اقیانوسیه|قاره|ویژگی.?طبیعی|جغرافیای ناحیه/))return null;
-   const panel=has(/حق|قانون|شهروند|حکومت|نهاد/)?0:
-    has(/ایمنی|حادثه|بحران|زلزله|امداد/)?1:
-    has(/اقتصاد|بازار|تولید|توزیع|مصرف/)?2:
-    has(/جغرافیا|نقشه|جهت|ناحیه|آب.?وهوا/)?3:
-    has(/تاریخ|گذشته|تمدن|میراث|باستان/)?4:
-    has(/رسانه|خبر|ارتباط|اطلاعات/)?5:
-    has(/خانواده|همکاری|گروه|جامعه|مشارکت/)?6:
-    has(/منابع|بهره.?وری|اتلاف|محیط.?زیست/)?7:-1;
-   const labels=["حقوق و قانون","ایمنی و حوادث","اقتصاد و بازار","جغرافیا و نقشه","گذشته و میراث تاریخی","ارتباطات و رسانه","خانواده و همکاری اجتماعی","بهره‌وری و منابع"];
-   if(panel<0)return null;
-   return make("middle-school-social-atlas-v2.svg",panel,4,2,labels[panel]);
-  }
-
-  if(/arabic|english/.test(courseId)){
-   const panel=has(/گفت.?وگو|مکالمه|سلام|پرسیدن|پاسخ/)?2:
-    has(/کلاس|یادگیری|آموزش|درس/)?1:
-    has(/زندگی روزمره|زمان|عادت|برنامه/)?3:
-    has(/شهر|مسیر|نشانی|جهت/)?4:
-    has(/نوشتن|نگارش|کتابخانه|متن/)?5:has(/کتاب|زبان|واژه|حروف|قواعد/)?0:-1;
-   const labels=["کتاب و زبان","کلاس و یادگیری زبان","گفت‌وگو و ارتباط","زندگی روزمره","شهر و مسیرها","کتابخانه و نوشتن"];
-   if(panel<0)return null;
-   return make("middle-school-language-atlas.svg",panel,3,2,labels[panel]);
-  }
-
-  if(/literature|writing/.test(courseId)){
-   const panel=has(/گفت.?وگو|ارتباط/)?2:has(/نوشتن|نگارش|پاراگراف|ویرایش/)?5:
-    has(/زندگی|روزمره|زمان/)?3:has(/کتاب|شعر|متن|نویسنده|ادبیات/)?0:-1;
-   const labels=["کتاب و زبان","کلاس و یادگیری زبان","گفت‌وگو و ارتباط","زندگی روزمره","شهر و مسیرها","کتابخانه و نوشتن"];
-   if(panel<0)return null;
-   return make("middle-school-language-atlas.svg",panel,3,2,labels[panel]);
-  }
-
-  if(/quran|religion/.test(courseId)){
-   const panel=has(/قرائت|واژه|معنی|ترجمه|آیه|متن/)?0:
-    has(/تاریخ|مسجد|تمدن|میراث/)?1:
-    has(/مطالعه|کتاب|دانش/)?2:
-    has(/نماز|عبادت|دعا|نیایش/)?3:
-    has(/اخلاق|مسئولیت|حق|همکاری|جامعه/)?4:-1;
-   const labels=["نسخهٔ خطی و خواندن متن","معماری و میراث اسلامی","کتابخانه و مطالعه","نیایش و عبادت","همیاری اجتماعی","سفر زیارتی"];
-   return make("secondary-islamic-culture-atlas.svg",panel,3,2,labels[panel]);
-  }
-
-  return null;
- }
-
- function fillMiddleSchoolSectionAtlasFallbacks(){
-  const courses=window.DanaFarazCourseContent||{};
-  for(const [courseId,course] of Object.entries(courses)){
-   if(!/^[789]-/.test(courseId))continue;
-   (course.chapters||[]).forEach((chapter,chapterIndex)=>{
-    (chapter.sections||[]).forEach((section,sectionIndex)=>{
-     if(Array.isArray(section.visuals)&&section.visuals.length)return;
-     const image=middleSchoolSectionAtlasImage(courseId,chapter,section,chapterIndex,sectionIndex);
-     if(!image)return;
-     section.visuals=[image];
-    });
-   });
-  }
- }
- fillMiddleSchoolSectionAtlasFallbacks();
+ // حذف شد: fallback اطلس‌های چندموضوعی برای پایه‌های ۷ تا ۹؛ این قاعده تصاویر موضوعات نامرتبط را به درس‌ها وصل می‌کرد.
 
 
 
@@ -699,7 +544,7 @@
   (course.chapters||[]).forEach((chapter,index)=>{
    const current=list[index]||(list[index]={});
    if(Array.isArray(current.images)&&current.images.length)return;
-   const selected=selector(String(chapter.title||""),index)||[];
+   const selected=(selector(String(chapter.title||""),index)||[]).filter(image=>image&&image.src);
    if(selected.length)current.images=selected;
   });
  }
@@ -795,7 +640,6 @@
  add("111216",8,[B(5,"برش عرضی برگ با روزنه‌ها و آوندها","پاسخ گیاهان به محرک‌ها و نقش برگ") ,BIO2(4,"گیاه گل‌دار و ساختارهای رویشی","پاسخ و رشد گیاهان")]);
  // زیست‌شناسی دوازدهم: انرژی زیستی، فناوری و رفتار جانوران
  add("112216",4,[direct("animal-cell.webp","یاختهٔ جانوری با اندامک‌های انرژی‌ساز","از ماده به انرژی؛ اندامک‌های یاخته و سوخت‌وساز")]);
- add("112216",6,[direct("dna-double-helix.webp","مدل مارپیچ دوگانهٔ DNA","فناوری‌های نوین زیستی و مادهٔ وراثتی"),C(0,"ابزارهای آزمایشگاهی و نمونه‌های زیستی","فناوری‌های نوین زیستی؛ پژوهش و ابزار")]);
  add("112216",7,[BIO2(5,"پرندگان در تعامل رفتاری و حرکت گروهی","رفتارهای جانوران؛ ارتباط و سازگاری")]);
  // آزمایشگاه علوم تجربی یازدهم: کامل شدن فصل کاوشگری
  add("111217",3,[C(0,"ابزارهای اندازه‌گیری و شیشه‌آلات آزمایشگاهی","آزمایش‌های کاوشگری؛ مشاهده، ابزار و ثبت داده"),H(5,"فرایند شناخت و تحلیل","پرسش‌سازی و استدلال در کاوشگری")]);
@@ -813,9 +657,32 @@
  add("111268",5,[BIO2(4,"گل و تنوع زیستی گیاهان","تنوع زیستی؛ گونه‌ها و زیست‌بوم")]);
  add("111268",6,[H(2,"چشم‌انداز طبیعی و مسیر گردشگری","محیط زیست و گردشگری مسئولانه")]);
 
+ // Final safety pass: do not leave generic atlas panels in generated image packs.
+ for(const list of Object.values(packs)){
+  if(!Array.isArray(list))continue;
+  for(const chapter of list){
+   if(!chapter)continue;
+   const keep=image=>!!image&&!!image.src&&!/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||""));
+   if(chapter.image&&!keep(chapter.image))delete chapter.image;
+   if(Array.isArray(chapter.images)){
+    chapter.images=chapter.images.filter(keep);
+    if(!chapter.images.length)delete chapter.images;
+   }
+   if(Array.isArray(chapter.sections)){
+    for(const section of chapter.sections){
+     if(!section)continue;
+     if(section.image&&!keep(section.image))delete section.image;
+     if(Array.isArray(section.images)){
+      section.images=section.images.filter(keep);
+      if(!section.images.length)delete section.images;
+     }
+    }
+   }
+  }
+ }
  window.DanaFarazGeneratedLessonIllustrations={
-  atlases:[atlasBio,atlasAnatomy,atlasChem,atlasPhysics],
+  atlases:[],
   directImages:6,
   imageAssignments:Object.values(packs).reduce((n,list)=>n+(Array.isArray(list)?list.reduce((a,p)=>a+(p.images?.length||0),0):0),0)
- };
+ };;
 })();
