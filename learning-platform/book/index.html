@@ -171,8 +171,8 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <div class="note" id="sourceNote">درس‌نامه‌ها بر اساس منابع آموزشی و PDF رسمی کتاب تکمیل می‌شوند. متن توضیحات با بیان آموزشی مستقل نوشته خواهد شد.</div>
 </section>
 </main><footer class="wrap">دانافراز <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
-<script src="../data/course-content.js?v=20261220-social-atlas-grid-fix-1"></script>
-<script src="../data/lesson-enhancements.js?v=20261220-social-atlas-grid-fix-1"></script>
+<script src="../data/course-content.js?v=20261220-social-images-safety-filter-2"></script>
+<script src="../data/lesson-enhancements.js?v=20261220-social-images-safety-filter-2"></script>
 <script src="../data/grade10-content.js?v=20261219-df1"></script>
 <script src="../data/gifted-grade10-content.js?v=20261219-df1"></script>
 <script src="../data/gifted-grades11-12-content.js?v=20261219-df1"></script>
@@ -769,11 +769,9 @@ paragraphs.forEach(value=>{const p=document.createElement("p");p.textContent=val
 return box;
 }
 function makeChapterImage(image,showLabels=true){
-if(!image||!image.src||image.generatedIllustration===true)return null;
+if(!image||!image.src||image.generatedIllustration===true||/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||"")))return null;
 const fig=document.createElement("figure");fig.className="chapter-image";
-const imageSource=String(image.src||"");
-const inferredColumns=imageSource.toLowerCase().includes("middle-school-social-atlas-v2.svg")?4:3;
-const columns=Number.isInteger(image.columns)&&image.columns>0?image.columns:inferredColumns;
+const columns=Number.isInteger(image.columns)&&image.columns>0?image.columns:3;
 const rows=Number.isInteger(image.rows)&&image.rows>0?image.rows:2;
 if(Number.isInteger(image.panel)&&image.panel>=0&&image.panel<columns*rows){
 const panel=document.createElement("div");panel.className="chapter-image-panel";panel.setAttribute("role","img");panel.setAttribute("aria-label",image.alt||"تصویر آموزشی");
@@ -935,8 +933,8 @@ const objectives=makeLearningPanel("هدف‌های یادگیری",extra.object
 const prereq=makeLearningPanel("پیش‌نیازهای این فصل",extra.prerequisites,"");
 if(prereq)detail.append(prereq);
 if(chapter.diagram){const visual=makeDiagram(chapter.diagram);if(visual)detail.append(visual);}
-const isGeneratedFallbackImage=image=>!!image&&image.generatedIllustration===true;
-const imageItems=[];if(extra.image&&!isGeneratedFallbackImage(extra.image))imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images.filter(image=>image&&!isGeneratedFallbackImage(image)));
+const isBlockedImageFallback=image=>!!image&&(image.generatedIllustration===true||/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||"")));
+const imageItems=[];if(extra.image&&!isBlockedImageFallback(extra.image))imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images.filter(image=>image&&!isBlockedImageFallback(image)));
 const imageAssignments=new Map();
 const sectionList=Array.isArray(chapter.sections)?chapter.sections:[];
 const imageWords=value=>String(value||"").toLowerCase().replace(/[^\u0600-\u06FFa-z0-9]+/gi," ").split(/\s+/).filter(word=>word.length>2);
@@ -985,9 +983,9 @@ head.append(no,sh);
 box.appendChild(head);
 const sectionExtra=extra.sections?.[i];
 const sectionExtraVisuals=[];
-if(sectionExtra?.image&&!isGeneratedFallbackImage(sectionExtra.image))sectionExtraVisuals.push(sectionExtra.image);
-if(Array.isArray(sectionExtra?.images))sectionExtraVisuals.push(...sectionExtra.images.filter(image=>image&&!isGeneratedFallbackImage(image)));
-const routedVisuals=[...(Array.isArray(section.visuals)?section.visuals.filter(image=>image&&!isGeneratedFallbackImage(image)):[]),...(imageAssignments.get(i)||[]),...sectionExtraVisuals.filter(image=>!isGeneratedFallbackImage(image))];
+if(sectionExtra?.image&&!isBlockedImageFallback(sectionExtra.image))sectionExtraVisuals.push(sectionExtra.image);
+if(Array.isArray(sectionExtra?.images))sectionExtraVisuals.push(...sectionExtra.images.filter(image=>image&&!isBlockedImageFallback(image)));
+const routedVisuals=[...(Array.isArray(section.visuals)?section.visuals.filter(image=>image&&!isBlockedImageFallback(image)):[]),...(imageAssignments.get(i)||[]),...sectionExtraVisuals.filter(image=>!isBlockedImageFallback(image))];
 const sectionWithVisuals=routedVisuals.length?{...section,visuals:routedVisuals}:section;
 appendSectionBodyWithVisuals(box,sectionWithVisuals);
 if(sectionExtra){
