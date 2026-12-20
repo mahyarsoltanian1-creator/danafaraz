@@ -905,7 +905,8 @@ return wrap;
 function renderDetail(chapter,index){
 detail.innerHTML="";
 const codeEnhancement=officialCode?(window.DanaFarazOfficialCodeEnhancements||{})[officialCode]?.[index]:null;
-const extra=codeEnhancement || (window.DanaFarazEnhancements||{})[key]?.[index] || {};
+const regularEnhancement=(window.DanaFarazEnhancements||{})[key]?.[index]||{};
+const extra=codeEnhancement?{...regularEnhancement,...codeEnhancement}:regularEnhancement;
 const kind=document.createElement("div");kind.className="unit-kind";
 kind.textContent=getUnitHeading(chapter,index);
 const h=document.createElement("h3");h.textContent=stripUnitPrefix(chapter.title);
