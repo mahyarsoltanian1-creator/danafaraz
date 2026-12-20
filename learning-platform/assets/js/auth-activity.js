@@ -128,6 +128,16 @@
         }
       }
     } catch (error) {}
+    var preferenceKey = STORE + "email-updates-consent:" + userId;
+    var preferenceRaw = null;
+    try { preferenceRaw = localStorage.getItem(preferenceKey); } catch (ignored) {}
+    if (preferenceRaw !== null) {
+      var preference = false;
+      try { preference = JSON.parse(preferenceRaw) === true; } catch (ignored) {}
+      var preferenceResult = await supabaseClient.from("profiles")
+        .update({ product_updates_opt_in: preference }).eq("id", userId);
+      if (preferenceResult.error) return;
+    }
     if (notes.length) {
       var noteResult = await supabaseClient.from("study_notes").upsert(notes, { onConflict: "user_id,note_key" });
       if (noteResult.error) return;
@@ -752,7 +762,9 @@
     if (nameWrap) nameWrap.hidden = authMode !== "signup";
     if (submit) submit.textContent = authMode === "signup" ? "ساخت حساب کاربری" : "ورود به حساب";
     var resend = document.getElementById("rdResendConfirmation");
+    var updatesWrap = document.getElementById("rdSignupUpdatesWrap");
     if (resend) resend.style.display = authMode === "signup" ? "block" : "none";
+    if (updatesWrap) updatesWrap.hidden = authMode !== "signup";
     if (signIn) signIn.classList.toggle("active", authMode === "signin");
     if (signUp) signUp.classList.toggle("active", authMode === "signup");
     message(document.getElementById("rdAuthMessage"), "", false);
@@ -800,6 +812,7 @@
           '<label class="rd-field" id="rdNameWrap" hidden>نام و نام خانوادگی<input id="rdDisplayName" autocomplete="name" maxlength="80" placeholder="مثلاً احمد آبکیان"></label>' +
           '<label class="rd-field">ایمیل<input id="rdEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>' +
           '<label class="rd-field">گذرواژه<input id="rdPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="حداقل ۸ نویسه"></label>' +
+          '<label class="rd-consent" id="rdSignupUpdatesWrap" hidden><input id="rdSignupUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های دانافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
           '<div id="rdAuthMessage" class="rd-auth-message" role="status"></div>' +
           '<button id="rdAuthSubmit" class="rd-primary-btn" type="submit" style="width:100%">ورود به حساب</button>' +
           '<button id="rdResendConfirmation" class="rd-secondary-btn" type="button" style="display:none;margin-top:8px">ارسال دوبارهٔ ایمیل فعال‌سازی</button>' +
@@ -811,6 +824,7 @@
             '<p>با تأیید ایمیل، حسابت دائمی می‌شود؛ می‌توانی سوابق را بین دستگاه‌ها همگام کنی و اعلان‌های مهم آموزشی و به‌روزرسانی‌ها را دریافت کنی.</p>' +
             '<form id="rdUpgradeEmailForm">' +
               '<label class="rd-field">نشانی ایمیل<input id="rdUpgradeEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>' +
+              '<label class="rd-consent"><input id="rdUpgradeUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های دانافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
               '<div id="rdUpgradeMessage" class="rd-auth-message" role="status"></div>' +
               '<button class="rd-primary-btn" type="submit" style="width:100%">ارسال پیوند تأیید ایمیل</button>' +
             '</form>' +
@@ -843,7 +857,7 @@
     document.getElementById("rdSignOut").addEventListener("click", async function () {
       if (supabaseClient) {
         var result = await supabaseClient.auth.signOut();
-        if (result.error) message(document.getElementById("rdAuthMessage"), result.error.message, true);
+        if (result.error) message(document.getElementById("rdAuthMessage"), friendlyAuthError(result.error), true);
       }
     });
     updateAccountModal();
@@ -1031,6 +1045,7 @@
     var status = document.getElementById("rdUpgradeMessage");
     var emailInput = document.getElementById("rdUpgradeEmail");
     var email = emailInput.value.trim();
+    var updatesOptIn = !!document.getElementById("rdUpgradeUpdatesOptIn").checked;
     var user = activeSession && activeSession.user;
     if (!supabaseClient || !user || !isAnonymousAuthUser(user)) {
       message(status, "برای تکمیل حساب، ابتدا وارد حالت محدود شو.", true);
@@ -1060,7 +1075,8 @@
       return;
     }
     safeWrite(upgradePendingKey(user.id), true);
-    message(status, "پیوند تأیید برایت فرستاده شد. آن را در همین مرورگر باز کن؛ با این کار حساب موقت و سوابق فعلی‌ات حفظ می‌شود.", false);
+    safeWrite("email-updates-consent:" + user.id, updatesOptIn);
+    message(status, "پیوند تأیید برایت فرستاده شد. آن را در همین مرورگر باز کن؛ با این کار حساب موقت و سوابق فعلی‌ات حفظ می‌شود. دریافت خبرهای آموزشی فقط در صورت انتخاب گزینهٔ اختیاری فعال خواهد شد.", false);
   }
 
   async function submitUpgradePassword(event) {
@@ -1116,7 +1132,7 @@
     var email = document.getElementById("rdEmail").value.trim();
     var password = document.getElementById("rdPassword").value;
     if (!supabaseClient) {
-      message(status, "ورود و ثبت‌نام واقعی هنوز فعال نیست. ابتدا تنظیمات Supabase را تکمیل کن؛ می‌توانی فعلاً به‌صورت مهمان ادامه بدهی.", true);
+      message(status, "ورود با ایمیل فعلاً آماده نیست. می‌توانی از محتوای آموزشی استفاده کنی و بعداً دوباره برای ساخت حساب تلاش کنی.", true);
       return;
     }
     var result;
@@ -1135,7 +1151,10 @@
         email: email,
         password: password,
         options: {
-          data: { display_name: displayName },
+          data: {
+            display_name: displayName,
+            product_updates_opt_in: !!document.getElementById("rdSignupUpdatesOptIn").checked
+          },
           emailRedirectTo: window.location.origin + "/welcome-demo/learning-platform/"
         }
       });
