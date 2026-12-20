@@ -378,10 +378,23 @@
    return make("secondary-mathematics-atlas.svg",panel,"نمای تصویری ریاضی دربارهٔ "+topic,
     ["تابع و نمودار","ساخت هندسی و تشابه مثلث‌ها","دایرهٔ مثلثاتی","مشتق و خط مماس","آمار و توزیع داده‌ها","درخت احتمال"][panel]);
   }
-  if(/arabic|عربی|قرآن|quran/.test(slug+" "+book)){
-   const panel=has(/قرآن|عبادت|دعا|نیایش/)?3:(index%2===0?0:2);
-   return make("secondary-islamic-culture-atlas.svg",panel,"نسخه و متن عربی برای آموزش "+topic,
-    panel===3?"فضای نیایش و عبادت":"نسخهٔ خطی، خواندن متن و مطالعهٔ زبان");
+  if(/defense|آمادگی دفاعی/.test(slug+" "+book)){
+   return make("secondary-humanities-atlas.svg",4,"جامعه و مسئولیت شهروندی مرتبط با "+topic,"زندگی اجتماعی، آمادگی و مسئولیت جمعی");
+  }
+  if(/english|english-workbook|زبان انگلیسی/.test(slug+" "+book)){
+   const panel=has(/گفت.?وگو|شنیدن|مکالمه|conversation|listening|speaking/)?1:(index%2===0?0:5);
+   return make("middle-school-language-atlas.svg",panel,"تصویر آموزشی زبان انگلیسی دربارهٔ "+topic,
+    panel===1?"کلاس، گفت‌وگو و تمرین زبان":"کتاب، واژه‌ها و خواندن متن");
+  }
+  if(/arabic|عربی/.test(slug+" "+book)){
+   const panel=has(/مکالمه|گفت.?وگو|تعارف|سفر|موقعیت/)?2:(index%2===0?0:1);
+   return make("middle-school-language-atlas.svg",panel,"تصویر آموزشی زبان عربی دربارهٔ "+topic,
+    panel===2?"گفت‌وگو و ارتباط":"کتاب و یادگیری زبان عربی");
+  }
+  if(/quran|قرآن/.test(slug+" "+book)){
+   const panel=has(/قرائت|عبادت|دعا|نیایش/)?3:0;
+   return make("secondary-islamic-culture-atlas.svg",panel,"نسخه و فضای فرهنگی مرتبط با "+topic,
+    panel===3?"فضای نیایش و عبادت":"نسخهٔ خطی و خواندن متن");
   }
   if(/religion|دین|معارف|احکام|عقاید|اسلام|اخلاق اسلامی/.test(slug+" "+book)){
    const panel=has(/اخلاق|مسئولیت|همکاری|جامعه/)?4:has(/قرآن|متن|آیه/)?0:has(/عبادت|نماز|نیایش/)?3:1;
@@ -428,9 +441,9 @@
      if(!code||processed.has(code))continue;
      processed.add(code);
      const key=String(book.grade||"")+"-"+String(book.slug||"");
-     const course=catalogCourses[key];
-     if(window.DanaFarazOfficialCodeCourses?.[code]||!course||course.outlineOnly)continue;
-     const chapters=Array.isArray(course.chapters)?course.chapters:[]; 
+     const course=window.DanaFarazOfficialCodeCourses?.[code]||catalogCourses[key];
+     if(!course||course.outlineOnly)continue;
+     const chapters=Array.isArray(course.chapters)?course.chapters:[];
      if(!chapters.length)continue;
      const existing=Array.isArray(packs[code])?packs[code]:[];
      packs[code]=chapters.map((chapter,index)=>{
