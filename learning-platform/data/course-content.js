@@ -21,7 +21,8 @@ window.DanaFarazCourseContent =
             "example": "روی محور، ‎−۲ در سمت راست ‎−۵ قرار می‌گیرد؛ پس ‎−۲ > −۵. قرینهٔ ‎−۷ نیز ‎+۷ است.",
             "question": "کدام بزرگ‌تر است: ‎−۴ یا ‎−۹؟",
             "answer": "‎−۴ بزرگ‌تر است؛ روی محور در سمت راست ‎−۹ قرار دارد.",
-            "answerExplanation": "روی محور اعداد، حرکت به راست مقدار را افزایش و حرکت به چپ آن را کم می‌کند."
+            "answerExplanation": "روی محور اعداد، حرکت به راست مقدار را افزایش و حرکت به چپ آن را کم می‌کند.",
+            "visuals": []
           },
           {
             "title": "معرفی عددهای گویا",
@@ -29,7 +30,8 @@ window.DanaFarazCourseContent =
             "example": "‎۳/۴ برابر ‎۰٫۷۵ است. همچنین ‎۶/۸ با تقسیم صورت و مخرج بر ۲ به ‎۳/۴ ساده می‌شود.",
             "question": "آیا ‎−۶ یک عدد گویاست؟",
             "answer": "بله؛ ‎−۶ = ‎−۶/۱، پس گویاست.",
-            "answerExplanation": "عدد گویا عددی است که بتوان آن را به صورت کسر ‎a/b نوشت؛"
+            "answerExplanation": "عدد گویا عددی است که بتوان آن را به صورت کسر ‎a/b نوشت؛",
+            "visuals": []
           },
           {
             "title": "جمع و تفریق عددهای گویا",
@@ -37,7 +39,8 @@ window.DanaFarazCourseContent =
             "example": "‎−۲/۳ + ۱/۶ = ‎−۴/۶ + ۱/۶ = ‎−۳/۶ = ‎−۱/۲.",
             "question": "حاصل ‎−۵/۸ − ۱/۸ چیست؟",
             "answer": "‎−۶/۸ = ‎−۳/۴.",
-            "answerExplanation": "برای جمع یا تفریق کسرهایی با مخرج متفاوت، ابتدا مخرج مشترک پیدا می‌کنیم، سپس صورت‌ها را جمع یا تفریق می‌کنیم."
+            "answerExplanation": "برای جمع یا تفریق کسرهایی با مخرج متفاوت، ابتدا مخرج مشترک پیدا می‌کنیم، سپس صورت‌ها را جمع یا تفریق می‌کنیم.",
+            "visuals": []
           },
           {
             "title": "ضرب و تقسیم عددهای گویا",
@@ -45,7 +48,8 @@ window.DanaFarazCourseContent =
             "example": "‎(−۲/۳) × (۳/۵) = ‎−۶/۱۵ = ‎−۲/۵؛ و ‎(−۴/۷)÷(۲/۳)=−۴/۷×۳/۲=−۶/۷.",
             "question": "حاصل ‎(−۴/۷) ÷ (۲/۳) را بیاب.",
             "answer": "‎−۶/۷.",
-            "answerExplanation": "در ضرب دو کسر، صورت‌ها را در هم و مخرج‌ها را در هم ضرب می‌کنیم."
+            "answerExplanation": "در ضرب دو کسر، صورت‌ها را در هم و مخرج‌ها را در هم ضرب می‌کنیم.",
+            "visuals": []
           }
         ],
         "example": "برای نمونه، ‎−۳/۴ + ۱/۲‎ را حساب کنیم. مخرج مشترک ۴ است؛ پس ‎−۳/۴ + ۲/۴ = −۱/۴‎. در ضرب ‎(−۲/۳)×(۳/۵)‎، حاصل ‎−۶/۱۵ = −۲/۵‎ می‌شود. در تقسیم نیز کسر دوم را معکوس می‌کنیم.",
@@ -72,7 +76,30 @@ window.DanaFarazCourseContent =
             "example": "عدد ۷ فقط بر ۱ و ۷ بخش‌پذیر است؛ پس اول است. عدد ۹ بر ۱، ۳ و ۹ بخش‌پذیر است؛ پس مرکب است.",
             "question": "چرا عدد ۱ را اول نمی‌نامیم؟",
             "answer": "چون فقط یک شمارندهٔ مثبت دارد.",
-            "answerExplanation": "شمارندهٔ یک عدد طبیعی، عددی است که آن عدد بر آن بخش‌پذیر باشد."
+            "answerExplanation": "شمارندهٔ یک عدد طبیعی، عددی است که آن عدد بر آن بخش‌پذیر باشد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch02_s01_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch02_s01_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «یادآوری عددهای اول» از فصل «عددهای اول» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «New Jersey Pine Barrens Ablaze (154217 - wide oli2 20250423 lrg).jpg»؛ برای بررسی مفهوم «یادآوری عددهای اول» در این بخش.",
+                "sourceTitle": "New Jersey Pine Barrens Ablaze (154217 - wide oli2 20250423 lrg).jpg",
+                "sourceDescription": "Wildland fires have long been integral to New Jersey’s Pinelands, or Pine Barrens. These highly flammable coastal forests host pitch pines and other trees that thrive with occasional burns. Yet with hundreds of thousands of people living within these coastal forests, burns can shift rapidly from rejuvenating ecosystems to destroying infrastructure and threatening human life, particularly during droughts. A fire that began in a wildlife management area near Waretown on April 22, 2025, offered a stark reminder of this delicate balance. Within two days, the fire had grown into one of the largest fires New Jersey has seen in decades. The OLI-2 (Operational Land Imager-2) on Landsat 9 captured images of the Jones Road fire on April 23. In the natural-color scene (left), thick smoke obscures the fire’s mark on the land below. The burned area is evident in the false-color image (right) showing ",
+                "credit": "NASA Earth Observatory images by Wanmei Liang, using Landsat data from the U.S. Geological Survey. Story by Adam Voiland.",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:New_Jersey_Pine_Barrens_Ablaze_(154217_-_wide_oli2_20250423_lrg).jpg",
+                "searchTitleEn": "Prime numbers, a reminder of prime numbers",
+                "labelsFa": [
+                  {
+                    "en": "Prime numbers, a reminder of prime numbers",
+                    "fa": "یادآوری عددهای اول"
+                  }
+                ],
+                "sha1": "a373ef291944d31638725a5403595e5a5d52a8d4",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "تعیین عددهای اول",
@@ -80,7 +107,8 @@ window.DanaFarazCourseContent =
             "example": "برای ۳۷، عددهای اول تا جذر ۳۷ یعنی ۲، ۳ و ۵ را می‌آزماییم؛ ۳۷ بر هیچ‌کدام بخش‌پذیر نیست، پس اول است.",
             "question": "برای رد اول بودن یک عدد چه چیزی کافی است؟",
             "answer": "پیدا کردن یک شمارندهٔ مثبت غیر از ۱ و خود عدد کافی است.",
-            "answerExplanation": "برای آزمودن اول بودن عدد n، کافی است مقسوم‌علیه‌های اول تا جذر n را بررسی کنیم؛"
+            "answerExplanation": "برای آزمودن اول بودن عدد n، کافی است مقسوم‌علیه‌های اول تا جذر n را بررسی کنیم؛",
+            "visuals": []
           }
         ],
         "example": "عدد ۸۴ را تجزیه می‌کنیم: ‎۸۴ = ۲×۲×۳×۷‎. برای بررسی اول بودن ۹۷، فقط عددهای اول تا جذر ۹۷ (کمتر از ۱۰) را بررسی می‌کنیم؛ ۹۷ بر ۲، ۳، ۵ و ۷ بخش‌پذیر نیست، پس اول است.",
@@ -110,7 +138,51 @@ window.DanaFarazCourseContent =
             "example": "یک مربع چهار ضلع و چهار رأس دارد و هم محورهای تقارن و هم تقارن مرکزی دارد.",
             "question": "آیا شکل بازِ سه‌پاره‌خطی چندضلعی است؟",
             "answer": "خیر؛ چندضلعی باید بسته باشد.",
-            "answerExplanation": "چندضلعی شکل بسته‌ای است که از پاره‌خط‌های مستقیم ساخته شده است."
+            "answerExplanation": "چندضلعی شکل بسته‌ای است که از پاره‌خط‌های مستقیم ساخته شده است.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s01_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s01_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «چندضلعی‌ها و تقارن» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Academ Regular polygons 24-7 and 24-1 with enumeration and symmetry axis.svg»؛ برای بررسی مفهوم «چندضلعی‌ها و تقارن» در این بخش.",
+                "sourceTitle": "Academ Regular polygons 24-7 and 24-1 with enumeration and symmetry axis.svg",
+                "sourceDescription": "Twenty-four dashed segments are the sides of a convex polygon, which is regular. Twenty-four of its diagonals are drawn. Each of them divides up the boundary of the convex polygon into 7 and 17 sides. These diagonals are the sides of a regular star polygon denoted by {24;7} in Schläfli notation.",
+                "credit": "Baelde",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Academ_Regular_polygons_24-7_and_24-1_with_enumeration_and_symmetry_axis.svg",
+                "searchTitleEn": "Polygons, Polygons, and Symmetry",
+                "labelsFa": [
+                  {
+                    "en": "Polygons, Polygons, and Symmetry",
+                    "fa": "چندضلعی‌ها و تقارن"
+                  }
+                ],
+                "sha1": "d20e9120c80495c07f681a8262dabbf47dbf3517",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s01_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s01_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «چندضلعی‌ها و تقارن» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Polygon fig3 gruenbaum.png»؛ برای بررسی مفهوم «چندضلعی‌ها و تقارن» در این بخش.",
+                "sourceTitle": "Polygon fig3 gruenbaum.png",
+                "sourceDescription": "Fig. 3. Illustration of some of the polygons with high symmetry; shown is the case of hexagons. Isogonal polygons are shown in parts (a), (b), (c). Isotoxal polygons(in which all edges form one orbit under symmetries) are shown in parts (b), (c),(d). Representatives of the various shapes that isogonal or isotoxal hexagons can assume are illustrated. Regular polygons are indicated by their Schlafli symbol {n/d}.",
+                "credit": "Tomruen",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Polygon_fig3_gruenbaum.png",
+                "searchTitleEn": "Polygons, Polygons, and Symmetry",
+                "labelsFa": [
+                  {
+                    "en": "Polygons, Polygons, and Symmetry",
+                    "fa": "چندضلعی‌ها و تقارن"
+                  }
+                ],
+                "sha1": "6aaa404a21a810cecd03f7506e5df7311d532b62",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "توازی و تعامد",
@@ -118,7 +190,8 @@ window.DanaFarazCourseContent =
             "example": "اگر یک خط قاطع، دو خط موازی را قطع کند و یکی از زاویه‌های متناظر ۶۵ درجه باشد، زاویهٔ متناظر دیگر نیز ۶۵ درجه است.",
             "question": "دو خطی که زاویهٔ ۹۰ درجه می‌سازند چه نام دارند؟",
             "answer": "عمود بر یکدیگرند.",
-            "answerExplanation": "دو خط موازی در یک صفحه یکدیگر را قطع نمی‌کنند و فاصلهٔ آن‌ها در همهٔ نقاط ثابت می‌ماند."
+            "answerExplanation": "دو خط موازی در یک صفحه یکدیگر را قطع نمی‌کنند و فاصلهٔ آن‌ها در همهٔ نقاط ثابت می‌ماند.",
+            "visuals": []
           },
           {
             "title": "چهارضلعی‌ها",
@@ -126,7 +199,51 @@ window.DanaFarazCourseContent =
             "example": "شکلی با چهار زاویهٔ ۹۰ درجه و چهار ضلع برابر، مربع است.",
             "question": "آیا هر لوزی الزاماً مربع است؟",
             "answer": "خیر؛ زاویه‌های لوزی لازم نیست قائمه باشند.",
-            "answerExplanation": "لوزی چهار ضلع برابر دارد و مربع هم چهار ضلع برابر و هم چهار زاویهٔ قائمه دارد."
+            "answerExplanation": "لوزی چهار ضلع برابر دارد و مربع هم چهار ضلع برابر و هم چهار زاویهٔ قائمه دارد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s03_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s03_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «چهارضلعی‌ها» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Quadrilaterals taxonomy new el.svg»؛ برای بررسی مفهوم «چهارضلعی‌ها» در این بخش.",
+                "sourceTitle": "Quadrilaterals taxonomy new el.svg",
+                "sourceDescription": "Τα είδη τετραπλεύρων",
+                "credit": "Dimitris131",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Quadrilaterals_taxonomy_new_el.svg",
+                "searchTitleEn": "Polygons, quadrilaterals",
+                "labelsFa": [
+                  {
+                    "en": "Polygons, quadrilaterals",
+                    "fa": "چهارضلعی‌ها"
+                  }
+                ],
+                "sha1": "89539dc03ac157345b8c65dcef867216b3987622",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s03_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s03_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «چهارضلعی‌ها» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Inscritto-o-inscritto.jpg»؛ برای بررسی مفهوم «چهارضلعی‌ها» در این بخش.",
+                "sourceTitle": "Inscritto-o-inscritto.jpg",
+                "sourceDescription": "in the geometric rhythm we want to use only the inscribed quadrilaterals https://isawi.blogspot.com/",
+                "credit": "Hasanisawi",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Inscritto-o-inscritto.jpg",
+                "searchTitleEn": "Polygons, quadrilaterals",
+                "labelsFa": [
+                  {
+                    "en": "Polygons, quadrilaterals",
+                    "fa": "چهارضلعی‌ها"
+                  }
+                ],
+                "sha1": "a38f6a68d7100dc3f5b3cf126aa7bf3076c14cf9",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "زاویه‌های داخلی",
@@ -134,7 +251,51 @@ window.DanaFarazCourseContent =
             "example": "مجموع زاویه‌های داخلی شش‌ضلعی ‎(۶−۲)×۱۸۰ = ۷۲۰ درجه است؛ اگر منتظم باشد، هر زاویه ۱۲۰ درجه است.",
             "question": "مجموع زاویه‌های داخلی هشت‌ضلعی محدب چقدر است؟",
             "answer": "‎(۸−۲)×۱۸۰ = ۱۰۸۰ درجه.",
-            "answerExplanation": "در یک چندضلعی محدب n ضلعی، می‌توان از یک رأس قطرهایی رسم کرد و شکل را به n−2 مثلث تقسیم کرد."
+            "answerExplanation": "در یک چندضلعی محدب n ضلعی، می‌توان از یک رأس قطرهایی رسم کرد و شکل را به n−2 مثلث تقسیم کرد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s04_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s04_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «زاویه‌های داخلی» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Regular Polygon Angles.gif»؛ برای بررسی مفهوم «زاویه‌های داخلی» در این بخش.",
+                "sourceTitle": "Regular Polygon Angles.gif",
+                "sourceDescription": "Animation showing the relations between center angle, the interior angle and the exterior angle in regular polygons",
+                "credit": "Aldoaldoz",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Regular_Polygon_Angles.gif",
+                "searchTitleEn": "Polygons, interior angles",
+                "labelsFa": [
+                  {
+                    "en": "Polygons, interior angles",
+                    "fa": "زاویه‌های داخلی"
+                  }
+                ],
+                "sha1": "c9c831f9741f1283c78fda70e3ad3fd6d48c15d9",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s04_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s04_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «زاویه‌های داخلی» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «SommaAngoliInterniPoligono.png»؛ برای بررسی مفهوم «زاویه‌های داخلی» در این بخش.",
+                "sourceTitle": "SommaAngoliInterniPoligono.png",
+                "sourceDescription": "sum of interior angles of a convex polygon",
+                "credit": "Mattruffoni",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:SommaAngoliInterniPoligono.png",
+                "searchTitleEn": "Polygons, interior angles",
+                "labelsFa": [
+                  {
+                    "en": "Polygons, interior angles",
+                    "fa": "زاویه‌های داخلی"
+                  }
+                ],
+                "sha1": "3b60c59ab8f5c7985ac171f1bce693964c487087",
+                "afterSentence": 1
+              }
+            ]
           },
           {
             "title": "زاویه‌های خارجی",
@@ -142,7 +303,51 @@ window.DanaFarazCourseContent =
             "example": "در یک پنج‌ضلعی منتظم، هر زاویهٔ خارجی ‎۳۶۰÷۵ = ۷۲ درجه است.",
             "question": "اگر زاویهٔ داخلی ۱۱۰ درجه باشد، زاویهٔ خارجی مجاور چند درجه است؟",
             "answer": "۷۰ درجه.",
-            "answerExplanation": "در هر چندضلعی محدب، مجموع زاویه‌های خارجی هم‌جهت ۳۶۰ درجه می‌شود؛"
+            "answerExplanation": "در هر چندضلعی محدب، مجموع زاویه‌های خارجی هم‌جهت ۳۶۰ درجه می‌شود؛",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s05_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s05_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «زاویه‌های خارجی» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Edward House from the Discovery Terrace (36438464276).jpg»؛ برای بررسی مفهوم «زاویه‌های خارجی» در این بخش.",
+                "sourceTitle": "Edward House from the Discovery Terrace (36438464276).jpg",
+                "sourceDescription": "Edward House in the Jewellery Quarter, with the Greek Orthodox Cathedral behind it. Construction site and crane seen from the Discovery Terrace at the Library of Birmingham. The Greek Orthodox Cathedral is Grade II listed. Greek Orthodox Cathedral Listing Text SP 0587 SE BIRMINGHAM ARTHUR PLACE 27/10141 Greek Orthodox Cathedral II Catholic Apostolic church, now Greek Orthodox Cathedral. 1873, by Julius Alfred Chatwin; additions of1898 and 1900. English bond brown bricks with blue brick bands and diapering and terracotta dressings. Steeply-pitched plain tile roof with moulded terracotta coping to gable-ends with corbelled kneelers and apex crosses. PLAN: 8-bay nave with low aisles; apsidal chancel; apsidal baptistry at west end; south chapel; circular chapter house, cloister and porch on north west corner; vestry on north side. The vestry, chapter house and cloister were added circa 1900.",
+                "credit": "Elliott Brown from Birmingham, United Kingdom",
+                "license": "CC BY-SA 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Edward_House_from_the_Discovery_Terrace_(36438464276).jpg",
+                "searchTitleEn": "Polygons, exterior angles",
+                "labelsFa": [
+                  {
+                    "en": "Polygons, exterior angles",
+                    "fa": "زاویه‌های خارجی"
+                  }
+                ],
+                "sha1": "7f697c92080b1c25fe56fa45741c11dddcad02bb",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s05_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s05_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «زاویه‌های خارجی» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «ExternalAngles es.svg»؛ برای بررسی مفهوم «زاویه‌های خارجی» در این بخش.",
+                "sourceTitle": "ExternalAngles es.svg",
+                "sourceDescription": "External angles law for polygons",
+                "credit": "User:Magister Mathematicae",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:ExternalAngles_es.svg",
+                "searchTitleEn": "Polygons, exterior angles",
+                "labelsFa": [
+                  {
+                    "en": "Polygons, exterior angles",
+                    "fa": "زاویه‌های خارجی"
+                  }
+                ],
+                "sha1": "1972295ac0729426e1b2d49f4ae31831919629dc",
+                "afterSentence": 1
+              }
+            ]
           }
         ],
         "example": "در یک شش‌ضلعی محدب، مجموع زاویه‌های داخلی ‎(۶−۲)×۱۸۰ = ۷۲۰‎ درجه است. مجموع زاویه‌های خارجی آن نیز ۳۶۰ درجه می‌شود؛ پس اگر پنج زاویهٔ خارجی معلوم باشند، زاویهٔ ششم از تفاضل مجموع به دست می‌آید.",
@@ -171,7 +376,8 @@ window.DanaFarazCourseContent =
             "example": "‎۲(x+۳)−(x−۱)=۲x+۶−x+۱=x+۷؛ سپس جمله‌های هم‌نوع جمع می‌شوند.",
             "question": "آیا ‎۲a و ‎۲a² هم‌نوع‌اند؟",
             "answer": "خیر؛ توان متغیر یکسان نیست.",
-            "answerExplanation": "در عبارت جبری، عددها، متغیرها و عمل‌های ریاضی کنار هم قرار می‌گیرند."
+            "answerExplanation": "در عبارت جبری، عددها، متغیرها و عمل‌های ریاضی کنار هم قرار می‌گیرند.",
+            "visuals": []
           },
           {
             "title": "پیدا کردن مقدار یک عبارت جبری",
@@ -179,7 +385,8 @@ window.DanaFarazCourseContent =
             "example": "اگر ‎x=−۲ باشد، ‎۳x+۵ برابر ‎۳(−۲)+۵=−۱ است.",
             "question": "اگر ‎a=۳ و ‎b=−۱ باشد، مقدار ‎a−۲b چیست؟",
             "answer": "۵.",
-            "answerExplanation": "برای پیدا کردن مقدار عددی یک عبارت، به جای هر متغیر عدد داده‌شده را قرار می‌دهیم و سپس طبق ترتیب عملیات محاسبه می‌کنیم."
+            "answerExplanation": "برای پیدا کردن مقدار عددی یک عبارت، به جای هر متغیر عدد داده‌شده را قرار می‌دهیم و سپس طبق ترتیب عملیات محاسبه می‌کنیم.",
+            "visuals": []
           },
           {
             "title": "تجزیهٔ عبارت‌های جبری",
@@ -187,7 +394,8 @@ window.DanaFarazCourseContent =
             "example": "‎۶x+۹ = ۳(۲x+۳)، زیرا ۳ عامل مشترک دو جمله است.",
             "question": "عبارت ‎۸a−۱۲ را تجزیه کن.",
             "answer": "‎۴(۲a−۳).",
-            "answerExplanation": "یکی از روش‌های پایه، خارج کردن عامل مشترک است: بزرگ‌ترین عامل عددی و حرفی مشترک جمله‌ها را پیدا می‌کنیم و بیرون پرانتز می‌گذاریم."
+            "answerExplanation": "یکی از روش‌های پایه، خارج کردن عامل مشترک است: بزرگ‌ترین عامل عددی و حرفی مشترک جمله‌ها را پیدا می‌کنیم و بیرون پرانتز می‌گذاریم.",
+            "visuals": []
           },
           {
             "title": "معادله",
@@ -195,7 +403,51 @@ window.DanaFarazCourseContent =
             "example": "‎۳x+۵=۲۰؛ از هر دو طرف ۵ کم می‌کنیم: ‎۳x=۱۵؛ سپس ‎x=۵.",
             "question": "در معادله ‎۲x−۷=۹ ابتدا چه کاری انجام می‌دهیم؟",
             "answer": "۷ را به هر دو طرف اضافه می‌کنیم؛ سپس ‎x=۸.",
-            "answerExplanation": "معادله تساوی‌ای است که در آن عدد یا عبارتی مجهول وجود دارد."
+            "answerExplanation": "معادله تساوی‌ای است که در آن عدد یا عبارتی مجهول وجود دارد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch04_s04_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch04_s04_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «معادله» از فصل «جبر و معادله» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Comprehensive Reference on Algebra and Equations WDL2844.jpg»؛ برای بررسی مفهوم «معادله» در این بخش.",
+                "sourceTitle": "Comprehensive Reference on Algebra and Equations WDL2844.jpg",
+                "sourceDescription": "This manuscript is a didactic work on arithmetic and algebra, composed in versified form, as a qasīda of 59 verses. It was composed by Ibn al-Hā’im al-Fardī in 1402 (804 A.H.). The beginning of the work also names ‛Alī b. ‛Abd al-Samad al-Muqrī al-Mālikī (died Dhu al-Ḥijja 1381 [782 A.H.]), a scholar and teacher who had come to Egypt and taught at the ‛Amr b. ‛As madrasa for several years. The main part of the qasīda begins by introducing and defining key terms in arithmetic and algebra, including the square root ( jadhr ), square ( māl ), cube ( ka‛b , muka‛ab ), and others. The four basic operations of addition ( jam ), subtraction ( tarh ), multiplication ( darb ), and division ( taqsīm ) then are introduced. The work then lists six standard problems in algebra and arithmetic. The manuscript was copied in 1882 (1299 A.H.) by a scribe named ‛Abd al-Fattāh, from a copy made by his teach",
+                "credit": "Ibn al-Hā’im al-Fardī (753-815 AH / 1352-1412 AD)",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Comprehensive_Reference_on_Algebra_and_Equations_WDL2844.jpg",
+                "searchTitleEn": "Algebra and equations, equations",
+                "labelsFa": [
+                  {
+                    "en": "Algebra and equations, equations",
+                    "fa": "معادله"
+                  }
+                ],
+                "sha1": "e0365a98d4edc340dec74c5101b667c8402bef63",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch04_s04_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch04_s04_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «معادله» از فصل «جبر و معادله» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Two inconsistent systems of three linear equations - row normal planes animation.gif»؛ برای بررسی مفهوم «معادله» در این بخش.",
+                "sourceTitle": "Two inconsistent systems of three linear equations - row normal planes animation.gif",
+                "sourceDescription": "Animated geometric illustration of two inconsistent systems of three linear equations in three variables. Each equation is shown as a row normal plane in three-dimensional space. The animation shows two different ways a system can have no solution: in one case, two planes are parallel and distinct; in the other, the first two planes intersect in a line while the third plane is parallel to that line and does not contain it. Row operations change the planes while preserving the solution set, which remains empty. The animation was created to illustrate the consistency section of the English Wikipedia article System of linear equations.",
+                "credit": "Eteri byazrova",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Two_inconsistent_systems_of_three_linear_equations_-_row_normal_planes_animation.gif",
+                "searchTitleEn": "Algebra and equations, equations",
+                "labelsFa": [
+                  {
+                    "en": "Algebra and equations, equations",
+                    "fa": "معادله"
+                  }
+                ],
+                "sha1": "994e3cb2a00dfaa1acc7b39921147365f7301130",
+                "afterSentence": 2
+              }
+            ]
           }
         ],
         "example": "معادلهٔ ‎۳(x+۲)−۲x=۱۱‎ را حل می‌کنیم: ابتدا پرانتز را باز می‌کنیم، ‎۳x+۶−۲x=۱۱‎؛ سپس ‎x+۶=۱۱‎ و در نتیجه ‎x=۵‎. با جای‌گذاری ۵ در عبارت اولیه، دو طرف برابر می‌شوند.",
@@ -223,7 +475,8 @@ window.DanaFarazCourseContent =
             "example": "بردار ‎(۲،۳) و ‎(۴،−۱) را جمع می‌کنیم: برآیند ‎(۶،۲) است.",
             "question": "حاصل جمع ‎(−۲،۵) و ‎(۳،−۵) چیست؟",
             "answer": "‎(۱،۰).",
-            "answerExplanation": "در شکل، پیکان بردار جهت حرکت و طول پیکان اندازهٔ آن را نشان می‌دهد."
+            "answerExplanation": "در شکل، پیکان بردار جهت حرکت و طول پیکان اندازهٔ آن را نشان می‌دهد.",
+            "visuals": []
           },
           {
             "title": "ضرب عدد در بردار",
@@ -231,7 +484,8 @@ window.DanaFarazCourseContent =
             "example": "اگر ‎a=(۲،−۱) باشد، ‎۳a=(۶،−۳) و ‎−۲a=(−۴،۲) است.",
             "question": "اگر ‎b=(−۱،۴) باشد، ‎−b چیست؟",
             "answer": "‎(۱،−۴).",
-            "answerExplanation": "ضرب بردار در یک عدد، اندازهٔ بردار را به همان نسبت تغییر می‌دهد."
+            "answerExplanation": "ضرب بردار در یک عدد، اندازهٔ بردار را به همان نسبت تغییر می‌دهد.",
+            "visuals": []
           },
           {
             "title": "بردارهای واحد مختصات",
@@ -239,7 +493,51 @@ window.DanaFarazCourseContent =
             "example": "بردار ‎(۳،−۲) یعنی ۳ واحد به راست و ۲ واحد به پایین.",
             "question": "بردار ‎(۰،۴) در کدام راستا قرار دارد؟",
             "answer": "در راستای عمودی.",
-            "answerExplanation": "در صفحهٔ مختصات، بردار واحد افقی و عمودی به‌ترتیب یک واحد جابه‌جایی در راستای محورهای x و y را نشان می‌دهند."
+            "answerExplanation": "در صفحهٔ مختصات، بردار واحد افقی و عمودی به‌ترتیب یک واحد جابه‌جایی در راستای محورهای x و y را نشان می‌دهند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch05_s03_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch05_s03_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «بردارهای واحد مختصات» از فصل «بردار و مختصات» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Vector field and trajectories of a simple limit cycle.svg»؛ برای بررسی مفهوم «بردارهای واحد مختصات» در این بخش.",
+                "sourceTitle": "Vector field and trajectories of a simple limit cycle.svg",
+                "sourceDescription": "The vector field and some trajectories of the system: x ˙ = x − y − x ( x 2 + y 2 ) y ˙ = x + y − y ( x 2 + y 2 ) This system of differential equations can be converted to polar coordinates r and θ as follows: r ˙ = r ( 1 − r 2 ) θ ˙ = 1 The system has limit cycle of unit circle around the origin of x-y (or r-θ ) phase plane.",
+                "credit": "Yapparina",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Vector_field_and_trajectories_of_a_simple_limit_cycle.svg",
+                "searchTitleEn": "Vector and coordinates, unit vectors of coordinates",
+                "labelsFa": [
+                  {
+                    "en": "Vector and coordinates, unit vectors of coordinates",
+                    "fa": "بردارهای واحد مختصات"
+                  }
+                ],
+                "sha1": "f278332098fdcd22aa94a6ca5367a4d75baedceb",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch05_s03_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch05_s03_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «بردارهای واحد مختصات» از فصل «بردار و مختصات» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Vector-cartesian-components.svg»؛ برای بررسی مفهوم «بردارهای واحد مختصات» در این بخش.",
+                "sourceTitle": "Vector-cartesian-components.svg",
+                "sourceDescription": "Showing the conventions for using unit vectors on a 3D Cartesian coordinate system.",
+                "credit": "No machine-readable author provided. Uranther assumed (based on copyright claims).",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Vector-cartesian-components.svg",
+                "searchTitleEn": "Vector and coordinates, unit vectors of coordinates",
+                "labelsFa": [
+                  {
+                    "en": "Vector and coordinates, unit vectors of coordinates",
+                    "fa": "بردارهای واحد مختصات"
+                  }
+                ],
+                "sha1": "41680ff9f068f971143589647bfece55724d9e39",
+                "afterSentence": 2
+              }
+            ]
           }
         ],
         "example": "اگر برداری از نقطهٔ ‎(۱،۲)‎ به نقطهٔ ‎(۴،۶)‎ برود، مؤلفه‌های آن ‎(۳،۴)‎ است؛ سه واحد به راست و چهار واحد به بالا. اندازهٔ بردار از رابطهٔ فیثاغورس به دست می‌آید: ‎√(۳²+۴²)=۵‎.",
@@ -268,7 +566,8 @@ window.DanaFarazCourseContent =
             "example": "در مثلثی با ضلع‌های ۳ و ۴ که زاویهٔ میانشان قائمه است، ضلع روبه‌روی زاویهٔ ۹۰ درجه وتر خواهد بود.",
             "question": "وتر نسبت به زاویهٔ قائمه کجا قرار دارد؟",
             "answer": "در روبه‌روی زاویهٔ قائمه و بلندترین ضلع است.",
-            "answerExplanation": "مثلث قائم‌الزاویه مثلثی است که یکی از زاویه‌های آن ۹۰ درجه باشد."
+            "answerExplanation": "مثلث قائم‌الزاویه مثلثی است که یکی از زاویه‌های آن ۹۰ درجه باشد.",
+            "visuals": []
           },
           {
             "title": "شکل‌های هم‌نهشت",
@@ -276,7 +575,8 @@ window.DanaFarazCourseContent =
             "example": "اگر دو ضلع قائم ۶ و ۸ باشند، وتر ‎√(۳۶+۶۴)=۱۰ است.",
             "question": "اگر وتر ۱۳ و یک ضلع قائم ۵ باشد، ضلع دیگر چقدر است؟",
             "answer": "‎√(۱۶۹−۲۵)=۱۲.",
-            "answerExplanation": "در هر مثلث قائم‌الزاویه، مربع طول وتر برابر مجموع مربع طول دو ضلع قائم است: ‎a²=b²+c²."
+            "answerExplanation": "در هر مثلث قائم‌الزاویه، مربع طول وتر برابر مجموع مربع طول دو ضلع قائم است: ‎a²=b²+c².",
+            "visuals": []
           },
           {
             "title": "مثلث‌های هم‌نهشت",
@@ -284,7 +584,51 @@ window.DanaFarazCourseContent =
             "example": "اگر سه ضلع یک مثلث به‌ترتیب با سه ضلع متناظر مثلثی دیگر برابر باشند، دو مثلث هم‌نهشت‌اند.",
             "question": "آیا دو مثلث با محیط یکسان حتماً هم‌نهشت‌اند؟",
             "answer": "خیر؛ محیط برابر به‌تنهایی شکل را تعیین نمی‌کند.",
-            "answerExplanation": "دو شکل هم‌نهشت‌اند اگر بتوان آن‌ها را با جابه‌جایی، چرخش یا بازتاب بر هم منطبق کرد؛"
+            "answerExplanation": "دو شکل هم‌نهشت‌اند اگر بتوان آن‌ها را با جابه‌جایی، چرخش یا بازتاب بر هم منطبق کرد؛",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch06_s03_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch06_s03_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «مثلث‌های هم‌نهشت» از فصل «مثلث» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Sallows triangle theorem.svg»؛ برای بررسی مفهوم «مثلث‌های هم‌نهشت» در این بخش.",
+                "sourceTitle": "Sallows triangle theorem.svg",
+                "sourceDescription": "Visual proof of Lee Sallows's triangle theorem by CMG Lee. 1. Lines from midpoints of edges of length a , b and c (circles) to the opposite vertex split the triangle into 6 regions. 2. Each region is rotated 90 degrees outwards about its hinge, yielding 3 congruent triangles with sides equal and perpendicular to the line segments between the original triangle's vertices and its centroid (2 x , 2 y and 2 z ). 3. The process can be repeated on each smaller triangle. 4. Each resulting triangle has sides a /3, b /3 and c /3, similar to but 1/9 the area of the original.",
+                "credit": "Cmglee",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Sallows_triangle_theorem.svg",
+                "searchTitleEn": "Triangle, congruent triangles",
+                "labelsFa": [
+                  {
+                    "en": "Triangle, congruent triangles",
+                    "fa": "مثلث‌های هم‌نهشت"
+                  }
+                ],
+                "sha1": "c0382dabaf1f43c6f38d457c46e4167822dacc6f",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch06_s03_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch06_s03_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «مثلث‌های هم‌نهشت» از فصل «مثلث» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Cong triangle.png»؛ برای بررسی مفهوم «مثلث‌های هم‌نهشت» در این بخش.",
+                "sourceTitle": "Cong triangle.png",
+                "sourceDescription": "The reasons and definition of congruent triangles.",
+                "credit": "Sap00acm",
+                "license": "CC BY 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Cong_triangle.png",
+                "searchTitleEn": "Triangle, congruent triangles",
+                "labelsFa": [
+                  {
+                    "en": "Triangle, congruent triangles",
+                    "fa": "مثلث‌های هم‌نهشت"
+                  }
+                ],
+                "sha1": "2bd6d05867d57bd3b7051e0cd8120b8c4334d002",
+                "afterSentence": 1
+              }
+            ]
           },
           {
             "title": "هم‌نهشتی مثلث‌های قائم‌الزاویه",
@@ -292,7 +636,8 @@ window.DanaFarazCourseContent =
             "example": "اگر دو ضلع ۵ و ۷ و زاویهٔ بین آن‌ها در دو مثلث برابر باشد، معیار ضلع–زاویه–ضلع قابل استفاده است.",
             "question": "چرا زاویهٔ داده‌شده در معیار ضلع–زاویه–ضلع باید بین دو ضلع باشد؟",
             "answer": "چون معیار به زاویهٔ محصور میان همان دو ضلع اشاره دارد.",
-            "answerExplanation": "برای اثبات هم‌نهشتی مثلث‌ها از معیارهایی استفاده می‌کنیم که برابری چند ضلع یا زاویهٔ متناظر را بررسی می‌کنند."
+            "answerExplanation": "برای اثبات هم‌نهشتی مثلث‌ها از معیارهایی استفاده می‌کنیم که برابری چند ضلع یا زاویهٔ متناظر را بررسی می‌کنند.",
+            "visuals": []
           }
         ],
         "example": "در مثلث قائم‌الزاویه‌ای با ضلع‌های قائم ۶ و ۸، مربع وتر برابر ‎۳۶+۶۴=۱۰۰‎ است؛ پس وتر ۱۰ می‌شود. این رابطه فقط برای مثلثی به کار می‌رود که یک زاویهٔ آن ۹۰ درجه باشد.",
@@ -322,7 +667,51 @@ window.DanaFarazCourseContent =
             "example": "‎۳²=۹، اما ‎۲×۳²=۲×۹=۱۸ است.",
             "question": "‎(−۲)³ چه مقداری دارد؟",
             "answer": "‎−۸.",
-            "answerExplanation": "توان روشی کوتاه برای نمایش ضرب تکراری یک عدد در خودش است."
+            "answerExplanation": "توان روشی کوتاه برای نمایش ضرب تکراری یک عدد در خودش است.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «ThinkPad T430 1vyrain BIOS - Advanced - PCI Express Root Port 1 (southbridge chipset pcie power acpi).webp»؛ برای بررسی مفهوم «توان» در این بخش.",
+                "sourceTitle": "ThinkPad T430 1vyrain BIOS - Advanced - PCI Express Root Port 1 (southbridge chipset pcie power acpi).webp",
+                "sourceDescription": "Photo of the 1vyrain custom UEFI BIOS setup utility on a Lenovo ThinkPad T430, showing the unlocked Advanced → PCI Express Root Port 1 (PCI Express Root Port 1) menu (hidden in the stock Lenovo BIOS). Depicts the PCI Express Root Port 1 submenu (opened from SB PCI Express Config) under the unlocked 1vyrain Advanced tab, with the top-level PCI Express Root Port 1 toggle selected and set to Enabled. This submenu enables or disables PCH PCIe Root Port 1 and exposes its link speed (PCIe Speed), Active State Power Management (ASPM), HOT PLUG capability (Enabled), PCIe error reporting flags (URR, FER, NFER, CER, SEFE, SENFE, SECE), and Power Management Event routing (PME Interrupt and PME SCI). Disabling an unused port saves power, while keeping it enabled with HOT PLUG and PME SCI active supports hot-pluggable PCIe devices and ACPI wake signaling. Compared to the stock Lenovo ThinkPad T430 BI",
+                "credit": "Vitaly Zdanevich",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:ThinkPad_T430_1vyrain_BIOS_-_Advanced_-_PCI_Express_Root_Port_1_(southbridge_chipset_pcie_power_acpi).webp",
+                "searchTitleEn": "Power and root, power",
+                "labelsFa": [
+                  {
+                    "en": "Power and root, power",
+                    "fa": "توان"
+                  }
+                ],
+                "sha1": "ca9bbc648c7ed3e12d918a1080b7bf111aa52244",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «HP-15C calculator, power on, showing square root of 88 (24623476512).jpg»؛ برای بررسی مفهوم «توان» در این بخش.",
+                "sourceTitle": "HP-15C calculator, power on, showing square root of 88 (24623476512).jpg",
+                "sourceDescription": "A well-used HP-15C from 1988 that can still tackle daily calculating chores.",
+                "credit": "striegel",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:HP-15C_calculator,_power_on,_showing_square_root_of_88_(24623476512).jpg",
+                "searchTitleEn": "Power and root, power",
+                "labelsFa": [
+                  {
+                    "en": "Power and root, power",
+                    "fa": "توان"
+                  }
+                ],
+                "sha1": "f48069d486b5aa1591f5fe8253f2647fc5d37040",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "تقسیم عددهای توان‌دار",
@@ -330,7 +719,8 @@ window.DanaFarazCourseContent =
             "example": "برای نمونه، ‎۵⁶÷۵² = ‎۵^(۶−۲)=۵⁴=۶۲۵؛ چهار عامل ۵ پس از ساده‌سازی باقی می‌ماند. این قانون فقط وقتی به کار می‌رود که پایه‌ها یکسان و ناصفر باشند.",
             "question": "‎۲⁵÷۲³ برابر چیست؟",
             "answer": "‎۲²=۴.",
-            "answerExplanation": "وقتی دو توان با پایهٔ یکسان را تقسیم می‌کنیم، عامل‌های مشترک صورت و مخرج حذف می‌شوند؛"
+            "answerExplanation": "وقتی دو توان با پایهٔ یکسان را تقسیم می‌کنیم، عامل‌های مشترک صورت و مخرج حذف می‌شوند؛",
+            "visuals": []
           },
           {
             "title": "جذر تقریبی",
@@ -338,7 +728,8 @@ window.DanaFarazCourseContent =
             "example": "چون ‎۴۹<۵۰<۶۴، پس ‎۷<√۵۰<۸.",
             "question": "بین کدام دو عدد صحیح ‎√۳۰ قرار دارد؟",
             "answer": "بین ۵ و ۶.",
-            "answerExplanation": "جذر دوم عدد نامنفی، عدد نامنفی‌ای است که مربع آن عدد اولیه را بسازد."
+            "answerExplanation": "جذر دوم عدد نامنفی، عدد نامنفی‌ای است که مربع آن عدد اولیه را بسازد.",
+            "visuals": []
           },
           {
             "title": "نمایش اعداد رادیکالی روی محور اعداد",
@@ -346,7 +737,8 @@ window.DanaFarazCourseContent =
             "example": "‎√۱۰ بین ۳ و ۴ قرار دارد؛ چون ‎۹<۱۰<۱۶.",
             "question": "آیا ‎√۲۰ در سمت چپ یا راست ۴ قرار می‌گیرد؟",
             "answer": "در سمت راست ۴.",
-            "answerExplanation": "برای نمایش ‎√n روی محور، مربع‌های کامل نزدیک به ‎n را پیدا می‌کنیم تا محل تقریبی ریشه مشخص شود."
+            "answerExplanation": "برای نمایش ‎√n روی محور، مربع‌های کامل نزدیک به ‎n را پیدا می‌کنیم تا محل تقریبی ریشه مشخص شود.",
+            "visuals": []
           },
           {
             "title": "خواص ضرب و تقسیم رادیکال‌ها",
@@ -354,7 +746,8 @@ window.DanaFarazCourseContent =
             "example": "‎√۳×√۱۲=√۳۶=۶. همچنین ‎√۵۰=۵√۲.",
             "question": "‎√۸×√۲ چه می‌شود؟",
             "answer": "‎√۱۶=۴.",
-            "answerExplanation": "در ضرب رادیکال‌های دوم با عبارت‌های نامنفی، می‌توان رادیکال‌ها را در هم ضرب کرد و حاصل را زیر یک رادیکال نوشت."
+            "answerExplanation": "در ضرب رادیکال‌های دوم با عبارت‌های نامنفی، می‌توان رادیکال‌ها را در هم ضرب کرد و حاصل را زیر یک رادیکال نوشت.",
+            "visuals": []
           }
         ],
         "example": "با قانون توان‌ها، ‎۲³×۲² = ۲⁵ = ۳۲‎. همچنین ‎√۵۰ = √(۲۵×۲)=۵√۲‎ و مقدار تقریبی آن کمی بیشتر از ۷ است؛ زیرا ‎۷²=۴۹‎ و ‎۸²=۶۴‎.",
@@ -383,7 +776,8 @@ window.DanaFarazCourseContent =
             "example": "اگر قدها از ۱۳۰ تا ۱۹۰ سانتی‌متر باشند، دامنهٔ تغییرات ‎۱۹۰−۱۳۰=۶۰ است.",
             "question": "اگر بزرگ‌ترین داده ۳۲ و کوچک‌ترین ۱۱ باشد، دامنه چقدر است؟",
             "answer": "۲۱.",
-            "answerExplanation": "آمار با گردآوری و سازمان‌دهی داده‌ها به ما کمک می‌کند دربارهٔ یک موضوع نتیجه بگیریم."
+            "answerExplanation": "آمار با گردآوری و سازمان‌دهی داده‌ها به ما کمک می‌کند دربارهٔ یک موضوع نتیجه بگیریم.",
+            "visuals": []
           },
           {
             "title": "میانگین داده‌ها",
@@ -391,7 +785,8 @@ window.DanaFarazCourseContent =
             "example": "اگر در کلاس ۱۲ نفر فوتبال و ۸ نفر بسکتبال را انتخاب کنند، نمودار میله‌ای می‌تواند تعداد دو گروه را مقایسه کند.",
             "question": "برای نمایش تغییر دمای یک هفته در طول روزها، کدام نمودار مناسب‌تر است؟",
             "answer": "نمودار خط شکسته.",
-            "answerExplanation": "فراوانی تعداد داده‌هایی است که در یک دسته یا مقدار مشخص قرار می‌گیرند."
+            "answerExplanation": "فراوانی تعداد داده‌هایی است که در یک دسته یا مقدار مشخص قرار می‌گیرند.",
+            "visuals": []
           },
           {
             "title": "احتمال یا اندازه‌گیری شانس",
@@ -399,7 +794,8 @@ window.DanaFarazCourseContent =
             "example": "برای داده‌های ۲، ۴، ۴ و ۶، مجموع ۱۶ و تعداد ۴ است؛ میانگین ۴ می‌شود.",
             "question": "میانگین ۵، ۷ و ۹ چقدر است؟",
             "answer": "۷.",
-            "answerExplanation": "میانگین حسابی از تقسیم مجموع داده‌ها بر تعداد آن‌ها به دست می‌آید."
+            "answerExplanation": "میانگین حسابی از تقسیم مجموع داده‌ها بر تعداد آن‌ها به دست می‌آید.",
+            "visuals": []
           },
           {
             "title": "بررسی حالت‌های ممکن",
@@ -407,7 +803,8 @@ window.DanaFarazCourseContent =
             "example": "در پرتاب یک تاس سالم، سه نتیجهٔ زوج از شش حالت ممکن وجود دارد؛ پس احتمال زوج آمدن ‎۳/۶=۱/۲ است.",
             "question": "در کیسه‌ای با ۲ مهرهٔ قرمز و ۳ مهرهٔ آبی، احتمال مهرهٔ قرمز چقدر است؟",
             "answer": "۲/۵.",
-            "answerExplanation": "در یک آزمایش تصادفی، مجموعهٔ همهٔ نتیجه‌های ممکن را فضای نمونه می‌نامیم."
+            "answerExplanation": "در یک آزمایش تصادفی، مجموعهٔ همهٔ نتیجه‌های ممکن را فضای نمونه می‌نامیم.",
+            "visuals": []
           }
         ],
         "example": "برای داده‌های ۲، ۴، ۴ و ۶، مجموع ۱۶ و تعداد ۴ است؛ پس میانگین ۴ می‌شود. در پرتاب یک تاس سالم، سه نتیجهٔ زوج (۲، ۴، ۶) از شش حالت ممکن‌اند؛ احتمال زوج آمدن ‎۳/۶=۱/۲‎ است.",
@@ -435,7 +832,51 @@ window.DanaFarazCourseContent =
             "example": "اگر فاصلهٔ مرکز دایره تا خط و شعاع هر دو ۵ سانتی‌متر باشند، خط می‌تواند مماس باشد.",
             "question": "اگر فاصلهٔ مرکز تا خط از شعاع کمتر باشد، خط چند نقطهٔ مشترک با دایره دارد؟",
             "answer": "دو نقطه.",
-            "answerExplanation": "دایره مجموعهٔ نقاطی است که از نقطه‌ای ثابت به نام مرکز فاصلهٔ برابر دارند."
+            "answerExplanation": "دایره مجموعهٔ نقاطی است که از نقطه‌ای ثابت به نام مرکز فاصلهٔ برابر دارند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s01_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s01_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «خط و دایره» از فصل «دایره» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Inner Circle Line Brunswick Street North March 2023 1.jpg»؛ برای بررسی مفهوم «خط و دایره» در این بخش.",
+                "sourceTitle": "Inner Circle Line Brunswick Street North March 2023 1.jpg",
+                "sourceDescription": "Former railway crossing of the Inner Circle Line at Brunswick Street North, Fitzroy North. The railway line is now a shared path.",
+                "credit": "Marcnut1996",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Inner_Circle_Line_Brunswick_Street_North_March_2023_1.jpg",
+                "searchTitleEn": "Circle, line, and circle",
+                "labelsFa": [
+                  {
+                    "en": "Circle, line, and circle",
+                    "fa": "خط و دایره"
+                  }
+                ],
+                "sha1": "6ac917ab8f473cbc42c37f19cb5355da204773ca",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s01_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s01_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «خط و دایره» از فصل «دایره» در کتاب «ریاضی هشتم»",
+                "caption": "نمای تصویری از «Circle Line train interior.jpg»؛ برای بررسی مفهوم «خط و دایره» در این بخش.",
+                "sourceTitle": "Circle Line train interior.jpg",
+                "sourceDescription": "Circle line train",
+                "credit": "APK",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Circle_Line_train_interior.jpg",
+                "searchTitleEn": "Circle, line, and circle",
+                "labelsFa": [
+                  {
+                    "en": "Circle, line, and circle",
+                    "fa": "خط و دایره"
+                  }
+                ],
+                "sha1": "b9cca794054ad4bffbd07ff0b1619b63b727ea51",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "زاویه‌های مرکزی",
@@ -443,7 +884,8 @@ window.DanaFarazCourseContent =
             "example": "اگر زاویهٔ مرکزی ۷۰ درجه باشد، اندازهٔ کمان کوچک روبه‌روی آن نیز ۷۰ درجه است.",
             "question": "زاویهٔ مرکزی یک دور کامل چند درجه است؟",
             "answer": "۳۶۰ درجه.",
-            "answerExplanation": "زاویهٔ مرکزی زاویه‌ای است که رأس آن در مرکز دایره قرار دارد و ضلع‌های آن دو شعاع‌اند."
+            "answerExplanation": "زاویهٔ مرکزی زاویه‌ای است که رأس آن در مرکز دایره قرار دارد و ضلع‌های آن دو شعاع‌اند.",
+            "visuals": []
           },
           {
             "title": "زاویه‌های محاطی",
@@ -451,7 +893,8 @@ window.DanaFarazCourseContent =
             "example": "اگر زاویهٔ مرکزی روبه‌روی کمان ۸۰ درجه باشد، زاویهٔ محاطی متکی بر همان کمان ۴۰ درجه است.",
             "question": "زاویهٔ محاطی متکی بر کمان ۱۲۰ درجه چند درجه است؟",
             "answer": "۶۰ درجه.",
-            "answerExplanation": "زاویهٔ محاطی رأسش روی محیط دایره قرار دارد و دو ضلع آن وترند."
+            "answerExplanation": "زاویهٔ محاطی رأسش روی محیط دایره قرار دارد و دو ضلع آن وترند.",
+            "visuals": []
           }
         ],
         "example": "اگر زاویهٔ مرکزی روبه‌روی یک کمان ۸۰ درجه باشد، زاویهٔ محاطی‌ای که همان کمان را می‌بیند ۴۰ درجه است. این رابطه وقتی قابل استفاده است که هر دو زاویه به یک کمان مشترک تکیه داشته باشند.",
@@ -6287,7 +6730,8 @@ window.DanaFarazCourseContent =
             "body": "علوم تجربی به کمک مشاهده، پرسش، آزمایش، اندازه‌گیری و استدلال، پدیده‌های طبیعی را بررسی می‌کند. کنجکاوی باعث می‌شود دربارهٔ چیزهایی که هر روز می‌بینیم سؤال کنیم؛ اما پاسخ علمی تنها حدس شخصی نیست و باید با شواهد پشتیبانی شود. علم تجربی در آزمایشگاه محدود نمی‌شود؛ بررسی سایه در طول روز، جوانه زدن بذر یا حل شدن مواد در آب نیز می‌تواند موضوع پژوهش علمی باشد. مهم آن است که پرسش روشن باشد و بتوان برای آن شواهد گردآوری کرد.",
             "example": "پرسش «چرا بعضی مواد در آب حل می‌شوند و بعضی نه؟» می‌تواند آغاز یک بررسی تجربی باشد.",
             "question": "آیا هر پرسش جالبی حتماً یک پرسش علمیِ آزمون‌پذیر است؟",
-            "answer": "نه؛ پرسش علمی باید طوری باشد که بتوان برای بررسی آن مشاهده یا آزمایش طراحی کرد."
+            "answer": "نه؛ پرسش علمی باید طوری باشد که بتوان برای بررسی آن مشاهده یا آزمایش طراحی کرد.",
+            "visuals": []
           },
           {
             "title": "پرسش، پیش‌بینی و فرضیه",
@@ -6295,7 +6739,8 @@ window.DanaFarazCourseContent =
             "example": "فرضیه: «اگر آب گرم‌تر باشد، شکر در زمان کمتری حل می‌شود». این فرضیه را می‌توان با دو لیوان و شرایط کنترل‌شده آزمود.",
             "question": "اگر نتیجهٔ آزمایش با فرضیه سازگار نبود، چه باید کرد؟",
             "answer": "باید شواهد را بپذیریم و فرضیه یا روش بررسی را بازبینی کنیم.",
-            "answerExplanation": "فرضیه توضیح یا پاسخ پیشنهادی و آزمون‌پذیری است که می‌توان با شواهد آن را بررسی کرد."
+            "answerExplanation": "فرضیه توضیح یا پاسخ پیشنهادی و آزمون‌پذیری است که می‌توان با شواهد آن را بررسی کرد.",
+            "visuals": []
           },
           {
             "title": "آزمایش و ثبت داده",
@@ -6303,14 +6748,16 @@ window.DanaFarazCourseContent =
             "example": "برای بررسی اثر نور بر رشد گیاه، نوع بذر، خاک، آب و دما را تا حد امکان یکسان نگه می‌داریم و فقط مقدار نور را تغییر می‌دهیم.",
             "question": "در آزمایش اثر دما بر حل شدن شکر، اگر بخواهیم نقش دما را جداگانه بررسی کنیم، چه چیزهایی را باید ثابت نگه داریم؟",
             "answer": "مقدار آب و شکر، نوع ظرف و روش هم‌زدن را ثابت نگه می‌داریم.",
-            "answerExplanation": "ثبت مشاهده‌ها در جدول، اندازه‌گیری با ابزار مناسب و تکرار آزمایش به قابل اعتمادتر شدن نتیجه کمک می‌کند."
+            "answerExplanation": "ثبت مشاهده‌ها در جدول، اندازه‌گیری با ابزار مناسب و تکرار آزمایش به قابل اعتمادتر شدن نتیجه کمک می‌کند.",
+            "visuals": []
           },
           {
             "title": "نتیجه‌گیری و فناوری",
             "body": "پس از آزمایش، داده‌ها را مرتب می‌کنیم، نتیجه را با پیش‌بینی می‌سنجیم و بر اساس شواهد پاسخ می‌دهیم. فناوری به کارگیری دانش برای ساخت ابزار یا حل نیازهای زندگی است؛ بنابراین علم و فناوری به هم کمک می‌کنند، اما یکسان نیستند. فناوری می‌تواند زندگی را آسان‌تر کند و در کنار آن پیامدهای ناخواسته‌ای مانند مصرف انرژی یا آلودگی داشته باشد. بررسی فایده و زیان فناوری بخشی از تفکر علمی و مسئولانه است.",
             "example": "ساخت دماسنج کاربرد دانش دربارهٔ دما و انبساط مواد است؛ استفاده از آن به اندازه‌گیری دقیق‌تر کمک می‌کند.",
             "question": "چرا در یک گزارش علمی باید روش و داده‌ها را نیز بنویسیم؟",
-            "answer": "تا دیگران بتوانند مسیر بررسی را بفهمند، نتیجه را ارزیابی کنند و در صورت نیاز آن را تکرار کنند."
+            "answer": "تا دیگران بتوانند مسیر بررسی را بفهمند، نتیجه را ارزیابی کنند و در صورت نیاز آن را تکرار کنند.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6339,7 +6786,8 @@ window.DanaFarazCourseContent =
             "example": "طول یک مداد را می‌توان ۱۵ سانتی‌متر گزارش کرد؛ عدد ۱۵ بدون یکا معنای اندازه‌گیری را کامل نمی‌کند.",
             "question": "برای گزارش کامل یک اندازه‌گیری چه دو جزء ضروری‌اند؟",
             "answer": "عدد و یکای مناسب.",
-            "answerExplanation": "کمیت ویژگی قابل اندازه‌گیری مانند طول، جرم، زمان یا حجم است و یکا معیار مقایسهٔ مقدار آن کمیت است."
+            "answerExplanation": "کمیت ویژگی قابل اندازه‌گیری مانند طول، جرم، زمان یا حجم است و یکا معیار مقایسهٔ مقدار آن کمیت است.",
+            "visuals": []
           },
           {
             "title": "یکاهای استاندارد",
@@ -6347,7 +6795,8 @@ window.DanaFarazCourseContent =
             "example": "۲٫۵ متر برابر ۲۵۰ سانتی‌متر است؛ چون هر متر ۱۰۰ سانتی‌متر دارد.",
             "question": "۳۰۰۰ گرم چند کیلوگرم است؟",
             "answer": "۳ کیلوگرم؛ هر ۱۰۰۰ گرم برابر یک کیلوگرم است.",
-            "answerExplanation": "یکاهای استاندارد برای آن به کار می‌روند که همه افراد یک کمیت را با معیار مشترک بسنجند."
+            "answerExplanation": "یکاهای استاندارد برای آن به کار می‌روند که همه افراد یک کمیت را با معیار مشترک بسنجند.",
+            "visuals": []
           },
           {
             "title": "جرم، وزن، حجم و دما",
@@ -6355,7 +6804,8 @@ window.DanaFarazCourseContent =
             "example": "جرم یک جسم در مکان‌های مختلف تقریباً ثابت می‌ماند، اما وزن آن با تغییر شدت گرانش تغییر می‌کند.",
             "question": "کدام ابزار برای اندازه‌گیری وزن به کار می‌رود؟",
             "answer": "نیروسنج؛ ترازو برای اندازه‌گیری جرم به کار می‌رود.",
-            "answerExplanation": "وزن نیروی گرانشی وارد بر جسم است و با نیروسنج بر حسب نیوتون سنجیده می‌شود، پس جرم و وزن یکسان نیستند."
+            "answerExplanation": "وزن نیروی گرانشی وارد بر جسم است و با نیروسنج بر حسب نیوتون سنجیده می‌شود، پس جرم و وزن یکسان نیستند.",
+            "visuals": []
           },
           {
             "title": "چگالی و دقت اندازه‌گیری",
@@ -6363,7 +6813,8 @@ window.DanaFarazCourseContent =
             "example": "اگر جرم جسم ۱۲۰ گرم و حجم آن ۴۰ سانتی‌متر مکعب باشد، چگالی ‎۱۲۰÷۴۰=۳ گرم بر سانتی‌متر مکعب است.",
             "question": "اگر دو جسم حجم برابر داشته باشند، کدام چگالی بیشتری دارد؟",
             "answer": "جسمی که جرم بیشتری دارد.",
-            "answerExplanation": "چگالی نشان می‌دهد در حجم معینی از ماده چه مقدار جرم وجود دارد و از تقسیم جرم بر حجم به دست می‌آید."
+            "answerExplanation": "چگالی نشان می‌دهد در حجم معینی از ماده چه مقدار جرم وجود دارد و از تقسیم جرم بر حجم به دست می‌آید.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6392,7 +6843,8 @@ window.DanaFarazCourseContent =
             "example": "پخش شدن بوی عطر در اتاق به حرکت ذره‌های گاز و پخش شدن آن‌ها در هوا مربوط است.",
             "question": "چرا بوی عطر پس از مدتی در بخش‌های مختلف اتاق احساس می‌شود؟",
             "answer": "زیرا ذره‌های عطر در هوا حرکت و پخش می‌شوند.",
-            "answerExplanation": "مدل ذره‌ای می‌گوید مواد از ذره‌های بسیار ریز تشکیل شده‌اند."
+            "answerExplanation": "مدل ذره‌ای می‌گوید مواد از ذره‌های بسیار ریز تشکیل شده‌اند.",
+            "visuals": []
           },
           {
             "title": "اتم و مولکول",
@@ -6400,7 +6852,8 @@ window.DanaFarazCourseContent =
             "example": "مولکول اکسیژن از دو اتم اکسیژن تشکیل می‌شود؛ مولکول آب از دو اتم هیدروژن و یک اتم اکسیژن ساخته شده است.",
             "question": "هر مولکول از چه چیزی ساخته می‌شود؟",
             "answer": "از دو یا چند اتم که به هم پیوند دارند.",
-            "answerExplanation": "اتم و مولکول مترادف نیستند: اتم یک ذرهٔ سازنده است، اما مولکول مجموعه‌ای از اتم‌های پیوندخورده است."
+            "answerExplanation": "اتم و مولکول مترادف نیستند: اتم یک ذرهٔ سازنده است، اما مولکول مجموعه‌ای از اتم‌های پیوندخورده است.",
+            "visuals": []
           },
           {
             "title": "عنصر و ترکیب",
@@ -6408,7 +6861,8 @@ window.DanaFarazCourseContent =
             "example": "اکسیژن گازی از یک نوع اتم ساخته شده و عنصر است؛ آب از هیدروژن و اکسیژن تشکیل شده و ترکیب است.",
             "question": "آب عنصر است یا ترکیب؟ چرا؟",
             "answer": "ترکیب است، زیرا از دو نوع اتم هیدروژن و اکسیژن ساخته شده است.",
-            "answerExplanation": "ترکیب از اتصال شیمیایی اتم‌های دو یا چند عنصر متفاوت پدید می‌آید و ویژگی‌های آن می‌تواند با ویژگی عنصرهای سازنده تفاوت داشته باشد."
+            "answerExplanation": "ترکیب از اتصال شیمیایی اتم‌های دو یا چند عنصر متفاوت پدید می‌آید و ویژگی‌های آن می‌تواند با ویژگی عنصرهای سازنده تفاوت داشته باشد.",
+            "visuals": []
           },
           {
             "title": "حالت‌های ماده و تغییر حالت",
@@ -6416,7 +6870,8 @@ window.DanaFarazCourseContent =
             "example": "ذوب شدن یخ به آب مایع تغییر حالت است؛ مولکول‌های آب همچنان آب باقی می‌مانند.",
             "question": "در کدام حالت ماده فاصلهٔ میان ذره‌ها معمولاً بیشتر است؟",
             "answer": "در حالت گاز.",
-            "answerExplanation": "در جامد، ذره‌ها نزدیک هم‌اند و بیشتر در جای خود می‌لرزند؛"
+            "answerExplanation": "در جامد، ذره‌ها نزدیک هم‌اند و بیشتر در جای خود می‌لرزند؛",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6445,7 +6900,8 @@ window.DanaFarazCourseContent =
             "example": "برای پنجره، ماده‌ای شفاف و مقاوم مانند شیشه مناسب است؛ برای ضربه‌گیر، ماده‌ای انعطاف‌پذیرتر انتخاب می‌شود.",
             "question": "چرا برای ساخت همهٔ وسایل از یک ماده استفاده نمی‌کنیم؟",
             "answer": "زیرا کاربردها و ویژگی‌های موردنیاز متفاوت‌اند.",
-            "answerExplanation": "مانند سختی، استحکام، انعطاف‌پذیری، چگالی، جذب آب و رسانایی."
+            "answerExplanation": "مانند سختی، استحکام، انعطاف‌پذیری، چگالی، جذب آب و رسانایی.",
+            "visuals": []
           },
           {
             "title": "سختی، استحکام و انعطاف‌پذیری",
@@ -6453,7 +6909,8 @@ window.DanaFarazCourseContent =
             "example": "شیشه سخت است و به‌راحتی خراشیده نمی‌شود، اما می‌تواند شکننده باشد؛ لاستیک نرم‌تر است و انعطاف‌پذیری بیشتری دارد.",
             "question": "آیا سختی زیاد همیشه به معنی انعطاف‌پذیری زیاد است؟",
             "answer": "خیر؛ سختی و انعطاف‌پذیری ویژگی‌های متفاوتی‌اند.",
-            "answerExplanation": "استحکام به توانایی تحمل نیرو بدون شکستن یا تغییر شکل نامناسب مربوط می‌شود؛"
+            "answerExplanation": "استحکام به توانایی تحمل نیرو بدون شکستن یا تغییر شکل نامناسب مربوط می‌شود؛",
+            "visuals": []
           },
           {
             "title": "رسانایی گرمایی و الکتریکی",
@@ -6461,7 +6918,8 @@ window.DanaFarazCourseContent =
             "example": "در سیم برق، فلز داخل سیم جریان را عبور می‌دهد و روکش پلاستیکی از تماس مستقیم جلوگیری می‌کند.",
             "question": "چرا دستهٔ قابلمه را معمولاً از فلز نمی‌سازند؟",
             "answer": "زیرا فلز گرما را به‌خوبی منتقل می‌کند و دستهٔ عایق ایمن‌تر است.",
-            "answerExplanation": "رسانایی گرمایی نشان می‌دهد گرما با چه آسانی از ماده عبور می‌کند؛"
+            "answerExplanation": "رسانایی گرمایی نشان می‌دهد گرما با چه آسانی از ماده عبور می‌کند؛",
+            "visuals": []
           },
           {
             "title": "فلزها و آلیاژها",
@@ -6469,7 +6927,8 @@ window.DanaFarazCourseContent =
             "example": "فولاد در سازه‌ها به کار می‌رود، زیرا استحکام مناسبی دارد؛ برنج از آلیاژهای مس و روی است.",
             "question": "چرا گاهی به‌جای فلز خالص از آلیاژ استفاده می‌کنند؟",
             "answer": "برای به‌دست آوردن ترکیبی از ویژگی‌های مناسب‌تر برای کاربرد موردنظر.",
-            "answerExplanation": "فلزها معمولاً جلای فلزی و رسانایی مناسب دارند و بسیاری از آن‌ها شکل‌پذیرند."
+            "answerExplanation": "فلزها معمولاً جلای فلزی و رسانایی مناسب دارند و بسیاری از آن‌ها شکل‌پذیرند.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6497,21 +6956,24 @@ window.DanaFarazCourseContent =
             "body": "مواد اولیهٔ بسیاری از وسایل از منابع زمین و معدن به دست می‌آیند. کانی‌ها و سنگ‌ها در ساختمان، حمل‌ونقل، ابزارهای الکترونیکی و صنایع مختلف کاربرد دارند. برای آنکه یک منبع طبیعی به محصول تبدیل شود، مراحل استخراج، جداسازی، فرآوری و ساخت طی می‌شود. بررسی منشأ مواد کمک می‌کند بفهمیم کالاهای روزمره به منابع طبیعی و فعالیت انسان وابسته‌اند.",
             "example": "برای ساخت شیشه از مواد معدنی مناسب استفاده می‌شود و برای تولید فولاد، سنگ معدن آهن اهمیت دارد.",
             "question": "آیا همهٔ مواد مورد استفاده در خانه از منابع طبیعی مستقیم به دست می‌آیند؟",
-            "answer": "بسیاری از آن‌ها پس از استخراج و فرآوری مواد طبیعی و طی مراحل صنعتی تولید می‌شوند."
+            "answer": "بسیاری از آن‌ها پس از استخراج و فرآوری مواد طبیعی و طی مراحل صنعتی تولید می‌شوند.",
+            "visuals": []
           },
           {
             "title": "سنگ معدن و استخراج مواد",
             "body": "سنگ معدن سنگی است که مقدار مادهٔ ارزشمند در آن به اندازه‌ای باشد که استخراج آن از نظر اقتصادی مناسب باشد. پس از استخراج، سنگ معدن خرد و مواد مفید از بخش‌های ناخواسته جدا می‌شوند. روش جداسازی به ویژگی‌های ماده وابسته است. معدن‌کاری می‌تواند مواد اولیه و اشتغال فراهم کند، اما با مصرف انرژی و آب و تولید پسماند همراه است؛ بنابراین برنامه‌ریزی و مراقبت محیطی اهمیت دارد.",
             "example": "در تولید فلز، ابتدا سنگ معدن استخراج و فرآوری می‌شود تا مادهٔ دارای فلز از بخش‌های کم‌ارزش‌تر جدا شود.",
             "question": "آیا هر سنگی را سنگ معدن می‌نامیم؟",
-            "answer": "خیر؛ باید مقدار کافی مادهٔ ارزشمند داشته باشد و استخراجش به‌صرفه باشد."
+            "answer": "خیر؛ باید مقدار کافی مادهٔ ارزشمند داشته باشد و استخراجش به‌صرفه باشد.",
+            "visuals": []
           },
           {
             "title": "فرآوری و تولید فلزها و مصالح",
             "body": "پس از استخراج، مواد معدنی در کارخانه‌ها با فرایندهای فیزیکی و شیمیایی به مواد قابل استفاده تبدیل می‌شوند. فلزها، سیمان، شیشه و مصالح ساختمانی نمونه‌هایی از محصولات وابسته به منابع معدنی‌اند. فرآوری ممکن است شامل خردکردن، جداسازی، گرم کردن و واکنش‌های شیمیایی باشد. شناخت مسیر تبدیل مادهٔ خام به محصول نشان می‌دهد که تولید کالا به دانش، انرژی، آب و تجهیزات نیاز دارد.",
             "example": "برای تولید سیمان، مواد معدنی مناسب آماده و در فرایند صنعتی به ماده‌ای تبدیل می‌شوند که در ساخت بتن کاربرد دارد.",
             "question": "چرا استخراج به‌تنهایی برای تولید یک محصول کافی نیست؟",
-            "answer": "چون مواد خام باید جداسازی و فرآوری شوند تا ویژگی و شکل مورد نیاز را پیدا کنند."
+            "answer": "چون مواد خام باید جداسازی و فرآوری شوند تا ویژگی و شکل مورد نیاز را پیدا کنند.",
+            "visuals": []
           },
           {
             "title": "پیامدهای زیست‌محیطی معدن‌کاری",
@@ -6519,7 +6981,8 @@ window.DanaFarazCourseContent =
             "example": "بازیافت بعضی فلزها می‌تواند بخشی از نیاز به استخراج سنگ معدن تازه را کاهش دهد.",
             "question": "دو راه برای کاهش فشار بر منابع معدنی نام ببر.",
             "answer": "مصرف آگاهانه و بازیافت مواد قابل بازیافت.",
-            "answerExplanation": "معدن‌کاری می‌تواند شغل و مواد اولیه فراهم کند، اما ممکن است باعث تغییر چشم‌انداز، تخریب زیستگاه، مصرف آب و انرژی، گردوغبار و پسماند شود."
+            "answerExplanation": "معدن‌کاری می‌تواند شغل و مواد اولیه فراهم کند، اما ممکن است باعث تغییر چشم‌انداز، تخریب زیستگاه، مصرف آب و انرژی، گردوغبار و پسماند شود.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6548,7 +7011,8 @@ window.DanaFarazCourseContent =
             "example": "آب دریا فراوان است، اما برای بسیاری از مصرف‌های روزمره بدون شیرین‌سازی قابل استفاده نیست.",
             "question": "آیا فراوانی آب روی زمین به معنی فراوانی آب شیرین قابل استفاده است؟",
             "answer": "خیر؛ بخش بزرگی از آب شور یا در یخچال‌ها ذخیره شده است.",
-            "answerExplanation": "آب برای زندگی ضروری است، اما همهٔ آب‌های زمین به آسانی برای آشامیدن و کشاورزی در دسترس نیستند."
+            "answerExplanation": "آب برای زندگی ضروری است، اما همهٔ آب‌های زمین به آسانی برای آشامیدن و کشاورزی در دسترس نیستند.",
+            "visuals": []
           },
           {
             "title": "آب‌های سطحی و رودها",
@@ -6556,14 +7020,16 @@ window.DanaFarazCourseContent =
             "example": "پس از بارندگی، بخشی از آب روی زمین جاری می‌شود و ممکن است به جویبارها و سپس رودخانه برسد.",
             "question": "چه عواملی می‌توانند مقدار آب رودخانه را در طول سال تغییر دهند؟",
             "answer": "میزان بارش، ذوب برف، تبخیر و برداشت آب.",
-            "answerExplanation": "رودها از بارش، ذوب برف و آب‌های زیرزمینی تغذیه می‌شوند و مسیر جریان آن‌ها به شیب زمین و ویژگی‌های حوضه وابسته است."
+            "answerExplanation": "رودها از بارش، ذوب برف و آب‌های زیرزمینی تغذیه می‌شوند و مسیر جریان آن‌ها به شیب زمین و ویژگی‌های حوضه وابسته است.",
+            "visuals": []
           },
           {
             "title": "حوضهٔ آبریز",
             "body": "حوضهٔ آبریز منطقه‌ای است که آب‌های باران و رواناب آن به یک رودخانه یا خروجی مشترک می‌ریزند. مرز حوضه معمولاً با بلندی‌ها و خط‌الرأس‌ها مشخص می‌شود؛ آب از دو سوی این مرز می‌تواند به مسیرهای متفاوت برود. شناخت حوضهٔ آبریز برای مدیریت سد، کنترل سیلاب و حفاظت از کیفیت آب مهم است، زیرا آلودگی در بالادست می‌تواند به بخش‌های پایین‌دست منتقل شود.",
             "example": "بارانی که در دو سوی یک خط‌الرأس می‌بارد ممکن است وارد دو رودخانهٔ متفاوت شود و به دو حوضهٔ آبریز تعلق داشته باشد.",
             "question": "چرا آلودگی بالادست می‌تواند بر آب پایین‌دست اثر بگذارد؟",
-            "answer": "زیرا آب در مسیر رودخانه حرکت می‌کند و مواد همراه آن را به پایین‌دست می‌برد."
+            "answer": "زیرا آب در مسیر رودخانه حرکت می‌کند و مواد همراه آن را به پایین‌دست می‌برد.",
+            "visuals": []
           },
           {
             "title": "فرسایش، حمل و رسوب‌گذاری",
@@ -6571,7 +7037,8 @@ window.DanaFarazCourseContent =
             "example": "در بخش پرشیب رودخانه، آب می‌تواند ذرات را حمل کند؛ در بخش آرام‌تر، بخشی از آن‌ها ته‌نشین می‌شوند.",
             "question": "سه فرایند اصلی کار آب جاری بر سطح زمین را نام ببر.",
             "answer": "فرسایش، حمل و رسوب‌گذاری.",
-            "answerExplanation": "آب جاری می‌تواند خاک و سنگ را فرسایش دهد، ذرات را حمل کند و در جایی که سرعت جریان کم می‌شود آن‌ها را رسوب دهد."
+            "answerExplanation": "آب جاری می‌تواند خاک و سنگ را فرسایش دهد، ذرات را حمل کند و در جایی که سرعت جریان کم می‌شود آن‌ها را رسوب دهد.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6600,7 +7067,8 @@ window.DanaFarazCourseContent =
             "example": "پس از بارش، بخشی از آب روی سطح جاری می‌شود و بخشی دیگر در خاک نفوذ می‌کند.",
             "question": "آیا تمام آب باران روی سطح زمین جاری می‌شود؟",
             "answer": "خیر؛ بخشی نفوذ می‌کند، بخشی تبخیر می‌شود و بخشی رواناب می‌سازد.",
-            "answerExplanation": "بخشی از بارش به درون خاک نفوذ می‌کند و از میان فضاهای خالی خاک و سنگ عبور می‌کند."
+            "answerExplanation": "بخشی از بارش به درون خاک نفوذ می‌کند و از میان فضاهای خالی خاک و سنگ عبور می‌کند.",
+            "visuals": []
           },
           {
             "title": "تخلخل و نفوذپذیری",
@@ -6608,7 +7076,8 @@ window.DanaFarazCourseContent =
             "example": "آب معمولاً از ماسه راحت‌تر از رس عبور می‌کند، زیرا راه‌های عبور آن در ماسه بازتر و پیوسته‌ترند.",
             "question": "تخلخل و نفوذپذیری چه تفاوتی دارند؟",
             "answer": "تخلخل مقدار فضای خالی است؛ نفوذپذیری آسانی عبور آب از آن فضاهاست.",
-            "answerExplanation": "تخلخل به مقدار فضای خالی میان ذرات یا درون سنگ گفته می‌شود؛"
+            "answerExplanation": "تخلخل به مقدار فضای خالی میان ذرات یا درون سنگ گفته می‌شود؛",
+            "visuals": []
           },
           {
             "title": "آبخوان و سطح ایستابی",
@@ -6616,7 +7085,8 @@ window.DanaFarazCourseContent =
             "example": "پس از دوره‌ای خشک، سطح ایستابی ممکن است پایین‌تر برود و آب در چاه‌های کم‌عمق کاهش یابد.",
             "question": "سطح ایستابی چه چیزی را نشان می‌دهد؟",
             "answer": "مرز بالایی منطقه‌ای را که فضاهای خالی آن از آب اشباع شده‌اند.",
-            "answerExplanation": "آبخوان یا سفرهٔ آب زیرزمینی لایه‌ای از خاک یا سنگ نفوذپذیر است که می‌تواند آب را ذخیره و منتقل کند."
+            "answerExplanation": "آبخوان یا سفرهٔ آب زیرزمینی لایه‌ای از خاک یا سنگ نفوذپذیر است که می‌تواند آب را ذخیره و منتقل کند.",
+            "visuals": []
           },
           {
             "title": "چاه، چشمه، قنات و سختی آب",
@@ -6624,7 +7094,8 @@ window.DanaFarazCourseContent =
             "example": "قنات با استفاده از شیب زمین آب زیرزمینی را به سطح و محل مصرف هدایت می‌کند.",
             "question": "دو عامل مهم در کاهش کیفیت آب زیرزمینی چیست؟",
             "answer": "ورود آلاینده‌ها و تغییرهای نامطلوب در ترکیب مواد محلول.",
-            "answerExplanation": "چشمه جایی پدید می‌آید که آب زیرزمینی به سطح زمین برسد و قنات سامانه‌ای برای انتقال آب با شیب مناسب از سفره است."
+            "answerExplanation": "چشمه جایی پدید می‌آید که آب زیرزمینی به سطح زمین برسد و قنات سامانه‌ای برای انتقال آب با شیب مناسب از سفره است.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6653,7 +7124,8 @@ window.DanaFarazCourseContent =
             "example": "اگر جعبه‌ای را هل بدهیم و جعبه جابه‌جا شود، نیرو در راستای حرکت می‌تواند روی آن کار انجام دهد.",
             "question": "اگر به دیوار نیرو وارد کنیم اما دیوار جابه‌جا نشود، آیا در تعریف سادهٔ فیزیکی روی دیوار کار مکانیکی انجام شده است؟",
             "answer": "خیر؛ جابه‌جایی رخ نداده است.",
-            "answerExplanation": "کار در علوم به انتقال انرژی به جسم هنگامی گفته می‌شود که نیرو باعث جابه‌جایی آن شود."
+            "answerExplanation": "کار در علوم به انتقال انرژی به جسم هنگامی گفته می‌شود که نیرو باعث جابه‌جایی آن شود.",
+            "visuals": []
           },
           {
             "title": "انرژی و شکل‌های آن",
@@ -6661,7 +7133,30 @@ window.DanaFarazCourseContent =
             "example": "توپی که بالای سطح زمین نگه داشته شده انرژی پتانسیل گرانشی دارد؛ هنگام سقوط، انرژی جنبشی آن افزایش می‌یابد.",
             "question": "انرژی جنبشی به چه چیزی وابسته است؟",
             "answer": "به حرکت جسم؛ هرچه سرعت بیشتر باشد، انرژی جنبشی بیشتر است.",
-            "answerExplanation": "انرژی می‌تواند جنبشی، پتانسیل، گرمایی، شیمیایی، الکتریکی، صوتی یا نورانی باشد."
+            "answerExplanation": "انرژی می‌تواند جنبشی، پتانسیل، گرمایی، شیمیایی، الکتریکی، صوتی یا نورانی باشد.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch08_s02_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch08_s02_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «انرژی و شکل‌های آن» از فصل «انرژی و تبدیل‌های آن» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «Formation of coal.png»؛ برای بررسی مفهوم «انرژی و شکل‌های آن» در این بخش.",
+                "sourceTitle": "Formation of coal.png",
+                "sourceDescription": "Formation of coal: (a) accumulation of organic matter within a swampy area; (b) the organic matter is covered and compressed by deposition of a new layer of clastic sediments; (c) with greater burial, lignite coal forms; and (d) at even greater depths, bituminous and eventually anthracite coal form",
+                "credit": "Steven Earle",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Formation_of_coal.png",
+                "searchTitleEn": "Energy and its transformations, energy and its forms",
+                "labelsFa": [
+                  {
+                    "en": "Energy and its transformations, energy and its forms",
+                    "fa": "انرژی و شکل‌های آن"
+                  }
+                ],
+                "sha1": "0241dcf0c55124bd887814ec4e04314088827ef2",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "انرژی جنبشی و پتانسیل",
@@ -6669,14 +7164,16 @@ window.DanaFarazCourseContent =
             "example": "در یک لامپ روشن، انرژی الکتریکی به نور و گرما تبدیل می‌شود.",
             "question": "هنگام ترمز کردن دوچرخه، بخشی از انرژی جنبشی به چه شکلی تبدیل می‌شود؟",
             "answer": "بخش زیادی از آن به انرژی گرمایی تبدیل می‌شود.",
-            "answerExplanation": "در تبدیل انرژی، انرژی از شکلی به شکل دیگر درمی‌آید یا از جسمی به جسم دیگر منتقل می‌شود."
+            "answerExplanation": "در تبدیل انرژی، انرژی از شکلی به شکل دیگر درمی‌آید یا از جسمی به جسم دیگر منتقل می‌شود.",
+            "visuals": []
           },
           {
             "title": "انتقال و تبدیل انرژی",
             "body": "برای تحلیل یک سامانه، انرژی ورودی، تغییرهای درون سامانه و خروجی‌های آن را مشخص می‌کنیم. همهٔ انرژی ورودی به شکل مطلوب تبدیل نمی‌شود؛ بخشی ممکن است به گرما یا صدا تبدیل شود. بازده نشان می‌دهد چه سهمی از انرژی ورودی به خروجی مفید تبدیل شده است. این نگاه کمک می‌کند وسایل را از نظر مصرف انرژی و اثر محیطی مقایسه کنیم.",
             "example": "در پنکه، انرژی الکتریکی به حرکت پره‌ها و نیز مقداری صدا و گرما تبدیل می‌شود.",
             "question": "چرا انرژی خروجی مفید یک وسیله معمولاً از کل انرژی ورودی کمتر است؟",
-            "answer": "زیرا بخشی از انرژی به شکل‌های ناخواسته مانند گرما و صدا به محیط منتقل می‌شود."
+            "answer": "زیرا بخشی از انرژی به شکل‌های ناخواسته مانند گرما و صدا به محیط منتقل می‌شود.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6705,7 +7202,51 @@ window.DanaFarazCourseContent =
             "example": "نور خورشید هر روز به زمین می‌رسد و می‌توان با صفحه‌های خورشیدی بخشی از آن را به برق تبدیل کرد.",
             "question": "آیا نفت در مقیاس زمانی زندگی انسان منبع تجدیدپذیر محسوب می‌شود؟",
             "answer": "خیر؛ تشکیل و جایگزینی آن زمان بسیار طولانی می‌برد.",
-            "answerExplanation": "منابع انرژی به دو گروه کلی تجدیدپذیر و تجدیدناپذیر تقسیم می‌شوند."
+            "answerExplanation": "منابع انرژی به دو گروه کلی تجدیدپذیر و تجدیدناپذیر تقسیم می‌شوند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s01_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s01_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «منابع تجدیدپذیر و تجدیدناپذیر» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «World net electricity generation from renewable energy sources, 2012 and 2040 (28533185414).png»؛ برای بررسی مفهوم «منابع تجدیدپذیر و تجدیدناپذیر» در این بخش.",
+                "sourceTitle": "World net electricity generation from renewable energy sources, 2012 and 2040 (28533185414).png",
+                "sourceDescription": "Hydroelectric potential in the OECD region is much lower than in the non-OECD region, because most of the economically exploitable hydroelectric resources in OECD countries already have been developed. Except in a few cases—notably, Canada and Turkey—there are few opportunities to expand large- and mid-scale hydroelectric power projects in the OECD. Instead, most renewable energy growth in OECD countries comes from wind and solar resources. Many OECD countries, particularly those in Europe, have government policies (including feed-in tariffs, tax incentives, and market share quotas) that encourage construction of wind and other nonhydropower renewable electricity facilities. In the IEO2016 Reference case, 82% of the growth in OECD renewable energy consumption is attributed to nonhydropower renewables. http://www.eia.gov/forecasts/ieo/world.cfm \" rel=\"nofollow\">www.eia.gov/forecasts/ieo/w",
+                "credit": "U.S. Energy Information Administration",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:World_net_electricity_generation_from_renewable_energy_sources,_2012_and_2040_(28533185414).png",
+                "searchTitleEn": "Energy sources, renewable and non-renewable sources",
+                "labelsFa": [
+                  {
+                    "en": "Energy sources, renewable and non-renewable sources",
+                    "fa": "منابع تجدیدپذیر و تجدیدناپذیر"
+                  }
+                ],
+                "sha1": "2b0297883a3462727a4795f95b861440933f35d1",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s01_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s01_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «منابع تجدیدپذیر و تجدیدناپذیر» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «20210119 Renewable energy investment - 2004- BloombergNEF.svg»؛ برای بررسی مفهوم «منابع تجدیدپذیر و تجدیدناپذیر» در این بخش.",
+                "sourceTitle": "20210119 Renewable energy investment - 2004- BloombergNEF.svg",
+                "sourceDescription": "Graph of global investment for renewable energy, electrified heat and transport, and other non-fossil-fuel energy sources (energy storage, carbon capture utilization, hydrogen, etc) Source for Version 7 (2025 data): BloombergNEF Finds Global Energy Transition Investment Reached Record $2.3 Trillion in 2025, Up 8% from 2024 . BloombergNEF ( 26 January 2026 ). Archived from the original on 28 January 2026 . Source for Version 6 (2024 data): Energy Transition Investment Trends 2025 / Abridged report 9. BloombergNEF ( 30 January 2025 ). Archived from the original on 2 February 2025 . Data source for Version 5 (data through 2023): Global Clean Energy Investment Jumps 17%, Hits $1.8 Trillion in 2023, According to BloombergNEF Report . BNEF.com . Bloomberg NEF ( 30 January 2024 ). Archived from the original on June 28, 2024 . \"Start years differ by sector but all sectors are present from 2020 o",
+                "credit": "RCraig09",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:20210119_Renewable_energy_investment_-_2004-_BloombergNEF.svg",
+                "searchTitleEn": "Energy sources, renewable and non-renewable sources",
+                "labelsFa": [
+                  {
+                    "en": "Energy sources, renewable and non-renewable sources",
+                    "fa": "منابع تجدیدپذیر و تجدیدناپذیر"
+                  }
+                ],
+                "sha1": "a0028b8c71a15df95c83206fcc00e9320a5f3223",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "سوخت‌های فسیلی",
@@ -6713,7 +7254,51 @@ window.DanaFarazCourseContent =
             "example": "در نیروگاه حرارتی، سوخت فسیلی برای تولید گرما و سپس برق به کار می‌رود.",
             "question": "دو نمونه از سوخت‌های فسیلی را نام ببر.",
             "answer": "نفت و گاز طبیعی؛ زغال‌سنگ نیز نمونهٔ دیگری است.",
-            "answerExplanation": "سوخت‌های فسیلی از بقایای جانداران قدیمی در گذر زمان و تحت شرایط ویژه به وجود آمده‌اند."
+            "answerExplanation": "سوخت‌های فسیلی از بقایای جانداران قدیمی در گذر زمان و تحت شرایط ویژه به وجود آمده‌اند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s02_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s02_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «سوخت‌های فسیلی» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «2015- Clean energy vs fossil fuel investment - IEA.svg»؛ برای بررسی مفهوم «سوخت‌های فسیلی» در این بخش.",
+                "sourceTitle": "2015- Clean energy vs fossil fuel investment - IEA.svg",
+                "sourceDescription": "Chart comparing investment in clean energy vs fossil fuels over time Data source: World Energy Investment 2023 / Overview and key findings . International Energy Agency (IEA) ( 25 May 2023 ). Archived from the original on 31 May 2023 . \"Global energy investment in clean energy and in fossil fuels, 2015-2023 (chart)\" — From pages 8 and 12 of World Energy Investment 2023 ( archive ). Source states: \"The recovery from the Covid-19 pandemic and the response to the global energy crisis have provided a major boost to global clean energy investment.\" Sources state re their bar chart: \"IEA. Licence: CC BY 4.0\" and \"IEA. CC BY 4.0.\" Suggested caption (based on p. 12 of World Energy Investment 2023 ): \"Clean energy investment has benefited from post-pandemic economic recovery, a global energy crisis involving high fossil fuel prices, and growing policy support across various nations.\" Technical no",
+                "credit": "RCraig09",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:2015-_Clean_energy_vs_fossil_fuel_investment_-_IEA.svg",
+                "searchTitleEn": "Energy sources, fossil fuels",
+                "labelsFa": [
+                  {
+                    "en": "Energy sources, fossil fuels",
+                    "fa": "سوخت‌های فسیلی"
+                  }
+                ],
+                "sha1": "49a9bd0f5aa9eb0979c65a0e1fb9342231b7b976",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s02_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s02_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «سوخت‌های فسیلی» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «Fossil fuel vs. low-carbon energy shares (substitution method), OWID.svg»؛ برای بررسی مفهوم «سوخت‌های فسیلی» در این بخش.",
+                "sourceTitle": "Fossil fuel vs. low-carbon energy shares (substitution method), OWID.svg",
+                "sourceDescription": ": Fossil fuel vs. low-carbon energy shares (substitution method) Global energy consumption by fossil fuels (coal, oil and gas) versus low-carbon sources (nuclear and renewables), as measured by the substitution method. The substitution method corrects primary energy consumption for efficiency losses in the use of fossil energy sources (and is a closer, but not exact, approximation of final energy). It therefore represents a closer approximation of the quantity of energy necessary for total substitution with non-fossil sources.",
+                "credit": "Our World In Data",
+                "license": "CC BY 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Fossil_fuel_vs._low-carbon_energy_shares_(substitution_method),_OWID.svg",
+                "searchTitleEn": "Energy sources, fossil fuels",
+                "labelsFa": [
+                  {
+                    "en": "Energy sources, fossil fuels",
+                    "fa": "سوخت‌های فسیلی"
+                  }
+                ],
+                "sha1": "eebf3664fc98831e219843e0d5c479a2d18ecbaa",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "انرژی خورشیدی، بادی و آبی",
@@ -6721,7 +7306,51 @@ window.DanaFarazCourseContent =
             "example": "در منطقه‌ای بادخیز، توربین بادی می‌تواند بخشی از برق موردنیاز را تولید کند.",
             "question": "چرا هر منطقه‌ای برای نصب نیروگاه بادی مناسب نیست؟",
             "answer": "زیرا سرعت و پایداری باد در همهٔ مناطق یکسان نیست.",
-            "answerExplanation": "توربین بادی از حرکت هوا برای چرخاندن ژنراتور بهره می‌گیرد؛"
+            "answerExplanation": "توربین بادی از حرکت هوا برای چرخاندن ژنراتور بهره می‌گیرد؛",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s03_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s03_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «انرژی خورشیدی، بادی و آبی» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «Sweden energy consumption.svg»؛ برای بررسی مفهوم «انرژی خورشیدی، بادی و آبی» در این بخش.",
+                "sourceTitle": "Sweden energy consumption.svg",
+                "sourceDescription": "Sources: Energimyndigheten \"energiläget i siffror\" tabel 1.2 and 6.2 (1970-2019) Kander, Astrid 2002 \"Economic growth, energy consumption and CO2 emissions in Sweden 1800-2000.\" (biomass, coal, oil 1800-1970) SCB, Statistisk årsbok för Sverige, Statistiska översiktstabeller (hydropower 1930-1970) This chart differs from the \"Energifillförsel\" data from Energimyndigheten by only counting electricity generated be Nuclear power, instead of the energy content of the fuel. The same way solar and wind is only counted for their secondary energy.",
+                "credit": "Kaj Tallungs",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Sweden_energy_consumption.svg",
+                "searchTitleEn": "Energy sources, solar, wind and hydropower",
+                "labelsFa": [
+                  {
+                    "en": "Energy sources, solar, wind and hydropower",
+                    "fa": "انرژی خورشیدی، بادی و آبی"
+                  }
+                ],
+                "sha1": "ad39e58dcffeebd802442ff87c9fab486b113d53",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s03_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s03_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «انرژی خورشیدی، بادی و آبی» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «Low-carbon-share-energy.svg»؛ برای بررسی مفهوم «انرژی خورشیدی، بادی و آبی» در این بخش.",
+                "sourceTitle": "Low-carbon-share-energy.svg",
+                "sourceDescription": "Low-carbon energy is defined as the sum of nuclear and renewable sources. Renewable sources include hydropower, solar, wind, geothermal, wave and tidal and bioenergy. Traditional biofuels are not included. Note: Primary energy is calculated using the 'substitution method' which takes account of the inefficiencies energy production from fossil fuels. Raw data on energy consumption is sourced from the BP Statistical Review of World Energy. Available at: http://www.bp.com/statisticalreview Primary energy in Mtoe has been converted to TWh by Our World in Data based on a conversion factor of 11.63. Each source's share of energy based on the \"substitution method\" were calculated by Our World in Data by taking all energy sources' energy normalised to Mtoe – this takes account of the inefficiencies in fossil fuel production and is a better approximation of \"final energy\" consumption. Additional ",
+                "credit": "Hannah Ritchie and Max Roser",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Low-carbon-share-energy.svg",
+                "searchTitleEn": "Energy sources, solar, wind and hydropower",
+                "labelsFa": [
+                  {
+                    "en": "Energy sources, solar, wind and hydropower",
+                    "fa": "انرژی خورشیدی، بادی و آبی"
+                  }
+                ],
+                "sha1": "21f9ce677df72642d2f5a0ee31b1e5705fa657fd",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "پیامدهای زیست‌محیطی",
@@ -6729,7 +7358,8 @@ window.DanaFarazCourseContent =
             "example": "عایق‌کاری مناسب ساختمان باعث می‌شود برای گرم یا سرد نگه داشتن آن انرژی کمتری مصرف شود.",
             "question": "آیا تجدیدپذیر بودن یک منبع به معنای بی‌اثر بودن کامل آن بر محیط است؟",
             "answer": "خیر؛ محل نصب و پیامدهای محیطی هر فناوری باید بررسی شود.",
-            "answerExplanation": "انتخاب منبع انرژی باید با توجه به هزینه، دسترس‌پذیری، پایداری و پیامدهای محیطی انجام شود."
+            "answerExplanation": "انتخاب منبع انرژی باید با توجه به هزینه، دسترس‌پذیری، پایداری و پیامدهای محیطی انجام شود.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6758,7 +7388,8 @@ window.DanaFarazCourseContent =
             "example": "اگر دمای آب ۳۰ درجهٔ سلسیوس باشد، این عدد وضعیت دمایی آب را نشان می‌دهد، نه مقدار کل انرژی گرمایی آن را.",
             "question": "دما با چه ابزاری اندازه‌گیری می‌شود؟",
             "answer": "با دماسنج.",
-            "answerExplanation": "دما معیاری برای بیان وضعیت گرمی یا سردی جسم است و با دماسنج اندازه‌گیری می‌شود."
+            "answerExplanation": "دما معیاری برای بیان وضعیت گرمی یا سردی جسم است و با دماسنج اندازه‌گیری می‌شود.",
+            "visuals": []
           },
           {
             "title": "تفاوت دما و گرما",
@@ -6766,7 +7397,8 @@ window.DanaFarazCourseContent =
             "example": "وقتی قاشق فلزی در چای داغ قرار می‌گیرد، گرما از چای به قاشق منتقل می‌شود.",
             "question": "گرما معمولاً از جسم سردتر به گرم‌تر منتقل می‌شود یا برعکس؟",
             "answer": "از جسم گرم‌تر به جسم سردتر.",
-            "answerExplanation": "گرما انرژی‌ای است که به علت اختلاف دما از جسم گرم‌تر به جسم سردتر منتقل می‌شود."
+            "answerExplanation": "گرما انرژی‌ای است که به علت اختلاف دما از جسم گرم‌تر به جسم سردتر منتقل می‌شود.",
+            "visuals": []
           },
           {
             "title": "رسانش، همرفت و تابش",
@@ -6774,7 +7406,8 @@ window.DanaFarazCourseContent =
             "example": "گرم شدن قاشق فلزی نمونهٔ رسانش، گردش آب گرم در ظرف نمونهٔ همرفت و تابش خورشید نمونهٔ تابش است.",
             "question": "کدام روش انتقال گرما بدون نیاز به مادهٔ واسطه انجام می‌شود؟",
             "answer": "تابش.",
-            "answerExplanation": "رسانش انتقال گرما از راه تماس و برخورد ذره‌هاست و در جامدها، به‌ویژه فلزها، اهمیت دارد."
+            "answerExplanation": "رسانش انتقال گرما از راه تماس و برخورد ذره‌هاست و در جامدها، به‌ویژه فلزها، اهمیت دارد.",
+            "visuals": []
           },
           {
             "title": "عایق‌بندی و کاهش اتلاف انرژی",
@@ -6782,7 +7415,8 @@ window.DanaFarazCourseContent =
             "example": "پنجرهٔ دوجداره با ایجاد لایه‌ای از هوا میان دو شیشه، انتقال گرما را کاهش می‌دهد.",
             "question": "چرا استفاده از عایق در ساختمان به صرفه‌جویی انرژی کمک می‌کند؟",
             "answer": "زیرا انتقال گرما میان داخل و بیرون را کند می‌کند.",
-            "answerExplanation": "برای کاهش اتلاف انرژی از عایق‌های گرمایی استفاده می‌شود."
+            "answerExplanation": "برای کاهش اتلاف انرژی از عایق‌های گرمایی استفاده می‌شود.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6811,7 +7445,8 @@ window.DanaFarazCourseContent =
             "example": "باکتری جانداری تک‌یاخته‌ای است؛ بدن انسان از تعداد بسیار زیادی یاخته تشکیل شده است.",
             "question": "واحد بنیادی ساختار و عمل در جانداران چیست؟",
             "answer": "یاخته.",
-            "answerExplanation": "یاخته کوچک‌ترین واحد زنده‌ای است که ویژگی‌های حیات را نشان می‌دهد."
+            "answerExplanation": "یاخته کوچک‌ترین واحد زنده‌ای است که ویژگی‌های حیات را نشان می‌دهد.",
+            "visuals": []
           },
           {
             "title": "غشا، سیتوپلاسم و هسته",
@@ -6819,7 +7454,8 @@ window.DanaFarazCourseContent =
             "example": "غشای یاخته مانند مرز انتخاب‌گر عمل می‌کند و اجازه می‌دهد بعضی مواد وارد یا خارج شوند.",
             "question": "کدام بخش یاخته ورود و خروج مواد را تنظیم می‌کند؟",
             "answer": "غشای یاخته.",
-            "answerExplanation": "غشای یاخته مرز یاخته را مشخص می‌کند و ورود و خروج مواد را تنظیم می‌کند."
+            "answerExplanation": "غشای یاخته مرز یاخته را مشخص می‌کند و ورود و خروج مواد را تنظیم می‌کند.",
+            "visuals": []
           },
           {
             "title": "تفاوت یاخته‌های گیاهی و جانوری",
@@ -6827,7 +7463,8 @@ window.DanaFarazCourseContent =
             "example": "سبزدیسه در یاختهٔ برگ به جذب نور و انجام فتوسنتز کمک می‌کند؛ یاختهٔ جانوری چنین اندامکی ندارد.",
             "question": "کدام ساختار در یاختهٔ گیاهی وجود دارد اما در یاختهٔ جانوری معمولاً وجود ندارد؟",
             "answer": "دیوارهٔ یاخته‌ای؛ در یاخته‌های سبز همچنین سبزدیسه وجود دارد.",
-            "answerExplanation": "یاخته‌های گیاهی و جانوری هر دو غشا، سیتوپلاسم و هسته دارند، اما برخی ساختارهایشان متفاوت است."
+            "answerExplanation": "یاخته‌های گیاهی و جانوری هر دو غشا، سیتوپلاسم و هسته دارند، اما برخی ساختارهایشان متفاوت است.",
+            "visuals": []
           },
           {
             "title": "از یاخته تا بافت و اندام",
@@ -6835,7 +7472,30 @@ window.DanaFarazCourseContent =
             "example": "یاخته‌های ماهیچه‌ای در کنار هم بافت ماهیچه‌ای می‌سازند؛ چند بافت در تشکیل یک اندام مانند قلب همکاری می‌کنند.",
             "question": "پس از یاخته چه سطحی از سازمان‌یابی قرار می‌گیرد؟",
             "answer": "بافت.",
-            "answerExplanation": "در جانداران پر‌یاخته، یاخته‌های مشابه و همکار بافت را تشکیل می‌دهند؛"
+            "answerExplanation": "در جانداران پر‌یاخته، یاخته‌های مشابه و همکار بافت را تشکیل می‌دهند؛",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch11_s04_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch11_s04_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «از یاخته تا بافت و اندام» از فصل «یاخته و سازمان‌بندی آن» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «Tissue- and organ-level bioelectric patterns.png»؛ برای بررسی مفهوم «از یاخته تا بافت و اندام» در این بخش.",
+                "sourceTitle": "Tissue- and organ-level bioelectric patterns.png",
+                "sourceDescription": "(A) Spatial distributions of Vmem across tissue can be visualized by voltage-sensitive reporter dyes to reveal the depolarized head end and hyperpolarized tail end of the bioelectric circuit in a planarian flatworm fragment that determines its future regenerative anatomical polarity. (B) Endogenous prepatterns instructively guide morphogenesis, such as this‘ ‘bioelectric face’’ distribution on the early frog ectoderm that determines the gene-expression domains and the borders of the compartments for the eyes, mouth, arches, etc. (white signal demarcates depolarized cells, such as the embryo’s right eye, appearing slightly earlier than the left). Drugs, ion-channel misexpression, or optogenetics can be used to alter this pattern resulting in predictable changes in the domains of expression of craniofacial patterning genes and subsequent head anatomy. (C) Individual cells transforming into",
+                "credit": "Istpoir",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tissue-_and_organ-level_bioelectric_patterns.png",
+                "searchTitleEn": "The cell and its organization, from cell to tissue and organ",
+                "labelsFa": [
+                  {
+                    "en": "The cell and its organization, from cell to tissue and organ",
+                    "fa": "از یاخته تا بافت و اندام"
+                  }
+                ],
+                "sha1": "e9c54c31dd12d071e6e7bf082637101de3d72816",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "diagram": {
@@ -6864,7 +7524,51 @@ window.DanaFarazCourseContent =
             "example": "نان و برنج عمدتاً کربوهیدرات دارند؛ میوه و سبزی نیز مواد معدنی، ویتامین و فیبر فراهم می‌کنند.",
             "question": "چرا بدن به گروه‌های غذایی مختلف نیاز دارد؟",
             "answer": "چون هر گروه مواد مغذی و نقش‌های متفاوتی دارد.",
-            "answerExplanation": "غذا مواد لازم برای ساخت و ترمیم بدن و انرژی موردنیاز فعالیت‌ها را فراهم می‌کند."
+            "answerExplanation": "غذا مواد لازم برای ساخت و ترمیم بدن و انرژی موردنیاز فعالیت‌ها را فراهم می‌کند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch12_s01_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch12_s01_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «مواد مغذی در غذا» از فصل «سفرهٔ سلامت» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «Food Nutrient Group Chart.png»؛ برای بررسی مفهوم «مواد مغذی در غذا» در این بخش.",
+                "sourceTitle": "Food Nutrient Group Chart.png",
+                "sourceDescription": "When managing IBD — or just aiming for optimal health — how we think about food matters. Most of us grew up hearing about the food group model (I.e. sorting only by grains, fruits, vegetables, dairy, and meat.) While useful as a broad introduction, this system isn’t the most practical or accurate — especially for those of us managing chronic conditions that makes digestion, absorption and food tolerance highly individual. Instead, a better method is using a nutrient group chart model as it's more clear, adaptable, and better reflects what our bodies actually need —understanding more than just how to sort a food by it’s “type”, but by it’s nutritional content and impact on our health. Nutrient Groups Include: • Proteins: Vital for building and repairing tissues, making enzymes, hormones, and supporting immune function. Found in meat, fish, eggs, tofu, beans, and lentils. • Dietary Fibre: ",
+                "credit": "Ryanimage",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Food_Nutrient_Group_Chart.png",
+                "searchTitleEn": "Healthy diet, nutrients in food",
+                "labelsFa": [
+                  {
+                    "en": "Healthy diet, nutrients in food",
+                    "fa": "مواد مغذی در غذا"
+                  }
+                ],
+                "sha1": "789da7d7ac8c77da885e58ce1f1ab1789359b076",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_science_ch12_s01_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch12_s01_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «مواد مغذی در غذا» از فصل «سفرهٔ سلامت» در کتاب «علوم تجربی هفتم»",
+                "caption": "نمای تصویری از «Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements.jpg»؛ برای بررسی مفهوم «مواد مغذی در غذا» در این بخش.",
+                "sourceTitle": "Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements.jpg",
+                "sourceDescription": "Highlights from the study: \" Parboiled and absorbed (PBA) method removed 54% & 73% iAs from brown & white rice. Washing and pre-soaking prior to absorption cooking reduced iAs in white rice only. PBA raised MOE by 3.7 and 2.2 times for white and brown rice, respectively. Brown rice retained more nutrients than white rice under absorption methods. Absorption methods preserved micronutrient such as Zn in brown & white rice. \"",
+                "credit": "Authors of the study: Manoj Menon, Wanrong Dong, Xumin Chen, Joseph Hufton, Edward J. Rhodes",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Improved_rice_cooking_approach_to_maximise_arsenic_removal_while_preserving_nutrient_elements.jpg",
+                "searchTitleEn": "Healthy diet, nutrients in food",
+                "labelsFa": [
+                  {
+                    "en": "Healthy diet, nutrients in food",
+                    "fa": "مواد مغذی در غذا"
+                  }
+                ],
+                "sha1": "3b364d1a55c2ad8de6b9132fd689f468e19986e8",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "کربوهیدرات، چربی و پروتئین",
@@ -6872,7 +7576,8 @@ window.DanaFarazCourseContent =
             "example": "پروتئین‌های موجود در حبوبات و لبنیات به تأمین مواد لازم برای ساخت و ترمیم بافت‌ها کمک می‌کنند.",
             "question": "کدام گروه غذایی در ساخت و ترمیم بافت‌ها نقش مهمی دارد؟",
             "answer": "پروتئین‌ها.",
-            "answerExplanation": "این مواد در غذاهای گوناگون وجود دارند و هر کدام در بدن وظایف متفاوتی انجام می‌دهند."
+            "answerExplanation": "این مواد در غذاهای گوناگون وجود دارند و هر کدام در بدن وظایف متفاوتی انجام می‌دهند.",
+            "visuals": []
           },
           {
             "title": "ویتامین‌ها، مواد معدنی و آب",
@@ -6880,7 +7585,8 @@ window.DanaFarazCourseContent =
             "example": "آب به انتقال مواد محلول در خون و کمک به تنظیم دمای بدن کمک می‌کند.",
             "question": "آیا ویتامین‌ها منبع اصلی تأمین انرژی غذایی‌اند؟",
             "answer": "خیر؛ نقش اصلی آن‌ها تنظیم فعالیت‌ها و کمک به عملکرد طبیعی بدن است.",
-            "answerExplanation": "ویتامین‌ها و مواد معدنی برای تنظیم فعالیت‌های بدن و عملکرد درست یاخته‌ها لازم‌اند، هرچند مانند کربوهیدرات و چربی منبع اصلی انرژی نیستند."
+            "answerExplanation": "ویتامین‌ها و مواد معدنی برای تنظیم فعالیت‌های بدن و عملکرد درست یاخته‌ها لازم‌اند، هرچند مانند کربوهیدرات و چربی منبع اصلی انرژی نیستند.",
+            "visuals": []
           },
           {
             "title": "تنوع و تعادل غذایی",
@@ -6888,7 +7594,8 @@ window.DanaFarazCourseContent =
             "example": "یک وعدهٔ متنوع می‌تواند از نان یا برنج، یک منبع پروتئینی، سبزی، میوه و آب تشکیل شود.",
             "question": "چرا بهتر است تنها بر یک نوع خوراکی تکیه نکنیم؟",
             "answer": "زیرا گروه‌های غذایی مختلف نقش‌های متفاوتی دارند.",
-            "answerExplanation": "تنوع و تعادل غذایی یعنی دریافت ترکیبی از گروه‌های گوناگون مواد مغذی در طول زمان."
+            "answerExplanation": "تنوع و تعادل غذایی یعنی دریافت ترکیبی از گروه‌های گوناگون مواد مغذی در طول زمان.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6916,7 +7623,8 @@ window.DanaFarazCourseContent =
             "body": "گوارش مکانیکی غذا را به قطعه‌های کوچک‌تر تبدیل و با مواد گوارشی مخلوط می‌کند؛ گوارش شیمیایی با کمک آنزیم‌ها مولکول‌های بزرگ را به مولکول‌های کوچک‌تر می‌شکند. این دو فرایند با هم کار می‌کنند تا مواد مغذی بتوانند از دیوارهٔ دستگاه گوارش عبور کنند. خرد شدن غذا به‌تنهایی به معنای هضم کامل نیست؛ تغییرهای شیمیایی نیز لازم‌اند.",
             "example": "جویدن نان گوارش مکانیکی است؛ اثر آنزیم‌های بزاق بر نشاسته بخشی از گوارش شیمیایی است.",
             "question": "تفاوت اصلی گوارش مکانیکی و شیمیایی چیست؟",
-            "answer": "مکانیکی اندازه و شکل غذا را تغییر می‌دهد؛ شیمیایی مولکول‌های غذایی را به مواد ساده‌تر تبدیل می‌کند."
+            "answer": "مکانیکی اندازه و شکل غذا را تغییر می‌دهد؛ شیمیایی مولکول‌های غذایی را به مواد ساده‌تر تبدیل می‌کند.",
+            "visuals": []
           },
           {
             "title": "دهان، مری و معده",
@@ -6924,7 +7632,8 @@ window.DanaFarazCourseContent =
             "example": "جویدن تکهٔ نان آن را کوچک می‌کند و بزاق با آن مخلوط می‌شود؛ سپس غذا از مری به معده می‌رسد.",
             "question": "وظیفهٔ اصلی مری چیست؟",
             "answer": "انتقال غذا از حلق به معده.",
-            "answerExplanation": "دندان‌ها غذا را خرد می‌کنند و بزاق به نرم شدن غذا و آغاز گوارش برخی مواد کمک می‌کند."
+            "answerExplanation": "دندان‌ها غذا را خرد می‌کنند و بزاق به نرم شدن غذا و آغاز گوارش برخی مواد کمک می‌کند.",
+            "visuals": []
           },
           {
             "title": "رودهٔ باریک و جذب",
@@ -6932,7 +7641,8 @@ window.DanaFarazCourseContent =
             "example": "پس از گوارش، مواد ساده‌شده از دیوارهٔ رودهٔ باریک جذب می‌شوند و به بخش‌های مختلف بدن می‌رسند.",
             "question": "چرا رودهٔ باریک پرزهای فراوان دارد؟",
             "answer": "برای افزایش سطح تماس و کمک به جذب مواد مغذی.",
-            "answerExplanation": "سطح داخلی آن چین‌ها و پرزهایی دارد که سطح تماس را افزایش می‌دهند و عبور مواد به خون یا مسیرهای انتقالی مناسب را آسان می‌کنند."
+            "answerExplanation": "سطح داخلی آن چین‌ها و پرزهایی دارد که سطح تماس را افزایش می‌دهند و عبور مواد به خون یا مسیرهای انتقالی مناسب را آسان می‌کنند.",
+            "visuals": []
           },
           {
             "title": "رودهٔ بزرگ و اندام‌های کمک‌کننده",
@@ -6940,7 +7650,8 @@ window.DanaFarazCourseContent =
             "example": "پس از جذب بخش بزرگی از مواد مغذی در رودهٔ باریک، مواد باقی‌مانده به رودهٔ بزرگ می‌رسند.",
             "question": "کدام اندام مقدار زیادی از آب باقی‌مانده را جذب می‌کند؟",
             "answer": "رودهٔ بزرگ.",
-            "answerExplanation": "در رودهٔ بزرگ، آب بیشتری از مواد باقی‌مانده جذب می‌شود و مواد دفعی برای خروج از بدن آماده می‌شوند."
+            "answerExplanation": "در رودهٔ بزرگ، آب بیشتری از مواد باقی‌مانده جذب می‌شود و مواد دفعی برای خروج از بدن آماده می‌شوند.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -6969,7 +7680,8 @@ window.DanaFarazCourseContent =
             "example": "پس از جذب مواد غذایی در رودهٔ باریک، خون آن‌ها را به اندام‌ها و بافت‌ها منتقل می‌کند.",
             "question": "چرا یاخته‌ها به دستگاه گردش مواد نیاز دارند؟",
             "answer": "برای دریافت مواد لازم و دور شدن مواد زائد.",
-            "answerExplanation": "یاخته‌ها برای فعالیت به مواد مغذی و اکسیژن نیاز دارند و مواد زائد را نیز باید از خود دور کنند."
+            "answerExplanation": "یاخته‌ها برای فعالیت به مواد مغذی و اکسیژن نیاز دارند و مواد زائد را نیز باید از خود دور کنند.",
+            "visuals": []
           },
           {
             "title": "قلب و پمپاژ خون",
@@ -6977,7 +7689,8 @@ window.DanaFarazCourseContent =
             "example": "هنگام فعالیت بدنی، نیاز بافت‌ها به اکسیژن بیشتر می‌شود و ضربان قلب معمولاً افزایش می‌یابد.",
             "question": "وظیفهٔ اصلی قلب در دستگاه گردش مواد چیست؟",
             "answer": "به حرکت درآوردن خون در رگ‌ها.",
-            "answerExplanation": "قلب اندامی ماهیچه‌ای است که با انقباض‌های منظم خون را به حرکت درمی‌آورد."
+            "answerExplanation": "قلب اندامی ماهیچه‌ای است که با انقباض‌های منظم خون را به حرکت درمی‌آورد.",
+            "visuals": []
           },
           {
             "title": "سرخرگ، سیاهرگ و مویرگ",
@@ -6985,7 +7698,8 @@ window.DanaFarazCourseContent =
             "example": "در مویرگ‌های بافتی، اکسیژن و مواد مغذی از خون به سوی یاخته‌ها می‌روند و مواد زائد وارد خون می‌شوند.",
             "question": "کدام رگ‌ها محل اصلی تبادل مواد با بافت‌ها هستند؟",
             "answer": "مویرگ‌ها.",
-            "answerExplanation": "سرخرگ‌ها خون را از قلب دور می‌کنند، سیاهرگ‌ها آن را به قلب بازمی‌گردانند و مویرگ‌ها محل تبادل مواد میان خون و بافت‌ها هستند."
+            "answerExplanation": "سرخرگ‌ها خون را از قلب دور می‌کنند، سیاهرگ‌ها آن را به قلب بازمی‌گردانند و مویرگ‌ها محل تبادل مواد میان خون و بافت‌ها هستند.",
+            "visuals": []
           },
           {
             "title": "اجزای خون و انتقال مواد",
@@ -6993,7 +7707,8 @@ window.DanaFarazCourseContent =
             "example": "هنگام ایجاد زخم، پلاکت‌ها در فرایند انعقاد نقش دارند و به کاهش خون‌ریزی کمک می‌کنند.",
             "question": "کدام جزء خون در دفاع بدن نقش دارد؟",
             "answer": "گلبول‌های سفید.",
-            "answerExplanation": "گلبول‌های سفید در دفاع بدن و پلاکت‌ها در انعقاد خون کمک می‌کنند."
+            "answerExplanation": "گلبول‌های سفید در دفاع بدن و پلاکت‌ها در انعقاد خون کمک می‌کنند.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7022,7 +7737,8 @@ window.DanaFarazCourseContent =
             "example": "هنگام دم، هوا از بینی وارد و پس از عبور از نای به شاخه‌های درون شش می‌رسد.",
             "question": "نای چه نقشی در دستگاه تنفس دارد؟",
             "answer": "هوا را به سوی نایژه‌ها و شش‌ها هدایت می‌کند.",
-            "answerExplanation": "دستگاه تنفس هوا را وارد بدن می‌کند و امکان تبادل گازها را فراهم می‌سازد."
+            "answerExplanation": "دستگاه تنفس هوا را وارد بدن می‌کند و امکان تبادل گازها را فراهم می‌سازد.",
+            "visuals": []
           },
           {
             "title": "تبادل اکسیژن و کربن‌دی‌اکسید",
@@ -7030,7 +7746,8 @@ window.DanaFarazCourseContent =
             "example": "اکسیژن هوای دم وارد مویرگ‌های اطراف کیسه‌های هوایی می‌شود و به کمک خون به بافت‌ها منتقل می‌گردد.",
             "question": "کدام گاز از خون به هوای کیسه‌های هوایی منتقل می‌شود؟",
             "answer": "کربن‌دی‌اکسید.",
-            "answerExplanation": "در کیسه‌های هوایی شش، اکسیژن از هوا به خون و کربن‌دی‌اکسید از خون به هوای شش منتقل می‌شود."
+            "answerExplanation": "در کیسه‌های هوایی شش، اکسیژن از هوا به خون و کربن‌دی‌اکسید از خون به هوای شش منتقل می‌شود.",
+            "visuals": []
           },
           {
             "title": "دستگاه دفع و نقش کلیه‌ها",
@@ -7038,14 +7755,16 @@ window.DanaFarazCourseContent =
             "example": "کلیه‌ها مواد زائد محلول را از خون جدا می‌کنند و در تشکیل ادرار نقش دارند.",
             "question": "ادرار در کدام اندام ذخیره می‌شود؟",
             "answer": "در مثانه.",
-            "answerExplanation": "دستگاه دفع به خارج کردن مواد زائد حاصل از فعالیت یاخته‌ها کمک می‌کند."
+            "answerExplanation": "دستگاه دفع به خارج کردن مواد زائد حاصل از فعالیت یاخته‌ها کمک می‌کند.",
+            "visuals": []
           },
           {
             "title": "همکاری دستگاه‌ها برای نیاز یاخته‌ها",
             "body": "دستگاه تنفس، گردش مواد و دفع با هم همکاری می‌کنند. تنفس اکسیژن را وارد خون می‌کند؛ گردش مواد آن را به یاخته‌ها می‌رساند؛ یاخته‌ها در فعالیت خود مواد زائد تولید می‌کنند و بخشی از این مواد از راه خون به اندام‌های دفعی منتقل می‌شوند. این همکاری به حفظ محیط داخلی بدن کمک می‌کند. برای درک بهتر، مسیر یک ماده مانند اکسیژن را از ورود به بدن تا رسیدن به یاخته دنبال کن.",
             "example": "اکسیژن از کیسه‌های هوایی وارد خون می‌شود، به کمک قلب و رگ‌ها به بافت‌ها می‌رسد و در فعالیت یاخته‌ها مصرف می‌شود.",
             "question": "چرا دستگاه تنفس و گردش مواد به یکدیگر وابسته‌اند؟",
-            "answer": "زیرا تنفس گازها را مبادله می‌کند و خون آن‌ها را میان شش‌ها و بافت‌ها جابه‌جا می‌کند."
+            "answer": "زیرا تنفس گازها را مبادله می‌کند و خون آن‌ها را میان شش‌ها و بافت‌ها جابه‌جا می‌کند.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7092,7 +7811,30 @@ window.DanaFarazCourseContent =
             "example": "در «كَتَبَ»، فتحه روی حروف صدای کوتاه «ـَ» می‌دهد؛ واژه «کَتَبَ» خوانده می‌شود.",
             "question": "کدام نشانه صدای کوتاه «ـِ» را نشان می‌دهد؟",
             "answer": "کسره.",
-            "answerExplanation": "برای خواندن درست، باید حرف را همراه با حرکت کوتاه آن بشناسیم؛"
+            "answerExplanation": "برای خواندن درست، باید حرف را همراه با حرکت کوتاه آن بشناسیم؛",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_arabic_ch01_s02_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_arabic_ch01_s02_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «نام و صدای حروف» از فصل «الحروف العربية — حروف عربی» در کتاب «عربی، زبان قرآن هفتم»",
+                "caption": "نمای تصویری از «Arabic letter Seen with three dots below and three dots above.svg»؛ برای بررسی مفهوم «نام و صدای حروف» در این بخش.",
+                "sourceTitle": "Arabic letter Seen with three dots below and three dots above.svg",
+                "sourceDescription": "Arabic letter Seen with three dots below and three dots above",
+                "credit": "Szczecinolog",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Arabic_letter_Seen_with_three_dots_below_and_three_dots_above.svg",
+                "searchTitleEn": "Arabic Letters — Arabic letters, their names and sounds",
+                "labelsFa": [
+                  {
+                    "en": "Arabic Letters — Arabic letters, their names and sounds",
+                    "fa": "نام و صدای حروف"
+                  }
+                ],
+                "sha1": "501ab6b5ab3d1328b85b3e856d9e0f7fb5c7c3f9",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "شکل نوشتاری حرف در کلمه",
@@ -7107,7 +7849,8 @@ window.DanaFarazCourseContent =
             "body": "روخوانی دقیق یعنی واژه را با ترتیب حروف و حرکت‌های درست بخوانیم، نه اینکه از روی ظاهر کلی حدس بزنیم. بهتر است ابتدا واژه را بخش‌بندی کنیم، حروف را از راست به چپ تشخیص دهیم و سپس پیوسته بخوانیم. خواندن آهسته و درست، پایهٔ فهم متن و ترجمهٔ دقیق در درس‌های بعدی است.",
             "example": "برای خواندن واژهٔ «مَدْرَسَة»، ابتدا حروف و حرکت‌ها را جداگانه تشخیص بده و سپس آن را پیوسته بخوان.",
             "question": "چرا روخوانی درست پیش از ترجمه اهمیت دارد؟",
-            "answer": "زیرا اگر واژه یا حرکت آن اشتباه خوانده شود، معنی جمله نیز ممکن است نادرست فهمیده شود."
+            "answer": "زیرا اگر واژه یا حرکت آن اشتباه خوانده شود، معنی جمله نیز ممکن است نادرست فهمیده شود.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7135,7 +7878,8 @@ window.DanaFarazCourseContent =
             "example": "«كِتابٌ» یعنی کتاب، «قَلَمٌ» یعنی قلم و «حَقيبَةٌ» یعنی کیف.",
             "question": "واژهٔ «قَلَم» در فارسی چه معنایی دارد؟",
             "answer": "قلم.",
-            "answerExplanation": "واژگان محیط کلاس شامل نام افراد و وسایلی مانند کتاب، دفتر، قلم، کیف و کلاس است."
+            "answerExplanation": "واژگان محیط کلاس شامل نام افراد و وسایلی مانند کتاب، دفتر، قلم، کیف و کلاس است.",
+            "visuals": []
           },
           {
             "title": "سلام و احوال‌پرسی",
@@ -7143,7 +7887,8 @@ window.DanaFarazCourseContent =
             "example": "«السَّلامُ عَلَيْكُم» یعنی سلام بر شما؛ پاسخ رایج: «وَعَلَيْكُمُ السَّلام».",
             "question": "پاسخ معمول به «السَّلامُ عَلَيْكُم» چیست؟",
             "answer": "«وَعَلَيْكُمُ السَّلام».",
-            "answerExplanation": "در آغاز گفت‌وگو، عبارت‌های سلام و احوال‌پرسی به کار می‌روند."
+            "answerExplanation": "در آغاز گفت‌وگو، عبارت‌های سلام و احوال‌پرسی به کار می‌روند.",
+            "visuals": []
           },
           {
             "title": "عبارت‌های خوشامدگویی",
@@ -7151,7 +7896,8 @@ window.DanaFarazCourseContent =
             "example": "معلم وارد کلاس می‌شود و دانش‌آموزان می‌گویند: «أَهْلاً بِكَ يا أُستاذُ»؛ یعنی استاد، خوش آمدید.",
             "question": "عبارت «أَهْلاً وَسَهْلاً» در گفت‌وگو چه نقشی دارد؟",
             "answer": "برای خوشامدگویی.",
-            "answerExplanation": "برای خوشامدگویی از عبارت‌هایی مانند «أَهْلاً وَسَهْلاً» استفاده می‌شود."
+            "answerExplanation": "برای خوشامدگویی از عبارت‌هایی مانند «أَهْلاً وَسَهْلاً» استفاده می‌شود.",
+            "visuals": []
           },
           {
             "title": "اسم‌های اشاره و واژه‌های پرسشی ساده",
@@ -7159,7 +7905,8 @@ window.DanaFarazCourseContent =
             "example": "«هذا كتابٌ» یعنی این یک کتاب است؛ «هذه حقيبةٌ» یعنی این یک کیف است.",
             "question": "برای اشاره به «حقيبة» از «هذا» استفاده می‌کنیم یا «هذه»؟",
             "answer": "«هذه»، زیرا اسم در این نمونه مؤنث است.",
-            "answerExplanation": "در سطح این درس، «هذا» برای اشاره به اسم مفرد مذکر و «هذه» برای اسم مفرد مؤنث آموزش داده می‌شود."
+            "answerExplanation": "در سطح این درس، «هذا» برای اشاره به اسم مفرد مذکر و «هذه» برای اسم مفرد مؤنث آموزش داده می‌شود.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7187,7 +7934,8 @@ window.DanaFarazCourseContent =
             "example": "«لِماذا نَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ؟» یعنی چرا زبان عربی را یاد می‌گیریم؟",
             "question": "موضوع اصلی گفت‌وگوی این درس چیست؟",
             "answer": "دربارهٔ اهمیت و دلیل یادگیری زبان عربی.",
-            "answerExplanation": "متن «اللُّغَةُ الْجَميلَة» در قالب گفت‌وگو دربارهٔ دلیل یادگیری زبان عربی است."
+            "answerExplanation": "متن «اللُّغَةُ الْجَميلَة» در قالب گفت‌وگو دربارهٔ دلیل یادگیری زبان عربی است.",
+            "visuals": []
           },
           {
             "title": "واژگان و عبارت‌های متن",
@@ -7195,7 +7943,8 @@ window.DanaFarazCourseContent =
             "example": "«لِفَهْمِ الْقُرآنِ» یعنی برای فهمیدن قرآن؛ «لِلتَّكَلُّمِ» یعنی برای سخن گفتن.",
             "question": "در عبارت «لِفَهْمِ الْقُرآن»، منظور از «لِفَهْم» چیست؟",
             "answer": "برای فهمیدن.",
-            "answerExplanation": "برای نمونه «لِفَهْم» به معنی برای فهمیدن و «لِلتَّكَلُّم» به معنی برای سخن گفتن است."
+            "answerExplanation": "برای نمونه «لِفَهْم» به معنی برای فهمیدن و «لِلتَّكَلُّم» به معنی برای سخن گفتن است.",
+            "visuals": []
           },
           {
             "title": "درک مفهوم جمله از قرینه‌ها",
@@ -7203,7 +7952,8 @@ window.DanaFarazCourseContent =
             "example": "اگر در متن واژه‌های «کتاب»، «خواندن» و «دانش» دیده شوند، احتمالاً موضوع جمله به یادگیری مربوط است.",
             "question": "اگر معنای یک واژه را نمی‌دانیم، چه چیزهایی می‌توانند به ما کمک کنند؟",
             "answer": "موضوع متن و واژه‌ها و جمله‌های پیرامون آن.",
-            "answerExplanation": "موضوع گفت‌وگو، واژه‌های قبل و بعد و نوع پاسخ می‌توانند معنی یک کلمهٔ ناآشنا را روشن کنند."
+            "answerExplanation": "موضوع گفت‌وگو، واژه‌های قبل و بعد و نوع پاسخ می‌توانند معنی یک کلمهٔ ناآشنا را روشن کنند.",
+            "visuals": []
           },
           {
             "title": "روخوانی و ترجمهٔ عبارت‌های کوتاه",
@@ -7211,7 +7961,8 @@ window.DanaFarazCourseContent =
             "example": "«اللُّغَةُ الْعَرَبِيَّةُ سَهْلَةٌ وَجَميلَةٌ» را می‌توان «زبان عربی آسان و زیباست» ترجمه کرد.",
             "question": "هدف از ترجمهٔ روان چیست؟",
             "answer": "انتقال درست مفهوم جمله به فارسی طبیعی، نه ترجمهٔ واژه‌به‌واژه.",
-            "answerExplanation": "ترجمهٔ روان یعنی معنی جمله را به فارسی طبیعی منتقل کنیم، نه اینکه ترتیب واژه‌های عربی را بدون توجه به ساختار فارسی جابه‌جا کنیم."
+            "answerExplanation": "ترجمهٔ روان یعنی معنی جمله را به فارسی طبیعی منتقل کنیم، نه اینکه ترتیب واژه‌های عربی را بدون توجه به ساختار فارسی جابه‌جا کنیم.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7239,7 +7990,8 @@ window.DanaFarazCourseContent =
             "example": "اگر داستان از ارزش آموختن سخن بگوید، عبارت‌های مربوط به علم و دانش قرینه‌ای برای فهم متن هستند.",
             "question": "پیش از ترجمهٔ جزئیات داستان، چه کاری کمک‌کننده است؟",
             "answer": "تشخیص موضوع کلی و شخصیت‌های متن.",
-            "answerExplanation": "هنگام خواندن داستان، ابتدا شخصیت‌ها و موضوع اصلی را مشخص کن و سپس ببین جمله‌های حکمت‌آمیز چه پیامی دارند."
+            "answerExplanation": "هنگام خواندن داستان، ابتدا شخصیت‌ها و موضوع اصلی را مشخص کن و سپس ببین جمله‌های حکمت‌آمیز چه پیامی دارند.",
+            "visuals": []
           },
           {
             "title": "فهم داستان کوتاه",
@@ -7291,7 +8043,8 @@ window.DanaFarazCourseContent =
             "example": "«طالِبانِ» یعنی دو دانش‌آموز پسر؛ «طالِبَتانِ» یعنی دو دانش‌آموز دختر.",
             "question": "مثنی به چند مورد اشاره می‌کند؟",
             "answer": "به دو مورد.",
-            "answerExplanation": "مثنی در عربی برای اشاره به دقیقاً دو شخص یا دو چیز به کار می‌رود."
+            "answerExplanation": "مثنی در عربی برای اشاره به دقیقاً دو شخص یا دو چیز به کار می‌رود.",
+            "visuals": []
           },
           {
             "title": "اشاره به دو شخص یا دو چیز",
@@ -7299,7 +8052,8 @@ window.DanaFarazCourseContent =
             "example": "«هذانِ طالِبانِ» یعنی این دو دانش‌آموز پسر؛ «هاتانِ طالِبَتانِ» یعنی این دو دانش‌آموز دختر.",
             "question": "برای اشاره به دو دانش‌آموز دختر نزدیک کدام شکل مناسب است؟",
             "answer": "«هاتانِ».",
-            "answerExplanation": "برای دو مورد مذکر نزدیک، «هذان» و برای دو مورد مؤنث نزدیک، «هاتان» به کار می‌رود."
+            "answerExplanation": "برای دو مورد مذکر نزدیک، «هذان» و برای دو مورد مؤنث نزدیک، «هاتان» به کار می‌رود.",
+            "visuals": []
           },
           {
             "title": "اسم اشارهٔ مثنی",
@@ -7307,7 +8061,8 @@ window.DanaFarazCourseContent =
             "example": "«هذان» برای دو مورد مذکر و «هاتان» برای دو مورد مؤنث به کار می‌رود.",
             "question": "در تشخیص اسم اشارهٔ مثنی، چه دو ویژگی مهم‌اند؟",
             "answer": "شمار (دو مورد بودن) و جنس دستوری (مذکر یا مؤنث).",
-            "answerExplanation": "برای انتخاب اسم اشاره، جنس و شمار اسم را هم‌زمان بررسی کن."
+            "answerExplanation": "برای انتخاب اسم اشاره، جنس و شمار اسم را هم‌زمان بررسی کن.",
+            "visuals": []
           },
           {
             "title": "هماهنگی اشاره با جنس و شمار",
@@ -7315,7 +8070,8 @@ window.DanaFarazCourseContent =
             "example": "«هاتانِ شَجَرَتانِ» یعنی این دو درخت؛ اسم اشاره با اسم مؤنث مثنی هماهنگ است.",
             "question": "چرا ترجمهٔ کلمهٔ «هاتان» بدون دیدن جمله همیشه کافی نیست؟",
             "answer": "چون باید بدانیم در جمله به کدام دو مورد اشاره می‌کند.",
-            "answerExplanation": "در ترجمه، اسم اشارهٔ مثنی را با توجه به جمله به «این دو» برمی‌گردانیم."
+            "answerExplanation": "در ترجمه، اسم اشارهٔ مثنی را با توجه به جمله به «این دو» برمی‌گردانیم.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7351,7 +8107,8 @@ window.DanaFarazCourseContent =
             "example": "«طالب» مفرد، «طالبان» مثنی و «طلاب» جمع است.",
             "question": "«طالبان» چند نفر را نشان می‌دهد؟",
             "answer": "دو نفر؛ این واژه مثنی است.",
-            "answerExplanation": "برای تشخیص مفرد، مثنی و جمع، به شکل اسم و قرینه‌های جمله توجه کن."
+            "answerExplanation": "برای تشخیص مفرد، مثنی و جمع، به شکل اسم و قرینه‌های جمله توجه کن.",
+            "visuals": []
           },
           {
             "title": "خواندن جمله‌های حکمت‌آمیز",
@@ -7359,7 +8116,8 @@ window.DanaFarazCourseContent =
             "example": "در «هؤلاءِ أَولادٌ»، واژهٔ «هؤلاء» به گروهی از پسران اشاره می‌کند.",
             "question": "برای تشخیص مرجع اسم اشاره، به چه چیزی توجه می‌کنیم؟",
             "answer": "به اسم‌های مرتبط و معنی کل جمله.",
-            "answerExplanation": "عبارت‌های حکمت‌آمیز این درس برای تمرین خواندن و تشخیص اسم اشارهٔ جمع به کار می‌روند."
+            "answerExplanation": "عبارت‌های حکمت‌آمیز این درس برای تمرین خواندن و تشخیص اسم اشارهٔ جمع به کار می‌روند.",
+            "visuals": []
           },
           {
             "title": "تطبیق اسم اشاره با مرجع",
@@ -7367,7 +8125,8 @@ window.DanaFarazCourseContent =
             "example": "«هؤلاءِ بَناتٌ» یعنی این‌ها دختران‌اند.",
             "question": "چرا باید اسم اشاره را همراه با اسم مورد اشاره بخوانیم؟",
             "answer": "تا مرجع آن و شمار و جنس دستوری را درست تشخیص بدهیم.",
-            "answerExplanation": "در پرسش‌های مربوط به جمع، تفاوت شکل اشاره با ترجمهٔ فارسی را به خاطر بسپار."
+            "answerExplanation": "در پرسش‌های مربوط به جمع، تفاوت شکل اشاره با ترجمهٔ فارسی را به خاطر بسپار.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7395,7 +8154,8 @@ window.DanaFarazCourseContent =
             "example": "«هل أنتَ طالِبٌ؟» یعنی آیا تو دانش‌آموزی؟ پاسخ می‌تواند «نَعَم» یا «لا» باشد.",
             "question": "«هل» معمولاً چه نوع پاسخی می‌خواهد؟",
             "answer": "پاسخ مثبت یا منفی؛ بله یا خیر.",
-            "answerExplanation": "«هل» و همزهٔ استفهام «أَ» برای ساختن پرسش‌هایی به کار می‌روند که معمولاً پاسخ بله یا خیر می‌خواهند."
+            "answerExplanation": "«هل» و همزهٔ استفهام «أَ» برای ساختن پرسش‌هایی به کار می‌روند که معمولاً پاسخ بله یا خیر می‌خواهند.",
+            "visuals": []
           },
           {
             "title": "کاربرد «هل»",
@@ -7403,7 +8163,8 @@ window.DanaFarazCourseContent =
             "example": "«هل اللُّغَةُ العَرَبِيَّةُ سَهْلَةٌ؟» یعنی آیا زبان عربی آسان است؟",
             "question": "در جملهٔ «هل هذا كتاب؟» کدام واژه نشانهٔ پرسش است؟",
             "answer": "«هل».",
-            "answerExplanation": "پس از آن معمولاً جمله‌ای می‌آید که دربارهٔ درست یا نادرست بودن یک موضوع سؤال می‌کند."
+            "answerExplanation": "پس از آن معمولاً جمله‌ای می‌آید که دربارهٔ درست یا نادرست بودن یک موضوع سؤال می‌کند.",
+            "visuals": []
           },
           {
             "title": "کاربرد همزهٔ استفهام «أَ»",
@@ -7419,7 +8180,8 @@ window.DanaFarazCourseContent =
             "example": "پرسش «هل أنتَ معلّم؟» می‌تواند با «نعم» یا «لا» پاسخ داده شود.",
             "question": "اگر پاسخ منفی باشد، کدام واژهٔ کوتاه را می‌توان به کار برد؟",
             "answer": "«لا».",
-            "answerExplanation": "اگر پرسش دربارهٔ شخص یا شیء خاصی باشد، پاسخ باید با همان موضوع ارتباط داشته باشد."
+            "answerExplanation": "اگر پرسش دربارهٔ شخص یا شیء خاصی باشد، پاسخ باید با همان موضوع ارتباط داشته باشد.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7447,7 +8209,8 @@ window.DanaFarazCourseContent =
             "example": "«مَن هذا؟» یعنی این کیست؟",
             "question": "«مَن» دربارهٔ چه چیزی سؤال می‌کند؟",
             "answer": "دربارهٔ شخص یا هویت فرد.",
-            "answerExplanation": "وقتی این کلمه را می‌بینی، باید منتظر پاسخی باشی که نام، هویت یا نقش یک فرد را مشخص کند."
+            "answerExplanation": "وقتی این کلمه را می‌بینی، باید منتظر پاسخی باشی که نام، هویت یا نقش یک فرد را مشخص کند.",
+            "visuals": []
           },
           {
             "title": "واژهٔ پرسشی «مَن»",
@@ -7455,7 +8218,8 @@ window.DanaFarazCourseContent =
             "example": "«مَن هذا؟» — «هذا مُعَلِّمٌ»؛ یعنی این یک معلم است.",
             "question": "اگر سؤال با «مَن» آغاز شود، آیا پاسخ نام یک مکان مناسب است؟",
             "answer": "معمولاً خیر؛ پاسخ باید شخص یا نقش او را مشخص کند.",
-            "answerExplanation": "برای پاسخ به «مَن»، معمولاً نام یا نقش شخص را بیان می‌کنیم."
+            "answerExplanation": "برای پاسخ به «مَن»، معمولاً نام یا نقش شخص را بیان می‌کنیم.",
+            "visuals": []
           },
           {
             "title": "پرسش دربارهٔ شخص",
@@ -7463,7 +8227,8 @@ window.DanaFarazCourseContent =
             "example": "«مَن في الصَّفّ؟» یعنی چه کسی در کلاس است؟ پاسخ باید یک شخص یا گروهی از افراد را معرفی کند.",
             "question": "تفاوت کوتاه «مَن» و «ما» چیست؟",
             "answer": "«مَن» دربارهٔ شخص و «ما» دربارهٔ چیز یا مفهوم می‌پرسد.",
-            "answerExplanation": "اولی معمولاً دربارهٔ شخص و دومی دربارهٔ چیز یا مفهوم می‌پرسد."
+            "answerExplanation": "اولی معمولاً دربارهٔ شخص و دومی دربارهٔ چیز یا مفهوم می‌پرسد.",
+            "visuals": []
           },
           {
             "title": "تشخیص پاسخ مربوط به انسان",
@@ -7471,7 +8236,8 @@ window.DanaFarazCourseContent =
             "example": "«مَن هذا الرَّجُل؟» یعنی این مرد کیست؟",
             "question": "ترجمهٔ طبیعی «مَن هذا؟» چیست؟",
             "answer": "این کیست؟",
-            "answerExplanation": "ترجمهٔ روان پرسش «مَن» در فارسی ممکن است به صورت «چه کسی؟» یا «کی؟» باشد."
+            "answerExplanation": "ترجمهٔ روان پرسش «مَن» در فارسی ممکن است به صورت «چه کسی؟» یا «کی؟» باشد.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7499,7 +8265,8 @@ window.DanaFarazCourseContent =
             "example": "«ما هذا؟» یعنی این چیست؟",
             "question": "«ما» معمولاً دربارهٔ شخص می‌پرسد یا چیز؟",
             "answer": "دربارهٔ چیز، موضوع یا مفهوم.",
-            "answerExplanation": "«ما» برای پرسیدن دربارهٔ چیز، موضوع یا مفهوم به کار می‌رود."
+            "answerExplanation": "«ما» برای پرسیدن دربارهٔ چیز، موضوع یا مفهوم به کار می‌رود.",
+            "visuals": []
           },
           {
             "title": "واژهٔ پرسشی «ما»",
@@ -7507,7 +8274,8 @@ window.DanaFarazCourseContent =
             "example": "«ما هذا؟» — «هذا كتابٌ»؛ یعنی این کتاب است.",
             "question": "اگر پرسش دربارهٔ یک وسیله باشد، کدام نوع پاسخ مناسب‌تر است؟",
             "answer": "نام یا توضیح همان وسیله.",
-            "answerExplanation": "پاسخ به «ما» نام یا توضیح همان چیزی است که درباره‌اش سؤال شده."
+            "answerExplanation": "پاسخ به «ما» نام یا توضیح همان چیزی است که درباره‌اش سؤال شده.",
+            "visuals": []
           },
           {
             "title": "پرسش دربارهٔ چیز یا مفهوم",
@@ -7515,7 +8283,8 @@ window.DanaFarazCourseContent =
             "example": "«مَن هذا؟» برای پرسیدن دربارهٔ شخص و «ما هذا؟» برای پرسیدن دربارهٔ شیء به کار می‌رود.",
             "question": "برای پرسیدن «این چیست؟» کدام واژهٔ پرسشی مناسب است؟",
             "answer": "«ما».",
-            "answerExplanation": "«ما» و «مَن» از نظر معنا نزدیک به هم نیستند، هرچند هر دو پرسشی‌اند."
+            "answerExplanation": "«ما» و «مَن» از نظر معنا نزدیک به هم نیستند، هرچند هر دو پرسشی‌اند.",
+            "visuals": []
           },
           {
             "title": "قرینه برای پاسخ",
@@ -7523,7 +8292,8 @@ window.DanaFarazCourseContent =
             "example": "«ما اسمُكَ؟» یعنی نام تو چیست؟",
             "question": "چرا یک واژهٔ پرسشی ممکن است در فارسی به دو شکل ترجمه شود؟",
             "answer": "زیرا ساختار جمله و نوع پاسخ در انتخاب ترجمهٔ طبیعی اثر دارد.",
-            "answerExplanation": "در ترجمهٔ «ما»، گاهی «چه؟» و گاهی «چیست؟» طبیعی‌تر است."
+            "answerExplanation": "در ترجمهٔ «ما»، گاهی «چه؟» و گاهی «چیست؟» طبیعی‌تر است.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7551,7 +8321,8 @@ window.DanaFarazCourseContent =
             "example": "«أينَ الكتابُ؟» یعنی کتاب کجاست؟",
             "question": "«أين» دربارهٔ چه چیزی سؤال می‌کند؟",
             "answer": "دربارهٔ مکان یا محل قرار گرفتن.",
-            "answerExplanation": "با دیدن آن باید در جمله یا پاسخ دنبال محل قرار گرفتن شخص یا چیز بگردیم."
+            "answerExplanation": "با دیدن آن باید در جمله یا پاسخ دنبال محل قرار گرفتن شخص یا چیز بگردیم.",
+            "visuals": []
           },
           {
             "title": "واژهٔ پرسشی «أين»",
@@ -7559,7 +8330,8 @@ window.DanaFarazCourseContent =
             "example": "«الكتابُ في الصَّفّ» یعنی کتاب در کلاس است.",
             "question": "در عبارت «في البيت»، واژهٔ «في» چه معنایی دارد؟",
             "answer": "در.",
-            "answerExplanation": "در پاسخ به پرسش مکان، معمولاً نام مکان یا عبارت مکانی می‌آید."
+            "answerExplanation": "در پاسخ به پرسش مکان، معمولاً نام مکان یا عبارت مکانی می‌آید.",
+            "visuals": []
           },
           {
             "title": "پرسش دربارهٔ مکان",
@@ -7567,7 +8339,8 @@ window.DanaFarazCourseContent =
             "example": "«أينَ المُعَلِّم؟» — «المُعَلِّمُ في الصَّفّ»؛ پاسخ محل معلم را نشان می‌دهد.",
             "question": "اگر سؤال با «أين» آغاز شود، پاسخ معمولاً باید چه چیزی را نشان دهد؟",
             "answer": "مکان.",
-            "answerExplanation": "برای تشخیص پاسخ مناسب، پاسخ مکانی را از پاسخ مربوط به شخص یا شیء جدا کن."
+            "answerExplanation": "برای تشخیص پاسخ مناسب، پاسخ مکانی را از پاسخ مربوط به شخص یا شیء جدا کن.",
+            "visuals": []
           },
           {
             "title": "تشخیص مکان در پاسخ",
@@ -7575,7 +8348,8 @@ window.DanaFarazCourseContent =
             "example": "«أينَ مَدرَسَتُكَ؟» یعنی مدرسه‌ات کجاست؟",
             "question": "ترجمهٔ طبیعی «أينَ» در یک پرسش مکانی چیست؟",
             "answer": "کجا؟",
-            "answerExplanation": "در ترجمهٔ روان، «أين» معمولاً به صورت «کجا» برگردانده می‌شود."
+            "answerExplanation": "در ترجمهٔ روان، «أين» معمولاً به صورت «کجا» برگردانده می‌شود.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7603,7 +8377,8 @@ window.DanaFarazCourseContent =
             "example": "«كم كتاباً؟» یعنی چند کتاب؟",
             "question": "«كم» دربارهٔ چه چیزی سؤال می‌کند؟",
             "answer": "دربارهٔ تعداد یا مقدار.",
-            "answerExplanation": "وقتی این واژه را می‌بینی، باید در پاسخ دنبال عدد یا عبارتی باشی که مقدار را مشخص کند."
+            "answerExplanation": "وقتی این واژه را می‌بینی، باید در پاسخ دنبال عدد یا عبارتی باشی که مقدار را مشخص کند.",
+            "visuals": []
           },
           {
             "title": "عددهای اصلی یک تا دوازده",
@@ -7611,7 +8386,8 @@ window.DanaFarazCourseContent =
             "example": "«واحِد» یعنی یک، «اِثنان» یعنی دو و «ثَلاثَة» یعنی سه.",
             "question": "عدد «ثَلاثَة» چه معنایی دارد؟",
             "answer": "سه.",
-            "answerExplanation": "عددهای یک تا دوازده در متن و مکالمه برای بیان تعداد به کار می‌روند."
+            "answerExplanation": "عددهای یک تا دوازده در متن و مکالمه برای بیان تعداد به کار می‌روند.",
+            "visuals": []
           },
           {
             "title": "درک تعداد در عبارت",
@@ -7619,7 +8395,8 @@ window.DanaFarazCourseContent =
             "example": "اگر پرسیده شود «كم تلميذاً؟» باید تعداد دانش‌آموزان را بیان کنیم، نه تعداد کتاب‌ها را.",
             "question": "چرا هنگام پاسخ به «كم» باید به اسم پس از آن توجه کنیم؟",
             "answer": "تا بدانیم چه چیزی شمرده می‌شود.",
-            "answerExplanation": "ممکن است متن چند عدد داشته باشد، اما فقط یکی به پرسش مربوط باشد."
+            "answerExplanation": "ممکن است متن چند عدد داشته باشد، اما فقط یکی به پرسش مربوط باشد.",
+            "visuals": []
           },
           {
             "title": "خواندن عدد در متن",
@@ -7627,7 +8404,8 @@ window.DanaFarazCourseContent =
             "example": "«كم كتاباً؟» پاسخ عددی می‌خواهد؛ «أين الكتاب؟» محل کتاب را می‌پرسد.",
             "question": "کدام واژه پرسش تعداد است: «كم» یا «أين»؟",
             "answer": "«كم».",
-            "answerExplanation": "هنگام حل تمرین، نخست نوع اطلاعات موردنیاز را تعیین کن: عدد، مکان، شخص یا چیز."
+            "answerExplanation": "هنگام حل تمرین، نخست نوع اطلاعات موردنیاز را تعیین کن: عدد، مکان، شخص یا چیز.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7663,7 +8441,8 @@ window.DanaFarazCourseContent =
             "example": "برای پرسش «ما اسمُكَ؟» پاسخ مناسب نام شخص است، نه نام یک مکان.",
             "question": "پاسخ مناسب به پرسش «ما اسمُكَ؟» چه اطلاعاتی می‌دهد؟",
             "answer": "نام مخاطب.",
-            "answerExplanation": "پرسش و پاسخ کوتاه باید از نظر معنا با هم هماهنگ باشند."
+            "answerExplanation": "پرسش و پاسخ کوتاه باید از نظر معنا با هم هماهنگ باشند.",
+            "visuals": []
           },
           {
             "title": "واژگان کاربردی",
@@ -7767,7 +8546,8 @@ window.DanaFarazCourseContent =
             "example": "«ذَهَبَتْ» یعنی او رفت (مؤنث).",
             "question": "در ترجمهٔ فارسی چرا ممکن است تفاوت مذکر و مؤنث دیده نشود؟",
             "answer": "زیرا ضمیر «او» در فارسی برای هر دو جنس به کار می‌رود.",
-            "answerExplanation": "در سوم‌شخص مفرد مؤنث، شکل فعل ماضی می‌تواند با پایان متفاوتی بیاید."
+            "answerExplanation": "در سوم‌شخص مفرد مؤنث، شکل فعل ماضی می‌تواند با پایان متفاوتی بیاید.",
+            "visuals": []
           },
           {
             "title": "خواندن جمله در متن",
@@ -7775,7 +8555,8 @@ window.DanaFarazCourseContent =
             "example": "در یک داستان که شخصیت اصلی «مریم» است، فعل سوم‌شخص مؤنث می‌تواند به او برگردد.",
             "question": "اگر فاعل در جمله نیامده باشد، چه چیزی در تشخیص او کمک می‌کند؟",
             "answer": "پایان فعل و قرینه‌های متن.",
-            "answerExplanation": "برای پیدا کردن فاعل پنهان، از پایان فعل و جمله‌های قبل و بعد کمک بگیر."
+            "answerExplanation": "برای پیدا کردن فاعل پنهان، از پایان فعل و جمله‌های قبل و بعد کمک بگیر.",
+            "visuals": []
           },
           {
             "title": "ترجمه با قرینه‌ها",
@@ -7783,7 +8564,8 @@ window.DanaFarazCourseContent =
             "example": "در جملهٔ «ذَهَبَ أَحْمَدُ إِلَى الْمَدْرَسَةِ»، فاعل «أحمد» است و فعل «ذهب» یعنی رفت.",
             "question": "هدف اصلی آموزش فعل ماضی در این کتاب چیست؟",
             "answer": "شناخت و ترجمهٔ فعل درون جمله، با کمک قرینه‌ها.",
-            "answerExplanation": "در این کتاب، قرار نیست دانش‌آموز همهٔ صورت‌های فعل را بسازد یا صرف کند؛"
+            "answerExplanation": "در این کتاب، قرار نیست دانش‌آموز همهٔ صورت‌های فعل را بسازد یا صرف کند؛",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7923,7 +8705,8 @@ window.DanaFarazCourseContent =
             "example": "«كَتَبوا» یعنی آن‌ها نوشتند.",
             "question": "برای تشخیص سوم‌شخص جمع به چه نشانه‌ای توجه می‌کنیم؟",
             "answer": "به شکل فعل و پایان آن، همراه با قرینه‌های جمله.",
-            "answerExplanation": "در سوم‌شخص جمع، فاعل گروهی از افراد است که گوینده دربارهٔ آن‌ها صحبت می‌کند."
+            "answerExplanation": "در سوم‌شخص جمع، فاعل گروهی از افراد است که گوینده دربارهٔ آن‌ها صحبت می‌کند.",
+            "visuals": []
           },
           {
             "title": "تشخیص فاعل جمع",
@@ -7931,7 +8714,8 @@ window.DanaFarazCourseContent =
             "example": "در جملهٔ «هؤلاءِ الأَولادُ شَرِبوا ماءً»، «هؤلاء» به جمع اشاره می‌کند و «شربوا» یعنی آن‌ها نوشیدند.",
             "question": "در این نمونه، کدام واژه اسم اشاره و کدام فعل است؟",
             "answer": "«هؤلاء» اسم اشاره و «شربوا» فعل ماضی سوم‌شخص جمع است.",
-            "answerExplanation": "داستان و گفت‌وگوی پایانی فرصتی است تا چند ساختار را با هم تشخیص دهیم: اسم اشاره، کلمات پرسشی، ضمیر و فعل ماضی."
+            "answerExplanation": "داستان و گفت‌وگوی پایانی فرصتی است تا چند ساختار را با هم تشخیص دهیم: اسم اشاره، کلمات پرسشی، ضمیر و فعل ماضی.",
+            "visuals": []
           },
           {
             "title": "مرور ضمیرها و فعل ماضی",
@@ -7939,7 +8723,8 @@ window.DanaFarazCourseContent =
             "example": "«شربوا» به تنهایی یعنی آن‌ها نوشیدند؛ در جملهٔ کامل می‌توان فهمید چه کسانی و چه چیزی را نوشیدند.",
             "question": "چرا معنی فعل را درون جمله بررسی می‌کنیم؟",
             "answer": "زیرا جمله قرینه‌هایی دربارهٔ فاعل، زمان و موضوع فعل می‌دهد.",
-            "answerExplanation": "اگر معنی فعل بیرون از متن مبهم باشد، قرینه‌های جمله می‌توانند فاعل و مفهوم را روشن کنند."
+            "answerExplanation": "اگر معنی فعل بیرون از متن مبهم باشد، قرینه‌های جمله می‌توانند فاعل و مفهوم را روشن کنند.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -7983,7 +8768,8 @@ window.DanaFarazCourseContent =
             "example": "«أينَ؟» مکان را می‌پرسد؛ «كم؟» تعداد را می‌پرسد.",
             "question": "کدام واژه برای پرسیدن مکان به کار می‌رود؟",
             "answer": "«أين».",
-            "answerExplanation": "«مَن» دربارهٔ شخص، «ما» دربارهٔ چیز یا مفهوم، «أين» دربارهٔ مکان و «كم» دربارهٔ تعداد می‌پرسند."
+            "answerExplanation": "«مَن» دربارهٔ شخص، «ما» دربارهٔ چیز یا مفهوم، «أين» دربارهٔ مکان و «كم» دربارهٔ تعداد می‌پرسند.",
+            "visuals": []
           },
           {
             "title": "تشخیص فعل ماضی در جمله",
@@ -7991,7 +8777,8 @@ window.DanaFarazCourseContent =
             "example": "«ذَهَبْنا» یعنی ما رفتیم؛ «ذَهَبوا» یعنی آن‌ها رفتند.",
             "question": "تفاوت این دو فعل چیست؟",
             "answer": "اولی اول‌شخص جمع و دومی سوم‌شخص جمع است.",
-            "answerExplanation": "برای تشخیص فعل ماضی در متن، ابتدا فعل را پیدا کن و سپس شخص و تعداد فاعل را از شکل آن و قرینه‌های جمله مشخص کن."
+            "answerExplanation": "برای تشخیص فعل ماضی در متن، ابتدا فعل را پیدا کن و سپس شخص و تعداد فاعل را از شکل آن و قرینه‌های جمله مشخص کن.",
+            "visuals": []
           }
         ],
         "isSupplementary": true,
@@ -8028,14 +8815,16 @@ window.DanaFarazCourseContent =
             "example": "مجموعهٔ عددهای زوج کوچک‌تر از ۱۰ برابر {۲، ۴، ۶، ۸} است.",
             "question": "چرا عبارت «مجموعهٔ دانش‌آموزان باهوش» برای تعریف یک مجموعه دقیق نیست؟",
             "answer": "زیرا معیار عضویت روشن و قابل اندازه‌گیری ندارد و ممکن است افراد دربارهٔ عضو بودن اختلاف نظر داشته باشند.",
-            "title": "معرفی مجموعه"
+            "title": "معرفی مجموعه",
+            "visuals": []
           },
           {
             "body": "دو مجموعه زمانی برابرند که دقیقاً اعضای یکسانی داشته باشند؛ حتی اگر ترتیب نوشتن اعضا متفاوت باشد. می‌توان مجموعه را با فهرست اعضا، بیان یک ویژگی مشترک یا نمودار ون نمایش داد. زیرمجموعه بودن یعنی هر عضو یک مجموعه در مجموعهٔ دیگر نیز وجود داشته باشد. برای بررسی برابری، باید همهٔ اعضا را مقایسه کنیم، نه فقط چند عضو را.",
             "example": "{۱، ۲، ۳} و {۳، ۲، ۱} برابرند؛ اما {۱، ۲} زیرمجموعهٔ {۱، ۲، ۳} است.",
             "question": "آیا {۲، ۴، ۶} و {۲، ۴، ۴، ۶} برابرند؟ چرا؟",
             "answer": "بله؛ تکرار یک عضو در مجموعه، عضو تازه‌ای ایجاد نمی‌کند و هر دو مجموعه اعضای یکسان دارند.",
-            "title": "مجموعه‌های برابر و نمایش مجموعه‌ها"
+            "title": "مجموعه‌های برابر و نمایش مجموعه‌ها",
+            "visuals": []
           },
           {
             "body": "اجتماع دو مجموعه شامل همهٔ اعضایی است که دست‌کم در یکی از آن دو قرار دارند. اشتراک فقط اعضای مشترک را نگه می‌دارد و تفاضل A و B اعضای A را نشان می‌دهد که در B نیستند. نمودار ون این رابطه‌ها را با ناحیه‌های هم‌پوشان نمایش می‌دهد. هنگام حل سؤال، نخست مشخص کن واژهٔ «یا»، «و» یا «به‌جز» کدام عمل را می‌طلبد.",
@@ -8043,7 +8832,8 @@ window.DanaFarazCourseContent =
             "question": "در همان مثال، A−B چه مجموعه‌ای است؟",
             "answer": "{۱،۲}؛ زیرا این دو عضو در A هستند و در B نیستند.",
             "title": "اجتماع، اشتراک و تفاضل مجموعه‌ها",
-            "answerExplanation": "اجتماع دو مجموعه شامل همهٔ اعضایی است که دست‌کم در یکی از آن دو قرار دارند."
+            "answerExplanation": "اجتماع دو مجموعه شامل همهٔ اعضایی است که دست‌کم در یکی از آن دو قرار دارند.",
+            "visuals": []
           },
           {
             "body": "در احتمال، مجموعهٔ همهٔ نتیجه‌های ممکن را فضای نمونه می‌نامیم و هر دسته از نتیجه‌های موردنظر یک پیشامد است. در حالت‌هایی که همهٔ نتیجه‌ها شانس یکسان دارند، احتمال پیشامد از تقسیم تعداد حالت‌های مطلوب بر تعداد کل حالت‌های ممکن به دست می‌آید. باید پیش از محاسبه، حالت‌ها را بدون جاافتادگی و تکرار فهرست کنیم.",
@@ -8051,7 +8841,8 @@ window.DanaFarazCourseContent =
             "question": "احتمال آمدن عدد بزرگ‌تر از ۴ در یک تاس سالم چقدر است؟",
             "answer": "۲/۶ یا ۱/۳؛ حالت‌های مطلوب ۵ و ۶ هستند.",
             "title": "مجموعه‌ها و احتمال",
-            "answerExplanation": "در احتمال، مجموعهٔ همهٔ نتیجه‌های ممکن را فضای نمونه می‌نامیم و هر دسته از نتیجه‌های موردنظر یک پیشامد است."
+            "answerExplanation": "در احتمال، مجموعهٔ همهٔ نتیجه‌های ممکن را فضای نمونه می‌نامیم و هر دسته از نتیجه‌های موردنظر یک پیشامد است.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -8082,7 +8873,8 @@ window.DanaFarazCourseContent =
             "question": "آیا ۰٫۲۵ عددی گویاست؟",
             "answer": "بله؛ زیرا ۰٫۲۵=۲۵/۱۰۰=۱/۴.",
             "title": "عددهای گویا",
-            "answerExplanation": "عدد گویا عددی است که بتوان آن را به شکل کسر دو عدد صحیح نوشت، به شرط آنکه مخرج صفر نباشد."
+            "answerExplanation": "عدد گویا عددی است که بتوان آن را به شکل کسر دو عدد صحیح نوشت، به شرط آنکه مخرج صفر نباشد.",
+            "visuals": []
           },
           {
             "body": "عددهای حقیقی از دو گروه اصلی گویا و گنگ تشکیل می‌شوند. عدد گنگ را نمی‌توان به صورت کسر دو عدد صحیح نوشت و نمایش اعشاری آن نامتناهی و غیر دوره‌ای است. هر عدد حقیقی جایگاه مشخصی روی محور دارد. مجموعهٔ عددهای طبیعی، صحیح و گویا درون مجموعهٔ عددهای حقیقی قرار می‌گیرند.",
@@ -8090,7 +8882,30 @@ window.DanaFarazCourseContent =
             "question": "آیا هر ریشهٔ دوم، عددی گنگ است؟",
             "answer": "خیر؛ برای مثال √۲۵=۵ گویاست؛ فقط بعضی ریشه‌ها گنگ‌اند.",
             "title": "عددهای حقیقی",
-            "answerExplanation": "عدد گنگ را نمی‌توان به صورت کسر دو عدد صحیح نوشت و نمایش اعشاری آن نامتناهی و غیر دوره‌ای است."
+            "answerExplanation": "عدد گنگ را نمی‌توان به صورت کسر دو عدد صحیح نوشت و نمایش اعشاری آن نامتناهی و غیر دوره‌ای است.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/9_math_ch02_s02_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/9_math_ch02_s02_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «عددهای حقیقی» از فصل «فصل دوم: عددهای حقیقی» در کتاب «ریاضی نهم»",
+                "caption": "نمای تصویری از «Sets of numbers-ar.svg»؛ برای بررسی مفهوم «عددهای حقیقی» در این بخش.",
+                "sourceTitle": "Sets of numbers-ar.svg",
+                "sourceDescription": "Sets of numbers",
+                "credit": "Michel Bakni",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Sets_of_numbers-ar.svg",
+                "searchTitleEn": "Chapter 2: Real Numbers, Real Numbers",
+                "labelsFa": [
+                  {
+                    "en": "Chapter 2: Real Numbers, Real Numbers",
+                    "fa": "عددهای حقیقی"
+                  }
+                ],
+                "sha1": "0916dff8a8898dbda02f4c7f13f3aa8192a749d5",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "body": "قدر مطلق یک عدد، فاصلهٔ آن از صفر روی محور است و بنابراین منفی نیست. فاصله به جهت وابسته نیست؛ به همین دلیل قدر مطلق عددهای قرینه برابر است. محاسبهٔ تقریبی زمانی کاربرد دارد که پاسخ دقیق لازم نباشد؛ در این حالت باید دقت خواسته‌شده و روش گرد کردن را رعایت کنیم.",
@@ -8098,7 +8913,8 @@ window.DanaFarazCourseContent =
             "question": "اگر x=−۳ باشد، مقدار |x+۱| چقدر است؟",
             "answer": "|−۳+۱|=|−۲|=۲.",
             "title": "قدر مطلق و محاسبهٔ تقریبی",
-            "answerExplanation": "قدر مطلق یک عدد، فاصلهٔ آن از صفر روی محور است و بنابراین منفی نیست."
+            "answerExplanation": "قدر مطلق یک عدد، فاصلهٔ آن از صفر روی محور است و بنابراین منفی نیست.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -8130,7 +8946,8 @@ window.DanaFarazCourseContent =
             "example": "با دیدن چند مثلث متساوی‌الساقین حدس می‌زنیم زاویه‌های روبه‌روی ساق‌ها برابرند؛ برای اثبات باید از ویژگی‌های مثلث استفاده کنیم.",
             "question": "آیا اندازه‌گیری یک شکل با خط‌کش برای اثبات یک قضیه کافی است؟",
             "answer": "خیر؛ اندازه‌گیری فقط نمونهٔ رسم‌شده را بررسی می‌کند، نه همهٔ حالت‌های ممکن را.",
-            "title": "استدلال"
+            "title": "استدلال",
+            "visuals": []
           },
           {
             "body": "اثبات هندسی معمولاً از سه بخش ساخته می‌شود: داده‌ها، خواسته و زنجیرهٔ دلیل‌ها. شکل را دقیق رسم می‌کنیم، اما به اندازه‌های ظاهری آن اعتماد قطعی نداریم. سپس از تعریف‌ها و قضیه‌های شناخته‌شده کمک می‌گیریم تا هر نتیجه به نتیجهٔ قبلی متصل شود. نوشتن دلیل کنار هر گام، اثبات را قابل بررسی می‌کند.",
@@ -8138,21 +8955,24 @@ window.DanaFarazCourseContent =
             "question": "چرا در اثبات، نوشتن دلیل هر برابری مهم است؟",
             "answer": "زیرا بدون دلیل، زنجیرهٔ منطقی اثبات کامل و قابل ارزیابی نیست.",
             "title": "آشنایی با اثبات در هندسه",
-            "answerExplanation": "اثبات هندسی معمولاً از سه بخش ساخته می‌شود: داده‌ها، خواسته و زنجیرهٔ دلیل‌ها."
+            "answerExplanation": "اثبات هندسی معمولاً از سه بخش ساخته می‌شود: داده‌ها، خواسته و زنجیرهٔ دلیل‌ها.",
+            "visuals": []
           },
           {
             "body": "دو مثلث هم‌نهشت‌اند اگر بتوان آن‌ها را بدون تغییر اندازه روی یکدیگر منطبق کرد؛ در این صورت ضلع‌ها و زاویه‌های متناظر برابرند. معیارهای پرکاربرد شامل سه ضلع، دو ضلع و زاویهٔ بین آن‌ها، و یک ضلع و دو زاویهٔ متناظر است. هنگام استفاده از معیار، باید ترتیب ضلع‌ها و زاویه‌های متناظر را درست تشخیص دهیم.",
             "example": "اگر سه ضلع یک مثلث به‌ترتیب با سه ضلع مثلث دیگر برابر باشند، دو مثلث به معیار ضلع–ضلع–ضلع هم‌نهشت‌اند.",
             "question": "آیا برابر بودن سه زاویهٔ دو مثلث برای هم‌نهشتی کافی است؟",
             "answer": "خیر؛ این شرط فقط تشابه را نتیجه می‌دهد و اندازهٔ دو مثلث می‌تواند متفاوت باشد.",
-            "title": "هم‌نهشتی مثلث‌ها"
+            "title": "هم‌نهشتی مثلث‌ها",
+            "visuals": []
           },
           {
             "body": "برای حل مسئلهٔ هندسی، ابتدا داده‌ها و خواسته را جدا کن، سپس شکل را با نمادگذاری مناسب رسم کن. به دنبال مثلث‌های مشترک، زاویه‌های مساوی، خطوط موازی و ضلع‌های متناظر بگرد. اگر مسئله چند مرحله دارد، نتیجهٔ میانی را بنویس و آن را در مرحلهٔ بعد به کار ببر؛ این روش از حدس‌های پراکنده جلوگیری می‌کند.",
             "example": "در مسئله‌ای با دو خط موازی و یک خط مورب، از زاویه‌های متناظر یا داخلی متناوب برای پیدا کردن زاویهٔ مجهول استفاده می‌کنیم.",
             "question": "پس از رسم شکل، نخستین کار منطقی چیست؟",
             "answer": "داده‌ها و خواسته را مشخص کنیم و رابطه‌های شناخته‌شدهٔ شکل را علامت بزنیم.",
-            "title": "حل مسئله در هندسه"
+            "title": "حل مسئله در هندسه",
+            "visuals": []
           },
           {
             "body": "دو شکل متشابه، زاویه‌های متناظر برابر و ضلع‌های متناظر متناسب دارند. بنابراین شکل کلی یکسان است، اما اندازه ممکن است تغییر کند. نسبت تشابه ضریب بزرگ‌نمایی یا کوچک‌نمایی را مشخص می‌کند. پیش از نوشتن نسبت‌ها باید رأس‌های متناظر را پیدا کنیم تا ضلع‌های نامرتبط با هم مقایسه نشوند.",
@@ -8160,7 +8980,8 @@ window.DanaFarazCourseContent =
             "question": "اگر ضریب تشابه دو شکل ۳ باشد، محیط شکل بزرگ نسبت به کوچک چگونه تغییر می‌کند؟",
             "answer": "سه برابر می‌شود؛ زیرا همهٔ طول‌های متناظر در ۳ ضرب می‌شوند.",
             "title": "شکل‌های متشابه",
-            "answerExplanation": "دو شکل متشابه، زاویه‌های متناظر برابر و ضلع‌های متناظر متناسب دارند."
+            "answerExplanation": "دو شکل متشابه، زاویه‌های متناظر برابر و ضلع‌های متناظر متناسب دارند.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -8193,7 +9014,8 @@ window.DanaFarazCourseContent =
             "question": "مقدار ۵^۰ چیست؟",
             "answer": "۱؛ به شرط آنکه پایه صفر نباشد.",
             "title": "توان صحیح",
-            "answerExplanation": "برای نمای طبیعی، توان نشان می‌دهد پایه چند بار در خودش ضرب شده است."
+            "answerExplanation": "برای نمای طبیعی، توان نشان می‌دهد پایه چند بار در خودش ضرب شده است.",
+            "visuals": []
           },
           {
             "body": "نماد علمی برای نمایش عددهای بسیار بزرگ یا بسیار کوچک به کار می‌رود. عدد را به صورت a×۱۰^n می‌نویسیم که در آن ۱≤|a|<۱۰ است. جابه‌جایی ممیز با توان ده رابطه دارد؛ هر بار حرکت ممیز به راست یا چپ باید با تغییر درست توان همراه باشد.",
@@ -8201,14 +9023,16 @@ window.DanaFarazCourseContent =
             "question": "عدد ۰٫۰۰۰۴۵ در نماد علمی چگونه نوشته می‌شود؟",
             "answer": "۴٫۵×۱۰^−۴؛ ممیز چهار مرتبه به راست منتقل شده است.",
             "title": "نماد علمی",
-            "answerExplanation": "نماد علمی برای نمایش عددهای بسیار بزرگ یا بسیار کوچک به کار می‌رود."
+            "answerExplanation": "نماد علمی برای نمایش عددهای بسیار بزرگ یا بسیار کوچک به کار می‌رود.",
+            "visuals": []
           },
           {
             "body": "ریشهٔ دوم عدد نامنفی، عددی نامنفی است که مربع آن عدد داده‌شده باشد. ریشه و توان دو عمل مرتبط‌اند، اما باید به دامنهٔ تعریف توجه کنیم. در ساده‌سازی رادیکال، عامل‌های مربع کامل را از زیر رادیکال خارج می‌کنیم. این کار محاسبه و مقایسهٔ عبارت‌ها را آسان‌تر می‌کند.",
             "example": "√۴۹=۷ و √۷۲=√(۳۶×۲)=۶√۲.",
             "question": "چرا √۹=۳ است، نه ±۳؟",
             "answer": "زیرا نماد ریشهٔ دوم اصلی، مقدار نامنفی را نشان می‌دهد؛ معادلهٔ x²=۹ دو جواب دارد، اما √۹ برابر ۳ است.",
-            "title": "ریشه‌گیری"
+            "title": "ریشه‌گیری",
+            "visuals": []
           },
           {
             "body": "جمع و تفریق رادیکال‌ها زمانی مستقیم انجام می‌شود که بخش رادیکالی آن‌ها یکسان باشد. ابتدا هر رادیکال را تا حد امکان ساده کن؛ سپس ضرایب رادیکال‌های هم‌نوع را جمع یا تفریق کن. رادیکال‌های ناهم‌نوع را نمی‌توان صرفاً با جمع ضرایب به یک جمله تبدیل کرد.",
@@ -8216,7 +9040,8 @@ window.DanaFarazCourseContent =
             "question": "حاصل ۳√۸−√۱۸ پس از ساده‌سازی چیست؟",
             "answer": "۳×۲√۲−۳√۲=۳√۲.",
             "title": "جمع و تفریق رادیکال‌ها",
-            "answerExplanation": "جمع و تفریق رادیکال‌ها زمانی مستقیم انجام می‌شود که بخش رادیکالی آن‌ها یکسان باشد."
+            "answerExplanation": "جمع و تفریق رادیکال‌ها زمانی مستقیم انجام می‌شود که بخش رادیکالی آن‌ها یکسان باشد.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -8248,7 +9073,8 @@ window.DanaFarazCourseContent =
             "question": "آیا ۲x و ۲x² جمله‌های هم‌نوع‌اند؟",
             "answer": "خیر؛ توان متغیر در آن‌ها متفاوت است.",
             "title": "عبارت‌های جبری و مفهوم اتحاد",
-            "answerExplanation": "جمله‌های هم‌نوع، بخش حرفی یکسان دارند و فقط ضریب آن‌ها متفاوت است؛"
+            "answerExplanation": "جمله‌های هم‌نوع، بخش حرفی یکسان دارند و فقط ضریب آن‌ها متفاوت است؛",
+            "visuals": []
           },
           {
             "body": "اتحاد، تساوی‌ای جبری است که برای همهٔ مقدارهای مجاز متغیرها درست می‌ماند. اتحاد مربع مجموع، مربع تفاضل و تفاضل دو مربع از الگوهای مهم‌اند. تشخیص ساختار عبارت پیش از بسط یا تجزیه، محاسبه را کوتاه می‌کند و خطای علامت را کاهش می‌دهد.",
@@ -8256,7 +9082,8 @@ window.DanaFarazCourseContent =
             "question": "بسط (x+۳)² چیست؟",
             "answer": "x²+۶x+۹.",
             "title": "چند اتحاد دیگر، تجزیه و کاربردها",
-            "answerExplanation": "اتحاد، تساوی‌ای جبری است که برای همهٔ مقدارهای مجاز متغیرها درست می‌ماند."
+            "answerExplanation": "اتحاد، تساوی‌ای جبری است که برای همهٔ مقدارهای مجاز متغیرها درست می‌ماند.",
+            "visuals": []
           },
           {
             "body": "تجزیه یعنی نوشتن عبارت به شکل حاصل‌ضرب عامل‌ها؛ معمولاً از عامل مشترک یا اتحادها استفاده می‌کنیم. نامعادله نیز مقایسهٔ دو عبارت است و پاسخ آن ممکن است بازه‌ای از عددها باشد. اگر دو طرف نامعادله را در عدد منفی ضرب یا بر آن تقسیم کنیم، جهت علامت نامعادله برعکس می‌شود.",
@@ -8264,7 +9091,8 @@ window.DanaFarazCourseContent =
             "question": "هنگام ضرب دو طرف نامعادله در عدد منفی چه اتفاقی برای علامت رخ می‌دهد؟",
             "answer": "جهت علامت نامعادله برعکس می‌شود.",
             "title": "نابرابری‌ها و نامعادله‌ها",
-            "answerExplanation": "نامعادله نیز مقایسهٔ دو عبارت است و پاسخ آن ممکن است بازه‌ای از عددها باشد."
+            "answerExplanation": "نامعادله نیز مقایسهٔ دو عبارت است و پاسخ آن ممکن است بازه‌ای از عددها باشد.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -8296,7 +9124,8 @@ window.DanaFarazCourseContent =
             "question": "نقطهٔ (۲،۵) روی خط y=۲x+۱ قرار دارد؟",
             "answer": "بله؛ زیرا ۲×۲+۱=۵.",
             "title": "معادلهٔ خط",
-            "answerExplanation": "معادلهٔ خطی در دو متغیر را می‌توان به صورت y=mx+b نوشت؛"
+            "answerExplanation": "معادلهٔ خطی در دو متغیر را می‌توان به صورت y=mx+b نوشت؛",
+            "visuals": []
           },
           {
             "body": "شیب خط نسبت تغییرات عمودی به تغییرات افقی دو نقطه است. شیب مثبت به معنی افزایش y با افزایش x و شیب منفی به معنی کاهش آن است. عرض از مبدأ جایی است که خط محور y را قطع می‌کند؛ برای یافتن آن می‌توان x را صفر قرار داد.",
@@ -8304,7 +9133,8 @@ window.DanaFarazCourseContent =
             "question": "اگر خطی به موازات محور x باشد، شیب آن چیست؟",
             "answer": "صفر؛ زیرا تغییر عمودی y برابر صفر است.",
             "title": "شیب خط و عرض از مبدأ",
-            "answerExplanation": "شیب مثبت به معنی افزایش y با افزایش x و شیب منفی به معنی کاهش آن است."
+            "answerExplanation": "شیب مثبت به معنی افزایش y با افزایش x و شیب منفی به معنی کاهش آن است.",
+            "visuals": []
           },
           {
             "body": "دستگاه معادله‌های خطی شامل دو یا چند معادله است که باید هم‌زمان برقرار باشند. جواب دو معادلهٔ خطی در دو متغیر، نقطهٔ تقاطع دو خط است؛ ممکن است یک جواب، بی‌نهایت جواب یا هیچ جوابی وجود داشته باشد. روش‌های رسم نمودار، حذف و جای‌گذاری به حل دستگاه کمک می‌کنند.",
@@ -8312,7 +9142,8 @@ window.DanaFarazCourseContent =
             "question": "اگر دو خط موازی و متفاوت باشند، دستگاه چند جواب دارد؟",
             "answer": "هیچ جواب؛ زیرا دو خط تقاطع ندارند.",
             "title": "دستگاه معادله‌های خطی",
-            "answerExplanation": "دستگاه معادله‌های خطی شامل دو یا چند معادله است که باید هم‌زمان برقرار باشند."
+            "answerExplanation": "دستگاه معادله‌های خطی شامل دو یا چند معادله است که باید هم‌زمان برقرار باشند.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -8343,14 +9174,16 @@ window.DanaFarazCourseContent =
             "example": "(x²−۴)/(x−۲)=(x−۲)(x+۲)/(x−۲)=x+۲، به شرط x≠۲.",
             "question": "چرا در مثال بالا x=۲ هنوز مجاز نیست؟",
             "answer": "زیرا عبارت اصلی در x=۲ مخرج صفر دارد، حتی اگر عامل مشترک ساده شده باشد.",
-            "title": "معرفی و ساده کردن عبارت‌های گویا"
+            "title": "معرفی و ساده کردن عبارت‌های گویا",
+            "visuals": []
           },
           {
             "body": "برای جمع و تفریق عبارت‌های گویا، ابتدا مخرج مشترک پیدا می‌کنیم و صورت‌ها را با رعایت پرانتز ترکیب می‌کنیم. در ضرب، صورت‌ها و مخرج‌ها جداگانه ضرب می‌شوند و سپس ساده‌سازی انجام می‌گیرد. در تقسیم، کسر دوم وارونه و عمل به ضرب تبدیل می‌شود.",
             "example": "۱/x+۱/۲x=۲/۲x+۱/۲x=۳/۲x، به شرط x≠۰.",
             "question": "در تقسیم دو عبارت گویا چه تغییری می‌دهیم؟",
             "answer": "عبارت دوم را وارونه می‌کنیم و در عبارت اول ضرب می‌کنیم؛ مخرج‌های صفر همچنان ممنوع‌اند.",
-            "title": "محاسبات عبارت‌های گویا"
+            "title": "محاسبات عبارت‌های گویا",
+            "visuals": []
           },
           {
             "body": "تقسیم چندجمله‌ای‌ها روشی منظم برای نوشتن یک چندجمله‌ای به صورت حاصل‌ضرب مقسوم‌علیه و خارج‌قسمت به‌علاوهٔ باقی‌مانده است. درجهٔ باقی‌مانده باید از درجهٔ مقسوم‌علیه کمتر باشد. در تقسیم طولانی، هر جمله را به ترتیب درجه بررسی و از جملهٔ اصلی کم می‌کنیم.",
@@ -8358,7 +9191,8 @@ window.DanaFarazCourseContent =
             "question": "باقی‌ماندهٔ تقسیم x²+۲x+۱ بر x+۱ چیست؟",
             "answer": "صفر؛ زیرا x²+۲x+۱=(x+۱)².",
             "title": "تقسیم چندجمله‌ای‌ها",
-            "answerExplanation": "تقسیم چندجمله‌ای‌ها روشی منظم برای نوشتن یک چندجمله‌ای به صورت حاصل‌ضرب مقسوم‌علیه و خارج‌قسمت به‌علاوهٔ باقی‌مانده است."
+            "answerExplanation": "تقسیم چندجمله‌ای‌ها روشی منظم برای نوشتن یک چندجمله‌ای به صورت حاصل‌ضرب مقسوم‌علیه و خارج‌قسمت به‌علاوهٔ باقی‌مانده است.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -8390,7 +9224,8 @@ window.DanaFarazCourseContent =
             "question": "اگر قطر کره ۱۰ سانتی‌متر باشد، شعاع آن چقدر است؟",
             "answer": "۵ سانتی‌متر؛ شعاع نصف قطر است.",
             "title": "حجم و مساحت کره",
-            "answerExplanation": "کره مجموعهٔ نقاطی است که فاصلهٔ آن‌ها از یک نقطهٔ ثابت، شعاع، برابر باشد."
+            "answerExplanation": "کره مجموعهٔ نقاطی است که فاصلهٔ آن‌ها از یک نقطهٔ ثابت، شعاع، برابر باشد.",
+            "visuals": []
           },
           {
             "body": "حجم هرم از یک‌سوم حاصل‌ضرب مساحت قاعده در ارتفاع به دست می‌آید. حجم مخروط نیز یک‌سوم حجم استوانه‌ای با همان قاعده و ارتفاع است. ارتفاع عمودی با طول مایل سطح جانبی یکی نیست؛ پیش از استفاده از فرمول، باید کمیت موردنیاز را از شکل تشخیص دهیم.",
@@ -8398,7 +9233,8 @@ window.DanaFarazCourseContent =
             "question": "اگر شعاع قاعدهٔ مخروط دو برابر شود و ارتفاع ثابت بماند، حجم چند برابر می‌شود؟",
             "answer": "چهار برابر؛ زیرا شعاع در فرمول حجم به توان دوم می‌رسد.",
             "title": "حجم هرم و مخروط",
-            "answerExplanation": "حجم هرم از یک‌سوم حاصل‌ضرب مساحت قاعده در ارتفاع به دست می‌آید."
+            "answerExplanation": "حجم هرم از یک‌سوم حاصل‌ضرب مساحت قاعده در ارتفاع به دست می‌آید.",
+            "visuals": []
           },
           {
             "body": "در اجسام ترکیبی، جسم را به شکل‌های ساده‌تر تقسیم می‌کنیم یا بخش خالی را از جسم کامل کم می‌کنیم. برای مساحت سطح کل، همهٔ سطح‌های بیرونی را می‌شماریم و سطح‌های داخلیِ مشترک را دوبار حساب نمی‌کنیم. در مسائل واقعی، نوشتن واحدها در هر مرحله از اشتباه جلوگیری می‌کند.",
@@ -8406,7 +9242,8 @@ window.DanaFarazCourseContent =
             "question": "چرا سطح مشترک دو قطعهٔ چسبیده در مساحت بیرونی شمرده نمی‌شود؟",
             "answer": "زیرا آن سطح داخل جسم قرار می‌گیرد و در سطح خارجی قابل مشاهده نیست.",
             "title": "سطح و حجم",
-            "answerExplanation": "در اجسام ترکیبی، جسم را به شکل‌های ساده‌تر تقسیم می‌کنیم یا بخش خالی را از جسم کامل کم می‌کنیم."
+            "answerExplanation": "در اجسام ترکیبی، جسم را به شکل‌های ساده‌تر تقسیم می‌کنیم یا بخش خالی را از جسم کامل کم می‌کنیم.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -8447,7 +9284,8 @@ window.DanaFarazCourseContent =
             "answer": "خیر؛ باید موضوع، تصویرهای ادبی و ارتباط جمله‌ها را هم بررسی کنیم.",
             "title": "درس اول: آفرینش همه تنبیه خداوند دل است",
             "sourcePages": "صفحهٔ چاپی ۱۲",
-            "answerExplanation": "این درس به نگاه اندیشمندانه به جهان و طبیعت توجه می‌کند."
+            "answerExplanation": "این درس به نگاه اندیشمندانه به جهان و طبیعت توجه می‌کند.",
+            "visuals": []
           },
           {
             "body": "در متون توصیفی، نویسنده با جزئیات دیداری، شنیداری و حسی، تصویری در ذهن خواننده می‌سازد. تشخیص تشبیه، استعاره و جان‌بخشی به فهم زیبایی متن کمک می‌کند. بهتر است ابتدا معنای سادهٔ جمله را بفهمیم و بعد نقش آرایه را توضیح دهیم.",
@@ -8456,7 +9294,8 @@ window.DanaFarazCourseContent =
             "answer": "معنا و تصویر ذهنی را روشن‌تر و اثرگذارتر می‌کند.",
             "title": "درس دوم: عجایب صنع حق تعالی",
             "sourcePages": "صفحهٔ چاپی ۱۷",
-            "answerExplanation": "در متون توصیفی، نویسنده با جزئیات دیداری، شنیداری و حسی، تصویری در ذهن خواننده می‌سازد."
+            "answerExplanation": "در متون توصیفی، نویسنده با جزئیات دیداری، شنیداری و حسی، تصویری در ذهن خواننده می‌سازد.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل ۱۱",
@@ -8488,7 +9327,8 @@ window.DanaFarazCourseContent =
             "answer": "زیرا عنوان معمولاً سرنخی دربارهٔ موضوع و پیام محوری متن می‌دهد.",
             "title": "درس سوم: مثل آینه، کار و شایستگی",
             "sourcePages": "صفحهٔ چاپی ۲۴",
-            "answerExplanation": "این بخش بر رشد فردی، تلاش، شایستگی و تأثیر رفتار انسان تمرکز دارد."
+            "answerExplanation": "این بخش بر رشد فردی، تلاش، شایستگی و تأثیر رفتار انسان تمرکز دارد.",
+            "visuals": []
           },
           {
             "body": "درس «هم‌نشین» فرصتی برای اندیشیدن دربارهٔ تأثیر روابط و محیط اجتماعی بر رفتار و نگرش انسان است. در تحلیل یک متن روایی، شخصیت‌ها، گفت‌وگوها و نتیجهٔ رفتارشان را از هم جدا کن. سپس پیام متن را با شواهدی از روایت توضیح بده.",
@@ -8497,7 +9337,8 @@ window.DanaFarazCourseContent =
             "answer": "به رفتار شخصیت‌ها، رویدادها و پیامدهای آن‌ها در متن.",
             "title": "درس چهارم: هم‌نشین",
             "sourcePages": "صفحهٔ چاپی ۳۰",
-            "answerExplanation": "درس «هم‌نشین» فرصتی برای اندیشیدن دربارهٔ تأثیر روابط و محیط اجتماعی بر رفتار و نگرش انسان است."
+            "answerExplanation": "درس «هم‌نشین» فرصتی برای اندیشیدن دربارهٔ تأثیر روابط و محیط اجتماعی بر رفتار و نگرش انسان است.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل ۲۳",
@@ -8527,7 +9368,8 @@ window.DanaFarazCourseContent =
             "question": "چرا در درس آزاد باید منبع روایت یا اطلاعات را ثبت کنیم؟",
             "answer": "تا خواننده بتواند منشأ اطلاعات را بشناسد و میان خاطره، روایت و دادهٔ مستند تفاوت بگذارد.",
             "title": "درس پنجم: درس آزاد",
-            "sourcePages": "صفحهٔ چاپی ۴۲"
+            "sourcePages": "صفحهٔ چاپی ۴۲",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل ۴۱",
@@ -8559,7 +9401,8 @@ window.DanaFarazCourseContent =
             "question": "چگونه از تبدیل پیام اخلاقی به یک جملهٔ کلی و بی‌دلیل جلوگیری کنیم؟",
             "answer": "با اشاره به رویداد، گفتار یا تصویر مشخصی از متن که آن پیام را پشتیبانی می‌کند.",
             "title": "درس ششم: آداب زندگانی",
-            "sourcePages": "صفحهٔ چاپی ۴۸"
+            "sourcePages": "صفحهٔ چاپی ۴۸",
+            "visuals": []
           },
           {
             "body": "درس «پرتو امید» به نقش امید در مواجهه با دشواری‌ها توجه می‌دهد. در متن‌های ادبی، امید ممکن است با تصویر نور، راه، بهار یا حرکت نشان داده شود. این تصویرها را به معنی ظاهری محدود نکن؛ ببین در بافت متن چه مفهومی را منتقل می‌کنند.",
@@ -8567,7 +9410,8 @@ window.DanaFarazCourseContent =
             "question": "نماد با معنی ظاهری واژه چه تفاوتی دارد؟",
             "answer": "نماد علاوه بر معنی ظاهری، مفهوم گسترده‌تری را در بافت متن نمایندگی می‌کند.",
             "title": "درس هفتم: پرتو امید",
-            "sourcePages": "صفحهٔ چاپی ۵۴"
+            "sourcePages": "صفحهٔ چاپی ۵۴",
+            "visuals": []
           },
           {
             "body": "درس «همزیستی با مام میهن» رابطهٔ انسان با سرزمین و محیط مشترک را مطرح می‌کند. درک متن به شناخت واژه‌های مربوط به طبیعت، جامعه و مسئولیت جمعی نیاز دارد. هنگام تحلیل، میان توصیف زیبایی سرزمین و دعوت به مراقبت از آن ارتباط برقرار کن.",
@@ -8575,7 +9419,8 @@ window.DanaFarazCourseContent =
             "question": "چگونه می‌توان پیام متن دربارهٔ میهن را به یک رفتار عملی پیوند داد؟",
             "answer": "با مشخص کردن مسئولیت‌های روزمره مانند حفاظت از محیط و احترام به میراث فرهنگی.",
             "title": "درس هشتم: همزیستی با مام میهن",
-            "sourcePages": "صفحهٔ چاپی ۵۸"
+            "sourcePages": "صفحهٔ چاپی ۵۸",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل ۴۷",
@@ -8608,7 +9453,8 @@ window.DanaFarazCourseContent =
             "answer": "زیرا گزارش رویداد و تفسیر آن دو سطح متفاوت از متن هستند.",
             "title": "درس نهم: راز موفقیت",
             "sourcePages": "صفحهٔ چاپی ۶۶",
-            "answerExplanation": "این فصل با روایت‌ها و شخصیت‌ها، نقش یادگیری، تلاش و منش فردی را بررسی می‌کند."
+            "answerExplanation": "این فصل با روایت‌ها و شخصیت‌ها، نقش یادگیری، تلاش و منش فردی را بررسی می‌کند.",
+            "visuals": []
           },
           {
             "body": "در تحلیل درس «آرشی دیگر»، به الگوی اسطوره‌ای آرش و مفاهیمی مانند فداکاری، مسئولیت و امید توجه می‌شود. برای فهم متن، نمادهای روایی و کنش شخصیت را از هم جدا کن. همچنین باید میان بازگویی داستان و برداشت امروزی از پیام آن تفاوت گذاشت.",
@@ -8625,7 +9471,8 @@ window.DanaFarazCourseContent =
             "answer": "شاهدی از رفتار یا گفتار شخصیت در خود متن.",
             "title": "درس یازدهم: زن پارسا",
             "sourcePages": "صفحهٔ چاپی ۸۲",
-            "answerExplanation": "درس «زن پارسا» شخصیت و ارزش‌های اخلاقی را در قالب روایت معرفی می‌کند."
+            "answerExplanation": "درس «زن پارسا» شخصیت و ارزش‌های اخلاقی را در قالب روایت معرفی می‌کند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل ۶۵",
@@ -8658,7 +9505,8 @@ window.DanaFarazCourseContent =
             "answer": "زیرا معنای برخی واژه‌ها و رفتارها به زمان و شرایط روایت وابسته است.",
             "title": "درس دوازدهم: پیام‌آور رحمت",
             "sourcePages": "صفحهٔ چاپی ۹۲",
-            "answerExplanation": "در خواندن چنین متن‌هایی باید میان پیام اصلی، واژگان اعتقادی و داده‌های تاریخی تمایز بگذاریم."
+            "answerExplanation": "در خواندن چنین متن‌هایی باید میان پیام اصلی، واژگان اعتقادی و داده‌های تاریخی تمایز بگذاریم.",
+            "visuals": []
           },
           {
             "body": "درس «آشنای غریبان، میلاد گل» از عنوانی تصویری و عاطفی استفاده می‌کند. در تحلیل عنوان، واژه‌های متضاد یا هم‌نشین را پیدا کن و بپرس این ترکیب چه احساسی یا مفهومی می‌سازد. سپس آن را با محتوای درس و نوع روایت پیوند بده.",
@@ -8666,7 +9514,8 @@ window.DanaFarazCourseContent =
             "question": "برای تحلیل یک عنوان استعاری، چه دو مرحله‌ای انجام می‌دهیم؟",
             "answer": "معنای واژه‌ها را جداگانه می‌فهمیم و سپس رابطهٔ آن‌ها را با پیام متن بررسی می‌کنیم.",
             "title": "درس سیزدهم: آشنای غریبان، میلاد گل",
-            "sourcePages": "صفحهٔ چاپی ۹۸"
+            "sourcePages": "صفحهٔ چاپی ۹۸",
+            "visuals": []
           },
           {
             "body": "درس «پیدای پنهان» با یک ترکیب پارادوکس‌گونه، خواننده را به تأمل در لایه‌های آشکار و نهان معنا دعوت می‌کند. در خواندن متن، معنای مستقیم را از مفهوم ضمنی جدا کن. نشانه‌های متن، تکرار واژه‌ها و تقابل تصویرها می‌توانند راهنمای کشف معنای پنهان باشند.",
@@ -8675,7 +9524,8 @@ window.DanaFarazCourseContent =
             "answer": "خیر؛ برداشت باید با نشانه‌ها و قرینه‌های خود متن سازگار باشد.",
             "title": "درس چهاردهم: پیدای پنهان",
             "sourcePages": "صفحهٔ چاپی ۱۰۳",
-            "answerExplanation": "درس «پیدای پنهان» با یک ترکیب پارادوکس‌گونه، خواننده را به تأمل در لایه‌های آشکار و نهان معنا دعوت می‌کند."
+            "answerExplanation": "درس «پیدای پنهان» با یک ترکیب پارادوکس‌گونه، خواننده را به تأمل در لایه‌های آشکار و نهان معنا دعوت می‌کند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل ۹۱",
@@ -8705,7 +9555,8 @@ window.DanaFarazCourseContent =
             "question": "در یک پژوهش بومی، چرا مصاحبه و سند مکتوب را جداگانه معرفی می‌کنیم؟",
             "answer": "زیرا مصاحبه روایت شفاهی است و سند مکتوب می‌تواند مدرک مستقلی برای بررسی ادعاها باشد.",
             "title": "درس پانزدهم: درس آزاد",
-            "sourcePages": "صفحهٔ چاپی ۱۱۲"
+            "sourcePages": "صفحهٔ چاپی ۱۱۲",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل ۱۱۱",
@@ -8736,7 +9587,8 @@ window.DanaFarazCourseContent =
             "question": "چرا در بررسی متن ترجمه‌شده باید به نقش مترجم توجه کنیم؟",
             "answer": "زیرا واژه‌گزینی و حفظ لحن می‌تواند بر دریافت خواننده از اثر اثر بگذارد.",
             "title": "درس شانزدهم: آرزو",
-            "sourcePages": "صفحهٔ چاپی ۱۱۸"
+            "sourcePages": "صفحهٔ چاپی ۱۱۸",
+            "visuals": []
           },
           {
             "body": "درس «شازده کوچولو» از اثری شناخته‌شده در ادبیات جهان بهره می‌گیرد. در تحلیل داستان تمثیلی، سفر شخصیت، گفت‌وگوها و دیدارهای او می‌توانند حامل مفهوم‌هایی فراتر از رویداد ظاهری باشند. به جای حفظ جزئیات، رابطهٔ میان تجربهٔ شخصیت و پیام کلی را توضیح بده.",
@@ -8745,7 +9597,8 @@ window.DanaFarazCourseContent =
             "answer": "لایهٔ نمادین و پیوند رویدادها با پیام فکری یا اخلاقی اثر.",
             "title": "درس هفدهم: شازده کوچولو",
             "sourcePages": "صفحهٔ چاپی ۱۲۳",
-            "answerExplanation": "درس «شازده کوچولو» از اثری شناخته‌شده در ادبیات جهان بهره می‌گیرد."
+            "answerExplanation": "درس «شازده کوچولو» از اثری شناخته‌شده در ادبیات جهان بهره می‌گیرد.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل ۱۱۷",
@@ -8787,21 +9640,24 @@ window.DanaFarazCourseContent =
             "question": "آیا آب دریا ماده‌ای خالص است؟",
             "answer": "خیر؛ آب دریا مخلوطی از آب، نمک‌ها و مواد حل‌شدهٔ دیگر است.",
             "title": "مواد خالص و مخلوط",
-            "answerExplanation": "مخلوط از کنار هم قرار گرفتن دو یا چند ماده تشکیل می‌شود و نسبت اجزا در آن می‌تواند تغییر کند."
+            "answerExplanation": "مخلوط از کنار هم قرار گرفتن دو یا چند ماده تشکیل می‌شود و نسبت اجزا در آن می‌تواند تغییر کند.",
+            "visuals": []
           },
           {
             "body": "مواد با ویژگی‌هایی مانند سختی، چگالی، رسانایی، استحکام و انعطاف‌پذیری شناخته می‌شوند. انتخاب ماده برای ساخت یک وسیله به کاربرد آن بستگی دارد؛ ماده‌ای که برای بدنهٔ هواپیما مناسب است، الزاماً برای عایق دستهٔ قابلمه مناسب نیست. شناخت رابطهٔ ویژگی و کاربرد، بخش مهمی از طراحی وسایل است.",
             "example": "در سیم برق از فلز رسانا برای عبور جریان و از روکش پلاستیکی برای عایق‌کاری استفاده می‌شود.",
             "question": "چرا روکش سیم برق را از فلز نمی‌سازند؟",
             "answer": "زیرا روکش باید عایق باشد و از تماس ناخواسته با رسانای درون سیم جلوگیری کند.",
-            "title": "ویژگی و کاربرد مواد"
+            "title": "ویژگی و کاربرد مواد",
+            "visuals": []
           },
           {
             "body": "بسیاری از مواد مصنوعی از پلیمرها ساخته می‌شوند؛ پلیمر مولکول بزرگی است که از واحدهای کوچک‌تر تکرارشونده تشکیل می‌شود. پلاستیک‌ها، الیاف مصنوعی و برخی لاستیک‌ها نمونه‌هایی از مواد پلیمری‌اند. کاربرد گستردهٔ آن‌ها مفید است، اما ماندگاری پسماند و دشواری تجزیه، مدیریت مصرف و بازیافت را ضروری می‌کند.",
             "example": "کیسهٔ پلاستیکی سبک و مقاوم است، اما رها کردن آن در طبیعت می‌تواند به آلودگی و آسیب جانداران منجر شود.",
             "question": "چرا ویژگی سبک و مقاوم بودن پلاستیک هم مزیت است و هم می‌تواند مسئله‌ساز شود؟",
             "answer": "برای تولید وسایل کاربردی مزیت دارد، اما ماندگاری زیاد آن در محیط، پسماند طولانی‌مدت ایجاد می‌کند.",
-            "title": "پلیمرها و انتخاب ماده"
+            "title": "پلیمرها و انتخاب ماده",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 1",
@@ -8830,7 +9686,8 @@ window.DanaFarazCourseContent =
             "example": "اتم سدیم با از دست دادن یک الکترون به یون مثبت سدیم تبدیل می‌شود.",
             "question": "یون منفی چگونه تشکیل می‌شود؟",
             "answer": "وقتی اتم یک یا چند الکترون می‌گیرد و تعداد الکترون‌هایش از پروتون‌ها بیشتر می‌شود.",
-            "title": "آرایش الکترون‌ها و یون‌ها"
+            "title": "آرایش الکترون‌ها و یون‌ها",
+            "visuals": []
           },
           {
             "body": "پیوند یونی از جاذبهٔ الکتریکی میان یون‌های با بار مخالف به وجود می‌آید. در این فرایند معمولاً یک اتم الکترون از دست می‌دهد و اتم دیگر آن را می‌گیرد. ترکیب یونی در مجموع خنثی است؛ بنابراین نسبت یون‌های مثبت و منفی باید طوری باشد که بار کل صفر شود. خواص موادی مانند نمک خوراکی با ساختار یونی آن ارتباط دارد.",
@@ -8838,7 +9695,8 @@ window.DanaFarazCourseContent =
             "question": "چرا فرمول سدیم کلرید NaCl است، نه Na₂Cl؟",
             "answer": "زیرا بار یک یون سدیم مثبت و یک یون کلرید منفی یکدیگر را خنثی می‌کنند.",
             "title": "پیوند یونی",
-            "answerExplanation": "پیوند یونی از جاذبهٔ الکتریکی میان یون‌های با بار مخالف به وجود می‌آید."
+            "answerExplanation": "پیوند یونی از جاذبهٔ الکتریکی میان یون‌های با بار مخالف به وجود می‌آید.",
+            "visuals": []
           },
           {
             "body": "در پیوند اشتراکی، اتم‌ها یک یا چند جفت الکترون را با هم به اشتراک می‌گذارند. این نوع پیوند در بسیاری از مولکول‌ها مانند آب و کربن‌دی‌اکسید دیده می‌شود. فرمول شیمیایی نوع و تعداد اتم‌های سازندهٔ مولکول یا واحد فرمولی را نشان می‌دهد؛ زیرنویس هر عنصر تعداد اتم‌های آن را مشخص می‌کند.",
@@ -8846,7 +9704,8 @@ window.DanaFarazCourseContent =
             "question": "در CO₂ چند اتم اکسیژن وجود دارد؟",
             "answer": "دو اتم اکسیژن؛ عدد زیرنویس ۲ تعداد اتم‌ها را نشان می‌دهد.",
             "title": "پیوند اشتراکی و فرمول شیمیایی",
-            "answerExplanation": "در پیوند اشتراکی، اتم‌ها یک یا چند جفت الکترون را با هم به اشتراک می‌گذارند."
+            "answerExplanation": "در پیوند اشتراکی، اتم‌ها یک یا چند جفت الکترون را با هم به اشتراک می‌گذارند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 13",
@@ -8875,7 +9734,8 @@ window.DanaFarazCourseContent =
             "example": "سوختن کامل متان در حضور اکسیژن، کربن‌دی‌اکسید و آب تولید می‌کند.",
             "question": "چرا سوختن ناقص می‌تواند خطرناک‌تر باشد؟",
             "answer": "زیرا ممکن است کربن‌مونوکسید و دوده تولید کند که برای سلامت و محیط زیان‌آورند.",
-            "title": "سوخت‌ها و تغییرهای شیمیایی"
+            "title": "سوخت‌ها و تغییرهای شیمیایی",
+            "visuals": []
           },
           {
             "body": "آلودگی هوا می‌تواند از ذرات معلق، گازهای حاصل از سوختن و ترکیبات شیمیایی گوناگون ایجاد شود. اثر آلودگی تنها به یک فرد محدود نیست و سلامت جانداران، دید افقی، خاک و آب را نیز تحت تأثیر قرار می‌دهد. شناسایی منبع آلودگی، مانند حمل‌ونقل یا صنعت، برای انتخاب راهکار مناسب ضروری است.",
@@ -8883,7 +9743,8 @@ window.DanaFarazCourseContent =
             "question": "چرا برای حل مسئلهٔ آلودگی باید منبع آن را بشناسیم؟",
             "answer": "زیرا راهکار مؤثر به نوع آلاینده و منبع تولید آن وابسته است.",
             "title": "آلودگی هوا و پیامدها",
-            "answerExplanation": "آلودگی هوا می‌تواند از ذرات معلق، گازهای حاصل از سوختن و ترکیبات شیمیایی گوناگون ایجاد شود."
+            "answerExplanation": "آلودگی هوا می‌تواند از ذرات معلق، گازهای حاصل از سوختن و ترکیبات شیمیایی گوناگون ایجاد شود.",
+            "visuals": []
           },
           {
             "body": "حفاظت از محیط به اقدام‌های فردی و جمعی نیاز دارد: کاهش مصرف، استفادهٔ دوباره، بازیافت، صرفه‌جویی انرژی و انتخاب فناوری پاک‌تر. بازیافت به تنهایی همهٔ مسئله را حل نمی‌کند؛ بهتر است از ابتدا تولید پسماند غیرضروری را کاهش دهیم. تصمیم مسئولانه باید هم فایدهٔ اقتصادی و هم اثر محیطی را بسنجد.",
@@ -8891,7 +9752,8 @@ window.DanaFarazCourseContent =
             "question": "کدام اقدام در اولویت قرار دارد: کاهش مصرف یا بازیافت پس از تولید پسماند؟",
             "answer": "کاهش مصرف و پیشگیری از تولید پسماند؛ سپس استفادهٔ دوباره و بازیافت.",
             "title": "راهکارهای حفاظت از محیط",
-            "answerExplanation": "حفاظت از محیط به اقدام‌های فردی و جمعی نیاز دارد: کاهش مصرف، استفادهٔ دوباره، بازیافت، صرفه‌جویی انرژی و انتخاب فناوری پاک‌تر."
+            "answerExplanation": "حفاظت از محیط به اقدام‌های فردی و جمعی نیاز دارد: کاهش مصرف، استفادهٔ دوباره، بازیافت، صرفه‌جویی انرژی و انتخاب فناوری پاک‌تر.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 25",
@@ -8921,7 +9783,8 @@ window.DanaFarazCourseContent =
             "question": "آیا مسافت و اندازهٔ جابه‌جایی همیشه برابرند؟",
             "answer": "خیر؛ فقط در حرکت مستقیم و بدون تغییر جهت می‌توانند برابر باشند.",
             "title": "مکان و جابه‌جایی",
-            "answerExplanation": "برای توصیف حرکت، باید مکان جسم را نسبت به یک مبدأ و چارچوب مرجع مشخص کنیم."
+            "answerExplanation": "برای توصیف حرکت، باید مکان جسم را نسبت به یک مبدأ و چارچوب مرجع مشخص کنیم.",
+            "visuals": []
           },
           {
             "body": "تندی متوسط از تقسیم مسافت کل بر زمان کل به دست می‌آید. سرعت متوسط بر جابه‌جایی تقسیم بر زمان تکیه دارد و جهت را نیز در نظر می‌گیرد. پیش از جای‌گذاری در فرمول، یکاها را یکسان کن؛ برای نمونه کیلومتر بر ساعت با متر بر ثانیه متفاوت است.",
@@ -8929,7 +9792,8 @@ window.DanaFarazCourseContent =
             "question": "تندی متوسط جسمی که ۳۰۰ متر را در ۶۰ ثانیه طی می‌کند چقدر است؟",
             "answer": "۵ متر بر ثانیه؛ ۳۰۰ تقسیم بر ۶۰.",
             "title": "تندی و سرعت متوسط",
-            "answerExplanation": "سرعت متوسط بر جابه‌جایی تقسیم بر زمان تکیه دارد و جهت را نیز در نظر می‌گیرد."
+            "answerExplanation": "سرعت متوسط بر جابه‌جایی تقسیم بر زمان تکیه دارد و جهت را نیز در نظر می‌گیرد.",
+            "visuals": []
           },
           {
             "body": "نمودار مکان–زمان نشان می‌دهد مکان جسم در گذر زمان چگونه تغییر می‌کند. شیب خط در چنین نموداری با سرعت ارتباط دارد؛ خط افقی یعنی مکان ثابت و حرکت نکردن نسبت به مرجع. در نمودار تندی–زمان، مساحت زیر نمودار می‌تواند مسافت طی‌شده را نشان دهد. محورهای نمودار و یکاهای آن را پیش از تفسیر بخوان.",
@@ -8937,7 +9801,8 @@ window.DanaFarazCourseContent =
             "question": "در نمودار مکان–زمان، خط افقی چه مفهومی دارد؟",
             "answer": "مکان ثابت است؛ پس جسم نسبت به مرجع انتخاب‌شده ساکن است.",
             "title": "نمودار حرکت",
-            "answerExplanation": "نمودار مکان–زمان نشان می‌دهد مکان جسم در گذر زمان چگونه تغییر می‌کند."
+            "answerExplanation": "نمودار مکان–زمان نشان می‌دهد مکان جسم در گذر زمان چگونه تغییر می‌کند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 39",
@@ -8967,7 +9832,8 @@ window.DanaFarazCourseContent =
             "question": "اگر دو نیروی برابر و خلاف‌جهت به جسم وارد شوند، برآیند آن‌ها چقدر است؟",
             "answer": "صفر؛ دو نیرو یکدیگر را خنثی می‌کنند.",
             "title": "نیرو و برآیند نیروها",
-            "answerExplanation": "نیرو برهم‌کنش میان اجسام است و می‌تواند حرکت یا شکل جسم را تغییر دهد."
+            "answerExplanation": "نیرو برهم‌کنش میان اجسام است و می‌تواند حرکت یا شکل جسم را تغییر دهد.",
+            "visuals": []
           },
           {
             "body": "قانون دوم نیوتون رابطهٔ میان برآیند نیرو، جرم و شتاب را بیان می‌کند: هرچه برآیند نیرو بیشتر باشد، شتاب بیشتر است و با جرم ثابت، شتاب با نیرو نسبت مستقیم دارد. اگر نیرو ثابت بماند، جسم پرجرم‌تر شتاب کمتری می‌گیرد. جهت شتاب با جهت برآیند نیرو یکسان است.",
@@ -8975,7 +9841,8 @@ window.DanaFarazCourseContent =
             "question": "اگر نیروی خالص ثابت باشد و جرم دو برابر شود، شتاب چه تغییری می‌کند؟",
             "answer": "نصف می‌شود؛ چون شتاب با جرم نسبت وارون دارد.",
             "title": "قانون دوم نیوتون",
-            "answerExplanation": "قانون دوم نیوتون رابطهٔ میان برآیند نیرو، جرم و شتاب را بیان می‌کند: هرچه برآیند نیرو بیشتر باشد، شتاب بیشتر است و با جرم ثابت، شتاب با نیرو نسبت مستقیم دارد."
+            "answerExplanation": "قانون دوم نیوتون رابطهٔ میان برآیند نیرو، جرم و شتاب را بیان می‌کند: هرچه برآیند نیرو بیشتر باشد، شتاب بیشتر است و با جرم ثابت، شتاب با نیرو نسبت مستقیم دارد.",
+            "visuals": []
           },
           {
             "body": "جرم مقدار ماده و مقاومت جسم در برابر تغییر حرکت است؛ وزن نیروی گرانشی وارد بر جسم است. اصطکاک نیرویی است که معمولاً با حرکت نسبی یا تمایل به لغزش مخالفت می‌کند. اصطکاک گاهی سودمند است، مانند راه رفتن، و گاهی باعث اتلاف انرژی و ساییدگی می‌شود؛ پس همیشه نباید آن را صرفاً خوب یا بد دانست.",
@@ -8983,7 +9850,8 @@ window.DanaFarazCourseContent =
             "question": "آیا جرم و وزن یک کمیت‌اند؟",
             "answer": "خیر؛ جرم با کیلوگرم و وزن به عنوان نیرو با نیوتون سنجیده می‌شود.",
             "title": "وزن، اصطکاک و کاربرد نیرو",
-            "answerExplanation": "اصطکاک نیرویی است که معمولاً با حرکت نسبی یا تمایل به لغزش مخالفت می‌کند."
+            "answerExplanation": "اصطکاک نیرویی است که معمولاً با حرکت نسبی یا تمایل به لغزش مخالفت می‌کند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 51",
@@ -9012,21 +9880,46 @@ window.DanaFarazCourseContent =
             "example": "قاره‌ها در گذشته جایگاه دیگری داشته‌اند و جابه‌جایی ورقه‌ها به تغییر موقعیت آن‌ها در زمان طولانی کمک کرده است.",
             "question": "آیا ورقه‌های سنگ‌کره در طول یک سال جابه‌جایی بزرگی دارند؟",
             "answer": "خیر؛ حرکت آن‌ها بسیار آهسته است، اما در زمان زمین‌شناختی اثر چشمگیری دارد.",
-            "title": "ساختار زمین و ورقه‌ها"
+            "title": "ساختار زمین و ورقه‌ها",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/9_science_ch06_s01_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/9_science_ch06_s01_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «ساختار زمین و ورقه‌ها» از فصل «فصل 6: زمین‌ساخت ورقه‌ای» در کتاب «علوم تجربی نهم»",
+                "caption": "نمای تصویری از «Tectonic structure North American craton.svg»؛ برای بررسی مفهوم «ساختار زمین و ورقه‌ها» در این بخش.",
+                "sourceTitle": "Tectonic structure North American craton.svg",
+                "sourceDescription": "Tectonic subdivisions in the North American craton. Platform areas where the craton is exposed are hatched. This map is based on Hoffman (1988), Williams et al. (1991), and Gorbatschev and Bogdanova (1993), except that it is updated with information from more recent sources, especially for the platform areas and the extreme margins in the Canadian Arctic, the Yukon, Alaska, and Greenland. Greenland is shown in a position before the opening of the Labrador Sea and Baffin Bay around 60 million years ago, based on St-Onge et al. (2009). Complete list of sources used to create this map: .mw-parser-output .smallcaps{font-variant:small-caps} Aspler, L.B.; Pikington, M. and Miles, W.F. , 2003 : Interpretations of Precambrian basement based on recent aeromagnetic data, Mackenzie Valley, Northwest Territories , Current Research 2003-C2, Geological Survey of Canada, PDF Bogdanova, S.V.; Bingen, B.",
+                "credit": "Woudloper",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Tectonic_structure_North_American_craton.svg",
+                "searchTitleEn": "Chapter 6: Plate Tectonics, Earth's Structure, and Plates",
+                "labelsFa": [
+                  {
+                    "en": "Chapter 6: Plate Tectonics, Earth's Structure, and Plates",
+                    "fa": "ساختار زمین و ورقه‌ها"
+                  }
+                ],
+                "sha1": "99f66f577c084bf765a54a2329bb01d6de5ab6d8",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "body": "در مرز واگرا ورقه‌ها از هم دور می‌شوند؛ در مرز همگرا به هم نزدیک می‌شوند و ممکن است یکی به زیر دیگری فرو رود؛ در مرز امتدادلغز، ورقه‌ها در کنار هم می‌لغزند. نوع مرز بر شکل زمین و رخدادهای زمین‌شناختی اثر دارد. بررسی الگوی زمین‌لرزه‌ها و آتشفشان‌ها به شناخت مرز ورقه‌ها کمک می‌کند.",
             "example": "در بعضی مرزهای همگرا، فرورانش یک ورقه به زیر ورقهٔ دیگر می‌تواند به تشکیل آتشفشان و گودال اقیانوسی منجر شود.",
             "question": "در مرز واگرا ورقه‌ها چه حرکتی دارند؟",
             "answer": "از هم دور می‌شوند و در برخی نواحی مواد مذاب بالا می‌آید و پوستهٔ تازه ساخته می‌شود.",
-            "title": "حرکت و مرز ورقه‌ها"
+            "title": "حرکت و مرز ورقه‌ها",
+            "visuals": []
           },
           {
             "body": "زمین‌لرزه هنگامی رخ می‌دهد که انرژی ذخیره‌شده در سنگ‌ها ناگهان آزاد شود. آتشفشان نیز با بالا آمدن مواد مذاب و گازها ارتباط دارد. این پدیده‌ها اغلب در نزدیکی مرزهای ورقه‌ای رخ می‌دهند، اما همهٔ زمین‌لرزه‌ها و آتشفشان‌ها در یک نوع مرز محدود نیستند. شواهد زمین‌شناسی برای ارزیابی خطر و برنامه‌ریزی ایمن اهمیت دارند.",
             "example": "نقشهٔ پراکندگی زمین‌لرزه‌ها در جهان، نوارهایی نزدیک بسیاری از مرزهای ورقه‌ای نشان می‌دهد.",
             "question": "چرا شناخت مرز ورقه‌ها برای مدیریت خطر اهمیت دارد؟",
             "answer": "زیرا می‌تواند به شناسایی مناطق دارای احتمال بیشتر زمین‌لرزه یا آتشفشان و برنامه‌ریزی ایمن کمک کند.",
-            "title": "زمین‌لرزه و کوه‌زایی"
+            "title": "زمین‌لرزه و کوه‌زایی",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 63",
@@ -9056,21 +9949,24 @@ window.DanaFarazCourseContent =
             "question": "آیا فسیل فقط شامل استخوان و دندان است؟",
             "answer": "خیر؛ ردپا، جای برگ و آثار فعالیت جانداران نیز می‌توانند فسیل باشند.",
             "title": "سنگواره‌ها و تشکیل آن‌ها",
-            "answerExplanation": "سنگواره یا فسیل، باقی‌مانده یا اثر جانداران گذشته است که در شرایط مناسب حفظ شده است."
+            "answerExplanation": "سنگواره یا فسیل، باقی‌مانده یا اثر جانداران گذشته است که در شرایط مناسب حفظ شده است.",
+            "visuals": []
           },
           {
             "body": "در بسیاری از توالی‌های رسوبی دست‌نخورده، لایه‌های پایین‌تر قدیمی‌تر از لایه‌های بالاترند. این اصل به مقایسهٔ نسبی سن سنگ‌ها کمک می‌کند. اگر لایه‌ها خم یا جابه‌جا شده باشند، باید رویدادهای زمین‌شناختی بعدی را نیز در تحلیل در نظر بگیریم. فسیل‌های راهنما هم می‌توانند لایه‌های هم‌سن را در مناطق متفاوت مقایسه کنند.",
             "example": "اگر یک لایهٔ رسوبی زیر لایهٔ دیگری قرار گرفته و ساختار دست‌نخورده باشد، معمولاً قدیمی‌تر است.",
             "question": "اصل روی‌هم‌گذاری چه چیزی را بیان می‌کند؟",
             "answer": "در توالی رسوبی دست‌نخورده، لایهٔ زیرین معمولاً قدیمی‌تر از لایهٔ بالایی است.",
-            "title": "لایه‌های سنگی و ترتیب رویدادها"
+            "title": "لایه‌های سنگی و ترتیب رویدادها",
+            "visuals": []
           },
           {
             "body": "تاریخ زمین با کنار هم گذاشتن شواهدی مانند سنگواره‌ها، لایه‌های سنگی و سن‌یابی بررسی می‌شود. سن نسبی ترتیب قدیمی‌تر و جدیدتر را مشخص می‌کند، اما سن مطلق با روش‌های اندازه‌گیری مانند واپاشی پرتوزا برآورد می‌شود. هر روش محدودیت و دامنهٔ کاربرد خود را دارد و نتیجه‌ها با چند شاهد مستقل مطمئن‌تر می‌شوند.",
             "example": "اگر دو لایه فسیل راهنمای مشترک داشته باشند، ممکن است از نظر زمان تشکیل به هم نزدیک باشند.",
             "question": "تفاوت سن نسبی و سن مطلق چیست؟",
             "answer": "سن نسبی ترتیب قدیمی‌تر و جدیدتر را نشان می‌دهد؛ سن مطلق مقدار تقریبی زمان را برآورد می‌کند.",
-            "title": "سن‌یابی و تاریخ زمین"
+            "title": "سن‌یابی و تاریخ زمین",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 73",
@@ -9100,7 +9996,8 @@ window.DanaFarazCourseContent =
             "question": "اگر سطح تماس نصف و نیرو ثابت بماند، فشار چه تغییری می‌کند؟",
             "answer": "دو برابر می‌شود؛ فشار با سطح تماس نسبت وارون دارد.",
             "title": "فشار و سطح تماس",
-            "answerExplanation": "برای نیروی یکسان، سطح تماس کوچک‌تر فشار بیشتری ایجاد می‌کند."
+            "answerExplanation": "برای نیروی یکسان، سطح تماس کوچک‌تر فشار بیشتری ایجاد می‌کند.",
+            "visuals": []
           },
           {
             "body": "در مایع ساکن، فشار با افزایش عمق بیشتر می‌شود و به چگالی مایع نیز بستگی دارد. فشار در یک عمق مشخص در همهٔ جهت‌ها اثر می‌کند. به همین علت دیوارهٔ پایینی سد باید فشار بیشتری را تحمل کند. شکل ظرف به‌تنهایی فشار را در یک عمق ثابت تعیین نمی‌کند؛ عمق و چگالی مهم‌اند.",
@@ -9108,14 +10005,16 @@ window.DanaFarazCourseContent =
             "question": "در یک مایع یکسان، فشار در عمق بیشتر چه تغییری می‌کند؟",
             "answer": "بیشتر می‌شود؛ زیرا ستون مایع بالای نقطه بلندتر است.",
             "title": "فشار در مایع‌ها و گازها",
-            "answerExplanation": "در مایع ساکن، فشار با افزایش عمق بیشتر می‌شود و به چگالی مایع نیز بستگی دارد."
+            "answerExplanation": "در مایع ساکن، فشار با افزایش عمق بیشتر می‌شود و به چگالی مایع نیز بستگی دارد.",
+            "visuals": []
           },
           {
             "body": "هوا نیز وزن دارد و به سطح زمین فشار وارد می‌کند؛ این فشار را فشار جو می‌نامیم. فشار هوا با ارتفاع و شرایط جوی تغییر می‌کند. در سامانه‌های هیدرولیکی، فشار واردشده به مایع محصور می‌تواند در سراسر آن منتقل شود و امکان تقویت نیرو با تفاوت سطح پیستون‌ها را فراهم کند.",
             "example": "بالابر هیدرولیکی با پیستون‌های دارای سطح متفاوت می‌تواند نیروی کوچک را به نیروی بزرگ‌تر تبدیل کند.",
             "question": "چرا در بالابر هیدرولیکی پیستون بزرگ نیروی بیشتری ایجاد می‌کند؟",
             "answer": "زیرا فشار منتقل‌شده تقریباً یکسان است و سطح پیستون بزرگ‌تر نیروی بیشتری دریافت می‌کند.",
-            "title": "فشار هوا و کاربردهای آن"
+            "title": "فشار هوا و کاربردهای آن",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 83",
@@ -9144,7 +10043,8 @@ window.DanaFarazCourseContent =
             "example": "در الاکلنگ، تخته حول تکیه‌گاه می‌چرخد و بازوهای نیرو بر مقدار نیروی لازم اثر می‌گذارند.",
             "question": "ماشین ساده چه کمکی به انجام کار می‌کند؟",
             "answer": "می‌تواند اندازه یا جهت نیرو را تغییر دهد یا مسیر اثر نیرو را مناسب‌تر کند.",
-            "title": "ماشین‌های ساده"
+            "title": "ماشین‌های ساده",
+            "visuals": []
           },
           {
             "body": "مزیت مکانیکی نسبت نیروی مقاوم به نیروی محرک است. در حالت ایده‌آل، افزایش نیرو معمولاً با افزایش مسیر حرکت نقطهٔ اثر نیرو همراه می‌شود. قرقرهٔ متحرک و سطح شیب‌دار می‌توانند نیروی لازم را کاهش دهند، اما مسیر یا مقدار جابه‌جایی را بیشتر می‌کنند.",
@@ -9152,14 +10052,16 @@ window.DanaFarazCourseContent =
             "question": "اگر مزیت مکانیکی ۴ باشد، نیروی مقاوم نسبت به نیروی محرک چه نسبتی دارد؟",
             "answer": "چهار برابر؛ در حالت تعریف‌شده، نسبت نیروی مقاوم به محرک ۴ است.",
             "title": "مزیت مکانیکی و بازده",
-            "answerExplanation": "در حالت ایده‌آل، افزایش نیرو معمولاً با افزایش مسیر حرکت نقطهٔ اثر نیرو همراه می‌شود."
+            "answerExplanation": "در حالت ایده‌آل، افزایش نیرو معمولاً با افزایش مسیر حرکت نقطهٔ اثر نیرو همراه می‌شود.",
+            "visuals": []
           },
           {
             "body": "در ماشین واقعی بخشی از انرژی به دلیل اصطکاک و تغییر شکل به گرما و صدا تبدیل می‌شود؛ بنابراین بازده کمتر از صد درصد است. کار ورودی و خروجی را مقایسه می‌کنیم تا بازده به دست آید. ماشین نیرو را تقویت یا مسیر آن را تغییر می‌دهد، اما قانون پایستگی انرژی همچنان برقرار است.",
             "example": "اگر کار ورودی ۱۰۰ ژول و کار مفید خروجی ۷۵ ژول باشد، بازده ۷۵ درصد است.",
             "question": "چرا بازده ماشین واقعی کمتر از ۱۰۰ درصد است؟",
             "answer": "زیرا بخشی از انرژی ورودی به شکل‌های غیرمفید مانند گرما و صدا منتقل می‌شود.",
-            "title": "کار و تبدیل انرژی در ماشین‌ها"
+            "title": "کار و تبدیل انرژی در ماشین‌ها",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 95",
@@ -9189,7 +10091,8 @@ window.DanaFarazCourseContent =
             "question": "آیا سیاره‌ها مانند ستاره‌ها از خود نور مرئی تولید می‌کنند؟",
             "answer": "خیر؛ سیاره‌ها نور ستارهٔ خود را بازتاب می‌دهند.",
             "title": "منظومهٔ خورشیدی",
-            "answerExplanation": "منظومهٔ خورشیدی شامل خورشید و اجرامی است که تحت گرانش آن حرکت می‌کنند؛"
+            "answerExplanation": "منظومهٔ خورشیدی شامل خورشید و اجرامی است که تحت گرانش آن حرکت می‌کنند؛",
+            "visuals": []
           },
           {
             "body": "ستاره‌ها کره‌های عظیم گاز داغ‌اند که با فرایندهای درونی انرژی آزاد می‌کنند. خورشید نزدیک‌ترین ستاره به زمین است. ستاره‌ها در گروه‌های بزرگ‌تری به نام کهکشان قرار دارند و کهکشان راه شیری محل قرارگیری منظومهٔ خورشیدی ماست. رنگ، روشنایی و فاصلهٔ ستاره‌ها به ویژگی‌های فیزیکی و موقعیت آن‌ها مربوط است.",
@@ -9197,14 +10100,16 @@ window.DanaFarazCourseContent =
             "question": "منظومهٔ خورشیدی در کدام کهکشان قرار دارد؟",
             "answer": "در کهکشان راه شیری.",
             "title": "ستاره‌ها و کهکشان‌ها",
-            "answerExplanation": "ستاره‌ها کره‌های عظیم گاز داغ‌اند که با فرایندهای درونی انرژی آزاد می‌کنند."
+            "answerExplanation": "ستاره‌ها کره‌های عظیم گاز داغ‌اند که با فرایندهای درونی انرژی آزاد می‌کنند.",
+            "visuals": []
           },
           {
             "body": "فاصله‌های فضایی بسیار بزرگ‌اند و استفاده از یکای کیلومتر همیشه مناسب نیست؛ به همین دلیل از یکاهایی مانند سال نوری استفاده می‌شود. سال نوری فاصله‌ای است که نور در یک سال طی می‌کند، نه یکای زمان. تلسکوپ‌ها با گردآوری نور و تابش، امکان مطالعهٔ اجرام دور را فراهم می‌کنند.",
             "example": "اگر گفته شود ستاره‌ای ۱۰ سال نوری دور است، یعنی نور آن حدود ۱۰ سال در راه بوده تا به ما برسد.",
             "question": "آیا سال نوری واحد زمان است؟",
             "answer": "خیر؛ سال نوری یکای فاصله است و بر پایهٔ مسافت طی‌شدهٔ نور تعریف می‌شود.",
-            "title": "مقیاس فضا و مشاهدهٔ آسمان"
+            "title": "مقیاس فضا و مشاهدهٔ آسمان",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 107",
@@ -9234,7 +10139,8 @@ window.DanaFarazCourseContent =
             "question": "چرا طبقه‌بندی جانداران مفید است؟",
             "answer": "زیرا مطالعه و مقایسهٔ تنوع زیاد جانداران را منظم و قابل فهم می‌کند.",
             "title": "تنوع زیستی و رده‌بندی",
-            "answerExplanation": "تنوع زیستی به گوناگونی جانداران و زیستگاه‌های آن‌ها گفته می‌شود."
+            "answerExplanation": "تنوع زیستی به گوناگونی جانداران و زیستگاه‌های آن‌ها گفته می‌شود.",
+            "visuals": []
           },
           {
             "body": "در طبقه‌بندی زیستی، گروه‌ها از سطح‌های کوچک‌تر تا بزرگ‌تر سازمان می‌یابند؛ هرچه گروه اختصاصی‌تر باشد، اعضای آن ویژگی‌های مشترک بیشتری دارند. نام‌گذاری علمی دو بخشی کمک می‌کند یک جاندار در زبان‌های مختلف با نامی استاندارد شناخته شود. طبقه‌بندی با افزایش شواهد علمی ممکن است بازنگری شود.",
@@ -9242,7 +10148,8 @@ window.DanaFarazCourseContent =
             "question": "آیا دو جاندار از یک خانواده لزوماً از یک گونه‌اند؟",
             "answer": "خیر؛ خانواده گروه بزرگ‌تری است و می‌تواند چندین گونه را دربرگیرد.",
             "title": "گروه‌های اصلی جانداران",
-            "answerExplanation": "در طبقه‌بندی زیستی، گروه‌ها از سطح‌های کوچک‌تر تا بزرگ‌تر سازمان می‌یابند؛"
+            "answerExplanation": "در طبقه‌بندی زیستی، گروه‌ها از سطح‌های کوچک‌تر تا بزرگ‌تر سازمان می‌یابند؛",
+            "visuals": []
           },
           {
             "body": "جانداران ریز مانند باکتری‌ها و برخی آغازیان در چرخهٔ مواد، تولید غذا و تجزیهٔ مواد نقش دارند. قارچ‌ها نیز با تجزیهٔ بقایای جانداران به بازگشت مواد به محیط کمک می‌کنند. همهٔ میکروارگانیسم‌ها بیماری‌زا نیستند؛ بسیاری از آن‌ها برای سلامت انسان و پایداری بوم‌سازگان ضروری‌اند.",
@@ -9250,7 +10157,8 @@ window.DanaFarazCourseContent =
             "question": "آیا همهٔ باکتری‌ها زیان‌آورند؟",
             "answer": "خیر؛ بسیاری از باکتری‌ها در طبیعت و بدن جانداران نقش‌های مفید دارند.",
             "title": "میکروارگانیسم‌ها و نقش آن‌ها",
-            "answerExplanation": "جانداران ریز مانند باکتری‌ها و برخی آغازیان در چرخهٔ مواد، تولید غذا و تجزیهٔ مواد نقش دارند."
+            "answerExplanation": "جانداران ریز مانند باکتری‌ها و برخی آغازیان در چرخهٔ مواد، تولید غذا و تجزیهٔ مواد نقش دارند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 121",
@@ -9279,21 +10187,24 @@ window.DanaFarazCourseContent =
             "example": "ریشه‌های گسترده در برخی گیاهان به جذب آب از حجم بیشتری از خاک کمک می‌کنند.",
             "question": "کدام اندام معمولاً سطح اصلی فتوسنتز را فراهم می‌کند؟",
             "answer": "برگ؛ زیرا دارای یاخته‌های دارای سبزینه و سطح مناسب برای دریافت نور است.",
-            "title": "اندام‌های گیاه"
+            "title": "اندام‌های گیاه",
+            "visuals": []
           },
           {
             "body": "در فتوسنتز، گیاه با استفاده از انرژی نور، آب و کربن‌دی‌اکسید مواد آلی می‌سازد و اکسیژن آزاد می‌کند. آوندهای چوبی آب و مواد معدنی را جابه‌جا می‌کنند و آوندهای آبکشی مواد ساخته‌شده را به بخش‌های مختلف گیاه می‌رسانند. نور، آب، کربن‌دی‌اکسید و دما بر سرعت فتوسنتز اثر می‌گذارند.",
             "example": "گیاه سبز در نور مناسب می‌تواند از آب و کربن‌دی‌اکسید مواد قندی بسازد و اکسیژن آزاد کند.",
             "question": "چرا فتوسنتز برای بوم‌سازگان اهمیت دارد؟",
             "answer": "زیرا مواد آلی و اکسیژن تولید می‌کند و پایهٔ بسیاری از زنجیره‌های غذایی است.",
-            "title": "انتقال مواد و فتوسنتز"
+            "title": "انتقال مواد و فتوسنتز",
+            "visuals": []
           },
           {
             "body": "گیاهان می‌توانند از راه جنسی یا غیرجنسی تولیدمثل کنند. در تولیدمثل جنسی، دانه پس از گرده‌افشانی و لقاح تشکیل می‌شود؛ در تولیدمثل غیرجنسی، بخش‌هایی از گیاه مانند ساقه یا ریشه می‌توانند گیاه جدید بسازند. پراکنش دانه‌ها به گیاه کمک می‌کند نسل بعدی در مکان‌های تازه رشد کند.",
             "example": "توت‌فرنگی می‌تواند با ساقهٔ رونده گیاهان تازه ایجاد کند؛ بسیاری از گیاهان گل‌دار نیز با دانه تکثیر می‌شوند.",
             "question": "تفاوت اصلی تولیدمثل جنسی و غیرجنسی چیست؟",
             "answer": "در تولیدمثل جنسی یاخته‌های جنسی و لقاح نقش دارند؛ در غیرجنسی جاندار جدید بدون لقاح ایجاد می‌شود.",
-            "title": "تولیدمثل و چرخهٔ زندگی گیاهان"
+            "title": "تولیدمثل و چرخهٔ زندگی گیاهان",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 131",
@@ -9322,14 +10233,16 @@ window.DanaFarazCourseContent =
             "example": "اسفنج‌ها بدن ساده و منافذ فراوان دارند که عبور آب و دریافت مواد غذایی را ممکن می‌کند.",
             "question": "آیا همهٔ بی‌مهرگان بدن نرم و بدون اسکلت دارند؟",
             "answer": "خیر؛ بندپایان اسکلت خارجی دارند و برخی گروه‌ها ساختارهای سخت یا آهکی دارند.",
-            "title": "ویژگی‌های بی‌مهرگان"
+            "title": "ویژگی‌های بی‌مهرگان",
+            "visuals": []
           },
           {
             "body": "کرم‌ها در گروه‌های گوناگونی قرار می‌گیرند و شکل بدن و دستگاه‌های آن‌ها تفاوت دارد. نرم‌تنان معمولاً بدنی نرم دارند و بسیاری از آن‌ها صدف محافظ دارند. خارپوستان مانند ستارهٔ دریایی ویژگی‌های بدنی ویژه‌ای دارند و بیشتر در محیط دریایی زندگی می‌کنند. هر گروه با نشانه‌های مشخص از دیگران جدا می‌شود.",
             "example": "حلزون نمونه‌ای از نرم‌تنان است؛ ستارهٔ دریایی در گروه خارپوستان قرار دارد.",
             "question": "صدف و بدن نرم از ویژگی‌های کدام گروه جانوری است؟",
             "answer": "نرم‌تنان؛ بسیاری از آن‌ها صدف دارند، هرچند همهٔ آن‌ها صدف بیرونی آشکار ندارند.",
-            "title": "گروه‌های ساده‌تر بی‌مهرگان"
+            "title": "گروه‌های ساده‌تر بی‌مهرگان",
+            "visuals": []
           },
           {
             "body": "بندپایان گروهی بسیار متنوع‌اند که اسکلت خارجی و پاهای بندبند دارند. بدن آن‌ها ممکن است به بخش‌های مختلف تقسیم شود و رشدشان معمولاً با پوست‌اندازی همراه است. حشرات، عنکبوتیان و سخت‌پوستان نمونه‌هایی از بندپایان‌اند. شناخت تفاوت شمار پاها و بخش‌های بدن به تشخیص گروه کمک می‌کند.",
@@ -9337,7 +10250,8 @@ window.DanaFarazCourseContent =
             "question": "دو ویژگی اصلی بندپایان را نام ببر.",
             "answer": "اسکلت خارجی و اندام‌های حرکتی بندبند.",
             "title": "بندپایان و دیگر گروه‌ها",
-            "answerExplanation": "بندپایان گروهی بسیار متنوع‌اند که اسکلت خارجی و پاهای بندبند دارند."
+            "answerExplanation": "بندپایان گروهی بسیار متنوع‌اند که اسکلت خارجی و پاهای بندبند دارند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 141",
@@ -9367,7 +10281,8 @@ window.DanaFarazCourseContent =
             "question": "ماهی برای تبادل گازها معمولاً از چه اندامی استفاده می‌کند؟",
             "answer": "از آبشش.",
             "title": "ماهیان و دوزیستان",
-            "answerExplanation": "مهره‌داران ستون مهره و اسکلت داخلی دارند و دستگاه‌های بدن آن‌ها از ساختارهای پشتیبان برخوردار است."
+            "answerExplanation": "مهره‌داران ستون مهره و اسکلت داخلی دارند و دستگاه‌های بدن آن‌ها از ساختارهای پشتیبان برخوردار است.",
+            "visuals": []
           },
           {
             "body": "خزندگان معمولاً پوست خشک و پوشیده از پولک دارند و تخم آن‌ها با پوشش محافظ، وابستگی تولیدمثل به آب را کمتر می‌کند. این سازگاری‌ها به زندگی در خشکی کمک می‌کنند. تفاوت خزندگان با دوزیستان را می‌توان در پوست، تخم و شیوهٔ تنفس بررسی کرد؛ اما برای دسته‌بندی دقیق باید چند ویژگی را با هم سنجید.",
@@ -9375,14 +10290,16 @@ window.DanaFarazCourseContent =
             "question": "کدام ویژگی خزندگان به کاهش از دست دادن آب کمک می‌کند؟",
             "answer": "پوست خشک و پوشیده از پولک.",
             "title": "خزندگان و سازگاری با خشکی",
-            "answerExplanation": "خزندگان معمولاً پوست خشک و پوشیده از پولک دارند و تخم آن‌ها با پوشش محافظ، وابستگی تولیدمثل به آب را کمتر می‌کند."
+            "answerExplanation": "خزندگان معمولاً پوست خشک و پوشیده از پولک دارند و تخم آن‌ها با پوشش محافظ، وابستگی تولیدمثل به آب را کمتر می‌کند.",
+            "visuals": []
           },
           {
             "body": "پرندگان پر و بال دارند و بسیاری از آن‌ها برای پرواز سازگار شده‌اند؛ استخوان‌های سبک و دستگاه تنفسی ویژه به این کار کمک می‌کنند. پستانداران مو یا پشم دارند و نوزاد خود را با شیر تغذیه می‌کنند. این گروه‌ها با وجود تفاوت ظاهری، درون مهره‌داران قرار می‌گیرند و ساختارهای بدنشان با شیوهٔ زندگی سازگار شده است.",
             "example": "خفاش پستاندار است، نه پرنده؛ زیرا مو دارد و نوزادش را با شیر تغذیه می‌کند.",
             "question": "چرا خفاش در گروه پستانداران است؟",
             "answer": "زیرا ویژگی‌های اصلی پستانداران، از جمله مو و تغذیهٔ نوزاد با شیر را دارد.",
-            "title": "پرندگان و پستانداران"
+            "title": "پرندگان و پستانداران",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 151",
@@ -9412,21 +10329,24 @@ window.DanaFarazCourseContent =
             "question": "آیا بوم‌سازگان فقط از جانداران تشکیل شده است؟",
             "answer": "خیر؛ عوامل غیرزنده مانند آب، نور و خاک نیز بخشی از آن‌اند.",
             "title": "اجزای بوم‌سازگان",
-            "answerExplanation": "بوم‌سازگان از جانداران و عوامل غیرزندهٔ محیط و رابطهٔ میان آن‌ها تشکیل می‌شود."
+            "answerExplanation": "بوم‌سازگان از جانداران و عوامل غیرزندهٔ محیط و رابطهٔ میان آن‌ها تشکیل می‌شود.",
+            "visuals": []
           },
           {
             "body": "در زنجیرهٔ غذایی، انرژی از تولیدکننده به مصرف‌کنندگان منتقل می‌شود. شبکهٔ غذایی نشان می‌دهد چندین زنجیره چگونه به هم متصل‌اند. در هر انتقال بخشی از انرژی برای فعالیت‌های زیستی مصرف و به محیط منتقل می‌شود؛ بنابراین انرژی قابل انتقال به سطوح بالاتر کاهش می‌یابد. تجزیه‌کنندگان مواد را به چرخهٔ محیط بازمی‌گردانند.",
             "example": "علف ← ملخ ← قورباغه ← مار نمونه‌ای ساده از زنجیرهٔ غذایی است.",
             "question": "چرا در سطوح بالاتر زنجیرهٔ غذایی معمولاً انرژی کمتری در دسترس است؟",
             "answer": "زیرا بخشی از انرژی در هر سطح برای فعالیت‌های زیستی مصرف و به صورت گرما منتقل می‌شود.",
-            "title": "زنجیره و شبکهٔ غذایی"
+            "title": "زنجیره و شبکهٔ غذایی",
+            "visuals": []
           },
           {
             "body": "مواد در طبیعت در چرخه‌هایی مانند چرخهٔ آب و کربن گردش می‌کنند، اما انرژی در بوم‌سازگان جریان یک‌طرفه دارد. فعالیت انسان مانند تخریب زیستگاه، آلودگی و برداشت بی‌رویه می‌تواند تعادل بوم‌سازگان را تغییر دهد. حفاظت از تنوع زیستی به استفادهٔ پایدار از منابع و کاهش فشار بر زیستگاه‌ها نیاز دارد.",
             "example": "کاشت پوشش گیاهی بومی و کاهش آلودگی آب می‌تواند به سلامت زیستگاه کمک کند.",
             "question": "تفاوت گردش ماده و جریان انرژی در بوم‌سازگان چیست؟",
             "answer": "ماده در چرخه‌ها بازمی‌گردد، اما انرژی از منبعی مانند خورشید وارد و در نهایت به صورت گرما پراکنده می‌شود.",
-            "title": "چرخهٔ مواد و اثر انسان"
+            "title": "چرخهٔ مواد و اثر انسان",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: 163",
@@ -9466,7 +10386,8 @@ window.DanaFarazCourseContent =
             "question": "«هؤلاء» معمولاً برای اشاره به چند نفر یا چند چیز به کار می‌رود یا یک نفر؟",
             "answer": "برای جمع به کار می‌رود.",
             "title": "مرور اسم اشاره و ضمیرها",
-            "answerExplanation": "در مرور اسم اشاره و ضمیر، باید تعداد و جنس دستوری اسم را همراه با موقعیت گفت‌وگو تشخیص دهیم."
+            "answerExplanation": "در مرور اسم اشاره و ضمیر، باید تعداد و جنس دستوری اسم را همراه با موقعیت گفت‌وگو تشخیص دهیم.",
+            "visuals": []
           },
           {
             "body": "فعل را در جمله از نظر زمان، شخص و مثبت یا منفی بودن بررسی می‌کنیم. هدف این درس شناخت کاربرد فعل است، نه حفظ جدول بلند صرف. قرینهٔ جمله کمک می‌کند بفهمیم چه کسی کاری را انجام داده و آن کار در چه زمانی رخ داده است.",
@@ -9474,7 +10395,8 @@ window.DanaFarazCourseContent =
             "question": "ترجمهٔ «نَحنُ نَكتُبُ» چیست؟",
             "answer": "ما می‌نویسیم.",
             "title": "مرور فعل ماضی و مضارع و نفی",
-            "answerExplanation": "فعل را در جمله از نظر زمان، شخص و مثبت یا منفی بودن بررسی می‌کنیم."
+            "answerExplanation": "فعل را در جمله از نظر زمان، شخص و مثبت یا منفی بودن بررسی می‌کنیم.",
+            "visuals": []
           },
           {
             "body": "ترجمهٔ درست، معنی جمله را به فارسی روان منتقل می‌کند. ابتدا فعل و واژه‌های کلیدی را پیدا کن، سپس رابطهٔ واژه‌ها و نقش قیدها یا حرف‌های اضافه را بررسی کن. اگر یک واژه چند معنی دارد، موضوع متن و جمله‌های اطراف آن معنی مناسب را روشن می‌کنند.",
@@ -9482,7 +10404,8 @@ window.DanaFarazCourseContent =
             "question": "چرا نباید هر واژهٔ عربی را بدون توجه به جمله فقط با یک معنی ثابت ترجمه کرد؟",
             "answer": "زیرا معنی دقیق واژه با نقش آن و بافت جمله مشخص می‌شود.",
             "title": "ترجمه درون جمله",
-            "answerExplanation": "ابتدا فعل و واژه‌های کلیدی را پیدا کن، سپس رابطهٔ واژه‌ها و نقش قیدها یا حرف‌های اضافه را بررسی کن."
+            "answerExplanation": "ابتدا فعل و واژه‌های کلیدی را پیدا کن، سپس رابطهٔ واژه‌ها و نقش قیدها یا حرف‌های اضافه را بررسی کن.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۱۱",
@@ -9513,7 +10436,8 @@ window.DanaFarazCourseContent =
             "question": "موضوع اصلی متن «العبور الآمن» چیست؟",
             "answer": "عبور ایمن از خیابان و توجه به قواعد راهنمایی.",
             "title": "واژگان و مفهوم عبور ایمن",
-            "answerExplanation": "در متن عبور ایمن، واژه‌های مربوط به خیابان، پیاده‌رو، چراغ راهنمایی و گذرگاه عابر را در موقعیت واقعی می‌خوانیم."
+            "answerExplanation": "در متن عبور ایمن، واژه‌های مربوط به خیابان، پیاده‌رو، چراغ راهنمایی و گذرگاه عابر را در موقعیت واقعی می‌خوانیم.",
+            "visuals": []
           },
           {
             "body": "فعل امر برای درخواست یا فرمان به انجام یک کار به کار می‌رود. هنگام ترجمه، باید بدانیم گوینده از مخاطب چه می‌خواهد. شکل فعل امر را در جمله تشخیص بده و آن را با فعل ماضی که دربارهٔ کار انجام‌شده است اشتباه نکن.",
@@ -9521,7 +10445,8 @@ window.DanaFarazCourseContent =
             "question": "ترجمهٔ فعل «اِجْلِسْ» چیست؟",
             "answer": "بنشین.",
             "title": "فعل امر و دستور مثبت",
-            "answerExplanation": "فعل امر برای درخواست یا فرمان به انجام یک کار به کار می‌رود."
+            "answerExplanation": "فعل امر برای درخواست یا فرمان به انجام یک کار به کار می‌رود.",
+            "visuals": []
           },
           {
             "body": "نهی برای بازداشتن مخاطب از انجام یک کار به کار می‌رود و در این سطح معمولاً با «لا» و فعل مضارعِ مجزوم ساخته می‌شود. معنی جمله را همراه با لحن هشدار یا منع در نظر بگیر. تفاوت فعل امر و نهی، تفاوت میان انجام دادن و انجام ندادن یک رفتار را روشن می‌کند.",
@@ -9529,7 +10454,8 @@ window.DanaFarazCourseContent =
             "question": "«لا تَكْتُبْ» چه معنایی دارد؟",
             "answer": "ننویس.",
             "title": "فعل نهی و هشدار",
-            "answerExplanation": "نهی برای بازداشتن مخاطب از انجام یک کار به کار می‌رود و در این سطح معمولاً با «لا» و فعل مضارعِ مجزوم ساخته می‌شود."
+            "answerExplanation": "نهی برای بازداشتن مخاطب از انجام یک کار به کار می‌رود و در این سطح معمولاً با «لا» و فعل مضارعِ مجزوم ساخته می‌شود.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۲۱",
@@ -9559,7 +10485,8 @@ window.DanaFarazCourseContent =
             "example": "«الصَّداقةُ» یعنی دوستی و «التَّعاوُنُ» یعنی همکاری.",
             "question": "چرا عنوان درس از واژهٔ «پل» استفاده می‌کند؟",
             "answer": "زیرا دوستی را به پیوندی تشبیه می‌کند که میان انسان‌ها ارتباط ایجاد می‌کند.",
-            "title": "مفهوم دوستی در متن"
+            "title": "مفهوم دوستی در متن",
+            "visuals": []
           },
           {
             "body": "ترکیب وصفی از یک اسم و صفت آن ساخته می‌شود؛ صفت ویژگی اسم را بیان می‌کند و از نظر جنس، شمار و معرفه یا نکره بودن با موصوف هماهنگ می‌شود. برای ترجمه، ابتدا اسم اصلی را تشخیص بده و سپس صفت را به آن پیوند بزن.",
@@ -9567,7 +10494,8 @@ window.DanaFarazCourseContent =
             "question": "در «طالِبَةٌ مُجتَهِدَةٌ»، کدام واژه صفت است؟",
             "answer": "«مُجتَهِدَةٌ» صفت است و ویژگی دانش‌آموز را بیان می‌کند.",
             "title": "ترکیب وصفی",
-            "answerExplanation": "صفت ویژگی اسم را بیان می‌کند و از نظر جنس، شمار و معرفه یا نکره بودن با موصوف هماهنگ می‌شود."
+            "answerExplanation": "صفت ویژگی اسم را بیان می‌کند و از نظر جنس، شمار و معرفه یا نکره بودن با موصوف هماهنگ می‌شود.",
+            "visuals": []
           },
           {
             "body": "ترکیب اضافی رابطهٔ مالکیت، وابستگی یا ارتباط میان دو اسم را نشان می‌دهد. اسم نخست مضاف و اسم دوم مضاف‌الیه است. در ترجمهٔ فارسی معمولاً از «ـِ» استفاده می‌کنیم. ترکیب را در جمله بخوان تا رابطهٔ معنایی آن روشن شود.",
@@ -9575,7 +10503,8 @@ window.DanaFarazCourseContent =
             "question": "در «كِتابُ الطّالِبِ»، مضاف‌الیه کدام واژه است؟",
             "answer": "«الطّالِبِ» مضاف‌الیه است.",
             "title": "ترکیب اضافی",
-            "answerExplanation": "ترکیب اضافی رابطهٔ مالکیت، وابستگی یا ارتباط میان دو اسم را نشان می‌دهد."
+            "answerExplanation": "ترکیب اضافی رابطهٔ مالکیت، وابستگی یا ارتباط میان دو اسم را نشان می‌دهد.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۳۷",
@@ -9606,7 +10535,8 @@ window.DanaFarazCourseContent =
             "question": "در عنوان درس، «مفتاح» چه معنایی دارد؟",
             "answer": "کلید.",
             "title": "معنای صبر و گشایش",
-            "answerExplanation": "هنگام خواندن متن، رویداد دشوار، رفتار شخصیت و نتیجهٔ آن را جدا کن."
+            "answerExplanation": "هنگام خواندن متن، رویداد دشوار، رفتار شخصیت و نتیجهٔ آن را جدا کن.",
+            "visuals": []
           },
           {
             "body": "برای بیان کاری که در گذشته در حال ادامه بوده، ساختار «كانَ + فعل مضارع» به کار می‌رود. این ساختار را می‌توان در فارسی با «داشت ... می‌کرد» یا «... می‌کرد» ترجمه کرد. باید «كان» و فعل پس از آن را با هم بخوانیم تا استمرار عمل در گذشته روشن شود.",
@@ -9614,7 +10544,8 @@ window.DanaFarazCourseContent =
             "question": "ترجمهٔ «كانَ الوَلَدُ يَلعَبُ» چیست؟",
             "answer": "پسر در حال بازی بود / بازی می‌کرد.",
             "title": "معادل ماضی استمراری",
-            "answerExplanation": "برای بیان کاری که در گذشته در حال ادامه بوده، ساختار «كانَ + فعل مضارع» به کار می‌رود."
+            "answerExplanation": "برای بیان کاری که در گذشته در حال ادامه بوده، ساختار «كانَ + فعل مضارع» به کار می‌رود.",
+            "visuals": []
           },
           {
             "body": "در ترجمهٔ ساختار ماضی استمراری، ابتدا فاعل را پیدا کن، سپس «كان» را به نشانهٔ زمان گذشته و فعل مضارع را به عمل ادامه‌دار پیوند بده. این ساختار با ماضی ساده تفاوت دارد؛ ماضی ساده معمولاً بر وقوع عمل دلالت دارد، اما ساختار «كان + مضارع» بر جریان عمل در گذشته تأکید می‌کند.",
@@ -9622,7 +10553,8 @@ window.DanaFarazCourseContent =
             "question": "تفاوت «قَرَأَ» و «كانَ يَقرَأُ» چیست؟",
             "answer": "اولی «خواند» و دومی «در حال خواندن بود / می‌خواند» است.",
             "title": "ترجمهٔ ساختار کان",
-            "answerExplanation": "در ترجمهٔ ساختار ماضی استمراری، ابتدا فاعل را پیدا کن، سپس «كان» را به نشانهٔ زمان گذشته و فعل مضارع را به عمل ادامه‌دار پیوند بده."
+            "answerExplanation": "در ترجمهٔ ساختار ماضی استمراری، ابتدا فاعل را پیدا کن، سپس «كان» را به نشانهٔ زمان گذشته و فعل مضارع را به عمل ادامه‌دار پیوند بده.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۴۹",
@@ -9653,7 +10585,8 @@ window.DanaFarazCourseContent =
             "question": "«الرَّجاء» در فارسی چه معنایی دارد؟",
             "answer": "امید و انتظارِ رسیدن به نتیجهٔ مطلوب.",
             "title": "واژگان امید و انتظار",
-            "answerExplanation": "«رجاء» به امید و چشم‌داشت به نتیجه‌ای مطلوب اشاره دارد."
+            "answerExplanation": "«رجاء» به امید و چشم‌داشت به نتیجه‌ای مطلوب اشاره دارد.",
+            "visuals": []
           },
           {
             "body": "ریشهٔ واژه بخش اصلی حروف آن است که معنی پایه را منتقل می‌کند و وزن، قالبی است که واژه در آن ساخته شده است. شناخت ریشه و وزن به فهم ارتباط واژه‌ها کمک می‌کند، اما باید آن را در جمله به کار ببریم. در این کتاب، وزن‌های پرکاربرد «فاعل» و «مفعول» اهمیت دارند.",
@@ -9661,7 +10594,8 @@ window.DanaFarazCourseContent =
             "question": "در واژهٔ «كاتِب»، وزن کلی کدام است؟",
             "answer": "وزن «فاعِل»؛ به معنای نویسنده یا کسی که می‌نویسد.",
             "title": "ریشه و وزن واژه",
-            "answerExplanation": "ریشهٔ واژه بخش اصلی حروف آن است که معنی پایه را منتقل می‌کند و وزن، قالبی است که واژه در آن ساخته شده است."
+            "answerExplanation": "ریشهٔ واژه بخش اصلی حروف آن است که معنی پایه را منتقل می‌کند و وزن، قالبی است که واژه در آن ساخته شده است.",
+            "visuals": []
           },
           {
             "body": "واژهٔ ناآشنا را از روی ریشه، وزن و جمله‌های پیرامونش بررسی کن. اگر متن دربارهٔ امید و کوشش است، واژه‌های مرتبط با عمل و نتیجه می‌توانند معنی را روشن کنند. سپس ترجمهٔ پیشنهادی را با جملهٔ کامل بسنج تا از برداشت نادرست جلوگیری شود.",
@@ -9669,7 +10603,8 @@ window.DanaFarazCourseContent =
             "question": "«مَفتوح» به چه معناست؟",
             "answer": "گشوده‌شده؛ بر وزن «مفعول» ساخته شده است.",
             "title": "فهم معنی در بافت",
-            "answerExplanation": "واژهٔ ناآشنا را از روی ریشه، وزن و جمله‌های پیرامونش بررسی کن."
+            "answerExplanation": "واژهٔ ناآشنا را از روی ریشه، وزن و جمله‌های پیرامونش بررسی کن.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۶۱",
@@ -9700,7 +10635,8 @@ window.DanaFarazCourseContent =
             "question": "برای فهم پیام درس، چه رابطه‌ای را در رویدادها پیدا می‌کنیم؟",
             "answer": "رابطهٔ میان انتخاب یا رفتار و نتیجهٔ آن.",
             "title": "مفهوم تغییر و انتخاب",
-            "answerExplanation": "تغییر زندگی می‌تواند به تصمیم، یادگیری و رفتارهای تازه وابسته باشد."
+            "answerExplanation": "تغییر زندگی می‌تواند به تصمیم، یادگیری و رفتارهای تازه وابسته باشد.",
+            "visuals": []
           },
           {
             "body": "بسیاری از واژه‌های عربی از یک ریشه ساخته می‌شوند و وزن، نقش یا معنای دقیق‌تری به آن‌ها می‌دهد. مقایسهٔ چند واژهٔ هم‌ریشه کمک می‌کند معنای کلی را حدس بزنیم. با این حال، معنی نهایی هر واژه باید با جمله سنجیده شود.",
@@ -9708,7 +10644,8 @@ window.DanaFarazCourseContent =
             "question": "ریشهٔ سه‌حرفی «مَعلوم» چیست؟",
             "answer": "«ع ل م».",
             "title": "ریشه و ساخت واژه‌های مشتق",
-            "answerExplanation": "بسیاری از واژه‌های عربی از یک ریشه ساخته می‌شوند و وزن، نقش یا معنای دقیق‌تری به آن‌ها می‌دهد."
+            "answerExplanation": "بسیاری از واژه‌های عربی از یک ریشه ساخته می‌شوند و وزن، نقش یا معنای دقیق‌تری به آن‌ها می‌دهد.",
+            "visuals": []
           },
           {
             "body": "زمان فعل را از شکل آن و قرینه‌های جمله تشخیص بده. فعل ماضی رخداد گذشته را نشان می‌دهد و مضارع می‌تواند عمل جاری یا آینده را برساند. ترجمهٔ فعل باید با زمان و شخص فاعل هماهنگ باشد؛ از ترجمهٔ جداگانهٔ فعل بدون خواندن جمله بپرهیز.",
@@ -9716,7 +10653,8 @@ window.DanaFarazCourseContent =
             "question": "«يَكتُبُ» در جمله‌ای خبری معمولاً چگونه ترجمه می‌شود؟",
             "answer": "می‌نویسد.",
             "title": "تشخیص زمان فعل در متن",
-            "answerExplanation": "فعل ماضی رخداد گذشته را نشان می‌دهد و مضارع می‌تواند عمل جاری یا آینده را برساند."
+            "answerExplanation": "فعل ماضی رخداد گذشته را نشان می‌دهد و مضارع می‌تواند عمل جاری یا آینده را برساند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۷۵",
@@ -9747,7 +10685,8 @@ window.DanaFarazCourseContent =
             "question": "«ثَمَرَة» در عنوان درس چه معنایی دارد؟",
             "answer": "میوه یا نتیجه.",
             "title": "معنای جدیت و پشتکار",
-            "answerExplanation": "«الجِدّ» به معنای تلاش جدی و پیوسته است و «ثَمَرَة» نتیجه یا محصول را نشان می‌دهد."
+            "answerExplanation": "«الجِدّ» به معنای تلاش جدی و پیوسته است و «ثَمَرَة» نتیجه یا محصول را نشان می‌دهد.",
+            "visuals": []
           },
           {
             "body": "اسم فاعل بر انجام‌دهندهٔ کار دلالت می‌کند. یکی از وزن‌های پرکاربرد آن «فاعِل» است. با شناخت این وزن می‌توانیم معنی برخی واژه‌های ناآشنا را بهتر حدس بزنیم؛ البته باید جایگاه واژه را در جمله نیز بررسی کنیم.",
@@ -9755,14 +10694,16 @@ window.DanaFarazCourseContent =
             "question": "«ناصِر» بر چه کسی دلالت می‌کند؟",
             "answer": "بر یاری‌کننده؛ اسم فاعل از ریشهٔ «ن ص ر».",
             "title": "اسم فاعل بر وزن فاعل",
-            "answerExplanation": "با شناخت این وزن می‌توانیم معنی برخی واژه‌های ناآشنا را بهتر حدس بزنیم؛"
+            "answerExplanation": "با شناخت این وزن می‌توانیم معنی برخی واژه‌های ناآشنا را بهتر حدس بزنیم؛",
+            "visuals": []
           },
           {
             "body": "اسم مفعول بر چیزی یا کسی دلالت می‌کند که کار بر آن انجام شده است. وزن آموزشی مهم در این پایه «مَفعول» است. در مقایسهٔ اسم فاعل و اسم مفعول، به این توجه کن که یکی انجام‌دهنده و دیگری پذیرندهٔ عمل را نشان می‌دهد.",
             "example": "«مَكتوب» یعنی نوشته‌شده و «مَعلوم» یعنی دانسته‌شده.",
             "question": "تفاوت «كاتِب» و «مَكتوب» چیست؟",
             "answer": "«كاتِب» نویسنده یا انجام‌دهندهٔ نوشتن است؛ «مَكتوب» چیزی است که نوشته شده است.",
-            "title": "اسم مفعول بر وزن مفعول"
+            "title": "اسم مفعول بر وزن مفعول",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۸۷",
@@ -9793,7 +10734,8 @@ window.DanaFarazCourseContent =
             "question": "در یک گفت‌وگو، چرا تشخیص گوینده و مخاطب اهمیت دارد؟",
             "answer": "زیرا معنی ضمیرها و منظور پرسش و پاسخ به نقش گوینده وابسته است.",
             "title": "ساختار گفت‌وگوی روزمره",
-            "answerExplanation": "در مکالمه باید نوبت‌های گفت‌وگو را دنبال کنیم و بدانیم هر پرسش را چه کسی می‌پرسد."
+            "answerExplanation": "در مکالمه باید نوبت‌های گفت‌وگو را دنبال کنیم و بدانیم هر پرسش را چه کسی می‌پرسد.",
+            "visuals": []
           },
           {
             "body": "برای فهم مسیر، واژه‌های جهت و مکان را با جملهٔ کامل بخوان. حرف اضافه و اسم مکان معمولاً با هم معنی می‌سازند. به جای ترجمهٔ جداگانهٔ واژه‌ها، تصویر ذهنی مسیر و مقصد را از گفت‌وگو استخراج کن.",
@@ -9801,7 +10743,8 @@ window.DanaFarazCourseContent =
             "question": "ترجمهٔ «إلى الأَمامِ» چیست؟",
             "answer": "به جلو.",
             "title": "واژگان مسیر و مقصد",
-            "answerExplanation": "برای فهم مسیر، واژه‌های جهت و مکان را با جملهٔ کامل بخوان."
+            "answerExplanation": "برای فهم مسیر، واژه‌های جهت و مکان را با جملهٔ کامل بخوان.",
+            "visuals": []
           },
           {
             "body": "در ساعت‌خوانی این کتاب، ساعت کامل، ربع و نیم تمرین می‌شود. عبارت‌های مربوط به یک ربع پس از ساعت و نیم ساعت را در جمله تشخیص بده. برای دقت، ابتدا عدد ساعت را پیدا کن و سپس بخش دقیقه را بخوان؛ دقیقه‌های خارج از این دامنهٔ آموزشی را به این درس نسبت نده.",
@@ -9809,7 +10752,8 @@ window.DanaFarazCourseContent =
             "question": "«السّاعةُ الخامسةُ وَالنِّصفُ» چه ساعتی است؟",
             "answer": "پنج و نیم.",
             "title": "ساعت‌خوانی",
-            "answerExplanation": "در ساعت‌خوانی این کتاب، ساعت کامل، ربع و نیم تمرین می‌شود."
+            "answerExplanation": "در ساعت‌خوانی این کتاب، ساعت کامل، ربع و نیم تمرین می‌شود.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۹۹",
@@ -9840,7 +10784,8 @@ window.DanaFarazCourseContent =
             "question": "«الصِّحَّة» در فارسی چه معنایی دارد؟",
             "answer": "سلامت.",
             "title": "واژگان سلامت",
-            "answerExplanation": "در متن‌های سلامت، واژه‌های مربوط به بدن، بهداشت، خوراک و فعالیت را از روی جمله تشخیص بده."
+            "answerExplanation": "در متن‌های سلامت، واژه‌های مربوط به بدن، بهداشت، خوراک و فعالیت را از روی جمله تشخیص بده.",
+            "visuals": []
           },
           {
             "body": "توصیه‌ها ممکن است با فعل امر و هشدارها با فعل نهی بیان شوند. در خواندن متن، به نوع فعل توجه کن تا بدانی گوینده رفتار مطلوب را پیشنهاد می‌دهد یا از رفتار نامناسب بازمی‌دارد. ترجمهٔ دقیق باید لحن جمله را نیز منتقل کند.",
@@ -9848,14 +10793,16 @@ window.DanaFarazCourseContent =
             "question": "«لا تَأكُلْ» چه معنایی دارد؟",
             "answer": "نخور.",
             "title": "توصیه، امر و نهی در متن",
-            "answerExplanation": "توصیه‌ها ممکن است با فعل امر و هشدارها با فعل نهی بیان شوند."
+            "answerExplanation": "توصیه‌ها ممکن است با فعل امر و هشدارها با فعل نهی بیان شوند.",
+            "visuals": []
           },
           {
             "body": "برای خلاصه کردن متن سلامت، جملهٔ اصلی را پیدا کن و دو یا سه نکتهٔ پشتیبان را نگه دار. مثال‌ها و تکرارها را می‌توان کوتاه کرد، اما نباید پیام اصلی عوض شود. در ترجمه نیز بهتر است ترکیب‌های وصفی و اضافی را در کنار اسم اصلی معنا کنیم.",
             "example": "اگر متن سه توصیه دربارهٔ آب، خواب و پاکیزگی دارد، می‌توان آن را در یک خلاصهٔ کوتاه دربارهٔ عادت‌های سالم بیان کرد.",
             "question": "خلاصهٔ خوب چه ویژگی‌ای دارد؟",
             "answer": "ایدهٔ اصلی و نکته‌های ضروری را حفظ می‌کند و از جزئیات غیرضروری می‌کاهد.",
-            "title": "خلاصه و درک مطلب"
+            "title": "خلاصه و درک مطلب",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۱۱۱",
@@ -9886,7 +10833,8 @@ window.DanaFarazCourseContent =
             "question": "برای شناخت هدف یک نامه، چه سه نشانه‌ای را بررسی می‌کنیم؟",
             "answer": "مخاطب، موضوع و لحن یا درخواست اصلی نویسنده.",
             "title": "ویژگی‌های متن نامه",
-            "answerExplanation": "نامه متنی است که نویسنده آن را برای مخاطبی مشخص می‌نویسد."
+            "answerExplanation": "نامه متنی است که نویسنده آن را برای مخاطبی مشخص می‌نویسد.",
+            "visuals": []
           },
           {
             "body": "واژه‌های متن را با توجه به ریشه و جمله‌های اطراف معنا کن. اگر نویسنده از مسئولیت، تلاش یا خدمت سخن می‌گوید، باید ببینیم این واژه‌ها در کدام عبارت و با چه نقشی به کار رفته‌اند. شناخت ریشه به تشخیص خانوادهٔ واژگانی کمک می‌کند، اما جای خواندن متن را نمی‌گیرد.",
@@ -9894,7 +10842,8 @@ window.DanaFarazCourseContent =
             "question": "چرا شناخت ریشهٔ واژه به فهم متن کمک می‌کند؟",
             "answer": "زیرا ارتباط معنایی برخی واژه‌های هم‌ریشه را روشن می‌کند.",
             "title": "واژگان و ریشهٔ کلمات",
-            "answerExplanation": "واژه‌های متن را با توجه به ریشه و جمله‌های اطراف معنا کن."
+            "answerExplanation": "واژه‌های متن را با توجه به ریشه و جمله‌های اطراف معنا کن.",
+            "visuals": []
           },
           {
             "body": "در تحلیل پیام متن باید میان اطلاعات صریح، برداشت نویسنده و نظر شخصی خواننده تفاوت بگذاریم. هر نتیجه‌گیری باید با عبارتی از متن یا قرینه‌ای روشن پشتیبانی شود. دربارهٔ شخصیت‌ها و رویدادهای تاریخی نیز از داوری بی‌پشتوانه پرهیز کن و متن را همان‌گونه که نوشته شده بررسی کن.",
@@ -9902,7 +10851,8 @@ window.DanaFarazCourseContent =
             "question": "برای اثبات برداشت خود از پیام نامه چه چیزی لازم است؟",
             "answer": "شاهد یا قرینه‌ای مشخص از خود متن.",
             "title": "درک پیام و استناد به متن",
-            "answerExplanation": "در تحلیل پیام متن باید میان اطلاعات صریح، برداشت نویسنده و نظر شخصی خواننده تفاوت بگذاریم."
+            "answerExplanation": "در تحلیل پیام متن باید میان اطلاعات صریح، برداشت نویسنده و نظر شخصی خواننده تفاوت بگذاریم.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۱۲۵",
@@ -9942,14 +10892,16 @@ window.DanaFarazCourseContent =
             "body": "وقتی مسئله دربارهٔ طول، زاویه، مسیر یا جایگاه اجسام است، رسم شکل می‌تواند اطلاعات پراکنده را به تصویر تبدیل کند. شکل باید ساده، دارای برچسب و متناسب با داده‌های مسئله باشد؛ اما اندازه‌های ظاهری آن را نباید به‌جای دادهٔ مسئله فرض کنیم. پس از رسم، داده‌ها و خواسته را جداگانه علامت بزن.",
             "example": "برای مسئله‌ای دربارهٔ مسیر خانه تا مدرسه، یک خط شکسته با نام‌گذاری مسیرها رسم می‌کنیم و طول هر بخش را کنار آن می‌نویسیم.",
             "question": "چرا شکل مسئله را باید با داده‌ها برچسب‌گذاری کنیم؟",
-            "answer": "تا معلوم باشد هر طول یا زاویه از متن مسئله آمده و با حدس از روی نقاشی انتخاب نشده است."
+            "answer": "تا معلوم باشد هر طول یا زاویه از متن مسئله آمده و با حدس از روی نقاشی انتخاب نشده است.",
+            "visuals": []
           },
           {
             "title": "الگوسازی و جدول",
             "body": "الگوسازی یعنی بررسی نمونه‌های منظم برای یافتن رابطه‌ای که در حالت‌های بعدی نیز برقرار باشد. جدول‌سازی کمک می‌کند داده‌ها را مرتب کنیم و تغییر یک کمیت را نسبت به کمیت دیگر ببینیم. پس از حدس الگو باید آن را با چند حالت دیگر بررسی و دلیل درستی آن را بیان کنیم.",
             "example": "در الگوی ۵، ۸، ۱۱، ۱۴ اختلاف ثابت ۳ است؛ جملهٔ پنجم ۱۷ خواهد بود.",
             "question": "آیا دیدن سه جملهٔ نخست یک الگو همیشه برای اثبات قاعده کافی است؟",
-            "answer": "خیر؛ باید رابطه را با ساختار مسئله توجیه کنیم و حالت‌های بعدی را نیز بررسی کنیم."
+            "answer": "خیر؛ باید رابطه را با ساختار مسئله توجیه کنیم و حالت‌های بعدی را نیز بررسی کنیم.",
+            "visuals": []
           },
           {
             "title": "حذف حالت نامطلوب",
@@ -9957,7 +10909,8 @@ window.DanaFarazCourseContent =
             "example": "اگر از میان عددهای ۱ تا ۲۰ عددی زوج و بزرگ‌تر از ۱۵ بخواهیم، فقط ۱۶، ۱۸ و ۲۰ باقی می‌مانند.",
             "question": "چرا بهتر است همهٔ حالت‌های ممکن را پیش از حذف بنویسیم؟",
             "answer": "تا هیچ حالت مطلوبی از قلم نیفتد و دلیل کنار گذاشتن هر حالت روشن باشد.",
-            "answerExplanation": "در بعضی مسئله‌ها می‌توان ابتدا حالت‌های ممکن را فهرست کرد و سپس حالت‌هایی را که با شرط مسئله سازگار نیستند کنار گذاشت."
+            "answerExplanation": "در بعضی مسئله‌ها می‌توان ابتدا حالت‌های ممکن را فهرست کرد و سپس حالت‌هایی را که با شرط مسئله سازگار نیستند کنار گذاشت.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: ۱",
@@ -9989,7 +10942,8 @@ window.DanaFarazCourseContent =
             "example": "−۲ روی محور در سمت راست −۵ قرار می‌گیرد؛ پس −۲ بزرگ‌تر از −۵ است.",
             "question": "کدام عدد بزرگ‌تر است: −۸ یا −۳؟",
             "answer": "−۳؛ زیرا روی محور به سمت راست −۸ قرار دارد.",
-            "answerExplanation": "محور اعداد به ما کمک می‌کند جایگاه و ترتیب آن‌ها را ببینیم."
+            "answerExplanation": "محور اعداد به ما کمک می‌کند جایگاه و ترتیب آن‌ها را ببینیم.",
+            "visuals": []
           },
           {
             "title": "جمع و تفریق عددهای صحیح",
@@ -9997,7 +10951,8 @@ window.DanaFarazCourseContent =
             "example": "(−۷)+۳=−۴ و ۵−(−۲)=۵+۲=۷.",
             "question": "حاصل −۹+۱۲ چیست؟",
             "answer": "۳؛ چون قدرمطلق ۱۲ بیشتر است و علامت مثبت می‌ماند.",
-            "answerExplanation": "برای جمع عددهای هم‌علامت، قدرمطلق‌ها را جمع و علامت مشترک را نگه می‌داریم."
+            "answerExplanation": "برای جمع عددهای هم‌علامت، قدرمطلق‌ها را جمع و علامت مشترک را نگه می‌داریم.",
+            "visuals": []
           },
           {
             "title": "ضرب و تقسیم عددهای صحیح",
@@ -10005,7 +10960,8 @@ window.DanaFarazCourseContent =
             "example": "(−۴)×(−۳)=۱۲ و ۱۸÷(−۶)=−۳.",
             "question": "حاصل (−۵)×۴ چیست؟",
             "answer": "−۲۰؛ زیرا علامت‌ها متفاوت‌اند و قدرمطلق‌ها ۲۰ می‌شود.",
-            "answerExplanation": "در ضرب و تقسیم، دو عدد هم‌علامت حاصل مثبت و دو عدد با علامت متفاوت حاصل منفی می‌دهند."
+            "answerExplanation": "در ضرب و تقسیم، دو عدد هم‌علامت حاصل مثبت و دو عدد با علامت متفاوت حاصل منفی می‌دهند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: ۱۳",
@@ -10037,7 +10993,8 @@ window.DanaFarazCourseContent =
             "example": "در الگوی ۵، ۸، ۱۱، ۱۴ اختلاف ثابت ۳ است؛ جملهٔ پنجم ۱۷ خواهد بود.",
             "question": "در الگوی ۲، ۶، ۱۰، ۱۴ اختلاف مشترک چقدر است؟",
             "answer": "۴؛ هر جمله نسبت به قبلی ۴ واحد بیشتر است.",
-            "answerExplanation": "الگوی عددی مجموعه‌ای منظم از عددهاست که میان جمله‌های آن رابطه‌ای وجود دارد."
+            "answerExplanation": "الگوی عددی مجموعه‌ای منظم از عددهاست که میان جمله‌های آن رابطه‌ای وجود دارد.",
+            "visuals": []
           },
           {
             "title": "عبارت جبری و مقدار عددی",
@@ -10045,7 +11002,8 @@ window.DanaFarazCourseContent =
             "example": "اگر a=۴ باشد، مقدار ۳a+۲ برابر ۱۴ است؛ زیرا ۳×۴+۲=۱۴.",
             "question": "اگر x=−۲ باشد، مقدار ۵x−۱ چیست؟",
             "answer": "−۱۱؛ چون ۵×(−۲)−۱=−۱۱.",
-            "answerExplanation": "عبارت جبری از عددها، متغیرها و عمل‌های ریاضی تشکیل می‌شود."
+            "answerExplanation": "عبارت جبری از عددها، متغیرها و عمل‌های ریاضی تشکیل می‌شود.",
+            "visuals": []
           },
           {
             "title": "معادله و حل آن",
@@ -10053,7 +11011,8 @@ window.DanaFarazCourseContent =
             "example": "در x+۵=۱۲، با کم کردن ۵ از دو طرف به x=۷ می‌رسیم.",
             "question": "حل معادلهٔ ۳x=۲۱ چیست؟",
             "answer": "x=۷؛ زیرا هر دو طرف را بر ۳ تقسیم می‌کنیم.",
-            "answerExplanation": "معادله تساوی دو عبارت است که در آن مقدار متغیر باید مشخص شود."
+            "answerExplanation": "معادله تساوی دو عبارت است که در آن مقدار متغیر باید مشخص شود.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: ۲۷",
@@ -10085,7 +11044,8 @@ window.DanaFarazCourseContent =
             "example": "اگر B میان A و C باشد و AB=۴ و BC=۶، آنگاه AC=۱۰ است.",
             "question": "اگر AB=۳ و BC=۵ و B بین A و C باشد، AC چقدر است؟",
             "answer": "۸؛ زیرا طول دو بخش جمع می‌شود.",
-            "answerExplanation": "طول پاره‌خط را با واحد اندازه‌گیری بیان می‌کنیم و می‌توانیم پاره‌خط‌های برابر را با علامت یکسان روی شکل نشان دهیم."
+            "answerExplanation": "طول پاره‌خط را با واحد اندازه‌گیری بیان می‌کنیم و می‌توانیم پاره‌خط‌های برابر را با علامت یکسان روی شکل نشان دهیم.",
+            "visuals": []
           },
           {
             "title": "رابطهٔ زاویه‌ها",
@@ -10093,7 +11053,8 @@ window.DanaFarazCourseContent =
             "example": "اگر دو زاویهٔ مجاور روی خط راست یکی ۷۰ درجه باشد، زاویهٔ دیگر ۱۱۰ درجه است.",
             "question": "متمم زاویهٔ ۳۵ درجه چند درجه است؟",
             "answer": "۵۵ درجه؛ مجموع دو زاویهٔ متمم ۹۰ درجه است.",
-            "answerExplanation": "زاویه‌های متقابل به رأس برابرند و زاویه‌های مجاور روی یک خط راست مجموع ۱۸۰ درجه دارند."
+            "answerExplanation": "زاویه‌های متقابل به رأس برابرند و زاویه‌های مجاور روی یک خط راست مجموع ۱۸۰ درجه دارند.",
+            "visuals": []
           },
           {
             "title": "تبدیلات هندسی و هم‌نهشتی",
@@ -10101,7 +11062,8 @@ window.DanaFarazCourseContent =
             "example": "با دوران یک مثلث حول یک نقطه، طول ضلع‌ها و اندازهٔ زاویه‌ها تغییر نمی‌کند.",
             "question": "آیا دوران یک شکل، مساحت آن را تغییر می‌دهد؟",
             "answer": "خیر؛ دوران اندازه و شکل را حفظ می‌کند.",
-            "answerExplanation": "انتقال، تقارن و دوران شکل را جابه‌جا یا بازمی‌گردانند، اما اندازه و شکل آن را حفظ می‌کنند."
+            "answerExplanation": "انتقال، تقارن و دوران شکل را جابه‌جا یا بازمی‌گردانند، اما اندازه و شکل آن را حفظ می‌کنند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: ۴۱",
@@ -10133,7 +11095,8 @@ window.DanaFarazCourseContent =
             "example": "۷ عدد اول و ۱۲ عدد مرکب است؛ زیرا ۱۲ شمارنده‌های ۱، ۲، ۳، ۴، ۶ و ۱۲ دارد.",
             "question": "آیا عدد ۱ اول است؟",
             "answer": "خیر؛ عدد اول باید دقیقاً دو شمارندهٔ مثبت داشته باشد.",
-            "answerExplanation": "عدد اول عدد طبیعی بزرگ‌تر از یک است که دقیقاً دو شمارندهٔ مثبت دارد: یک و خودش."
+            "answerExplanation": "عدد اول عدد طبیعی بزرگ‌تر از یک است که دقیقاً دو شمارندهٔ مثبت دارد: یک و خودش.",
+            "visuals": []
           },
           {
             "title": "تجزیه به شمارنده‌های اول",
@@ -10141,7 +11104,8 @@ window.DanaFarazCourseContent =
             "example": "۶۰=۲×۲×۳×۵ یا ۲²×۳×۵.",
             "question": "تجزیهٔ اول ۴۲ چیست؟",
             "answer": "۲×۳×۷.",
-            "answerExplanation": "این کار با تقسیم پی‌درپی بر کوچک‌ترین شمارندهٔ اول ممکن انجام می‌شود."
+            "answerExplanation": "این کار با تقسیم پی‌درپی بر کوچک‌ترین شمارندهٔ اول ممکن انجام می‌شود.",
+            "visuals": []
           },
           {
             "title": "ب.م.م و ک.م.م",
@@ -10149,7 +11113,8 @@ window.DanaFarazCourseContent =
             "example": "برای ۱۲ و ۱۸، ب.م.م برابر ۶ و ک.م.م برابر ۳۶ است.",
             "question": "ب.م.م ۸ و ۲۰ چیست؟",
             "answer": "۴؛ بزرگ‌ترین عددی که هر دو بر آن بخش‌پذیرند.",
-            "answerExplanation": "بزرگ‌ترین شمارندهٔ مشترک دو عدد را ب.م.م می‌نامیم و کوچک‌ترین مضرب مثبت مشترک آن‌ها را ک.م.م."
+            "answerExplanation": "بزرگ‌ترین شمارندهٔ مشترک دو عدد را ب.م.م می‌نامیم و کوچک‌ترین مضرب مثبت مشترک آن‌ها را ک.م.م.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: ۵۵",
@@ -10181,7 +11146,8 @@ window.DanaFarazCourseContent =
             "example": "حجم مکعب‌مستطیلی با ابعاد ۲، ۳ و ۴ برابر ۲۴ سانتی‌متر مکعب است.",
             "question": "حجم مکعبی با ضلع ۵ سانتی‌متر چقدر است؟",
             "answer": "۱۲۵ سانتی‌متر مکعب؛ ۵×۵×۵.",
-            "answerExplanation": "برای مکعب‌مستطیل، حجم از ضرب طول، عرض و ارتفاع به دست می‌آید."
+            "answerExplanation": "برای مکعب‌مستطیل، حجم از ضرب طول، عرض و ارتفاع به دست می‌آید.",
+            "visuals": []
           },
           {
             "title": "حجم منشور",
@@ -10189,7 +11155,8 @@ window.DanaFarazCourseContent =
             "example": "اگر مساحت قاعدهٔ منشور ۱۲ سانتی‌متر مربع و ارتفاع آن ۸ سانتی‌متر باشد، حجم ۹۶ سانتی‌متر مکعب است.",
             "question": "اگر مساحت قاعده ۱۵ و ارتفاع منشور ۴ باشد، حجم چقدر است؟",
             "answer": "۶۰ واحد مکعب.",
-            "answerExplanation": "منشور جسمی است که دو قاعدهٔ موازی و هم‌اندازه دارد و سطح‌های جانبی آن قاعده‌ها را به هم وصل می‌کنند."
+            "answerExplanation": "منشور جسمی است که دو قاعدهٔ موازی و هم‌اندازه دارد و سطح‌های جانبی آن قاعده‌ها را به هم وصل می‌کنند.",
+            "visuals": []
           },
           {
             "title": "مساحت جانبی و کل",
@@ -10197,7 +11164,8 @@ window.DanaFarazCourseContent =
             "example": "برای یک منشور قائم با محیط قاعده ۲۰ و ارتفاع ۶، مساحت جانبی ۱۲۰ واحد مربع است.",
             "question": "برای یافتن مساحت کل منشور چه چیزی به مساحت جانبی اضافه می‌شود؟",
             "answer": "مساحت دو قاعده.",
-            "answerExplanation": "مساحت جانبی مجموع مساحت سطح‌های کناری جسم است و مساحت کل علاوه بر آن، قاعده‌ها را نیز دربرمی‌گیرد."
+            "answerExplanation": "مساحت جانبی مجموع مساحت سطح‌های کناری جسم است و مساحت کل علاوه بر آن، قاعده‌ها را نیز دربرمی‌گیرد.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: ۶۹",
@@ -10229,7 +11197,8 @@ window.DanaFarazCourseContent =
             "example": "برای نمونه، ۳⁴ یعنی ۳×۳×۳×۳ و حاصل آن ۸۱ است. در این عبارت ۳ پایه و ۴ نماست؛ پس عدد ۳ چهار بار در خودش ضرب شده است.",
             "question": "مقدار ۲⁵ چیست؟",
             "answer": "۳۲؛ زیرا پنج عامل ۲ در هم ضرب می‌شوند.",
-            "answerExplanation": "توان روشی فشرده برای نمایش ضرب تکراری یک عدد در خودش است."
+            "answerExplanation": "توان روشی فشرده برای نمایش ضرب تکراری یک عدد در خودش است.",
+            "visuals": []
           },
           {
             "title": "محاسبه و ساده‌سازی عبارت‌های توانی",
@@ -10237,7 +11206,8 @@ window.DanaFarazCourseContent =
             "example": "۲³×۲²=۲⁵=۳۲ و ۵⁴÷۵²=۵²=۲۵.",
             "question": "حاصل ۱۰²×۱۰³ به صورت توان چیست؟",
             "answer": "۱۰⁵؛ نماها جمع می‌شوند.",
-            "answerExplanation": "هنگام تقسیم، نماها تفریق می‌شوند، به شرط آنکه پایه صفر نباشد."
+            "answerExplanation": "هنگام تقسیم، نماها تفریق می‌شوند، به شرط آنکه پایه صفر نباشد.",
+            "visuals": []
           },
           {
             "title": "جذر و ریشه",
@@ -10245,7 +11215,8 @@ window.DanaFarazCourseContent =
             "example": "√۶۴=۸ و √۷۵=۵√۳.",
             "question": "چرا √۳۶=۶ است؟",
             "answer": "زیرا ۶²=۳۶ و ریشهٔ دوم اصلی نامنفی است.",
-            "answerExplanation": "ریشهٔ دوم یک عدد نامنفی، عدد نامنفی‌ای است که مربع آن عدد داده‌شده شود."
+            "answerExplanation": "ریشهٔ دوم یک عدد نامنفی، عدد نامنفی‌ای است که مربع آن عدد داده‌شده شود.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: ۸۳",
@@ -10277,7 +11248,8 @@ window.DanaFarazCourseContent =
             "example": "برداری که از A به B می‌رود، با برداری که از B به A می‌رود قرینه است.",
             "question": "اگر جهت یک بردار برعکس شود و طول آن ثابت بماند، چه برداری به دست می‌آید؟",
             "answer": "بردار قرینه.",
-            "answerExplanation": "پاره‌خط جهت‌دار علاوه بر طول، جهت حرکت از نقطهٔ آغاز به نقطهٔ پایان را نیز نشان می‌دهد."
+            "answerExplanation": "پاره‌خط جهت‌دار علاوه بر طول، جهت حرکت از نقطهٔ آغاز به نقطهٔ پایان را نیز نشان می‌دهد.",
+            "visuals": []
           },
           {
             "title": "بردارهای مساوی و قرینه",
@@ -10285,7 +11257,8 @@ window.DanaFarazCourseContent =
             "example": "اگر دو بردار هر دو ۳ واحد به سمت راست باشند، مساوی‌اند؛ اگر یکی ۳ واحد به چپ باشد، قرینهٔ دیگری است.",
             "question": "آیا دو بردار با طول برابر و جهت متفاوت مساوی‌اند؟",
             "answer": "خیر؛ جهت باید یکسان باشد.",
-            "answerExplanation": "دو بردار زمانی مساوی‌اند که اندازه و جهت یکسان داشته باشند، حتی اگر در مکان‌های متفاوت رسم شوند."
+            "answerExplanation": "دو بردار زمانی مساوی‌اند که اندازه و جهت یکسان داشته باشند، حتی اگر در مکان‌های متفاوت رسم شوند.",
+            "visuals": []
           },
           {
             "title": "مختصات و بردار انتقال",
@@ -10293,7 +11266,8 @@ window.DanaFarazCourseContent =
             "example": "انتقال نقطهٔ (۲،۳) با بردار (۴،−۱) آن را به (۶،۲) می‌برد.",
             "question": "تصویر نقطهٔ (−۱،۵) با بردار (۲،۳) چیست؟",
             "answer": "(۱،۸)؛ مؤلفه‌ها به مختصات اضافه می‌شوند.",
-            "answerExplanation": "در دستگاه مختصات، هر نقطه با یک زوج مرتب (x,y) مشخص می‌شود."
+            "answerExplanation": "در دستگاه مختصات، هر نقطه با یک زوج مرتب (x,y) مشخص می‌شود.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: ۹۷",
@@ -10324,7 +11298,8 @@ window.DanaFarazCourseContent =
             "body": "داده‌ها باید با پرسشی روشن و روش مناسب جمع‌آوری شوند. جدول فراوانی، نمودار میله‌ای و نمودار دایره‌ای ابزارهایی برای خلاصه کردن اطلاعات‌اند. انتخاب نمودار به نوع داده و هدف مقایسه بستگی دارد. هنگام خواندن نمودار، عنوان، محور و یکا را بررسی کن.",
             "example": "برای مقایسهٔ تعداد کتاب‌های خوانده‌شده در پنج کلاس، نمودار میله‌ای مناسب است.",
             "question": "چرا عنوان و مقیاس محور نمودار را باید بخوانیم؟",
-            "answer": "زیرا بدون آن‌ها نمی‌دانیم داده‌ها چه چیزی را نشان می‌دهند و هر فاصله چه مقدار است."
+            "answer": "زیرا بدون آن‌ها نمی‌دانیم داده‌ها چه چیزی را نشان می‌دهند و هر فاصله چه مقدار است.",
+            "visuals": []
           },
           {
             "title": "میانگین، میانه و نما",
@@ -10332,7 +11307,8 @@ window.DanaFarazCourseContent =
             "example": "برای داده‌های ۲، ۳، ۳، ۶، میانگین ۳٫۵ و نما ۳ است.",
             "question": "میانهٔ داده‌های ۱، ۴، ۵، ۷، ۹ چیست؟",
             "answer": "۵؛ مقدار میانی پس از مرتب‌سازی.",
-            "answerExplanation": "میانگین از تقسیم مجموع داده‌ها بر تعداد آن‌ها به دست می‌آید؛"
+            "answerExplanation": "میانگین از تقسیم مجموع داده‌ها بر تعداد آن‌ها به دست می‌آید؛",
+            "visuals": []
           },
           {
             "title": "احتمال و تجربه",
@@ -10340,7 +11316,8 @@ window.DanaFarazCourseContent =
             "example": "در پرتاب سکهٔ سالم، احتمال شیر ۱/۲ است.",
             "question": "احتمال رخدادی که همیشه رخ می‌دهد چقدر است؟",
             "answer": "۱ یا صددرصد.",
-            "answerExplanation": "احتمال صفر برای رخداد ناممکن و احتمال یک برای رخداد قطعی است."
+            "answerExplanation": "احتمال صفر برای رخداد ناممکن و احتمال یک برای رخداد قطعی است.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز: ۱۱۱",
@@ -10381,7 +11358,8 @@ window.DanaFarazCourseContent =
             "example": "حق آموزش یعنی دانش‌آموز بتواند در محیطی امن و مناسب یاد بگیرد.",
             "question": "آیا استفاده از حق، اجازهٔ نادیده گرفتن حق دیگران را می‌دهد؟",
             "answer": "خیر؛ حق هر فرد باید در کنار حقوق دیگران و قواعد جامعه رعایت شود.",
-            "answerExplanation": "مانند حق زندگی، آموزش، امنیت، احترام و برخورداری از فرصت‌های برابر."
+            "answerExplanation": "مانند حق زندگی، آموزش، امنیت، احترام و برخورداری از فرصت‌های برابر.",
+            "visuals": []
           },
           {
             "title": "درس ۲: من مسئول هستم",
@@ -10389,7 +11367,8 @@ window.DanaFarazCourseContent =
             "example": "دانش‌آموز حق استفاده از کتابخانه را دارد و مسئول است کتاب‌ها را سالم و به‌موقع بازگرداند.",
             "question": "یک نمونه از مسئولیت اجتماعی در مدرسه چیست؟",
             "answer": "رعایت نظم، مراقبت از وسایل مشترک و احترام به حقوق هم‌کلاسی‌ها.",
-            "answerExplanation": "مسئولیت یعنی وظیفه‌ای که در برابر خود، خانواده، مدرسه و جامعه داریم."
+            "answerExplanation": "مسئولیت یعنی وظیفه‌ای که در برابر خود، خانواده، مدرسه و جامعه داریم.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 1",
@@ -10419,14 +11398,16 @@ window.DanaFarazCourseContent =
             "example": "قانون عبور از چراغ قرمز به حفظ جان عابران و رانندگان کمک می‌کند.",
             "question": "چرا جامعه به مقررات مشترک نیاز دارد؟",
             "answer": "برای حفاظت از حقوق افراد، نظم اجتماعی و پیشگیری از آسیب و اختلاف.",
-            "answerExplanation": "قانون و مقررات برای تنظیم روابط اجتماعی و پیشگیری از تعارض به وجود می‌آیند."
+            "answerExplanation": "قانون و مقررات برای تنظیم روابط اجتماعی و پیشگیری از تعارض به وجود می‌آیند.",
+            "visuals": []
           },
           {
             "title": "درس ۴: قانون‌گذاری",
             "body": "قانون‌گذاری فرایندی است که طی آن قواعد عمومی و الزام‌آور تصویب می‌شوند. در جامعهٔ قانون‌مند، تصویب، اجرا و نظارت بر قانون نقش‌های مشخص دارند. شهروندان نیز می‌توانند با آگاهی از حقوق خود، پیشنهاد یا انتقاد را از مسیرهای قانونی مطرح کنند.",
             "example": "در نظام قانون‌مند، قانون پس از طی مراحل مشخص تصویب و سپس برای همه لازم‌الاجرا می‌شود.",
             "question": "تفاوت قانون با یک توصیهٔ شخصی چیست؟",
-            "answer": "قانون قاعده‌ای عمومی و الزام‌آور است که از مسیر رسمی تصویب و اجرا می‌شود."
+            "answer": "قانون قاعده‌ای عمومی و الزام‌آور است که از مسیر رسمی تصویب و اجرا می‌شود.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 13",
@@ -10455,14 +11436,16 @@ window.DanaFarazCourseContent =
             "body": "در حوادثی مانند سیل، زلزله یا آتش‌سوزی، همکاری و همدلی می‌تواند نیازهای فوری افراد را بهتر برطرف کند. کمک‌رسانی باید هماهنگ و متناسب با راهنمایی مسئولان انجام شود تا خودِ کمک‌کنندگان یا دیگران در معرض خطر قرار نگیرند. همیاری، احساس تعلق و مسئولیت اجتماعی را تقویت می‌کند.",
             "example": "جمع‌آوری وسایل ضروری با هماهنگی نهادهای امدادی می‌تواند به خانواده‌های آسیب‌دیده کمک کند.",
             "question": "چرا کمک‌رسانی در حوادث باید هماهنگ باشد؟",
-            "answer": "تا نیاز واقعی شناسایی شود و کمک‌ها ایمن، عادلانه و بدون دوباره‌کاری توزیع شوند."
+            "answer": "تا نیاز واقعی شناسایی شود و کمک‌ها ایمن، عادلانه و بدون دوباره‌کاری توزیع شوند.",
+            "visuals": []
           },
           {
             "title": "درس ۶: بیمه و مقابله با حوادث",
             "body": "بیمه سازوکاری برای تقسیم ریسک مالی میان افراد و مؤسسات است. بیمه‌گذار با پرداخت حق بیمه، در برابر برخی خسارت‌های تعریف‌شده پوشش دریافت می‌کند. بیمه جای پیشگیری و رعایت ایمنی را نمی‌گیرد، اما می‌تواند پیامد مالی حادثه را کاهش دهد.",
             "example": "بیمهٔ خانه می‌تواند بخشی از خسارت‌های مشخص‌شده در قرارداد را جبران کند.",
             "question": "آیا داشتن بیمه به معنی بی‌نیازی از رعایت نکات ایمنی است؟",
-            "answer": "خیر؛ پیشگیری همچنان ضروری است و بیمه تنها بخشی از زیان‌های مشمول قرارداد را جبران می‌کند."
+            "answer": "خیر؛ پیشگیری همچنان ضروری است و بیمه تنها بخشی از زیان‌های مشمول قرارداد را جبران می‌کند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 21",
@@ -10491,7 +11474,8 @@ window.DanaFarazCourseContent =
             "body": "تولید فرایند تبدیل منابع و عوامل تولید به کالا یا خدمت است. تولیدکننده برای تولید به نیروی انسانی، سرمایه، مواد اولیه و دانش نیاز دارد. توزیع کالا را از محل تولید به دست مصرف‌کننده می‌رساند و به شبکه‌ای از حمل‌ونقل، انبار و فروش وابسته است.",
             "example": "تولید نان به گندم، آسیاب، نیروی کار و تجهیزات نیاز دارد؛ سپس نان به فروشگاه‌ها توزیع می‌شود.",
             "question": "تفاوت تولید و توزیع چیست؟",
-            "answer": "تولید کالا یا خدمت را ایجاد می‌کند؛ توزیع آن را به مصرف‌کننده می‌رساند."
+            "answer": "تولید کالا یا خدمت را ایجاد می‌کند؛ توزیع آن را به مصرف‌کننده می‌رساند.",
+            "visuals": []
           },
           {
             "title": "درس ۸: مصرف",
@@ -10499,7 +11483,8 @@ window.DanaFarazCourseContent =
             "example": "انتخاب وسیله‌ای بادوام و تعمیر آن به‌جای تعویض زودهنگام می‌تواند مصرف منابع را کاهش دهد.",
             "question": "مصرف مسئولانه چه ویژگی‌ای دارد؟",
             "answer": "با نیاز واقعی، کیفیت، هزینه و اثر بر محیط سنجیده می‌شود.",
-            "answerExplanation": "مصرف یعنی استفاده از کالا یا خدمت برای رفع نیازها و خواسته‌ها."
+            "answerExplanation": "مصرف یعنی استفاده از کالا یا خدمت برای رفع نیازها و خواسته‌ها.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 31",
@@ -10529,14 +11514,16 @@ window.DanaFarazCourseContent =
             "example": "برای معرفی محله می‌توان موقعیت مدرسه، مراکز خدماتی، راه‌ها و فضای سبز را روی نقشه مشخص کرد.",
             "question": "برای توصیف دقیق محل زندگی چه اطلاعاتی مفید است؟",
             "answer": "موقعیت، ویژگی‌های طبیعی، جمعیت، فعالیت‌ها و امکانات و خدمات.",
-            "answerExplanation": "شناخت موقعیت جغرافیایی، ویژگی‌های زمین و نوع فعالیت مردم به فهم بهتر نیازهای محلی کمک می‌کند."
+            "answerExplanation": "شناخت موقعیت جغرافیایی، ویژگی‌های زمین و نوع فعالیت مردم به فهم بهتر نیازهای محلی کمک می‌کند.",
+            "visuals": []
           },
           {
             "title": "درس ۱۰: ایران، خانهٔ ما",
             "body": "ایران سرزمینی با تنوع آب‌وهوایی، ناهمواری‌ها، منابع طبیعی و فرهنگ‌های محلی گوناگون است. این تنوع بر نوع سکونت، کشاورزی، پوشاک و فعالیت‌های اقتصادی اثر می‌گذارد. برای شناخت یک منطقه باید هم ویژگی‌های طبیعی و هم نقش انسان را در نظر گرفت.",
             "example": "اقلیم مرطوب شمال ایران با نواحی خشک مرکزی تفاوت دارد و این تفاوت بر نوع کشاورزی و معماری اثر می‌گذارد.",
             "question": "چرا شیوهٔ زندگی مردم در مناطق مختلف ایران یکسان نیست؟",
-            "answer": "زیرا آب‌وهوا، منابع، جغرافیا و شرایط اجتماعی و اقتصادی مناطق متفاوت است."
+            "answer": "زیرا آب‌وهوا، منابع، جغرافیا و شرایط اجتماعی و اقتصادی مناطق متفاوت است.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 43",
@@ -10566,7 +11553,8 @@ window.DanaFarazCourseContent =
             "example": "نواحی مرتفع معمولاً دمای پایین‌تری از دشت‌های کم‌ارتفاع پیرامون خود دارند.",
             "question": "دو عامل اثرگذار بر آب‌وهوای یک منطقه را نام ببر.",
             "answer": "ارتفاع و فاصله از دریا؛ عرض جغرافیایی و بادها نیز اثرگذارند.",
-            "answerExplanation": "تنوع آب‌وهوایی ایران با عرض جغرافیایی، ارتفاع، فاصله از دریا و جهت بادها ارتباط دارد."
+            "answerExplanation": "تنوع آب‌وهوایی ایران با عرض جغرافیایی، ارتفاع، فاصله از دریا و جهت بادها ارتباط دارد.",
+            "visuals": []
           },
           {
             "title": "درس ۱۲: حفاظت از زیستگاه‌های ایران",
@@ -10574,7 +11562,8 @@ window.DanaFarazCourseContent =
             "example": "حفاظت از تالاب‌ها به حفظ پرندگان مهاجر، آبزیان و کیفیت محیط کمک می‌کند.",
             "question": "چرا حفاظت از زیستگاه باید همهٔ اجزای محیط را دربرگیرد؟",
             "answer": "زیرا جانداران به آب، خاک، گیاهان و روابط بوم‌شناختی وابسته‌اند.",
-            "answerExplanation": "تخریب زیستگاه، آلودگی، شکار بی‌رویه و تغییر اقلیم می‌توانند جمعیت جانداران را کاهش دهند."
+            "answerExplanation": "تخریب زیستگاه، آلودگی، شکار بی‌رویه و تغییر اقلیم می‌توانند جمعیت جانداران را کاهش دهند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 57",
@@ -10604,14 +11593,16 @@ window.DanaFarazCourseContent =
             "example": "اگر جمعیت شهری ۲۰۰ هزار نفر و مساحت آن ۱۰۰ کیلومتر مربع باشد، تراکم متوسط ۲۰۰۰ نفر در هر کیلومتر مربع است.",
             "question": "تراکم جمعیت چگونه محاسبه می‌شود؟",
             "answer": "با تقسیم جمعیت بر مساحت منطقه.",
-            "answerExplanation": "جمعیت به تعداد افرادی گفته می‌شود که در یک محدودهٔ جغرافیایی و زمان مشخص زندگی می‌کنند."
+            "answerExplanation": "جمعیت به تعداد افرادی گفته می‌شود که در یک محدودهٔ جغرافیایی و زمان مشخص زندگی می‌کنند.",
+            "visuals": []
           },
           {
             "title": "درس ۱۴: منابع آب و خاک",
             "body": "منابع آب و خاک برای زندگی، کشاورزی، صنعت و اکوسیستم‌ها اهمیت دارند. برداشت بی‌رویهٔ آب زیرزمینی و فرسایش خاک می‌تواند امنیت غذایی و پایداری محیط را تهدید کند. مدیریت منابع باید مصرف، حفاظت و بازسازی را هم‌زمان در نظر بگیرد.",
             "example": "آبیاری قطره‌ای در برخی شرایط می‌تواند مصرف آب را نسبت به روش‌های پراتلاف کاهش دهد.",
             "question": "چرا خاک حاصلخیز یک منبع مهم به شمار می‌رود؟",
-            "answer": "زیرا رشد گیاهان، تولید غذا و بسیاری از فعالیت‌های زیستی به آن وابسته است."
+            "answer": "زیرا رشد گیاهان، تولید غذا و بسیاری از فعالیت‌های زیستی به آن وابسته است.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 73",
@@ -10640,7 +11631,30 @@ window.DanaFarazCourseContent =
             "body": "گردشگری سفر موقت به مکانی بیرون از محیط معمول زندگی برای تفریح، دیدار، آموزش یا هدف‌های دیگر است. گردشگری می‌تواند اشتغال و درآمد ایجاد کند، اما اگر بدون برنامه‌ریزی باشد به محیط و میراث فرهنگی آسیب می‌زند. رفتار مسئولانهٔ گردشگر بخشی از پایداری مقصد است.",
             "example": "بازدید از یک موزه با رعایت مقررات و احترام به آثار تاریخی نمونه‌ای از گردشگری فرهنگی است.",
             "question": "گردشگری پایدار چه ویژگی‌ای دارد؟",
-            "answer": "به اقتصاد محلی کمک می‌کند و هم‌زمان محیط، فرهنگ و منابع مقصد را حفظ می‌کند."
+            "answer": "به اقتصاد محلی کمک می‌کند و هم‌زمان محیط، فرهنگ و منابع مقصد را حفظ می‌کند.",
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/7_social_ch08_s01_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_social_ch08_s01_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «درس ۱۵: گردشگری چیست؟» از فصل «فصل 8: گردشگری در ایران» در کتاب «مطالعات اجتماعی هفتم»",
+                "caption": "نمای تصویری از «PIIGS Mk 4 map.png»؛ برای بررسی مفهوم «درس ۱۵: گردشگری چیست؟» در این بخش.",
+                "sourceTitle": "PIIGS Mk 4 map.png",
+                "sourceDescription": "I modified a copy of the map 'File:Commonwealth games 1998 medal winners.PNG' by Commons user Roke . It replaces my map 'File:PIGS Mk 3 map.png' which became defective would not update, when I uploaded the updated image. I added Antarctica to it.-- Snow storm in Eastern Asia ( talk ) 15:03, 4 June 2010 (UTC) The map's time frame is from 1st January 2007 to 1st July 31 2010. Sorry about the length, I have globalized it. The price of Nickel boomed in the late 1990s, then the price of nickel imploded from around $51,000 /£36,700 per metric ton in the May of 2007 to about $11,550/£8,300 per metric ton in the January of 2009. Prices were only just starting to recover as of January 2010, but most of Australia's nickel mines had gone bankrupt by then. As the price for high grade nickel sulphate ore recovered in 2010, so did the Australian mining industry. By late 2010 both Iceland , the UK , th",
+                "credit": "The original uploader was Snow storm in Eastern Asia at English Wikipedia .",
+                "license": "CC BY 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png",
+                "searchTitleEn": "Chapter 8: Tourism in Iran, Lesson 15: What is tourism?",
+                "labelsFa": [
+                  {
+                    "en": "Chapter 8: Tourism in Iran, Lesson 15: What is tourism?",
+                    "fa": "درس ۱۵: گردشگری چیست؟"
+                  }
+                ],
+                "sha1": "4650f0dff0520e570d28a61436b698021614f9d3",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "درس ۱۶: جاذبه‌های گردشگری ایران",
@@ -10648,7 +11662,8 @@ window.DanaFarazCourseContent =
             "example": "کوهستان، جنگل، اثر تاریخی و آیین محلی هرکدام می‌توانند گردشگران متفاوتی جذب کنند.",
             "question": "برای معرفی یک جاذبهٔ گردشگری چه اطلاعاتی لازم است؟",
             "answer": "موقعیت، ویژگی‌ها، اهمیت فرهنگی یا طبیعی، دسترسی و نکات حفاظت.",
-            "answerExplanation": "جاذبه‌های گردشگری می‌توانند طبیعی، تاریخی، فرهنگی یا مذهبی باشند."
+            "answerExplanation": "جاذبه‌های گردشگری می‌توانند طبیعی، تاریخی، فرهنگی یا مذهبی باشند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 89",
@@ -10677,14 +11692,16 @@ window.DanaFarazCourseContent =
             "body": "میراث فرهنگی شامل آثار مادی و معنوی به‌جامانده از نسل‌های گذشته است؛ مانند بناها، ابزارها، زبان، آیین‌ها و دانش سنتی. مطالعهٔ تاریخ به کمک اسناد، آثار و روایت‌ها انجام می‌شود. باید میان سند هم‌زمان با رویداد و روایت‌های بعدی تفاوت قائل شویم.",
             "example": "یک بنای تاریخی، یک شیء باستانی و یک آیین محلی می‌توانند بخش‌هایی از میراث فرهنگی باشند.",
             "question": "آیا میراث فرهنگی فقط آثار ساختمانی است؟",
-            "answer": "خیر؛ زبان، دانش، آیین‌ها و مهارت‌های سنتی نیز بخشی از میراث فرهنگی‌اند."
+            "answer": "خیر؛ زبان، دانش، آیین‌ها و مهارت‌های سنتی نیز بخشی از میراث فرهنگی‌اند.",
+            "visuals": []
           },
           {
             "title": "درس ۱۸: قدیمی‌ترین سکونتگاه‌های ایران",
             "body": "سکونتگاه‌های کهن معمولاً در نزدیکی آب، خاک مناسب، مسیرهای ارتباطی یا منابع طبیعی شکل گرفته‌اند. آثار باستان‌شناختی از شیوهٔ زندگی، ابزار، خوراک و ارتباطات مردم گذشته اطلاعات می‌دهند. نتیجه‌گیری تاریخی باید با شواهد پشتیبانی شود و در صورت نبود داده، عدم قطعیت را بپذیریم.",
             "example": "وجود بقایای ابزار کشاورزی می‌تواند نشانه‌ای از فعالیت‌های تولید غذا در یک سکونتگاه باشد.",
             "question": "چرا باستان‌شناسان از چند نوع شاهد استفاده می‌کنند؟",
-            "answer": "برای آنکه نتیجه‌گیری دربارهٔ گذشته دقیق‌تر شود و به یک اثر منفرد وابسته نباشد."
+            "answer": "برای آنکه نتیجه‌گیری دربارهٔ گذشته دقیق‌تر شود و به یک اثر منفرد وابسته نباشد.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 103",
@@ -10714,7 +11731,8 @@ window.DanaFarazCourseContent =
             "example": "کتیبه‌ها و آثار باستانی در کنار روایت‌های مکتوب می‌توانند اطلاعاتی دربارهٔ حکومت‌های گذشته فراهم کنند.",
             "question": "برای بررسی یک ادعای تاریخی چه چیزی ضروری است؟",
             "answer": "مقایسهٔ آن با شواهد معتبر و شناخت زمان و زمینهٔ تولید منبع.",
-            "answerExplanation": "تشکیل حکومت‌ها در ایران باستان با تغییرهای اجتماعی، نظامی و اقتصادی همراه بود."
+            "answerExplanation": "تشکیل حکومت‌ها در ایران باستان با تغییرهای اجتماعی، نظامی و اقتصادی همراه بود.",
+            "visuals": []
           },
           {
             "title": "درس ۲۰: امپراتوری‌های ایران باستان چگونه کشور را اداره می‌کردند؟",
@@ -10722,7 +11740,8 @@ window.DanaFarazCourseContent =
             "example": "شبکهٔ راه‌ها می‌توانست انتقال پیام، جابه‌جایی نیرو و تجارت را تسهیل کند.",
             "question": "چرا ادارهٔ سرزمین گسترده به نظام ارتباطی نیاز دارد؟",
             "answer": "برای هماهنگی مناطق، انتقال پیام و اجرای تصمیم‌ها.",
-            "answerExplanation": "امپراتوری‌ها برای ادارهٔ سرزمین‌های گسترده از ساختارهایی مانند فرمانداری، راه‌ها، مالیات و ارتباطات استفاده می‌کردند."
+            "answerExplanation": "امپراتوری‌ها برای ادارهٔ سرزمین‌های گسترده از ساختارهایی مانند فرمانداری، راه‌ها، مالیات و ارتباطات استفاده می‌کردند.",
+            "visuals": []
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: 117",
@@ -10751,7 +11770,8 @@ window.DanaFarazCourseContent =
             "body": "اوضاع اجتماعی ایران باستان را می‌توان از راه مطالعهٔ خانواده، گروه‌های اجتماعی، نقش شغل‌ها، آیین‌ها و ساختار قدرت بررسی کرد. منابع تاریخی ممکن است دیدگاه گروه‌های مختلف را یکسان بازتاب ندهند؛ بنابراین باید محدودیت هر منبع را در نظر بگیریم.",
             "example": "یک متن اداری یا کتیبه ممکن است بیشتر دیدگاه حکومت را نشان دهد تا زندگی همهٔ مردم.",
             "question": "چرا تاریخ اجتماعی را نمی‌توان تنها از روی گزارش‌های حکومتی نوشت؟",
-            "answer": "زیرا این گزارش‌ها ممکن است زندگی و دیدگاه همهٔ گروه‌های جامعه را بازتاب ندهند."
+            "answer": "زیرا این گزارش‌ها ممکن است زندگی و دیدگاه همهٔ گروه‌های جامعه را بازتاب ندهند.",
+            "visuals": []
           },
           {
             "title": "درس ۲۲: اوضاع اقتصادی ایران باستان",
