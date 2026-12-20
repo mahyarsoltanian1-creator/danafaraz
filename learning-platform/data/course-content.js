@@ -491,7 +491,40 @@ window.DanaFarazCourseContent =
             "question": "آیا آب‌نمک را مادهٔ خالص می‌نامیم؟",
             "answer": "خیر؛ از آب و نمک تشکیل شده و مخلوط است.",
             "answerExplanation": "مادهٔ خالص از یک نوع ماده تشکیل شده و در نمونهٔ مورد بررسی ترکیب یکنواختی دارد.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s01-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s01-01.jpg",
+                "alt": "تصویر علمی مرتبط با «مادهٔ خالص و مخلوط» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "بلور سولفات مس؛ نمونه‌ای از یک ترکیب خالص با ساختار بلوری.",
+                "sourceTitle": "Copper Sulfate Crystal.jpg",
+                "sourceDescription": "Copper Sulfate Crystal",
+                "credit": "Crystal Titan",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Copper_Sulfate_Crystal.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Pure substance",
+                    "fa": "مادهٔ خالص"
+                  },
+                  {
+                    "en": "Element",
+                    "fa": "عنصر"
+                  },
+                  {
+                    "en": "Compound",
+                    "fa": "ترکیب"
+                  },
+                  {
+                    "en": "Mixture",
+                    "fa": "مخلوط"
+                  }
+                ],
+                "sha1": "68cb864fb678d37fb6dfff99da78d5bf93374909",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "مخلوط همگن و ناهمگن",
@@ -499,7 +532,40 @@ window.DanaFarazCourseContent =
             "example": "آب و شکر پس از حل شدن کامل، محلول همگن می‌سازند؛ آب و شن مخلوط ناهمگن است.",
             "question": "در لیوان آب و روغن، چرا دو لایه دیده می‌شود؟",
             "answer": "زیرا دو مایع با هم مخلوط همگن تشکیل نمی‌دهند و در دو لایه قرار می‌گیرند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s02-01.jpg",
+                "alt": "تصویر علمی مرتبط با «مخلوط همگن و ناهمگن» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "دو مایع امتزاج‌ناپذیرِ آب و روغن؛ نمونه‌ای از مخلوط ناهمگن.",
+                "sourceTitle": "Immiscible.jpg",
+                "sourceDescription": "This picture emphasis the exponential increase in ecological distress in our society. In this picture, the oil is not able to be dissolved in the water, and instead floats delicately on top, reflecting the nature around it. The beauty, however, is deceitful. When big companies dump oil in fresh bodies of water, they destroy habitats both below and above the crisis area. Oil destroys many fur-bearing animal's insulation and the lifespans of marine animals, and therefore has detrimental effects. The irony of this picture, and the events that it attempts to capture, is that the oil is reflective of the tranquil nature around it. A substance so harmful can appear so beautiful. This photograph sh",
+                "credit": "Almpl01",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Immiscible.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Homogeneous",
+                    "fa": "همگن"
+                  },
+                  {
+                    "en": "Heterogeneous",
+                    "fa": "ناهمگن"
+                  },
+                  {
+                    "en": "Phase",
+                    "fa": "فاز"
+                  },
+                  {
+                    "en": "Component",
+                    "fa": "جزء"
+                  }
+                ],
+                "sha1": "4cb68b3c6e6bc144cc6b72fef73b7f7411b741e8",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "محلول و حلالیت",
@@ -508,7 +574,104 @@ window.DanaFarazCourseContent =
             "question": "در محلول آب‌نمک، کدام ماده حلال است؟",
             "answer": "آب؛ نمک حل‌شونده است.",
             "answerExplanation": "محلول مخلوط همگنی است که در آن یک یا چند ماده به نام حل‌شونده در ماده‌ای به نام حلال پخش می‌شود.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s03-01.jpg",
+                "alt": "تصویر علمی مرتبط با «محلول و حلالیت» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "نمونهٔ محلول نمک در آب.",
+                "sourceTitle": "SoluzioneSale.jpg",
+                "sourceDescription": "a solution of NaCl in water.",
+                "credit": "Poecus",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:SoluzioneSale.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Solute",
+                    "fa": "حل‌شونده"
+                  },
+                  {
+                    "en": "Solvent",
+                    "fa": "حلال"
+                  },
+                  {
+                    "en": "Solubility",
+                    "fa": "حلالیت"
+                  },
+                  {
+                    "en": "Saturated solution",
+                    "fa": "محلول سیرشده"
+                  }
+                ],
+                "sha1": "f2628f18884b1d496dd81426cbbf62baf5200833",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s03-02.jpg",
+                "alt": "تصویر علمی مرتبط با «محلول و حلالیت» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "نمای مولکولی حل شدن سدیم‌کلرید در آب و تشکیل یون‌های آب‌پوشیده.",
+                "sourceTitle": "214 Dissociation of Sodium Chloride in Water-01.jpg",
+                "sourceDescription": "Illustration from Anatomy & Physiology, Connexions Web site. http://cnx.org/contents/e4e45509-bfc0-4aee-b73e-17b7582bf7e1@4 , Jun 19, 2013.",
+                "credit": "OpenStax College",
+                "license": "CC BY 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:214_Dissociation_of_Sodium_Chloride_in_Water-01.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Solute",
+                    "fa": "حل‌شونده"
+                  },
+                  {
+                    "en": "Solvent",
+                    "fa": "حلال"
+                  },
+                  {
+                    "en": "Solubility",
+                    "fa": "حلالیت"
+                  },
+                  {
+                    "en": "Saturated solution",
+                    "fa": "محلول سیرشده"
+                  }
+                ],
+                "sha1": "7cccfec2bc1e80c63da935575b010018e2f71a7a",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s03-03.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s03-03.png",
+                "alt": "تصویر علمی مرتبط با «محلول و حلالیت» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "حل شدن بلور نمک در آب و آب‌پوشی یون‌های سدیم و کلرید.",
+                "sourceTitle": "NaCl dissolving.png",
+                "sourceDescription": "water hydration of a crystal of salt",
+                "credit": "Ahazard.sciencewriter",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:NaCl_dissolving.png",
+                "labelsFa": [
+                  {
+                    "en": "Solute",
+                    "fa": "حل‌شونده"
+                  },
+                  {
+                    "en": "Solvent",
+                    "fa": "حلال"
+                  },
+                  {
+                    "en": "Solubility",
+                    "fa": "حلالیت"
+                  },
+                  {
+                    "en": "Saturated solution",
+                    "fa": "محلول سیرشده"
+                  }
+                ],
+                "sha1": "9c39dfc478fd0bc3cc198606a3c739c9fdf9d83f",
+                "afterSentence": 3
+              }
+            ]
           },
           {
             "title": "روش‌های جداسازی",
@@ -517,7 +680,80 @@ window.DanaFarazCourseContent =
             "question": "برای جدا کردن برادهٔ آهن از ماسه از چه ویژگی استفاده می‌کنیم؟",
             "answer": "از خاصیت مغناطیسی آهن و یک آهن‌ربا استفاده می‌کنیم.",
             "answerExplanation": "روش جداسازی را بر اساس تفاوت ویژگی‌های فیزیکی اجزا انتخاب می‌کنیم.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s04-01.jpg",
+                "alt": "تصویر علمی مرتبط با «روش‌های جداسازی» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "کاغذ صافی چین‌دار درون قیف؛ ابزار جداسازی جامد نامحلول از مایع.",
+                "sourceTitle": "Faltenfilter in Trichter.jpg",
+                "sourceDescription": "Der Filter hatte für sich alleine eine Masse von 7,4 Gramm und eine Länge von etwa 12 cm. Die Papierdicke wurde mit einer Schieblehre auf etwa 1 mm bestimmt. Der Durchmesser der Öffnung oben ist etwa 10 bis 12 cm, je nach Falte. Eigentlich müsste der Trichter größer sein als der Filter, ansonsten kann oben Flüssigkeit über den Trichterrand auslaufen und der feuchte Filter kann nach außen umknicken. Das photographierte Beispiel ist also nicht vorbildhaft für die Praxis. Der Filter stammt von der Firma Machery-Nagel aus Düren (Rheinland). 100 Filter kosteten 14.90 Euro. Folgende Angaben standen im Internet zum Filtertyp MN 615: Sorte MN 615; Oberfläche Glatt; Flächengewicht 70 g/m²; Dicke 0,16",
+                "credit": "Rhetos",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Faltenfilter_in_Trichter.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Filtration",
+                    "fa": "صاف‌کردن"
+                  },
+                  {
+                    "en": "Distillation",
+                    "fa": "تقطیر"
+                  },
+                  {
+                    "en": "Decantation",
+                    "fa": "سرریزکردن"
+                  },
+                  {
+                    "en": "Evaporation",
+                    "fa": "تبخیر"
+                  },
+                  {
+                    "en": "Chromatography",
+                    "fa": "کروماتوگرافی"
+                  }
+                ],
+                "sha1": "20dc0ecde1d2c9599d105f9b605da20f5a2bf0f0",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s04-02.jpg",
+                "alt": "تصویر علمی مرتبط با «روش‌های جداسازی» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "قیف جداکننده برای جداسازی دو مایع امتزاج‌ناپذیر با چگالی متفاوت.",
+                "sourceTitle": "Separatory funnel.jpg",
+                "sourceDescription": "",
+                "credit": "Wikimedia Commons contributor",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Separatory_funnel.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Filtration",
+                    "fa": "صاف‌کردن"
+                  },
+                  {
+                    "en": "Distillation",
+                    "fa": "تقطیر"
+                  },
+                  {
+                    "en": "Decantation",
+                    "fa": "سرریزکردن"
+                  },
+                  {
+                    "en": "Evaporation",
+                    "fa": "تبخیر"
+                  },
+                  {
+                    "en": "Chromatography",
+                    "fa": "کروماتوگرافی"
+                  }
+                ],
+                "sha1": "f71984c79d372f96d90534c44c2bbc6b82cc76cd",
+                "afterSentence": 2
+              }
+            ]
           }
         ],
         "example": "برای جداسازی مخلوط آب، نمک و ماسه، ابتدا با صاف‌کردن می‌توان ماسه را جدا کرد. سپس اگر نمک لازم باشد، آب را تبخیر می‌کنیم؛ اگر آب نیز باید جمع‌آوری شود، تقطیر مناسب‌تر است.",
@@ -652,7 +888,72 @@ window.DanaFarazCourseContent =
             "example": "وقتی قرص جوشان در آب قرار می‌گیرد، حباب گاز دیده می‌شود؛ این مشاهده می‌تواند یکی از شواهد واکنش شیمیایی باشد.",
             "question": "آیا ایجاد حباب همیشه ثابت می‌کند واکنش شیمیایی رخ داده است؟",
             "answer": "خیر؛ جوشیدن نیز حباب ایجاد می‌کند. باید شواهد دیگر و شرایط را بررسی کرد.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s02-01.jpg",
+                "alt": "تصویر علمی مرتبط با «نشانه‌های تغییر شیمیایی» از فصل «تغییرهای شیمیایی در خدمت زندگی»",
+                "caption": "آزمایش تغییر رنگ در محیط آزمایشگاه؛ یکی از نشانه‌های احتمالی واکنش شیمیایی.",
+                "sourceTitle": "Color experiment.jpg",
+                "sourceDescription": "Color change experiment in a chemistry laboratory",
+                "credit": "Stella T98",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Color_experiment.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Gas formation",
+                    "fa": "تولید گاز"
+                  },
+                  {
+                    "en": "Precipitate",
+                    "fa": "رسوب"
+                  },
+                  {
+                    "en": "Color change",
+                    "fa": "تغییر رنگ"
+                  },
+                  {
+                    "en": "Energy change",
+                    "fa": "تغییر انرژی"
+                  }
+                ],
+                "sha1": "4ca8e683843dda16439d32ff18e174004ff6ff89",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s02-02.jpg",
+                "alt": "تصویر علمی مرتبط با «نشانه‌های تغییر شیمیایی» از فصل «تغییرهای شیمیایی در خدمت زندگی»",
+                "caption": "تشکیل حباب هنگام واکنش اسید استیک با سنگ آهک؛ نشانهٔ آزاد شدن گاز.",
+                "sourceTitle": "Kalknachweis (Essigessenz).jpg",
+                "sourceDescription": "Essigessenz mit 25 % Konzentration auf einem Kalkstein: in der Flüssigkeit bilden sich kleine aufsteigende Blasen. Man muss aber sehr genau hinsehen, etwa mit einer Lupe. Die Reaktion ist sehr viel weniger heftiger als mit der üblicherweise für einen Kalknachweis verwendeten Salzsäure. Der Stein stammt aus dem Steinbruch Blome aus dem östlichen Sauerland (Marsberg) und wurde zur Verfügung gestellt. Der Stein ist beschrieben auf einer anderen Wikimedia-Seite. . Der Bildausschnitt ist quer 3 Zentimeter lang und 2 Zentimeter hoch, man sieht also einen Ausschnitt von 6 Quadratzentimetern. Das Bild entstand in der Mathe-AC Lernwerkstatt in Aachen . Bildquelle: https://www.rhetos.de/lex/kalknachwe",
+                "credit": "Rhetos",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Kalknachweis_(Essigessenz).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Gas formation",
+                    "fa": "تولید گاز"
+                  },
+                  {
+                    "en": "Precipitate",
+                    "fa": "رسوب"
+                  },
+                  {
+                    "en": "Color change",
+                    "fa": "تغییر رنگ"
+                  },
+                  {
+                    "en": "Energy change",
+                    "fa": "تغییر انرژی"
+                  }
+                ],
+                "sha1": "2628e7bd79e6748007be26b559a36bc5334e9e31",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "واکنش‌دهنده و فرآورده",
@@ -734,7 +1035,40 @@ window.DanaFarazCourseContent =
             "example": "پختن تخم‌مرغ تغییر شیمیایی ایجاد می‌کند و ویژگی‌های مادهٔ غذایی را تغییر می‌دهد؛ ترش شدن شیر نیز نمونه‌ای از تغییر شیمیایی است.",
             "question": "آیا هر تغییر شیمیایی زیان‌آور است؟",
             "answer": "خیر؛ بسیاری از تغییرهای شیمیایی مانند پخت غذا و تولید برخی فرآورده‌های مفید برای زندگی ضروری‌اند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s04-01.jpg",
+                "alt": "تصویر علمی مرتبط با «نقش تغییرهای شیمیایی در زندگی» از فصل «تغییرهای شیمیایی در خدمت زندگی»",
+                "caption": "سوختن شمع؛ نمونه‌ای از تغییر شیمیایی در زندگی روزمره.",
+                "sourceTitle": "Burning-candle.jpg",
+                "sourceDescription": "A burning candle.",
+                "credit": "USER-62114",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Burning-candle.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Fermentation",
+                    "fa": "تخمیر"
+                  },
+                  {
+                    "en": "Combustion",
+                    "fa": "سوختن"
+                  },
+                  {
+                    "en": "Battery",
+                    "fa": "باتری"
+                  },
+                  {
+                    "en": "Food processing",
+                    "fa": "فرآوری مواد غذایی"
+                  }
+                ],
+                "sha1": "182f401f3233c97feed441e4371b5a20fe514d18",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "ترکیب سرکه و جوش‌شیرین با تولید گاز همراه است و مواد تازه‌ای ایجاد می‌کند؛ بنابراین نمونه‌ای از تغییر شیمیایی است. در مقابل، خرد شدن قند فقط اندازهٔ قطعه‌ها را تغییر می‌دهد و تغییر فیزیکی است.",
@@ -1048,7 +1382,40 @@ window.DanaFarazCourseContent =
             "question": "اگر یک اتم خنثی دو الکترون بگیرد، چه نوع یونی می‌شود؟",
             "answer": "یون دو بار منفی؛ تعداد الکترون‌ها از پروتون‌ها دو تا بیشتر می‌شود.",
             "answerExplanation": "اگر اتم الکترون از دست بدهد یا الکترون بگیرد، تعداد بارهای مثبت و منفی آن برابر نمی‌ماند و ذرهٔ باردار به نام یون تشکیل می‌شود.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s04-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s04-01.webp",
+                "alt": "تصویر علمی مرتبط با «یون و ایزوتوپ» از فصل «از درون اتم چه خبر؟»",
+                "caption": "نمودار ایزوتوپ کربن-۱۴ و تعداد پروتون‌ها و نوترون‌های هسته.",
+                "sourceTitle": "Carbon-14.svg",
+                "sourceDescription": "isotope chart of C-14 after Hydrogen_3.svg",
+                "credit": "Jcwf",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Carbon-14.svg",
+                "labelsFa": [
+                  {
+                    "en": "Ion",
+                    "fa": "یون"
+                  },
+                  {
+                    "en": "Cation",
+                    "fa": "یون مثبت"
+                  },
+                  {
+                    "en": "Anion",
+                    "fa": "یون منفی"
+                  },
+                  {
+                    "en": "Electron transfer",
+                    "fa": "انتقال الکترون"
+                  }
+                ],
+                "sha1": "220258aa8e0706753810b94e8a36f09dfc3b6bc8",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "اگر عدد اتمی عنصری ۸ و عدد جرمی آن ۱۶ باشد، اتم آن ۸ پروتون و ۸ نوترون دارد. اگر اتم خنثی باشد، ۸ الکترون هم دارد؛ چون بارهای مثبت و منفی برابرند.",
@@ -1184,80 +1551,7 @@ window.DanaFarazCourseContent =
             "question": "کدام بخش نورون معمولاً پیام را از جسم یاخته‌ای دور می‌کند؟",
             "answer": "آکسون.",
             "answerExplanation": "نورون یا یاختهٔ عصبی واحد اصلی ساختاری و عملکردی دستگاه عصبی است.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/8-science/ch04-s02-01.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s02-01.jpg",
-                "alt": "تصویر علمی مرتبط با «نورون و پیام عصبی» از فصل «تنظیم عصبی»",
-                "caption": "نمای علمی مرتبط با «نورون و پیام عصبی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
-                "sourceTitle": "American malacological bulletin (1988) (18157487991).jpg",
-                "sourceDescription": "Title : American malacological bulletin Identifier : americanmal6719881990amer ( find matches ) Year : 1983 ( 1980s ) Authors : American Malacological Union Subjects : Mollusks ; Mollusks Publisher : (Hattiesburg, Miss. ?) : (American Malacological Union) Contributing Library : Smithsonian Libraries Digitizing Sponsor : Biodiversity Heritage Library View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: 134 AMER. MALAC. BULL. 6(1) (1988) Text Appearing After Image: Fig. 5. Cross section through the girdle, ve",
-                "credit": "Internet Archive Book Images",
-                "license": "Public domain",
-                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-                "source": "https://commons.wikimedia.org/wiki/File:American_malacological_bulletin_(1988)_(18157487991).jpg",
-                "labelsFa": [
-                  {
-                    "en": "Dendrite",
-                    "fa": "دندریت"
-                  },
-                  {
-                    "en": "Cell body / Soma",
-                    "fa": "جسم یاخته‌ای"
-                  },
-                  {
-                    "en": "Axon",
-                    "fa": "آکسون"
-                  },
-                  {
-                    "en": "Myelin sheath",
-                    "fa": "غلاف میلین"
-                  },
-                  {
-                    "en": "Synapse",
-                    "fa": "سیناپس"
-                  }
-                ],
-                "sha1": "3929b98fd1a45556d24bdcb19c20c461f663739d",
-                "afterSentence": 0
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch04-s02-02.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s02-02.jpg",
-                "alt": "تصویر علمی مرتبط با «نورون و پیام عصبی» از فصل «تنظیم عصبی»",
-                "caption": "نمای علمی مرتبط با «نورون و پیام عصبی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
-                "sourceTitle": "Chiton epidermis TEM.jpg",
-                "sourceDescription": "Title : \"Sense Organs in the Girdle of Chiton olivaceus (Mollusca: Polyplacophora)\", American Malacological Bulletin Identifier : americanmal6719881990amer ( find matches ) Year : 1983 ( 1980s ) Authors : Franz Peter Fischer, Brigitte Eisensamer, Christina Miltz, Ingrid Singer, American Malacological Union Subjects : Mollusks ; Mollusks Publisher : (Hattiesburg, Miss. ?) : (American Malacological Union) Contributing Library : Smithsonian Libraries Digitizing Sponsor : Biodiversity Heritage Library View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version",
-                "credit": "Franz Peter Fischer, Brigitte Eisensamer, Christina Miltz, Ingrid Singer, Internet Archive Book Images",
-                "license": "Public domain",
-                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-                "source": "https://commons.wikimedia.org/wiki/File:Chiton_epidermis_TEM.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Dendrite",
-                    "fa": "دندریت"
-                  },
-                  {
-                    "en": "Cell body / Soma",
-                    "fa": "جسم یاخته‌ای"
-                  },
-                  {
-                    "en": "Axon",
-                    "fa": "آکسون"
-                  },
-                  {
-                    "en": "Myelin sheath",
-                    "fa": "غلاف میلین"
-                  },
-                  {
-                    "en": "Synapse",
-                    "fa": "سیناپس"
-                  }
-                ],
-                "sha1": "764511701ca5aab178b708f085ae9035c40f3183",
-                "afterSentence": 2
-              }
-            ]
+            "visuals": []
           },
           {
             "title": "مغز و نخاع",
@@ -1372,7 +1666,80 @@ window.DanaFarazCourseContent =
             "question": "در مسیر سادهٔ انعکاسی، کدام نورون پیام را از گیرنده به مرکز عصبی می‌برد؟",
             "answer": "نورون حسی.",
             "answerExplanation": "در یک مسیر انعکاسی ساده، گیرنده محرک را دریافت می‌کند، نورون حسی پیام را به نخاع می‌برد، ارتباط‌های عصبی پیام را به نورون حرکتی می‌رسانند و اندام پاسخ‌دهنده واکنش نشان می‌دهد.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s04-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s04-01.webp",
+                "alt": "تصویر علمی مرتبط با «پاسخ انعکاسی» از فصل «تنظیم عصبی»",
+                "caption": "قوس انعکاسی: مسیر پیام از گیرنده و نورون حسی تا نخاع، نورون حرکتی و ماهیچه.",
+                "sourceTitle": "Reflex Arc.svg",
+                "sourceDescription": "A.Stimulus B.Sensory Neurons C.Spinal Column D.Interneuron E.Motor Neuron F.Muscle G.Bone In a reflex arc, an action potential never travels to the brain for processing and so results in a much quicker reaction. When a stimulus (pain) is encountered, the signal from that stimulus will travel up the sensory neuron to the spinal column. There, it will likely pass through a short interneuron before continuing down a motor neuron to the origin of the signal. Then, a contraction of the muscles is triggered.",
+                "credit": "Verona Dethran",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Reflex_Arc.svg",
+                "labelsFa": [
+                  {
+                    "en": "Receptor",
+                    "fa": "گیرنده"
+                  },
+                  {
+                    "en": "Sensory neuron",
+                    "fa": "نورون حسی"
+                  },
+                  {
+                    "en": "Interneuron",
+                    "fa": "نورون رابط"
+                  },
+                  {
+                    "en": "Motor neuron",
+                    "fa": "نورون حرکتی"
+                  },
+                  {
+                    "en": "Effector",
+                    "fa": "اندام پاسخ‌دهنده"
+                  }
+                ],
+                "sha1": "3085ca32c13fc4b39352da2516b94b6bc78148f7",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s04-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s04-02.webp",
+                "alt": "تصویر علمی مرتبط با «پاسخ انعکاسی» از فصل «تنظیم عصبی»",
+                "caption": "مراحل قوس انعکاسی و مسیر پیام عصبی از انگشت تا ماهیچه.",
+                "sourceTitle": "Img arc reflex muda.svg",
+                "sourceDescription": "This image was provided to Wikimedia Commons as a contribution from an art & design school thanks to a collaboration between Serra i Abella and Amical Wikimedia .",
+                "credit": "MartaAguayo",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Img_arc_reflex_muda.svg",
+                "labelsFa": [
+                  {
+                    "en": "Receptor",
+                    "fa": "گیرنده"
+                  },
+                  {
+                    "en": "Sensory neuron",
+                    "fa": "نورون حسی"
+                  },
+                  {
+                    "en": "Interneuron",
+                    "fa": "نورون رابط"
+                  },
+                  {
+                    "en": "Motor neuron",
+                    "fa": "نورون حرکتی"
+                  },
+                  {
+                    "en": "Effector",
+                    "fa": "اندام پاسخ‌دهنده"
+                  }
+                ],
+                "sha1": "81399a226f55437699bdec2cd63cadd7b102c795",
+                "afterSentence": 2
+              }
+            ]
           }
         ],
         "example": "وقتی دست به جسم داغ نزدیک می‌شود، گیرنده‌های پوست پیام را از راه نورون حسی به نخاع می‌فرستند؛ سپس پیام حرکتی به ماهیچه می‌رسد و دست سریع عقب کشیده می‌شود. این نمونه‌ای از پاسخ انعکاسی است.",
@@ -1484,7 +1851,44 @@ window.DanaFarazCourseContent =
             "question": "آیا گیرندهٔ حسی به‌تنهایی معنای کامل محرک را تفسیر می‌کند؟",
             "answer": "خیر؛ گیرنده پیام را دریافت می‌کند و مراکز عصبی آن را پردازش می‌کنند.",
             "answerExplanation": "گیرنده ابتدا تغییر محیط را دریافت می‌کند و پیام عصبی می‌سازد؛",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s02-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s02-01.png",
+                "alt": "تصویر علمی مرتبط با «دریافت و تفسیر محرک» از فصل «حس و حرکت»",
+                "caption": "مسیر بینایی از شبکیه و عصب بینایی تا بخش‌های پردازش‌کننده در مغز.",
+                "sourceTitle": "Diagram of the visual pathway.png",
+                "sourceDescription": "Figure 7. Diagram of the visual pathway showing the retina, optic nerve, optic chiasm, lateral geniculate nucleus (LGN), suprachiasmatic nucleus (SCN) of the hypothalamus, optic radiations, and occipital cortices. Original creation by the authors.",
+                "credit": "Firoz, M.; Shome, N.; Wong, N.; Jonnalagadda, P.; Tunga, H.; Shafiee, A.; Shafiee, A.; Bobba, S.; Kooner, K.S.",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_visual_pathway.png",
+                "labelsFa": [
+                  {
+                    "en": "Retina",
+                    "fa": "شبکیه"
+                  },
+                  {
+                    "en": "Rods",
+                    "fa": "یاخته‌های استوانه‌ای"
+                  },
+                  {
+                    "en": "Cones",
+                    "fa": "یاخته‌های مخروطی"
+                  },
+                  {
+                    "en": "Cochlea",
+                    "fa": "حلزون گوش"
+                  },
+                  {
+                    "en": "Receptor",
+                    "fa": "گیرنده"
+                  }
+                ],
+                "sha1": "ccbcb88218e8c0ca395f23530b5a43a94aee9ff1",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "استخوان و مفصل",
@@ -1493,7 +1897,80 @@ window.DanaFarazCourseContent =
             "question": "محل اتصال دو استخوان چه نام دارد؟",
             "answer": "مفصل.",
             "answerExplanation": "اسکلت به بدن شکل می‌دهد، از اندام‌های حساس محافظت می‌کند و همراه ماهیچه‌ها حرکت را ممکن می‌سازد.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s03-01.jpg",
+                "alt": "تصویر علمی مرتبط با «استخوان و مفصل» از فصل «حس و حرکت»",
+                "caption": "نمای اسکلت و شش نوع مفصل زلالی؛ زیرنویس اصلی اسپانیایی است و راهنمای فارسی کنار آن می‌آید.",
+                "sourceTitle": "909 Types of Synovial Joints esp.jpg",
+                "sourceDescription": "Esquema en el que se representa el esqueleto humano y los seis tipos de articulaciones sinoviales.",
+                "credit": "OpenStax College",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:909_Types_of_Synovial_Joints_esp.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Skeleton",
+                    "fa": "اسکلت"
+                  },
+                  {
+                    "en": "Joint",
+                    "fa": "مفصل"
+                  },
+                  {
+                    "en": "Cartilage",
+                    "fa": "غضروف"
+                  },
+                  {
+                    "en": "Ligament",
+                    "fa": "رباط"
+                  },
+                  {
+                    "en": "Bone",
+                    "fa": "استخوان"
+                  }
+                ],
+                "sha1": "896f37c1f627de6b6246929be9787e0f8d25f250",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s03-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s03-02.webp",
+                "alt": "تصویر علمی مرتبط با «استخوان و مفصل» از فصل «حس و حرکت»",
+                "caption": "ساختار مفصل زانو و جایگاه استخوان‌ها، غضروف و رباط‌ها.",
+                "sourceTitle": "Knee anatomy.svg",
+                "sourceDescription": "Medical illustration of a healthy knee joint, in particular the bones, cartilage and ligaments.",
+                "credit": "InjuryMap",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Knee_anatomy.svg",
+                "labelsFa": [
+                  {
+                    "en": "Skeleton",
+                    "fa": "اسکلت"
+                  },
+                  {
+                    "en": "Joint",
+                    "fa": "مفصل"
+                  },
+                  {
+                    "en": "Cartilage",
+                    "fa": "غضروف"
+                  },
+                  {
+                    "en": "Ligament",
+                    "fa": "رباط"
+                  },
+                  {
+                    "en": "Bone",
+                    "fa": "استخوان"
+                  }
+                ],
+                "sha1": "b94b33a2d45f7afbac5fb377c4970a37b36354f4",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "ماهیچه و حرکت",
@@ -1862,6 +2339,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "4fc8ddec30d9f959d092e3bb9fc28f2050f281aa",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch06-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch06-s04-02.jpg",
+                "alt": "تصویر علمی مرتبط با «هماهنگی عصبی و هورمونی» از فصل «تنظیم هورمونی»",
+                "caption": "نمای علمی مرتبط با «هماهنگی عصبی و هورمونی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Laron syndrome 01.jpg",
+                "sourceDescription": "Impact of insulin/IGF-1 signaling in Laron syndrome (A) and Western diet (B) on FoxO-mediated gene regulation and associated pathologies. GHR*, growth hormone receptor loss of function mutation in Laron syndrome; GIP, glucose-dependent insulinotropic polypeptide, a whey protein-induced incretin, which stimulates β-cell proliferation and insulin secretion; PRL, prolactin; PRL secretion is induced by serotoninergic hypothalamic signaling; Trp, tryptophan, and Leu, leucine, essential amino acids enriched in the whey protein α-lactalbumin; Trp via serotonin synthesis stimulates pituitary GH and PRL secretion and Leu stimulates β-cell proliferation and insulin secretion.",
+                "credit": "B. C. Melnik, S. M. John, G. Schmitz",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Laron_syndrome_01.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Hypothalamus",
+                    "fa": "هیپوتالاموس"
+                  },
+                  {
+                    "en": "Pituitary gland",
+                    "fa": "غدهٔ هیپوفیز"
+                  },
+                  {
+                    "en": "Nervous control",
+                    "fa": "کنترل عصبی"
+                  },
+                  {
+                    "en": "Hormonal control",
+                    "fa": "کنترل هورمونی"
+                  }
+                ],
+                "sha1": "23930e07dbec7610dd8a7210507f2ab230a56eb5",
+                "afterSentence": 2
               }
             ]
           }
@@ -1892,7 +2401,40 @@ window.DanaFarazCourseContent =
             "example": "مخمر در تهیهٔ خمیر نان به کار می‌رود و با فعالیت خود باعث تولید گاز و ورآمدن خمیر می‌شود.",
             "question": "زیست‌فناوری فقط به آزمایش‌های ژنتیکی محدود است؟",
             "answer": "خیر؛ استفاده از میکروب‌ها، سلول‌ها و آنزیم‌ها در تولید مواد غذایی هم نمونهٔ زیست‌فناوری است.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s01-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s01-01.jpg",
+                "alt": "تصویر علمی مرتبط با «زیست‌فناوری چیست؟» از فصل «الفبای زیست‌فناوری»",
+                "caption": "تصویر ظرف کشت حاوی محیط آگار؛ نمونه‌ای از محیط رشد ریزجانداران در پژوهش زیستی.",
+                "sourceTitle": "Bacterial cell culture on agar plate (Microscope conformation).jpg",
+                "sourceDescription": "An agar plate is a Petri dish that contains agar as a solid growth medium plus nutrients, used to culture microorganisms. Sometimes selective compounds are added to influence growth, such as antibiotics",
+                "credit": "Syed Sajidul Islam",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Bacterial_cell_culture_on_agar_plate_(Microscope_conformation).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Biotechnology",
+                    "fa": "زیست‌فناوری"
+                  },
+                  {
+                    "en": "Cell culture",
+                    "fa": "کشت سلولی"
+                  },
+                  {
+                    "en": "Microscope",
+                    "fa": "میکروسکوپ"
+                  },
+                  {
+                    "en": "Laboratory",
+                    "fa": "آزمایشگاه"
+                  }
+                ],
+                "sha1": "22b70ac0fc5c55ddb47096ca69109fc00e003e43",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "استفاده از جانداران و سلول‌ها",
@@ -1900,7 +2442,40 @@ window.DanaFarazCourseContent =
             "example": "باکتری‌های مفید در تهیهٔ برخی فرآورده‌های لبنی نقش دارند؛ آن‌ها ترکیبات شیر را تغییر می‌دهند.",
             "question": "در یک فرایند زیستی، چرا کنترل شرایط محیطی مهم است؟",
             "answer": "زیرا رشد و فعالیت جاندار یا سلول به دما، مواد غذایی و شرایط محیط وابسته است.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s02-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s02-01.jpg",
+                "alt": "تصویر علمی مرتبط با «استفاده از جانداران و سلول‌ها» از فصل «الفبای زیست‌فناوری»",
+                "caption": "کشت بافت گیاهی در محیط آزمایشگاهی؛ روشی برای تکثیر و مطالعهٔ سلول‌های گیاهی.",
+                "sourceTitle": "Plant tissue culture.jpg",
+                "sourceDescription": "Plant tissue culture in a laboratory to produce clones of a plant in a method known as micropropagation",
+                "credit": "Angphotorion",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Plant_tissue_culture.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Microorganism",
+                    "fa": "ریزجاندار"
+                  },
+                  {
+                    "en": "Bacteria",
+                    "fa": "باکتری"
+                  },
+                  {
+                    "en": "Yeast",
+                    "fa": "مخمر"
+                  },
+                  {
+                    "en": "Fermentation",
+                    "fa": "تخمیر"
+                  }
+                ],
+                "sha1": "6e3faf7001efa2add49d5c0fd7dc0be454852e19",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "کاربردهای پزشکی و کشاورزی",
@@ -1950,7 +2525,40 @@ window.DanaFarazCourseContent =
             "question": "چرا در ارزیابی یک فناوری فقط به فایدهٔ آن نگاه نمی‌کنیم؟",
             "answer": "چون هزینه، ایمنی و پیامدهای احتمالی نیز بر تصمیم‌گیری اثر دارند.",
             "answerExplanation": "هر فناوری زیستی باید از نظر فایده، ایمنی، هزینه و پیامدهای احتمالی بررسی شود.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s04-01.jpg",
+                "alt": "تصویر علمی مرتبط با «پیامدها و ملاحظات اخلاقی» از فصل «الفبای زیست‌فناوری»",
+                "caption": "نمونه‌ای از آزمون ذرت تغییر‌یافتهٔ ژنتیکی؛ تصویری برای گفت‌وگو دربارهٔ کاربردها و ملاحظات زیست‌فناوری.",
+                "sourceTitle": "GMO maize test.jpg",
+                "sourceDescription": "GMO maize test, Bourgouin-Jallieu, Isère, France.",
+                "credit": "Yann Forget",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:GMO_maize_test.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Bioethics",
+                    "fa": "اخلاق زیستی"
+                  },
+                  {
+                    "en": "Biosafety",
+                    "fa": "ایمنی زیستی"
+                  },
+                  {
+                    "en": "Risk assessment",
+                    "fa": "ارزیابی خطر"
+                  },
+                  {
+                    "en": "Genetically modified organism",
+                    "fa": "جاندار تغییر ژنتیکی‌یافته"
+                  }
+                ],
+                "sha1": "94f7a6fcda951b854e91770c31af1180a7664f08",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "مخمر در خمیر نان قندها را در فرایند تخمیر مصرف می‌کند و گاز کربن‌دی‌اکسید تولید می‌شود؛ حباب‌های گاز باعث ورآمدن خمیر می‌شوند. این نمونه‌ای از کاربرد جانداران ریز در تولید غذاست.",
@@ -2054,7 +2662,72 @@ window.DanaFarazCourseContent =
             "question": "در تولیدمثل غیرجنسی معمولاً چند والد نقش دارند؟",
             "answer": "معمولاً یک والد.",
             "answerExplanation": "در تولیدمثل غیرجنسی معمولاً یک والد نقش دارد و ترکیب مادهٔ وراثتیِ والد با فرد جدید بسیار شبیه است.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s02-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s02-01.webp",
+                "alt": "تصویر علمی مرتبط با «تولیدمثل غیرجنسی» از فصل «تولیدمثل در جانداران»",
+                "caption": "تقسیم دوتایی یک یاخته و تشکیل دو یاختهٔ دختر.",
+                "sourceTitle": "Binary fission2.svg",
+                "sourceDescription": "A simple diagram of binary fission. Numbers do not correspond to any particular biological stage; they are just used to indicate the progression of time.",
+                "credit": "Mcstrother",
+                "license": "CC BY 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Binary_fission2.svg",
+                "labelsFa": [
+                  {
+                    "en": "Asexual reproduction",
+                    "fa": "تولیدمثل غیرجنسی"
+                  },
+                  {
+                    "en": "Budding",
+                    "fa": "جوانه‌زنی"
+                  },
+                  {
+                    "en": "Binary fission",
+                    "fa": "تقسیم دوتایی"
+                  },
+                  {
+                    "en": "Vegetative propagation",
+                    "fa": "تکثیر رویشی"
+                  }
+                ],
+                "sha1": "61e9acab037eaada5c6bc4474a549598e59105b6",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s02-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s02-02.webp",
+                "alt": "تصویر علمی مرتبط با «تولیدمثل غیرجنسی» از فصل «تولیدمثل در جانداران»",
+                "caption": "جوانه‌زنی در هیدرا؛ نمونه‌ای از تولیدمثل غیرجنسی.",
+                "sourceTitle": "Hydra Budding.svg",
+                "sourceDescription": "Hydra budding : 1. Non-reproducing 2. Creating a bud 3. Daughter growing out 4. Beginning to cleave 5. Daughter broken off 6. Daughter clone of parent",
+                "credit": "A.houghton19",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Hydra_Budding.svg",
+                "labelsFa": [
+                  {
+                    "en": "Asexual reproduction",
+                    "fa": "تولیدمثل غیرجنسی"
+                  },
+                  {
+                    "en": "Budding",
+                    "fa": "جوانه‌زنی"
+                  },
+                  {
+                    "en": "Binary fission",
+                    "fa": "تقسیم دوتایی"
+                  },
+                  {
+                    "en": "Vegetative propagation",
+                    "fa": "تکثیر رویشی"
+                  }
+                ],
+                "sha1": "816213d17f18c8f8db8d1efa352674213df364d9",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "تولیدمثل جنسی",
@@ -2521,7 +3194,40 @@ window.DanaFarazCourseContent =
             "question": "چرا برای روکش سیم برق از مادهٔ عایق استفاده می‌شود؟",
             "answer": "برای کاهش خطر تماس با بخش رسانا و عبور ناخواستهٔ جریان.",
             "answerExplanation": "جریان الکتریکی به جابه‌جایی منظم بارها در یک مسیر رسانا گفته می‌شود.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s04-01.jpg",
+                "alt": "تصویر علمی مرتبط با «جریان و رسانایی» از فصل «الکتریسیته»",
+                "caption": "مقره‌های برق؛ نمونه‌ای از مواد نارسانا در سامانه‌های الکتریکی.",
+                "sourceTitle": "Electrical insulator.jpg",
+                "sourceDescription": "Electrical insulator",
+                "credit": "Parsa 2au",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Electrical_insulator.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Electric current",
+                    "fa": "جریان الکتریکی"
+                  },
+                  {
+                    "en": "Conductor",
+                    "fa": "رسانا"
+                  },
+                  {
+                    "en": "Insulator",
+                    "fa": "نارسانا"
+                  },
+                  {
+                    "en": "Resistance",
+                    "fa": "مقاومت"
+                  }
+                ],
+                "sha1": "6bf8451cfad268d8aebdce10077824d04073b4c6",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "اگر کلید مدار باز باشد، مسیر رسانا کامل نیست و جریان برقرار نمی‌شود. با بستن کلید، مدار کامل می‌شود و مصرف‌کننده می‌تواند انرژی الکتریکی را به نور یا گرما تبدیل کند.",
@@ -2968,6 +3674,78 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "e3ca698951079d4cbac09422dfda5fabe19e7d11",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s01-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s01-02.jpg",
+                "alt": "تصویر علمی مرتبط با «کانی چیست؟» از فصل «کانی‌ها»",
+                "caption": "نمای علمی مرتبط با «کانی چیست؟»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Kernite - USGS Mineral Specimens 693.jpg",
+                "sourceDescription": "Kernite Locality: U.S. Borax and Chemical Corporation, Boron, California Original description: Kernite. Close view. Collected by Kenneth C. Bullock, May, 1981, from U.S. Borax Mine, Boron, California. Mineral collection of Brigham Young University Department of Geology, Provo, Utah. Photograph by Andrew Silver. BYU index 8-1003, Na 2 B 4 O 7 x 4H 2 O.",
+                "credit": "Andrew Silver",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Kernite_-_USGS_Mineral_Specimens_693.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Mineral",
+                    "fa": "کانی"
+                  },
+                  {
+                    "en": "Crystal",
+                    "fa": "بلور"
+                  },
+                  {
+                    "en": "Quartz",
+                    "fa": "کوارتز"
+                  },
+                  {
+                    "en": "Calcite",
+                    "fa": "کلسیت"
+                  },
+                  {
+                    "en": "Halite",
+                    "fa": "هالیت"
+                  }
+                ],
+                "sha1": "68b184159ce7f187f870fce5f2b681dd790350ce",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s01-03.jpg",
+                "alt": "تصویر علمی مرتبط با «کانی چیست؟» از فصل «کانی‌ها»",
+                "caption": "نمای علمی مرتبط با «کانی چیست؟»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Native gold and mineral specimens on display (2010).jpg",
+                "sourceDescription": "A museum exhibition case displaying various natural gold specimens and mineral associations, featuring labels for gold with scheelite, gold with arsenopyrite, gold on feldspar and quartz, gold crystals, and gold with petzite.",
+                "credit": "Salwa Farwaneh Dameh",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Native_gold_and_mineral_specimens_on_display_(2010).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Mineral",
+                    "fa": "کانی"
+                  },
+                  {
+                    "en": "Crystal",
+                    "fa": "بلور"
+                  },
+                  {
+                    "en": "Quartz",
+                    "fa": "کوارتز"
+                  },
+                  {
+                    "en": "Calcite",
+                    "fa": "کلسیت"
+                  },
+                  {
+                    "en": "Halite",
+                    "fa": "هالیت"
+                  }
+                ],
+                "sha1": "290741dc74ee786e055851c609351c8a1f95e46c",
+                "afterSentence": 3
               }
             ]
           },
@@ -3441,7 +4219,80 @@ window.DanaFarazCourseContent =
             "question": "آیا تبدیل یک سنگ به گروه دیگر فقط یک مسیر ثابت دارد؟",
             "answer": "خیر؛ مسیرهای گوناگونی در چرخهٔ سنگ وجود دارد.",
             "answerExplanation": "سنگ دگرگونی زمانی ایجاد می‌شود که سنگ‌های قبلی در اثر گرما، فشار یا سیالات فعال درون زمین تغییر کنند، بدون آنکه به طور کامل ذوب شوند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s04-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s04-01.png",
+                "alt": "تصویر علمی مرتبط با «چرخهٔ سنگ» از فصل «سنگ‌ها»",
+                "caption": "چرخهٔ سنگ و فرایندهای تشکیل سنگ‌های آذرین، رسوبی و دگرگونی.",
+                "sourceTitle": "Rock Cycle Illustration.png",
+                "sourceDescription": "Rock cycle showing the production of igneous rock from magma, weathering, sedimentation, and sedimentary rock formation, and metamorphosis producing igneous rock",
+                "credit": "Carie Frantz ( Carie027 )",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Rock_Cycle_Illustration.png",
+                "labelsFa": [
+                  {
+                    "en": "Rock cycle",
+                    "fa": "چرخهٔ سنگ"
+                  },
+                  {
+                    "en": "Weathering",
+                    "fa": "هوازدگی"
+                  },
+                  {
+                    "en": "Erosion",
+                    "fa": "فرسایش"
+                  },
+                  {
+                    "en": "Compaction",
+                    "fa": "فشردگی"
+                  },
+                  {
+                    "en": "Melting",
+                    "fa": "ذوب"
+                  }
+                ],
+                "sha1": "496a43027f6f8db41dc9426ed06ebdaeaa8773dd",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s04-02.jpg",
+                "alt": "تصویر علمی مرتبط با «چرخهٔ سنگ» از فصل «سنگ‌ها»",
+                "caption": "چرخهٔ سنگ و ارتباط فرایندهای زمین‌شناختی با سه گروه اصلی سنگ.",
+                "sourceTitle": "Rock Cycle (32594947852).jpg",
+                "sourceDescription": "Rock cycle diagram showing the associated geologic processes where the three types of rock are found: sedimentary, igneous, and metamorphic. Source: NPS in collaboration with USGS",
+                "credit": "naturenps",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Rock_Cycle_(32594947852).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Rock cycle",
+                    "fa": "چرخهٔ سنگ"
+                  },
+                  {
+                    "en": "Weathering",
+                    "fa": "هوازدگی"
+                  },
+                  {
+                    "en": "Erosion",
+                    "fa": "فرسایش"
+                  },
+                  {
+                    "en": "Compaction",
+                    "fa": "فشردگی"
+                  },
+                  {
+                    "en": "Melting",
+                    "fa": "ذوب"
+                  }
+                ],
+                "sha1": "65e1d099b014021d66f9b84e8cec28948a232e55",
+                "afterSentence": 2
+              }
+            ]
           }
         ],
         "example": "گرانیت نمونه‌ای از سنگ آذرین است که از سرد شدن مواد مذاب درون زمین تشکیل می‌شود؛ ماسه‌سنگ سنگی رسوبی است؛ و مرمر می‌تواند از دگرگونی سنگ آهک به وجود آید.",
@@ -3503,6 +4354,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "614debe017fc7027cf6d1a790421b2e1aa508106",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s01-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s01-02.jpg",
+                "alt": "تصویر علمی مرتبط با «هوازدگی فیزیکی» از فصل «هوازدگی»",
+                "caption": "نمای علمی مرتبط با «هوازدگی فیزیکی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Mount Aulietau, Kazakhstan, Karaganda region, June 2025.jpg",
+                "sourceDescription": "This photograph captures the mystical silhouette of Mount Aulietau (often referred to locally as the \"Holy Mountain\"), located near the village of Bolshovik in the Karaganda Region of Kazakhstan. Technical and Artistic Context Location: The mountain stands as a solitary sentinel, geologically separated from the main mountain massifs of the region. Timing & Light: Captured in June 2026 at dawn. The photographer utilized backlighting (contre-jour), which creates a soft, ethereal rim-light around the rock formations while casting the foreground stream and meadow in the gentle, cool tones of the early morning. Equipment: Shot with a Canon 6D and a Canon 24-105mm L series lens. This combination p",
+                "credit": "Astrobond",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Mount_Aulietau,_Kazakhstan,_Karaganda_region,_June_2025.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Physical weathering",
+                    "fa": "هوازدگی فیزیکی"
+                  },
+                  {
+                    "en": "Freeze-thaw",
+                    "fa": "یخ‌زدن و ذوب"
+                  },
+                  {
+                    "en": "Crack",
+                    "fa": "ترک"
+                  },
+                  {
+                    "en": "Expansion",
+                    "fa": "انبساط"
+                  }
+                ],
+                "sha1": "0f5beee8cf3e06013f2290d1d5c99072c2e205b2",
+                "afterSentence": 2
               }
             ]
           },
@@ -3586,7 +4469,40 @@ window.DanaFarazCourseContent =
             "question": "هوازدگی زیستی فقط به تغییر شیمیایی مربوط است؟",
             "answer": "خیر؛ ریشه می‌تواند اثر مکانیکی و فیزیکی هم داشته باشد.",
             "answerExplanation": "ریشهٔ گیاهان هنگام رشد در شکاف سنگ فشار وارد می‌کند و به خرد شدن آن کمک می‌کند؛",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s03-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s03-01.jpg",
+                "alt": "تصویر علمی مرتبط با «هوازدگی زیستی» از فصل «هوازدگی»",
+                "caption": "اثر گلسنگ بر سطح سنگ؛ نمونه‌ای از هوازدگی زیستی.",
+                "sourceTitle": "Lichen weathering.jpg",
+                "sourceDescription": "Weathering of an igneous rock by a lichen (Lecidea sp.). Photograph taken at West Quoddy Head State Park, Maine, USA. the darker area is the rock covered by lichen, while the lighter area is bare rock where the upper, lichen-covered layer of rock has flaked off. Image is from a coastal environment where weathering by salt is likely a significant additional factor.",
+                "credit": "Ian D. Medeiros",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Lichen_weathering.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Biological weathering",
+                    "fa": "هوازدگی زیستی"
+                  },
+                  {
+                    "en": "Root",
+                    "fa": "ریشه"
+                  },
+                  {
+                    "en": "Lichen",
+                    "fa": "گلسنگ"
+                  },
+                  {
+                    "en": "Moss",
+                    "fa": "خزه"
+                  }
+                ],
+                "sha1": "643483feb2c39e718967dff74a27393b80c1bbec",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "عوامل مؤثر بر هوازدگی",
@@ -3662,7 +4578,40 @@ window.DanaFarazCourseContent =
             "question": "برای دیدن یک جسم غیرنورانی، چه چیزی لازم است؟",
             "answer": "نور باید از جسم بازتاب شود و به چشم برسد.",
             "answerExplanation": "نور در محیط شفاف و یکنواخت در مسیر مستقیم منتشر می‌شود.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s01-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s01-01.png",
+                "alt": "تصویر علمی مرتبط با «انتشار نور» از فصل «نور و ویژگی‌های آن»",
+                "caption": "ساختار دوربین سوراخ‌سوزنی و تشکیل تصویر با حرکت نور در مسیر مستقیم.",
+                "sourceTitle": "Pinhole Camera Diagram.png",
+                "sourceDescription": "Diagram showcasing the parts of a Pinhole camera",
+                "credit": "Finitehoax",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Pinhole_Camera_Diagram.png",
+                "labelsFa": [
+                  {
+                    "en": "Light source",
+                    "fa": "چشمهٔ نور"
+                  },
+                  {
+                    "en": "Ray",
+                    "fa": "پرتو"
+                  },
+                  {
+                    "en": "Straight-line propagation",
+                    "fa": "انتشار مستقیم"
+                  },
+                  {
+                    "en": "Opaque object",
+                    "fa": "جسم کدر"
+                  }
+                ],
+                "sha1": "832fc27353c80ce1e39831db2dd941cc3468b96b",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "بازتاب نور",
@@ -3707,6 +4656,42 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "9d11498b338836b168da76f1a0ba94964b057a92",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch14-s02-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch14-s02-02.webp",
+                "alt": "تصویر علمی مرتبط با «بازتاب نور» از فصل «نور و ویژگی‌های آن»",
+                "caption": "نمای علمی مرتبط با «بازتاب نور»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "Plane-mirror opt.svg",
+                "sourceDescription": "From point P, light rays hit mirror B, where they are reflected in direction A according to the law of reflection. An observer extends the received light rays in a straight line to the rear and sees the point as a mirror image at the point P'. The mirror image is located at the same distance d behind the mirror surface.",
+                "credit": "MikeRun",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Plane-mirror_opt.svg",
+                "labelsFa": [
+                  {
+                    "en": "Incident ray",
+                    "fa": "پرتو تابش"
+                  },
+                  {
+                    "en": "Reflected ray",
+                    "fa": "پرتو بازتاب"
+                  },
+                  {
+                    "en": "Normal line",
+                    "fa": "خط عمود"
+                  },
+                  {
+                    "en": "Angle of incidence",
+                    "fa": "زاویهٔ تابش"
+                  },
+                  {
+                    "en": "Angle of reflection",
+                    "fa": "زاویهٔ بازتاب"
+                  }
+                ],
+                "sha1": "9cedc7b557ed45eb8982882f7cb5baa1df201d8e",
+                "afterSentence": 2
               }
             ]
           },
@@ -4118,7 +5103,40 @@ window.DanaFarazCourseContent =
             "question": "عدسی واگرا با پرتوهای موازی چه می‌کند؟",
             "answer": "آن‌ها را از هم دور می‌کند.",
             "answerExplanation": "عدسی جسم شفافی است که دست‌کم یک سطح خمیده دارد و با شکست نور مسیر پرتوها را تغییر می‌دهد.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s03-01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s03-01.webp",
+                "alt": "تصویر علمی مرتبط با «عدسی و کاربرد آن» از فصل «شکست نور»",
+                "caption": "تمرکز پرتوهای موازی به‌وسیلهٔ عدسی همگرا در نقطهٔ کانونی.",
+                "sourceTitle": "Convex lens - perfect.svg",
+                "sourceDescription": "Ray diagram of a convex lens focusing light rays. In a flawless convex lens L with no aberrations all the light rays entering the lens parallel to the axis will converge to a point, the focal point F . Due to diffraction the light at F isn't actually concentrated in a point but occupies a finite sized spot.",
+                "credit": "Chetvorno",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Convex_lens_-_perfect.svg",
+                "labelsFa": [
+                  {
+                    "en": "Convex lens",
+                    "fa": "عدسی همگرا"
+                  },
+                  {
+                    "en": "Concave lens",
+                    "fa": "عدسی واگرا"
+                  },
+                  {
+                    "en": "Focal point",
+                    "fa": "کانون"
+                  },
+                  {
+                    "en": "Optical axis",
+                    "fa": "محور اصلی"
+                  }
+                ],
+                "sha1": "cd1b368f8c1467a928e0d074dca91693b36d765c",
+                "afterSentence": 0
+              }
+            ]
           },
           {
             "title": "تصویر در ابزارهای نوری",
