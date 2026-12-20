@@ -291,7 +291,28 @@ def candidate_topic_is_relevant(
     identifier = course_id.lower()
     topic = tokens(translated_topic)
 
+    if "arabic" in identifier:
+        if (
+            re.search(r"arabic", source)
+            and re.search(r"letter|letters|alphabet|letterform|glyph", source)
+            and re.search(r"letter|letters|alphabet|sound|sounds|pronunciation|حروف", translated_topic, re.I)
+        ):
+            return True
+
+    if "science" in identifier and (
+        "food nutrient group chart" in source_title.lower()
+        or ("nutrient" in source and "food group" in source)
+    ):
+        if re.search(r"nutrient|nutrition|food", translated_topic, re.I):
+            return True
+
     if "math" in identifier:
+        # Sets of numbers is a direct visual for the real-number set lesson.
+        if (
+            re.search(r"sets? of numbers?", source)
+            and re.search(r"real numbers?|number sets?|sets of numbers?", translated_topic, re.I)
+        ):
+            return True
         # These are almost always unrelated to school mathematics, even when a
         # broad word such as "line", "circle", "power", or "root" happens to match.
         if re.search(
