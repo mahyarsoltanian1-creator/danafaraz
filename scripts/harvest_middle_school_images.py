@@ -288,16 +288,19 @@ def build_search_queries(translated: str, hint: str) -> list[str]:
         words[-3:],
         words[-2:],
         words[:2] + words[-1:],
+        words[-1:],
+        words[-2:-1],
         words[-2:] + hint_words[:1],
         words[-1:] + hint_words[:2],
-        hint_words[:2] + words[-2:],
+        hint_words[:1],
+        hint_words[1:2],
     ]
     queries: list[str] = []
     for variant in variants:
         query = " ".join(dict.fromkeys(variant)).strip()
         if query and query not in queries:
             queries.append(query)
-    return queries[:6]
+    return queries[:9]
 
 
 def safe_cell(value: str) -> str:
