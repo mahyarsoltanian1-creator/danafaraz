@@ -955,10 +955,13 @@ const no=document.createElement("span");no.className="lesson-section-no";no.text
 const sh=document.createElement("h4");sh.textContent=section.title;
 head.append(no,sh);
 box.appendChild(head);
-const routedVisuals=[...(Array.isArray(section.visuals)?section.visuals:[]),...(imageAssignments.get(i)||[])];
+const sectionExtra=extra.sections?.[i];
+const sectionExtraVisuals=[];
+if(sectionExtra?.image)sectionExtraVisuals.push(sectionExtra.image);
+if(Array.isArray(sectionExtra?.images))sectionExtraVisuals.push(...sectionExtra.images);
+const routedVisuals=[...(Array.isArray(section.visuals)?section.visuals:[]),...(imageAssignments.get(i)||[]),...sectionExtraVisuals];
 const sectionWithVisuals=routedVisuals.length?{...section,visuals:routedVisuals}:section;
 appendSectionBodyWithVisuals(box,sectionWithVisuals);
-const sectionExtra=extra.sections?.[i];
 if(sectionExtra){
 const expansion=document.createElement("div");expansion.className="lesson-expansion";
 const expHead=document.createElement("strong");expHead.textContent="توضیح چندلایه و تحلیل دقیق‌تر";expansion.appendChild(expHead);
