@@ -118,8 +118,8 @@ def request_json(url: str, attempts: int = 3, timeout: int = 25) -> dict:
     raise RuntimeError("Request failed: " + str(last_error))
 
 
-def translate_title(text: str) -> str:
-    query = urllib.parse.urlencode({"q": text[:450], "langpair": "fa|en"})
+def translate_title(text: str, langpair: str = "fa|en") -> str:
+    query = urllib.parse.urlencode({"q": text[:450], "langpair": langpair})
     url = MYMEMORY_API + "?" + query
     try:
         payload = request_json(url, attempts=2, timeout=18)
@@ -344,7 +344,8 @@ def main() -> int:
                     total_reused += len(current)
                     continue
 
-                translated = translate_title(chapter_title + "، " + section_title)
+                source_language = "ar|en" if ("arabic" in course_id or "quran" in course_id) else "fa|en"
+                translated = translate_title(chapter_title + "، " + section_title, source_language)
                 if not translated:
                     warnings.append("Translation unavailable: " + course_id + " / " + section_title)
                     continue
