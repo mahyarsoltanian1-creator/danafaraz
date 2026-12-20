@@ -2,6 +2,8 @@
 """Regression tests for source matching and image placement."""
 from __future__ import annotations
 
+import json
+import os
 import runpy
 from pathlib import Path
 
@@ -96,6 +98,16 @@ assert "if(!image)return;" in illustrations
 assert "generatedIllustration:true" in illustrations
 assert "image&&!image.generatedIllustration" in renderer
 print("Verified no arbitrary fallback routing remains.")
+
+# Verify the VM extractor found real section titles and the official outline fallback.
+topic_json = Path(os.environ["RUNNER_TEMP"]) / "secondary-curriculum-topics.json"
+assert topic_json.exists(), "Secondary lesson topic extractor did not write its JSON output"
+extracted = json.loads(topic_json.read_text(encoding="utf-8"))
+extracted_topics = extracted.get("topics") or []
+assert len(extracted_topics) >= 617, f"Expected at least 617 secondary topics, got {len(extracted_topics)}"
+assert all(item.get("sectionTitle") and item.get("code") for item in extracted_topics)
+assert any(item.get("source") == "lesson-section" for item in extracted_topics), "No detailed lesson sections were extracted"
+print(f"Verified {len(extracted_topics)} actual/official secondary section titles.")
 
 # Test strict subject/topic matching for the broader secondary curriculum.
 secondary = runpy.run_path(
