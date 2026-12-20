@@ -119,6 +119,30 @@ def tokenize(value: str) -> set[str]:
     }
 
 
+def looks_like_image(data: bytes, mime: str) -> bool:
+    head = data[:1200].lstrip(b"\\xef\\xbb\\xbf \\r\\n\\t").lower()
+    if mime == "image/jpeg":
+        return data.startswith(b"\\xff\\xd8\\xff")
+    if mime == "image/png":
+        return data.startswith(b"\\x89PNG\\r\\n\\x1a\\n")
+    if mime == "image/gif":
+        return data.startswith((b"GIF87a", b"GIF89a"))
+    if mime == "image/webp":
+        return len(data) > 12 and data[:4] == b"RIFF" and data[8:12] == b"WEBP"
+    if mime == "image/svg+xml":
+        return b"<svg" in head or (b"<?xml" in head and b"<svg" in head)
+    return False
+
+
+def is_ai_generated(*values: str) -> bool:
+    text = " ".join(values).lower()
+    markers = (
+        "gemini", "midjourney", "stable diffusion", "dall-e",
+        "dall·e", "ai generated", "ai-generated", "artificial intelligence generated"
+    )
+    return any(marker in text for marker in markers)
+
+
 def commons_candidates(query: str) -> list[dict]:
     params = {
         "action": "query",
@@ -156,6 +180,9 @@ def commons_candidates(query: str) -> list[dict]:
             continue
         description = clean_html(meta.get("ImageDescription"))
         title = str(page.get("title", "")).replace("File:", "", 1)
+        artist = clean_html(meta.get("Artist")) or clean_html(meta.get("Credit")) or ""
+        if is_ai_generated(title, description, artist):
+            continue
         corpus = tokenize(title + " " + description)
         score = len(query_tokens.intersection(corpus))
         if score < 1:
@@ -175,11 +202,7 @@ def commons_candidates(query: str) -> list[dict]:
             "source": source_page,
             "license": license_name,
             "licenseUrl": license_url,
-            "credit": (
-                clean_html(meta.get("Artist"))
-                or clean_html(meta.get("Credit"))
-                or "Wikimedia Commons contributor"
-            ),
+            "credit": artist or "Wikimedia Commons contributor",
             "score": score,
         })
     found.sort(key=lambda item: (item["score"], min(item["width"], item["height"])), reverse=True)
@@ -268,9 +291,16 @@ def main() -> int:
             time.sleep(0.25)
 
         seen_for_entry: set[str] = set()
+        authors_for_entry = {
+            str(image.get("credit", "")).strip().lower()
+            for image in selected if image.get("credit")
+        }
         for candidate in candidates:
             if len(selected) >= target_count:
                 break
+            author_key = str(candidate.get("credit", "")).strip().lower()
+            if author_key and author_key != "wikimedia commons contributor" and author_key in authors_for_entry:
+                continue
             sha1 = candidate.get("sha1") or candidate["source"]
             if sha1 in used_sha1 or sha1 in seen_for_entry:
                 continue
@@ -284,6 +314,10 @@ def main() -> int:
                 continue
             if len(binary) < 4000:
                 warnings.append(f"Skipped very small image: {candidate['title']}")
+                continue
+            effective_mime = response_type if response_type in ALLOWED_MIME else candidate["mime"]
+            if not looks_like_image(binary, effective_mime):
+                warnings.append(f"Skipped invalid image payload: {candidate['title']}")
                 continue
             ext = extension_for(candidate["mime"], response_type, candidate["imageUrl"])
             filename = base_name + ext
@@ -311,6 +345,8 @@ def main() -> int:
                 "afterSentence": [0, 2, 3][file_no - 1] if target_count == 3 else ([0, 2][file_no - 1]),
             }
             selected.append(image_record)
+            if author_key:
+                authors_for_entry.add(author_key)
             used_sha1.add(sha1)
             total_added += 1
             credit_rows.append(
