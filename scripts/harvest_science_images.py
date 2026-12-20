@@ -158,8 +158,36 @@ def is_blocked_topic(*values: str) -> bool:
         "four-power analyzer method",
         "tectonic structure north american craton",
         "improved rice cooking approach to maximise arsenic removal",
+        # Advanced/irrelevant images previously matched to grade-8 science by
+        # broad keyword overlap. Replace them with school-level explanations.
+        "liver tissue pfk-2 regulation",
+        "microbiota-gut-brain axis",
+        "lightsprint-penumbra-shadows",
+        "oci multi-lens array fiber disconnection",
+        "dcra ray diagram",
+        "sweden energy consumption",
     )
     return any(marker in text for marker in markers)
+
+
+def science_visual_dedupe_keys(image: dict) -> set[str]:
+    """Collapse exact files and language/edit variants of the same illustration."""
+    keys = set()
+    sha1 = str(image.get("sha1") or "").strip().lower()
+    if sha1:
+        keys.add("sha1:" + sha1)
+    source = str(image.get("source") or "").strip().lower()
+    if source:
+        keys.add("source:" + source)
+    title = str(image.get("sourceTitle") or "").lower()
+    title = re.sub(r"\.(svg|png|jpe?g|webp|gif)$", "", title)
+    words = re.findall(r"[a-z0-9]+", title)
+    suffixes = {"de", "en", "edit", "edited", "copy", "final", "version", "rev"}
+    while words and (words[-1] in suffixes or words[-1].isdigit()):
+        words.pop()
+    if words:
+        keys.add("title:" + " ".join(words))
+    return keys
 
 
 def topic_matches(record: dict, must_match: list[str]) -> bool:
@@ -332,6 +360,7 @@ def main() -> int:
 
     IMAGE_DIR.mkdir(parents=True, exist_ok=True)
     used_sha1: set[str] = set()
+    used_visual_keys: set[str] = set()
     total_added = 0
     total_reused = 0
     warnings: list[str] = []
@@ -355,6 +384,11 @@ def main() -> int:
         valid_current = []
         for image in current:
             local_rel = image.get("localPath")
+            visual_keys = science_visual_dedupe_keys(image)
+            if visual_keys & used_visual_keys:
+                continue
+            if image.get("sha1") and image.get("sha1") in used_sha1:
+                continue
             if image.get("license") and "public domain" in str(image.get("license", "")).lower() and not image.get("licenseUrl"):
                 image["licenseUrl"] = "https://creativecommons.org/publicdomain/mark/1.0/"
             complete_record = all(image.get(field) for field in ("source", "credit", "license", "licenseUrl"))
@@ -363,6 +397,7 @@ def main() -> int:
             )
             if local_rel and (ROOT / local_rel).exists() and complete_record and clean_topic:
                 valid_current.append(image)
+                used_visual_keys.update(visual_keys)
                 if image.get("sha1"):
                     used_sha1.add(image["sha1"])
         if len(valid_current) >= target_count:
