@@ -16,7 +16,7 @@
       "chapterTitle": "مخلوط و جداسازی مواد",
       "sectionTitle": "مادهٔ خالص و مخلوط",
       "count": 3,
-      "query": "pure substance chemical element compound copper distilled water laboratory sample",
+      "query": "pure substance sample",
       "labelsFa": [
         {
           "en": "Pure substance",
@@ -42,7 +42,7 @@
       "chapterTitle": "مخلوط و جداسازی مواد",
       "sectionTitle": "مخلوط همگن و ناهمگن",
       "count": 2,
-      "query": "homogeneous heterogeneous mixtures salt water oil water soil air samples",
+      "query": "homogeneous mixture water oil",
       "labelsFa": [
         {
           "en": "Homogeneous",
@@ -68,7 +68,7 @@
       "chapterTitle": "مخلوط و جداسازی مواد",
       "sectionTitle": "محلول و حلالیت",
       "count": 3,
-      "query": "solubility solute solvent sugar salt crystals water laboratory experiment",
+      "query": "sugar solubility experiment",
       "labelsFa": [
         {
           "en": "Solute",
@@ -94,7 +94,7 @@
       "chapterTitle": "مخلوط و جداسازی مواد",
       "sectionTitle": "روش‌های جداسازی",
       "count": 2,
-      "query": "mixture separation filtration distillation decantation evaporation chromatography laboratory equipment",
+      "query": "filtration distillation apparatus",
       "labelsFa": [
         {
           "en": "Filtration",
@@ -124,7 +124,7 @@
       "chapterTitle": "تغییرهای شیمیایی در خدمت زندگی",
       "sectionTitle": "تغییر فیزیکی و شیمیایی",
       "count": 3,
-      "query": "physical change chemical change melting freezing water paper tearing iron rust",
+      "query": "physical chemical change",
       "labelsFa": [
         {
           "en": "Physical change",
@@ -150,7 +150,7 @@
       "chapterTitle": "تغییرهای شیمیایی در خدمت زندگی",
       "sectionTitle": "نشانه‌های تغییر شیمیایی",
       "count": 2,
-      "query": "chemical reaction evidence gas bubbles precipitate color change temperature experiment",
+      "query": "chemical reaction evidence",
       "labelsFa": [
         {
           "en": "Gas formation",
@@ -176,7 +176,7 @@
       "chapterTitle": "تغییرهای شیمیایی در خدمت زندگی",
       "sectionTitle": "واکنش‌دهنده و فرآورده",
       "count": 3,
-      "query": "reactants products chemical reaction equation conservation of mass molecule model",
+      "query": "reactants products equation",
       "labelsFa": [
         {
           "en": "Reactants",
@@ -202,7 +202,7 @@
       "chapterTitle": "تغییرهای شیمیایی در خدمت زندگی",
       "sectionTitle": "نقش تغییرهای شیمیایی در زندگی",
       "count": 2,
-      "query": "chemistry daily life cooking fermentation food production batteries medicines corrosion",
+      "query": "fermentation food chemistry",
       "labelsFa": [
         {
           "en": "Fermentation",
@@ -228,7 +228,7 @@
       "chapterTitle": "از درون اتم چه خبر؟",
       "sectionTitle": "ساختار اتم",
       "count": 3,
-      "query": "atomic structure nucleus electron cloud atomic model atom scientific model",
+      "query": "atomic structure model",
       "labelsFa": [
         {
           "en": "Nucleus",
@@ -254,7 +254,7 @@
       "chapterTitle": "از درون اتم چه خبر؟",
       "sectionTitle": "پروتون، نوترون و الکترون",
       "count": 2,
-      "query": "proton neutron electron subatomic particles atom nucleus electron microscope illustration",
+      "query": "proton neutron electron atom",
       "labelsFa": [
         {
           "en": "Proton",
@@ -280,7 +280,7 @@
       "chapterTitle": "از درون اتم چه خبر؟",
       "sectionTitle": "عدد اتمی و عدد جرمی",
       "count": 3,
-      "query": "atomic number mass number isotopes protons neutrons periodic table diagram",
+      "query": "atomic number mass number",
       "labelsFa": [
         {
           "en": "Atomic number",
@@ -306,7 +306,7 @@
       "chapterTitle": "از درون اتم چه خبر؟",
       "sectionTitle": "یون و ایزوتوپ",
       "count": 2,
-      "query": "ion formation cation anion electron transfer positive negative ion atom",
+      "query": "ion isotope atom",
       "labelsFa": [
         {
           "en": "Ion",
@@ -332,7 +332,7 @@
       "chapterTitle": "تنظیم عصبی",
       "sectionTitle": "دستگاه عصبی مرکزی و محیطی",
       "count": 3,
-      "query": "central peripheral nervous system human brain spinal cord nerves anatomy diagram",
+      "query": "central peripheral nervous system",
       "labelsFa": [
         {
           "en": "Central nervous system",
@@ -358,7 +358,7 @@
       "chapterTitle": "تنظیم عصبی",
       "sectionTitle": "نورون و پیام عصبی",
       "count": 2,
-      "query": "multipolar neuron anatomy dendrite cell body axon myelin synapse nerve cell illustration",
+      "query": "multipolar neuron",
       "labelsFa": [
         {
           "en": "Dendrite",
@@ -388,7 +388,7 @@
       "chapterTitle": "تنظیم عصبی",
       "sectionTitle": "مغز و نخاع",
       "count": 3,
-      "query": "human brain anatomy cerebrum cerebellum brainstem spinal cord labelled diagram",
+      "query": "brain spinal cord anatomy",
       "labelsFa": [
         {
           "en": "Cerebrum",
@@ -414,7 +414,7 @@
       "chapterTitle": "تنظیم عصبی",
       "sectionTitle": "پاسخ انعکاسی",
       "count": 2,
-      "query": "reflex arc withdrawal reflex sensory neuron interneuron motor neuron spinal cord diagram",
+      "query": "reflex arc",
       "labelsFa": [
         {
           "en": "Receptor",
@@ -444,7 +444,7 @@
       "chapterTitle": "حس و حرکت",
       "sectionTitle": "اندام‌های حسی",
       "count": 3,
-      "query": "human sensory organs eye ear nose tongue skin anatomy five senses educational diagram",
+      "query": "human sensory organs",
       "labelsFa": [
         {
           "en": "Sight",
@@ -474,7 +474,7 @@
       "chapterTitle": "حس و حرکت",
       "sectionTitle": "دریافت و تفسیر محرک",
       "count": 2,
-      "query": "retina rods cones optic nerve cochlea inner ear sensory receptors anatomy",
+      "query": "retina cochlea receptors",
       "labelsFa": [
         {
           "en": "Retina",
@@ -504,7 +504,7 @@
       "chapterTitle": "حس و حرکت",
       "sectionTitle": "استخوان و مفصل",
       "count": 3,
-      "query": "human skeleton bones joints cartilage ligament anatomy educational diagram",
+      "query": "human skeleton joint",
       "labelsFa": [
         {
           "en": "Skeleton",
@@ -534,7 +534,7 @@
       "chapterTitle": "حس و حرکت",
       "sectionTitle": "ماهیچه و حرکت",
       "count": 2,
-      "query": "skeletal muscle anatomy muscle contraction tendons biceps triceps human movement",
+      "query": "skeletal muscle contraction",
       "labelsFa": [
         {
           "en": "Skeletal muscle",
@@ -560,7 +560,7 @@
       "chapterTitle": "تنظیم هورمونی",
       "sectionTitle": "غده‌های درون‌ریز",
       "count": 3,
-      "query": "human endocrine system glands pituitary thyroid adrenal pancreas anatomy diagram",
+      "query": "endocrine glands human",
       "labelsFa": [
         {
           "en": "Endocrine gland",
@@ -590,7 +590,7 @@
       "chapterTitle": "تنظیم هورمونی",
       "sectionTitle": "هورمون‌ها و نقش آن‌ها",
       "count": 2,
-      "query": "hormones insulin glucagon thyroid hormone adrenaline endocrine signaling diagram",
+      "query": "hormone insulin thyroid",
       "labelsFa": [
         {
           "en": "Hormone",
@@ -616,7 +616,7 @@
       "chapterTitle": "تنظیم هورمونی",
       "sectionTitle": "تنظیم فعالیت اندام‌ها",
       "count": 3,
-      "query": "homeostasis negative feedback blood glucose temperature regulation biology diagram",
+      "query": "homeostasis feedback loop",
       "labelsFa": [
         {
           "en": "Homeostasis",
@@ -642,7 +642,7 @@
       "chapterTitle": "تنظیم هورمونی",
       "sectionTitle": "هماهنگی عصبی و هورمونی",
       "count": 2,
-      "query": "nervous endocrine coordination hypothalamus pituitary nervous hormonal system diagram",
+      "query": "hypothalamus pituitary",
       "labelsFa": [
         {
           "en": "Hypothalamus",
@@ -668,7 +668,7 @@
       "chapterTitle": "الفبای زیست‌فناوری",
       "sectionTitle": "زیست‌فناوری چیست؟",
       "count": 3,
-      "query": "biotechnology laboratory scientist cell culture microscope petri dish biotechnology research",
+      "query": "biotechnology laboratory",
       "labelsFa": [
         {
           "en": "Biotechnology",
@@ -694,7 +694,7 @@
       "chapterTitle": "الفبای زیست‌فناوری",
       "sectionTitle": "استفاده از جانداران و سلول‌ها",
       "count": 2,
-      "query": "microorganisms yeast bacteria fermentation cell culture bioreactor biotechnology",
+      "query": "yeast fermentation culture",
       "labelsFa": [
         {
           "en": "Microorganism",
@@ -720,7 +720,7 @@
       "chapterTitle": "الفبای زیست‌فناوری",
       "sectionTitle": "کاربردهای پزشکی و کشاورزی",
       "count": 3,
-      "query": "medical biotechnology insulin vaccine antibiotics genetic testing agriculture plant tissue culture",
+      "query": "medical plant biotechnology",
       "labelsFa": [
         {
           "en": "Vaccine",
@@ -746,7 +746,7 @@
       "chapterTitle": "الفبای زیست‌فناوری",
       "sectionTitle": "پیامدها و ملاحظات اخلاقی",
       "count": 2,
-      "query": "biotechnology bioethics biosafety genetically modified crops ethical discussion science",
+      "query": "bioethics biosafety",
       "labelsFa": [
         {
           "en": "Bioethics",
@@ -772,7 +772,7 @@
       "chapterTitle": "تولیدمثل در جانداران",
       "sectionTitle": "اهمیت تولیدمثل",
       "count": 3,
-      "query": "biological reproduction life cycle organisms offspring population flowering plant animal",
+      "query": "reproduction life cycle",
       "labelsFa": [
         {
           "en": "Reproduction",
@@ -798,7 +798,7 @@
       "chapterTitle": "تولیدمثل در جانداران",
       "sectionTitle": "تولیدمثل غیرجنسی",
       "count": 2,
-      "query": "asexual reproduction budding hydra yeast binary fission bacteria vegetative propagation",
+      "query": "asexual reproduction hydra",
       "labelsFa": [
         {
           "en": "Asexual reproduction",
@@ -824,7 +824,7 @@
       "chapterTitle": "تولیدمثل در جانداران",
       "sectionTitle": "تولیدمثل جنسی",
       "count": 3,
-      "query": "sexual reproduction male female gametes sperm egg flower pollination anatomy",
+      "query": "sexual reproduction gametes",
       "labelsFa": [
         {
           "en": "Sexual reproduction",
@@ -854,7 +854,7 @@
       "chapterTitle": "تولیدمثل در جانداران",
       "sectionTitle": "لقاح و رشد",
       "count": 2,
-      "query": "fertilization embryo development seed germination flower ovule pollen diagram",
+      "query": "fertilization embryo flower",
       "labelsFa": [
         {
           "en": "Fertilization",
@@ -884,7 +884,7 @@
       "chapterTitle": "الکتریسیته",
       "sectionTitle": "بار الکتریکی",
       "count": 3,
-      "query": "electric charge static electricity positive negative charge electroscope van de graaff",
+      "query": "electric charge electroscope",
       "labelsFa": [
         {
           "en": "Electric charge",
@@ -910,7 +910,7 @@
       "chapterTitle": "الکتریسیته",
       "sectionTitle": "جذب و دفع بارها",
       "count": 2,
-      "query": "electrostatic attraction repulsion charged balloons pith balls charge interaction experiment",
+      "query": "electrostatic attraction repulsion",
       "labelsFa": [
         {
           "en": "Attraction",
@@ -936,7 +936,7 @@
       "chapterTitle": "الکتریسیته",
       "sectionTitle": "مدار الکتریکی",
       "count": 3,
-      "query": "electric circuit battery bulb switch wire resistor series parallel circuit diagram",
+      "query": "electric circuit diagram",
       "labelsFa": [
         {
           "en": "Circuit",
@@ -970,7 +970,7 @@
       "chapterTitle": "الکتریسیته",
       "sectionTitle": "جریان و رسانایی",
       "count": 2,
-      "query": "electric current conductivity conductors insulators copper plastic graphite classroom experiment",
+      "query": "electric current conductor",
       "labelsFa": [
         {
           "en": "Electric current",
@@ -996,7 +996,7 @@
       "chapterTitle": "مغناطیس",
       "sectionTitle": "آهن‌ربا و قطب‌ها",
       "count": 3,
-      "query": "bar magnet north south poles compass magnetic materials magnetism classroom",
+      "query": "bar magnet poles",
       "labelsFa": [
         {
           "en": "North pole",
@@ -1022,7 +1022,7 @@
       "chapterTitle": "مغناطیس",
       "sectionTitle": "نیروی مغناطیسی",
       "count": 2,
-      "query": "magnetic force attraction repulsion two bar magnets poles experiment",
+      "query": "magnetic force poles",
       "labelsFa": [
         {
           "en": "Magnetic force",
@@ -1048,7 +1048,7 @@
       "chapterTitle": "مغناطیس",
       "sectionTitle": "میدان مغناطیسی",
       "count": 3,
-      "query": "magnetic field iron filings bar magnet compass needles field line photograph",
+      "query": "magnetic field iron filings",
       "labelsFa": [
         {
           "en": "Magnetic field",
@@ -1074,7 +1074,7 @@
       "chapterTitle": "مغناطیس",
       "sectionTitle": "کاربرد آهن‌رباها",
       "count": 2,
-      "query": "electromagnet wire coil iron core electric bell relay motor magnetic applications",
+      "query": "electromagnet coil",
       "labelsFa": [
         {
           "en": "Electromagnet",
@@ -1100,7 +1100,7 @@
       "chapterTitle": "کانی‌ها",
       "sectionTitle": "کانی چیست؟",
       "count": 3,
-      "query": "mineral specimens quartz calcite halite gypsum pyrite crystal collection photographs",
+      "query": "mineral quartz calcite specimens",
       "labelsFa": [
         {
           "en": "Mineral",
@@ -1130,7 +1130,7 @@
       "chapterTitle": "کانی‌ها",
       "sectionTitle": "ویژگی‌های شناسایی کانی",
       "count": 2,
-      "query": "mineral identification luster cleavage fracture streak color density crystal properties",
+      "query": "mineral identification properties",
       "labelsFa": [
         {
           "en": "Luster",
@@ -1160,7 +1160,7 @@
       "chapterTitle": "کانی‌ها",
       "sectionTitle": "سختی و رنگ خاکه",
       "count": 3,
-      "query": "Mohs hardness scale minerals scratch test talc gypsum calcite fluorite quartz",
+      "query": "Mohs hardness streak",
       "labelsFa": [
         {
           "en": "Hardness",
@@ -1186,7 +1186,7 @@
       "chapterTitle": "کانی‌ها",
       "sectionTitle": "کاربرد کانی‌ها",
       "count": 2,
-      "query": "uses of minerals quartz gypsum halite graphite iron ore glass electronics construction",
+      "query": "mineral uses quartz gypsum",
       "labelsFa": [
         {
           "en": "Ore",
@@ -1212,7 +1212,7 @@
       "chapterTitle": "سنگ‌ها",
       "sectionTitle": "سنگ آذرین",
       "count": 3,
-      "query": "igneous rocks granite basalt obsidian pumice rock samples geology photographs",
+      "query": "igneous rock granite basalt",
       "labelsFa": [
         {
           "en": "Igneous rock",
@@ -1242,7 +1242,7 @@
       "chapterTitle": "سنگ‌ها",
       "sectionTitle": "سنگ رسوبی",
       "count": 2,
-      "query": "sedimentary rocks sandstone limestone shale layers fossils sedimentary geology photos",
+      "query": "sedimentary rock fossils",
       "labelsFa": [
         {
           "en": "Sedimentary rock",
@@ -1272,7 +1272,7 @@
       "chapterTitle": "سنگ‌ها",
       "sectionTitle": "سنگ دگرگونی",
       "count": 3,
-      "query": "metamorphic rocks marble slate schist gneiss foliation geology rock specimens",
+      "query": "metamorphic rock marble",
       "labelsFa": [
         {
           "en": "Metamorphic rock",
@@ -1302,7 +1302,7 @@
       "chapterTitle": "سنگ‌ها",
       "sectionTitle": "چرخهٔ سنگ",
       "count": 2,
-      "query": "rock cycle diagram weathering erosion sedimentation melting cooling geology",
+      "query": "rock cycle diagram",
       "labelsFa": [
         {
           "en": "Rock cycle",
@@ -1332,7 +1332,7 @@
       "chapterTitle": "هوازدگی",
       "sectionTitle": "هوازدگی فیزیکی",
       "count": 3,
-      "query": "physical weathering freeze thaw frost wedging cracked rocks temperature expansion",
+      "query": "physical weathering freeze thaw",
       "labelsFa": [
         {
           "en": "Physical weathering",
@@ -1358,7 +1358,7 @@
       "chapterTitle": "هوازدگی",
       "sectionTitle": "هوازدگی شیمیایی",
       "count": 2,
-      "query": "chemical weathering oxidation limestone dissolution acidic rain rock surface",
+      "query": "chemical weathering oxidation",
       "labelsFa": [
         {
           "en": "Chemical weathering",
@@ -1384,7 +1384,7 @@
       "chapterTitle": "هوازدگی",
       "sectionTitle": "هوازدگی زیستی",
       "count": 3,
-      "query": "biological weathering plant roots rock cracks lichen moss organisms stone",
+      "query": "biological weathering lichen roots",
       "labelsFa": [
         {
           "en": "Biological weathering",
@@ -1410,7 +1410,7 @@
       "chapterTitle": "هوازدگی",
       "sectionTitle": "عوامل مؤثر بر هوازدگی",
       "count": 2,
-      "query": "weathering factors climate rainfall temperature rock composition vegetation slope",
+      "query": "weathering erosion climate",
       "labelsFa": [
         {
           "en": "Climate",
@@ -1440,7 +1440,7 @@
       "chapterTitle": "نور و ویژگی‌های آن",
       "sectionTitle": "انتشار نور",
       "count": 3,
-      "query": "light propagation straight line ray shadow pinhole camera experiment",
+      "query": "light propagation shadow",
       "labelsFa": [
         {
           "en": "Light source",
@@ -1466,7 +1466,7 @@
       "chapterTitle": "نور و ویژگی‌های آن",
       "sectionTitle": "بازتاب نور",
       "count": 2,
-      "query": "reflection light plane mirror specular diffuse reflection angle experiment",
+      "query": "reflection of light mirror",
       "labelsFa": [
         {
           "en": "Incident ray",
@@ -1496,7 +1496,7 @@
       "chapterTitle": "نور و ویژگی‌های آن",
       "sectionTitle": "سایه و نیم‌سایه",
       "count": 3,
-      "query": "shadow penumbra umbra extended light source object screen experiment",
+      "query": "shadow penumbra",
       "labelsFa": [
         {
           "en": "Shadow",
@@ -1526,7 +1526,7 @@
       "chapterTitle": "نور و ویژگی‌های آن",
       "sectionTitle": "تشکیل تصویر",
       "count": 2,
-      "query": "plane mirror virtual image lateral inversion object image distance optics",
+      "query": "plane mirror image",
       "labelsFa": [
         {
           "en": "Plane mirror",
@@ -1556,7 +1556,7 @@
       "chapterTitle": "شکست نور",
       "sectionTitle": "شکست نور",
       "count": 3,
-      "query": "refraction of light glass water air experiment pencil in water prism",
+      "query": "refraction light prism",
       "labelsFa": [
         {
           "en": "Refraction",
@@ -1582,7 +1582,7 @@
       "chapterTitle": "شکست نور",
       "sectionTitle": "تغییر مسیر پرتو",
       "count": 2,
-      "query": "light ray bending air glass water normal line angle refraction experiment",
+      "query": "refraction air glass",
       "labelsFa": [
         {
           "en": "Normal line",
@@ -1608,7 +1608,7 @@
       "chapterTitle": "شکست نور",
       "sectionTitle": "عدسی و کاربرد آن",
       "count": 3,
-      "query": "convex concave lens focal point converging diverging lens experiment optics",
+      "query": "convex concave lens",
       "labelsFa": [
         {
           "en": "Convex lens",
@@ -1634,7 +1634,7 @@
       "chapterTitle": "شکست نور",
       "sectionTitle": "تصویر در ابزارهای نوری",
       "count": 2,
-      "query": "optical instruments magnifying glass microscope telescope camera lens ray diagram",
+      "query": "optical instruments lens",
       "labelsFa": [
         {
           "en": "Magnifying glass",
