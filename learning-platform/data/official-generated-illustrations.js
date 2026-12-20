@@ -348,6 +348,9 @@
   const words=(book+" "+topic).toLowerCase();
   const make=(file,panel,alt,caption)=>item("../assets/images/"+file,alt,caption,panel);
   const has=(pattern)=>pattern.test(words);
+  // Geography books are populated from region- and topic-specific, licensed
+  // maps/photos. Do not substitute the generic humanities atlas.
+  if(/geography|جغرافیا/.test(slug+" "+book))return null;
   if(/اقلیت|ادیان الهی|اخلاق ویژه/.test(words)){
    const panel=index%2===0?4:1;
    return make("secondary-humanities-atlas.svg",panel,"تصویر فرهنگی و تاریخی بی‌طرفانه برای "+topic,
