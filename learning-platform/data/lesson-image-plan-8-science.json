@@ -1124,9 +1124,13 @@
       ],
       "mustMatch": [
         "reproduction",
-        "life",
-        "cycle",
-        "organism"
+        "organism",
+        "biology",
+        "animal",
+        "plant",
+        "ascomycota",
+        "foraminifera",
+        "acantharia"
       ]
     },
     {
