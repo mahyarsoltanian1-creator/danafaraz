@@ -806,6 +806,7 @@ const bodyText=String(section.body||"").trim();
 const visuals=Array.isArray(section.visuals)?section.visuals:[];
 if(!visuals.length){const p=document.createElement("p");p.className="section-body";p.textContent=bodyText;container.appendChild(p);return;}
 const pieces=bodyText.split(/(?<=[.!؟?])\\s+/).filter(Boolean);
+if(!pieces.length){visuals.forEach((visual,index)=>{const figure=makeChapterImage(visual,index===0);if(figure){figure.classList.add("lesson-inline-visual");container.appendChild(figure);}});return;}
 const placements=new Map();
 visuals.forEach((visual,index)=>{
  const requested=Number.isInteger(visual.afterSentence)?visual.afterSentence:(index===0?0:Math.min(pieces.length-1,index*2));
