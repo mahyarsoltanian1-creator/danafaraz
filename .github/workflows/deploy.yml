@@ -32,8 +32,14 @@ jobs:
         run: python3 scripts/harvest_middle_school_images.py
       - name: Download open-licensed geography images for grades 10–12
         run: python3 scripts/harvest_secondary_geography_images.py
+      - name: Setup Node.js for curriculum topic extraction
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Extract real secondary lesson section titles
+        run: node scripts/extract_secondary_lesson_topics.js "$RUNNER_TEMP/secondary-curriculum-topics.json"
       - name: Download open-licensed images for secondary curriculum lesson topics
-        run: python3 scripts/harvest_secondary_curriculum_images.py
+        run: python3 scripts/harvest_secondary_curriculum_images.py "$RUNNER_TEMP/secondary-curriculum-topics.json"
       - name: Save downloaded images and their source register
         run: |
           git config user.name "github-actions[bot]"
