@@ -27,6 +27,9 @@ IMAGE_DIR = ROOT / "learning-platform/assets/images/lesson-library/middle-school
 CREDITS_PATH = ROOT / "learning-platform/data/lesson-image-credit-register-middle-school.md"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 MYMEMORY_API = "https://api.mymemory.translated.net/get"
+GOOGLE_TRANSLATE_API = "https://translate.googleapis.com/translate_a/single"
+_TRANSLATION_CACHE: dict[tuple[str, str], str] = {}
+_MYMEMORY_RATE_LIMITED = False
 USER_AGENT = (
     "MasirDanesh-LessonImageHarvester/1.0 "
     "(educational open-media integration; https://github.com/mahyarsoltanian1-creator/welcome-demo)"
@@ -163,34 +166,87 @@ def request_json(url: str, attempts: int = 3, timeout: int = 25) -> dict:
     raise RuntimeError("Request failed: " + str(last_error))
 
 
+def parse_google_translation(payload: Any) -> str:
+    """Extract translated segments from the public Google Translate response shape."""
+    if not isinstance(payload, list) or not payload or not isinstance(payload[0], list):
+        return ""
+    parts = []
+    for segment in payload[0]:
+        if isinstance(segment, list) and segment and isinstance(segment[0], str):
+            parts.append(segment[0])
+    return clean_html(" ".join(parts))
+
+
+def google_translate_text(text: str, langpair: str) -> str:
+    source, target = langpair.split("|", 1)
+    query = urllib.parse.urlencode({
+        "client": "gtx",
+        "sl": source,
+        "tl": target,
+        "dt": "t",
+        "q": text[:450],
+    })
+    payload = request_json(GOOGLE_TRANSLATE_API + "?" + query, attempts=1, timeout=14)
+    return parse_google_translation(payload)
+
+
+def translate_cached(text: str, langpair: str) -> str:
+    global _MYMEMORY_RATE_LIMITED
+    cleaned = clean_html(text)
+    if not cleaned:
+        return ""
+    cache_key = (cleaned, langpair)
+    if cache_key in _TRANSLATION_CACHE:
+        return _TRANSLATION_CACHE[cache_key]
+
+    translated = ""
+    if not _MYMEMORY_RATE_LIMITED:
+        query = urllib.parse.urlencode({"q": cleaned[:450], "langpair": langpair})
+        try:
+            payload = request_json(MYMEMORY_API + "?" + query, attempts=2, timeout=18)
+            translated = clean_html((payload.get("responseData") or {}).get("translatedText"))
+            status = payload.get("responseStatus")
+            response_details = str(payload.get("responseDetails") or "")
+            if status == 429 or "429" in response_details or "too many requests" in response_details.lower():
+                _MYMEMORY_RATE_LIMITED = True
+                translated = ""
+        except Exception as exc:
+            detail = str(exc)
+            if "429" in detail or "too many requests" in detail.lower():
+                _MYMEMORY_RATE_LIMITED = True
+            print("Primary translation warning:", detail[:160], flush=True)
+            translated = ""
+
+    source, target = langpair.split("|", 1)
+    valid = (
+        translated
+        and not re.search(r"[\u0600-\u06FF]", translated) if target == "en"
+        else translated and re.search(r"[\u0600-\u06FF]", translated)
+    )
+    if not valid:
+        try:
+            translated = google_translate_text(cleaned, langpair)
+        except Exception as exc:
+            print("Backup translation warning:", str(exc)[:160], flush=True)
+            translated = ""
+
+    if target == "en" and re.search(r"[\u0600-\u06FF]", translated):
+        translated = ""
+    if target == "fa" and not re.search(r"[\u0600-\u06FF]", translated):
+        translated = ""
+    _TRANSLATION_CACHE[cache_key] = translated
+    return translated
+
+
 def translate_title(text: str, langpair: str = "fa|en") -> str:
-    query = urllib.parse.urlencode({"q": text[:450], "langpair": langpair})
-    url = MYMEMORY_API + "?" + query
-    try:
-        payload = request_json(url, attempts=2, timeout=18)
-        translated = clean_html((payload.get("responseData") or {}).get("translatedText"))
-        if translated and not re.search(r"[\u0600-\u06FF]", translated):
-            return translated
-    except Exception as exc:
-        print("Translation warning:", str(exc)[:180], flush=True)
-    return ""
+    return translate_cached(text, langpair)
 
 
 def translate_image_title(text: str) -> str:
     """Translate the Commons image title so English titles have a Persian label."""
     cleaned = re.sub(r"\.(jpe?g|png|webp|gif|svg)$", "", str(text), flags=re.I)
     cleaned = cleaned.replace("_", " ").strip()
-    if not cleaned:
-        return ""
-    query = urllib.parse.urlencode({"q": cleaned[:450], "langpair": "en|fa"})
-    try:
-        payload = request_json(MYMEMORY_API + "?" + query, attempts=2, timeout=18)
-        translated = clean_html((payload.get("responseData") or {}).get("translatedText"))
-        if translated and re.search(r"[\u0600-\u06FF]", translated):
-            return translated
-    except Exception as exc:
-        print("Image-title translation warning:", str(exc)[:160], flush=True)
-    return ""
+    return translate_cached(cleaned, "en|fa")
 
 
 def tokens(value: str) -> set[str]:

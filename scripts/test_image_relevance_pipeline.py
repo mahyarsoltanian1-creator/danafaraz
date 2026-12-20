@@ -97,6 +97,28 @@ assert "generatedIllustration:true" in illustrations
 assert "image&&!image.generatedIllustration" in renderer
 print("Verified no arbitrary fallback routing remains.")
 
+# Verify the backup translator response parser and per-run translation cache.
+parse_google = harvester["parse_google_translation"]
+assert parse_google([[["Sun", "خورشید"], ["and", "و"], ["Earth", "زمین"]], None]) == "Sun and Earth"
+
+translate_cached = harvester["translate_cached"]
+translator_globals = translate_cached.__globals__
+translator_globals["_TRANSLATION_CACHE"].clear()
+translator_globals["_MYMEMORY_RATE_LIMITED"] = True
+calls = []
+def fake_translation_request(url, attempts=1, timeout=14):
+    calls.append(url)
+    if "tl=en" in url:
+        return [[["sun", "خورشید"]], None, "fa"]
+    return [[["خورشید", "sun"]], None, "en"]
+translator_globals["request_json"] = fake_translation_request
+assert translate_cached("خورشید", "fa|en") == "sun"
+assert translate_cached("خورشید", "fa|en") == "sun"
+assert len(calls) == 1, "Cached translation performed duplicate requests"
+assert translate_cached("sun", "en|fa") == "خورشید"
+print("Verified backup translation parsing and cache.")
+
+
 # Guard against known false matches and advanced/off-topic images in science.
 for bad in (
     "Chemical and physical change after reclamation.png",
