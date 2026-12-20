@@ -24,8 +24,8 @@ COURSE_PATH = ROOT / "learning-platform/data/course-content.js"
 IMAGE_DIR = ROOT / "learning-platform/assets/images/lesson-library/8-science"
 CREDITS_PATH = ROOT / "learning-platform/data/lesson-image-credit-register-8-science.md"
 API_URL = "https://commons.wikimedia.org/w/api.php"
-USER_AGENT = "RahDanesh-LessonImageHarvester/1.0 (educational open-media integration)"
-MAX_DOWNLOAD_BYTES = 7 * 1024 * 1024
+USER_AGENT = "RahDanesh-LessonImageHarvester/1.1 (+https://github.com/mahyarsoltanian1-creator/welcome-demo; educational open-media integration)"
+MAX_DOWNLOAD_BYTES = 4 * 1024 * 1024
 ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif"}
 STOPWORDS = {
     "with", "from", "into", "and", "the", "for", "photo", "image",
@@ -58,11 +58,11 @@ def load_course() -> tuple[dict, str, str]:
     return data, text[:eq + 1], text[end:]
 
 
-def request_json(url: str, attempts: int = 5) -> dict:
+def request_json(url: str, attempts: int = 3) -> dict:
     for attempt in range(attempts):
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         try:
-            with urllib.request.urlopen(req, timeout=30) as response:
+            with urllib.request.urlopen(req, timeout=20) as response:
                 return json.loads(response.read().decode("utf-8"))
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
             if attempt + 1 >= attempts:
@@ -125,11 +125,13 @@ def commons_candidates(query: str) -> list[dict]:
         "format": "json",
         "generator": "search",
         "gsrnamespace": "6",
-        "gsrlimit": "35",
+        "gsrlimit": "12",
         "gsrsearch": query,
         "prop": "imageinfo",
         "iiprop": "url|extmetadata|size|mime|sha1",
-        "iiurlwidth": "1000",
+        "iiextmetadatafilter": "Artist|Credit|ImageDescription|LicenseShortName|LicenseUrl",
+        "maxlag": "5",
+        "iiurlwidth": "900",
     }
     url = API_URL + "?" + urllib.parse.urlencode(params)
     payload = request_json(url)
@@ -261,7 +263,7 @@ def main() -> int:
                 candidates.extend(commons_candidates(query))
             except Exception as exc:
                 warnings.append(f"{chapter['title']} / {section['title']}: {exc}")
-            if len(candidates) >= (target_count - len(selected)) * 4:
+            if len(candidates) >= (target_count - len(selected)) * 2:
                 break
             time.sleep(0.25)
 
@@ -306,7 +308,7 @@ def main() -> int:
                 "source": candidate["source"],
                 "labelsFa": labels,
                 "sha1": candidate["sha1"],
-                "afterSentence": [0, 1, 2][file_no - 1] if target_count == 3 else ([0, 2][file_no - 1]),
+                "afterSentence": [0, 2, 3][file_no - 1] if target_count == 3 else ([0, 2][file_no - 1]),
             }
             selected.append(image_record)
             used_sha1.add(sha1)
