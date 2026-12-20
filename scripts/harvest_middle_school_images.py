@@ -363,7 +363,8 @@ def candidate_topic_is_relevant(
         if re.search(
             r"\b(train|railway|railroad|locomotive|metro|station|bios|chipset|"
             r"laptop|thinkpad|motherboard|pci express|root port|wildfire|"
-            r"forest fire|pine barrens|building|house|construction site)\b",
+            r"forest fire|pine barrens|building|house|construction site|guitar|guitar chord|"
+            r"musical instrument|music sheet|singer|concert|album)\b",
             source,
         ):
             return False
