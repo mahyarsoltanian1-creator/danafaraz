@@ -457,6 +457,42 @@
  }
  fillCatalogCourseContentImagePacks();
 
+ function fillOfficialCodeSectionImages(){
+  const streams=window.DanaFarazOfficialCatalog?.streams||{};
+  const catalogCourses=window.DanaFarazCourseContent||{};
+  const seen=new Set();
+  for(const stream of Object.values(streams)){
+   for(const books of Object.values(stream.grades||{})){
+    for(const book of books||[]){
+     const code=String(book.code||"");
+     if(!code||seen.has(code))continue;
+     seen.add(code);
+     const course=window.DanaFarazOfficialCodeCourses?.[code]||catalogCourses[String(book.grade||"")+"-"+String(book.slug||"")];
+     const chapters=Array.isArray(course?.chapters)?course.chapters:[];
+     if(!chapters.length)continue;
+     const packsForCourse=Array.isArray(packs[code])?packs[code]:(packs[code]=[]);
+     chapters.forEach((chapter,chapterIndex)=>{
+      const lessonSections=Array.isArray(chapter.sections)?chapter.sections:[];
+      if(!lessonSections.length)return;
+      const chapterPack=packsForCourse[chapterIndex]||(packsForCourse[chapterIndex]={});
+      const oldSections=Array.isArray(chapterPack.sections)?chapterPack.sections:[];
+      chapterPack.sections=lessonSections.map((section,sectionIndex)=>{
+       const current=oldSections[sectionIndex]||{};
+       if(current.image||(Array.isArray(current.images)&&current.images.length))return current;
+       const sectionTitle=String(section.title||"");
+       const image=outlineImage(code,{title:String(chapter.title||"")+" — "+sectionTitle},sectionIndex);
+       image.sectionIndex=sectionIndex;
+       image.sectionTitle=sectionTitle;
+       return {...current,images:[image]};
+      });
+     });
+    }
+   }
+  }
+ }
+ fillOfficialCodeSectionImages();
+
+
  // پیوند طبیعت، محیط‌زیست و سلامت با اطلس‌های مرتبط
  add("111237",0,[H(2,"چشم‌انداز کوهستان و ساختار زمین","ساختار زمین و پدیده‌های زمین‌شناختی")]);
  add("111237",1,[C(2,"بلورهای معدنی و سطوح بلوری","کانی‌ها و ویژگی‌های فیزیکی آن‌ها")]);
