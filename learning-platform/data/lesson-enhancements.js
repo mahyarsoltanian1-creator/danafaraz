@@ -897,14 +897,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «مخلوط و جداسازی مواد» را بگو؛ سپس با بخش‌های «مادهٔ خالص و مخلوط» و «مخلوط همگن و ناهمگن» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 0,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/A_laboratory_apparatus_for_separating_immiscible_liquids.jpg",
         "alt": "مخلوط و جداسازی مواد",
-        "caption": "تصویر آموزشی اختصاصی موضوع «مخلوط و جداسازی مواد» در فصل «مخلوط و جداسازی مواد».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "قیف جداکنندهٔ آزمایشگاهی برای جداسازی دو مایع امتزاج‌ناپذیر.",
+        "credit": "Goodymeraj / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:A_laboratory_apparatus_for_separating_immiscible_liquids.jpg"
       },
       "sections": [
         {
@@ -994,14 +993,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «تغییرهای شیمیایی در خدمت زندگی» را بگو؛ سپس با بخش‌های «تغییر فیزیکی و شیمیایی» و «نشانه‌های تغییر شیمیایی» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 1,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Rust_on_iron.jpg/960px-Rust_on_iron.jpg",
         "alt": "تغییرهای شیمیایی",
-        "caption": "تصویر آموزشی اختصاصی موضوع «تغییرهای شیمیایی» در فصل «تغییرهای شیمیایی در خدمت زندگی».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "نمای نزدیک زنگ‌زدگی آهن؛ نمونه‌ای از اکسایش و تغییر شیمیایی.",
+        "credit": "Laitr Keiows / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rust_on_iron.jpg"
       },
       "sections": [
         {
@@ -1091,14 +1089,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «از درون اتم چه خبر؟» را بگو؛ سپس با بخش‌های «ساختار اتم» و «پروتون، نوترون و الکترون» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 2,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Structure_of_Atom.jpg",
         "alt": "ساختار اتم",
-        "caption": "تصویر آموزشی اختصاصی موضوع «ساختار اتم» در فصل «از درون اتم چه خبر؟».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "مدل ساختار اتم سدیم و جایگاه پروتون‌ها، نوترون‌ها و الکترون‌ها.",
+        "credit": "Brightyellowjeans / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Structure_of_Atom.jpg"
       },
       "sections": [
         {
@@ -1188,14 +1185,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «تنظیم عصبی» را بگو؛ سپس با بخش‌های «دستگاه عصبی مرکزی و محیطی» و «نورون و پیام عصبی» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 3,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Blausen_0657_MultipolarNeuron.png",
         "alt": "تنظیم عصبی",
-        "caption": "تصویر آموزشی اختصاصی موضوع «تنظیم عصبی» در فصل «تنظیم عصبی».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "ساختار نورون چندقطبی؛ دندریت‌ها پیام را دریافت می‌کنند و پیام عصبی در امتداد آکسون به پایانه‌های سیناپسی می‌رسد.",
+        "credit": "BruceBlaus / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png"
       },
       "sections": [
         {
@@ -1285,14 +1281,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «حس و حرکت» را بگو؛ سپس با بخش‌های «اندام‌های حسی» و «دریافت و تفسیر محرک» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 4,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Five_senses.jpg/500px-Five_senses.jpg",
         "alt": "حس و حرکت",
-        "caption": "تصویر آموزشی اختصاصی موضوع «حس و حرکت» در فصل «حس و حرکت».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "اندام‌های حسی اصلی انسان: چشم، گوش، زبان، بینی و پوست دست.",
+        "credit": "Allan-Hermann Pool / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Five_senses.jpg"
       },
       "sections": [
         {
@@ -1382,14 +1377,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «تنظیم هورمونی» را بگو؛ سپس با بخش‌های «غده‌های درون‌ریز» و «هورمون‌ها و نقش آن‌ها» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 5,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/1801_The_Endocrine_System_esp.jpg",
         "alt": "تنظیم هورمونی",
-        "caption": "تصویر آموزشی اختصاصی موضوع «تنظیم هورمونی» در فصل «تنظیم هورمونی».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "نمایی از جایگاه غده‌های اصلی دستگاه درون‌ریز در بدن انسان؛ برچسب‌های تصویر به زبان اسپانیایی‌اند.",
+        "credit": "OpenStax College (adapted) / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:1801_The_Endocrine_System_esp.jpg"
       },
       "sections": [
         {
@@ -1479,14 +1473,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «الفبای زیست‌فناوری» را بگو؛ سپس با بخش‌های «زیست‌فناوری چیست؟» و «استفاده از جانداران و سلول‌ها» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 6,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/DNA-molecule2.jpg",
         "alt": "زیست‌فناوری",
-        "caption": "تصویر آموزشی اختصاصی موضوع «زیست‌فناوری» در فصل «الفبای زیست‌فناوری».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "مدل مولکولی مارپیچ دوگانهٔ DNA؛ مولکول حامل اطلاعات وراثتی.",
+        "credit": "ynse / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:DNA-molecule2.jpg"
       },
       "sections": [
         {
@@ -1576,14 +1569,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «تولیدمثل در جانداران» را بگو؛ سپس با بخش‌های «اهمیت تولیدمثل» و «تولیدمثل غیرجنسی» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 7,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Flower_fertilisation_diagram.svg",
         "alt": "تولیدمثل جانداران",
-        "caption": "تصویر آموزشی اختصاصی موضوع «تولیدمثل جانداران» در فصل «تولیدمثل در جانداران».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "نمایش فرایند گرده‌افشانی و لقاح در گل و رسیدن سلول نر به تخمک.",
+        "credit": "Chiswick Chap / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Flower_fertilisation_diagram.svg"
       },
       "sections": [
         {
@@ -1673,14 +1665,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «الکتریسیته» را بگو؛ سپس با بخش‌های «بار الکتریکی» و «جذب و دفع بارها» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 8,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Circuit_with_components_visible_and_breadboard_with_led_and_resistance_and_wire.jpg",
         "alt": "الکتریسیته",
-        "caption": "تصویر آموزشی اختصاصی موضوع «الکتریسیته» در فصل «الکتریسیته».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "مدار واقعی روی بردبورد با باتری، سیم، مقاومت و LED.",
+        "credit": "T Matheij / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Circuit_with_components_visible_and_breadboard_with_led_and_resistance_and_wire.jpg"
       },
       "sections": [
         {
@@ -1770,14 +1761,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «مغناطیس» را بگو؛ سپس با بخش‌های «آهن‌ربا و قطب‌ها» و «نیروی مغناطیسی» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 9,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Iron-filings-around-magnet.jpg",
         "alt": "مغناطیس",
-        "caption": "تصویر آموزشی اختصاصی موضوع «مغناطیس» در فصل «مغناطیس».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "آرایش براده‌های آهن در اطراف آهنربا و آشکار شدن الگوی میدان مغناطیسی.",
+        "credit": "Benjamin Crowell / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Iron-filings-around-magnet.jpg"
       },
       "sections": [
         {
@@ -1867,14 +1857,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «کانی‌ها» را بگو؛ سپس با بخش‌های «کانی چیست؟» و «ویژگی‌های شناسایی کانی» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 10,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Quartz-203953.jpg",
         "alt": "کانی‌ها",
-        "caption": "تصویر آموزشی اختصاصی موضوع «کانی‌ها» در فصل «کانی‌ها».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "نمونهٔ واقعی بلور کوارتز با سطوح بلوری طبیعی.",
+        "credit": "Rob Lavinsky, iRocks.com / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Quartz-203953.jpg"
       },
       "sections": [
         {
@@ -1964,14 +1953,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «سنگ‌ها» را بگو؛ سپس با بخش‌های «سنگ آذرین» و «سنگ رسوبی» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 11,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Granite.jpg",
         "alt": "سنگ‌ها",
-        "caption": "تصویر آموزشی اختصاصی موضوع «سنگ‌ها» در فصل «سنگ‌ها».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "نمونهٔ سنگ گرانیت و بافت دانه‌درشت کانی‌های سازندهٔ آن.",
+        "credit": "Eurico Zimbres / FGEL-UERJ / Wikimedia Commons",
+        "license": "CC BY-SA 2.0 Brazil",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/br/",
+        "source": "https://commons.wikimedia.org/wiki/File:Granite.jpg"
       },
       "sections": [
         {
@@ -2061,14 +2049,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «هوازدگی» را بگو؛ سپس با بخش‌های «هوازدگی فیزیکی» و «هوازدگی شیمیایی» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 12,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Lichen_weathering.jpg",
         "alt": "هوازدگی",
-        "caption": "تصویر آموزشی اختصاصی موضوع «هوازدگی» در فصل «هوازدگی».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "اثر گلسنگ بر سطح سنگ؛ نمونه‌ای از نقش جانداران در هوازدگی زیستی.",
+        "credit": "Ian D. Medeiros / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lichen_weathering.jpg"
       },
       "sections": [
         {
@@ -2158,14 +2145,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «نور و ویژگی‌های آن» را بگو؛ سپس با بخش‌های «انتشار نور» و «بازتاب نور» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 13,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Reflection_of_Light.jpg/960px-Reflection_of_Light.jpg",
         "alt": "نور و بازتاب",
-        "caption": "تصویر آموزشی اختصاصی موضوع «نور و بازتاب» در فصل «نور و ویژگی‌های آن».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "بازتاب آسمان و درختان روی سطح آب؛ نمونه‌ای طبیعی از بازتاب نور.",
+        "credit": "Santrina HUYNH / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Reflection_of_Light.jpg"
       },
       "sections": [
         {
@@ -2255,14 +2241,13 @@ window.DanaFarazEnhancements = {
       ],
       "chapterReview": "پس از مطالعه، بدون نگاه کردن به متن سه نکتهٔ کلیدی «شکست نور» را بگو؛ سپس با بخش‌های «شکست نور» و «تغییر مسیر پرتو» مقایسه کن که نکته‌ای جا نمانده باشد.",
       "image": {
-        "src": "../assets/images/middle-school-science8-atlas.svg",
-        "panel": 14,
-        "columns": 5,
-        "rows": 3,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Prism_Refraction.jpg/1280px-Prism_Refraction.jpg",
         "alt": "شکست نور",
-        "caption": "تصویر آموزشی اختصاصی موضوع «شکست نور» در فصل «شکست نور».",
-        "credit": "تصویرسازی آموزشی اختصاصی مسیر دانش",
-        "license": "تصویرسازی آموزشی اختصاصی مسیر دانش"
+        "caption": "شکست نور لیزر هنگام عبور از منشور شیشه‌ای.",
+        "credit": "dgdean / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Prism_Refraction.jpg"
       },
       "sections": [
         {
