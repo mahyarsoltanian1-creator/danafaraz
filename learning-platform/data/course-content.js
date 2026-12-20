@@ -82,7 +82,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch02_s01_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch02_s01_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «یادآوری عددهای اول» از فصل «عددهای اول» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «New Jersey Pine Barrens Ablaze (154217 - wide oli2 20250423 lrg).jpg»؛ برای بررسی مفهوم «یادآوری عددهای اول» در این بخش.",
+                "caption": "آتش‌سوزی در منطقه پاین بارنز نیوجرسی (154217 - wide oli2 20250423 lrg)؛ تصویر مرتبط با «یادآوری عددهای اول».",
                 "sourceTitle": "New Jersey Pine Barrens Ablaze (154217 - wide oli2 20250423 lrg).jpg",
                 "sourceDescription": "Wildland fires have long been integral to New Jersey’s Pinelands, or Pine Barrens. These highly flammable coastal forests host pitch pines and other trees that thrive with occasional burns. Yet with hundreds of thousands of people living within these coastal forests, burns can shift rapidly from rejuvenating ecosystems to destroying infrastructure and threatening human life, particularly during droughts. A fire that began in a wildlife management area near Waretown on April 22, 2025, offered a stark reminder of this delicate balance. Within two days, the fire had grown into one of the largest fires New Jersey has seen in decades. The OLI-2 (Operational Land Imager-2) on Landsat 9 captured images of the Jones Road fire on April 23. In the natural-color scene (left), thick smoke obscures the fire’s mark on the land below. The burned area is evident in the false-color image (right) showing ",
                 "credit": "NASA Earth Observatory images by Wanmei Liang, using Landsat data from the U.S. Geological Survey. Story by Adam Voiland.",
@@ -92,12 +92,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Prime numbers, a reminder of prime numbers",
                 "labelsFa": [
                   {
-                    "en": "Prime numbers, a reminder of prime numbers",
-                    "fa": "یادآوری عددهای اول"
+                    "en": "New Jersey Pine Barrens Ablaze (154217 - wide oli2 20250423 lrg).jpg",
+                    "fa": "آتش‌سوزی در منطقه پاین بارنز نیوجرسی (154217 - wide oli2 20250423 lrg)"
                   }
                 ],
                 "sha1": "a373ef291944d31638725a5403595e5a5d52a8d4",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -108,7 +109,30 @@ window.DanaFarazCourseContent =
             "question": "برای رد اول بودن یک عدد چه چیزی کافی است؟",
             "answer": "پیدا کردن یک شمارندهٔ مثبت غیر از ۱ و خود عدد کافی است.",
             "answerExplanation": "برای آزمودن اول بودن عدد n، کافی است مقسوم‌علیه‌های اول تا جذر n را بررسی کنیم؛",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch02_s02_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch02_s02_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «تعیین عددهای اول» از فصل «عددهای اول» در کتاب «ریاضی هشتم»",
+                "caption": "شماره تلفن‌ها در ایتالیا در حال تغییر هستند (5086995)؛ تصویر مرتبط با «تعیین عددهای اول».",
+                "sourceTitle": "Phone numbers in Italy are changing (5086995).jpg",
+                "sourceDescription": "U.S. Army Garrison Italy website is hosting a “What’s My Number?” page to help government officers determine their new phone numbers. Cstomers will be able to type in a current phone number, and the new phone number will be shown. The link for the page is https://home.army.mil/italy/index.php/contact/phonebook-1/whats-my-number . (Graphic created from USAG Italy website https://home.army.mil/italy )",
+                "credit": "U.S. Army USAG-V by James Brooks",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Phone_numbers_in_Italy_are_changing_(5086995).jpg",
+                "searchTitleEn": "Prime numbers, determining prime numbers",
+                "labelsFa": [
+                  {
+                    "en": "Phone numbers in Italy are changing (5086995).jpg",
+                    "fa": "شماره تلفن‌ها در ایتالیا در حال تغییر هستند (5086995)"
+                  }
+                ],
+                "imageTitleTranslated": true,
+                "sha1": "1b53b1b816e212f612369945309c96275c6fe089",
+                "afterSentence": 0
+              }
+            ]
           }
         ],
         "example": "عدد ۸۴ را تجزیه می‌کنیم: ‎۸۴ = ۲×۲×۳×۷‎. برای بررسی اول بودن ۹۷، فقط عددهای اول تا جذر ۹۷ (کمتر از ۱۰) را بررسی می‌کنیم؛ ۹۷ بر ۲، ۳، ۵ و ۷ بخش‌پذیر نیست، پس اول است.",
@@ -144,7 +168,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s01_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s01_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «چندضلعی‌ها و تقارن» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Academ Regular polygons 24-7 and 24-1 with enumeration and symmetry axis.svg»؛ برای بررسی مفهوم «چندضلعی‌ها و تقارن» در این بخش.",
+                "caption": "Academ چندضلعی‌های منتظم ۲۴-۷ و ۲۴-۱ با شمارش و محور تقارن؛ تصویر مرتبط با «چندضلعی‌ها و تقارن».",
                 "sourceTitle": "Academ Regular polygons 24-7 and 24-1 with enumeration and symmetry axis.svg",
                 "sourceDescription": "Twenty-four dashed segments are the sides of a convex polygon, which is regular. Twenty-four of its diagonals are drawn. Each of them divides up the boundary of the convex polygon into 7 and 17 sides. These diagonals are the sides of a regular star polygon denoted by {24;7} in Schläfli notation.",
                 "credit": "Baelde",
@@ -154,18 +178,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Polygons, Polygons, and Symmetry",
                 "labelsFa": [
                   {
-                    "en": "Polygons, Polygons, and Symmetry",
-                    "fa": "چندضلعی‌ها و تقارن"
+                    "en": "Academ Regular polygons 24-7 and 24-1 with enumeration and symmetry axis.svg",
+                    "fa": "Academ چندضلعی‌های منتظم ۲۴-۷ و ۲۴-۱ با شمارش و محور تقارن"
                   }
                 ],
                 "sha1": "d20e9120c80495c07f681a8262dabbf47dbf3517",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s01_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s01_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «چندضلعی‌ها و تقارن» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Polygon fig3 gruenbaum.png»؛ برای بررسی مفهوم «چندضلعی‌ها و تقارن» در این بخش.",
+                "caption": "چندضلعی شکل ۳ گرونبام؛ تصویر مرتبط با «چندضلعی‌ها و تقارن».",
                 "sourceTitle": "Polygon fig3 gruenbaum.png",
                 "sourceDescription": "Fig. 3. Illustration of some of the polygons with high symmetry; shown is the case of hexagons. Isogonal polygons are shown in parts (a), (b), (c). Isotoxal polygons(in which all edges form one orbit under symmetries) are shown in parts (b), (c),(d). Representatives of the various shapes that isogonal or isotoxal hexagons can assume are illustrated. Regular polygons are indicated by their Schlafli symbol {n/d}.",
                 "credit": "Tomruen",
@@ -175,12 +200,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Polygons, Polygons, and Symmetry",
                 "labelsFa": [
                   {
-                    "en": "Polygons, Polygons, and Symmetry",
-                    "fa": "چندضلعی‌ها و تقارن"
+                    "en": "Polygon fig3 gruenbaum.png",
+                    "fa": "چندضلعی شکل ۳ گرونبام"
                   }
                 ],
                 "sha1": "6aaa404a21a810cecd03f7506e5df7311d532b62",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -205,7 +231,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s03_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s03_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «چهارضلعی‌ها» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Quadrilaterals taxonomy new el.svg»؛ برای بررسی مفهوم «چهارضلعی‌ها» در این بخش.",
+                "caption": "طبقه بندی چهارضلعی‌ها عنصر جدید؛ تصویر مرتبط با «چهارضلعی‌ها».",
                 "sourceTitle": "Quadrilaterals taxonomy new el.svg",
                 "sourceDescription": "Τα είδη τετραπλεύρων",
                 "credit": "Dimitris131",
@@ -215,18 +241,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Polygons, quadrilaterals",
                 "labelsFa": [
                   {
-                    "en": "Polygons, quadrilaterals",
-                    "fa": "چهارضلعی‌ها"
+                    "en": "Quadrilaterals taxonomy new el.svg",
+                    "fa": "طبقه بندی چهارضلعی‌ها عنصر جدید"
                   }
                 ],
                 "sha1": "89539dc03ac157345b8c65dcef867216b3987622",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s03_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s03_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «چهارضلعی‌ها» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Inscritto-o-inscritto.jpg»؛ برای بررسی مفهوم «چهارضلعی‌ها» در این بخش.",
+                "caption": "ثبت‌نام‌شده-یا-ثبت‌نام‌شده؛ تصویر مرتبط با «چهارضلعی‌ها».",
                 "sourceTitle": "Inscritto-o-inscritto.jpg",
                 "sourceDescription": "in the geometric rhythm we want to use only the inscribed quadrilaterals https://isawi.blogspot.com/",
                 "credit": "Hasanisawi",
@@ -236,12 +263,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Polygons, quadrilaterals",
                 "labelsFa": [
                   {
-                    "en": "Polygons, quadrilaterals",
-                    "fa": "چهارضلعی‌ها"
+                    "en": "Inscritto-o-inscritto.jpg",
+                    "fa": "ثبت‌نام‌شده-یا-ثبت‌نام‌شده"
                   }
                 ],
                 "sha1": "a38f6a68d7100dc3f5b3cf126aa7bf3076c14cf9",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -257,7 +285,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s04_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s04_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «زاویه‌های داخلی» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Regular Polygon Angles.gif»؛ برای بررسی مفهوم «زاویه‌های داخلی» در این بخش.",
+                "caption": "زوایای چندضلعی منتظم؛ تصویر مرتبط با «زاویه‌های داخلی».",
                 "sourceTitle": "Regular Polygon Angles.gif",
                 "sourceDescription": "Animation showing the relations between center angle, the interior angle and the exterior angle in regular polygons",
                 "credit": "Aldoaldoz",
@@ -267,18 +295,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Polygons, interior angles",
                 "labelsFa": [
                   {
-                    "en": "Polygons, interior angles",
-                    "fa": "زاویه‌های داخلی"
+                    "en": "Regular Polygon Angles.gif",
+                    "fa": "زوایای چندضلعی منتظم"
                   }
                 ],
                 "sha1": "c9c831f9741f1283c78fda70e3ad3fd6d48c15d9",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s04_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s04_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «زاویه‌های داخلی» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «SommaAngoliInterniPoligono.png»؛ برای بررسی مفهوم «زاویه‌های داخلی» در این بخش.",
+                "caption": "مجموع زوایای داخلی چندضلعی؛ تصویر مرتبط با «زاویه‌های داخلی».",
                 "sourceTitle": "SommaAngoliInterniPoligono.png",
                 "sourceDescription": "sum of interior angles of a convex polygon",
                 "credit": "Mattruffoni",
@@ -288,12 +317,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Polygons, interior angles",
                 "labelsFa": [
                   {
-                    "en": "Polygons, interior angles",
-                    "fa": "زاویه‌های داخلی"
+                    "en": "SommaAngoliInterniPoligono.png",
+                    "fa": "مجموع زوایای داخلی چندضلعی"
                   }
                 ],
                 "sha1": "3b60c59ab8f5c7985ac171f1bce693964c487087",
-                "afterSentence": 1
+                "afterSentence": 1,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -309,7 +339,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s05_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s05_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «زاویه‌های خارجی» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Edward House from the Discovery Terrace (36438464276).jpg»؛ برای بررسی مفهوم «زاویه‌های خارجی» در این بخش.",
+                "caption": "خانه ادوارد از تراس دیسکاوری (36438464276)؛ تصویر مرتبط با «زاویه‌های خارجی».",
                 "sourceTitle": "Edward House from the Discovery Terrace (36438464276).jpg",
                 "sourceDescription": "Edward House in the Jewellery Quarter, with the Greek Orthodox Cathedral behind it. Construction site and crane seen from the Discovery Terrace at the Library of Birmingham. The Greek Orthodox Cathedral is Grade II listed. Greek Orthodox Cathedral Listing Text SP 0587 SE BIRMINGHAM ARTHUR PLACE 27/10141 Greek Orthodox Cathedral II Catholic Apostolic church, now Greek Orthodox Cathedral. 1873, by Julius Alfred Chatwin; additions of1898 and 1900. English bond brown bricks with blue brick bands and diapering and terracotta dressings. Steeply-pitched plain tile roof with moulded terracotta coping to gable-ends with corbelled kneelers and apex crosses. PLAN: 8-bay nave with low aisles; apsidal chancel; apsidal baptistry at west end; south chapel; circular chapter house, cloister and porch on north west corner; vestry on north side. The vestry, chapter house and cloister were added circa 1900.",
                 "credit": "Elliott Brown from Birmingham, United Kingdom",
@@ -319,18 +349,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Polygons, exterior angles",
                 "labelsFa": [
                   {
-                    "en": "Polygons, exterior angles",
-                    "fa": "زاویه‌های خارجی"
+                    "en": "Edward House from the Discovery Terrace (36438464276).jpg",
+                    "fa": "خانه ادوارد از تراس دیسکاوری (36438464276)"
                   }
                 ],
                 "sha1": "7f697c92080b1c25fe56fa45741c11dddcad02bb",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s05_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s05_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «زاویه‌های خارجی» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «ExternalAngles es.svg»؛ برای بررسی مفهوم «زاویه‌های خارجی» در این بخش.",
+                "caption": "زاویه‌های خارجی es؛ تصویر مرتبط با «زاویه‌های خارجی».",
                 "sourceTitle": "ExternalAngles es.svg",
                 "sourceDescription": "External angles law for polygons",
                 "credit": "User:Magister Mathematicae",
@@ -340,12 +371,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Polygons, exterior angles",
                 "labelsFa": [
                   {
-                    "en": "Polygons, exterior angles",
-                    "fa": "زاویه‌های خارجی"
+                    "en": "ExternalAngles es.svg",
+                    "fa": "زاویه‌های خارجی es"
                   }
                 ],
                 "sha1": "1972295ac0729426e1b2d49f4ae31831919629dc",
-                "afterSentence": 1
+                "afterSentence": 1,
+                "imageTitleTranslated": true
               }
             ]
           }
@@ -409,7 +441,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch04_s04_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch04_s04_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «معادله» از فصل «جبر و معادله» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Comprehensive Reference on Algebra and Equations WDL2844.jpg»؛ برای بررسی مفهوم «معادله» در این بخش.",
+                "caption": "مرجع جامع جبر و معادلات WDL2844؛ تصویر مرتبط با «معادله».",
                 "sourceTitle": "Comprehensive Reference on Algebra and Equations WDL2844.jpg",
                 "sourceDescription": "This manuscript is a didactic work on arithmetic and algebra, composed in versified form, as a qasīda of 59 verses. It was composed by Ibn al-Hā’im al-Fardī in 1402 (804 A.H.). The beginning of the work also names ‛Alī b. ‛Abd al-Samad al-Muqrī al-Mālikī (died Dhu al-Ḥijja 1381 [782 A.H.]), a scholar and teacher who had come to Egypt and taught at the ‛Amr b. ‛As madrasa for several years. The main part of the qasīda begins by introducing and defining key terms in arithmetic and algebra, including the square root ( jadhr ), square ( māl ), cube ( ka‛b , muka‛ab ), and others. The four basic operations of addition ( jam ), subtraction ( tarh ), multiplication ( darb ), and division ( taqsīm ) then are introduced. The work then lists six standard problems in algebra and arithmetic. The manuscript was copied in 1882 (1299 A.H.) by a scribe named ‛Abd al-Fattāh, from a copy made by his teach",
                 "credit": "Ibn al-Hā’im al-Fardī (753-815 AH / 1352-1412 AD)",
@@ -419,18 +451,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Algebra and equations, equations",
                 "labelsFa": [
                   {
-                    "en": "Algebra and equations, equations",
-                    "fa": "معادله"
+                    "en": "Comprehensive Reference on Algebra and Equations WDL2844.jpg",
+                    "fa": "مرجع جامع جبر و معادلات WDL2844"
                   }
                 ],
                 "sha1": "e0365a98d4edc340dec74c5101b667c8402bef63",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch04_s04_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch04_s04_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «معادله» از فصل «جبر و معادله» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Two inconsistent systems of three linear equations - row normal planes animation.gif»؛ برای بررسی مفهوم «معادله» در این بخش.",
+                "caption": "دو دستگاه ناسازگار متشکل از سه معادله خطی - انیمیشن صفحات عمود بر ردیف؛ تصویر مرتبط با «معادله».",
                 "sourceTitle": "Two inconsistent systems of three linear equations - row normal planes animation.gif",
                 "sourceDescription": "Animated geometric illustration of two inconsistent systems of three linear equations in three variables. Each equation is shown as a row normal plane in three-dimensional space. The animation shows two different ways a system can have no solution: in one case, two planes are parallel and distinct; in the other, the first two planes intersect in a line while the third plane is parallel to that line and does not contain it. Row operations change the planes while preserving the solution set, which remains empty. The animation was created to illustrate the consistency section of the English Wikipedia article System of linear equations.",
                 "credit": "Eteri byazrova",
@@ -440,12 +473,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Algebra and equations, equations",
                 "labelsFa": [
                   {
-                    "en": "Algebra and equations, equations",
-                    "fa": "معادله"
+                    "en": "Two inconsistent systems of three linear equations - row normal planes animation.gif",
+                    "fa": "دو دستگاه ناسازگار متشکل از سه معادله خطی - انیمیشن صفحات عمود بر ردیف"
                   }
                 ],
                 "sha1": "994e3cb2a00dfaa1acc7b39921147365f7301130",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           }
@@ -499,7 +533,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch05_s03_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch05_s03_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «بردارهای واحد مختصات» از فصل «بردار و مختصات» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Vector field and trajectories of a simple limit cycle.svg»؛ برای بررسی مفهوم «بردارهای واحد مختصات» در این بخش.",
+                "caption": "میدان برداری و مسیرهای یک چرخه حدی ساده؛ تصویر مرتبط با «بردارهای واحد مختصات».",
                 "sourceTitle": "Vector field and trajectories of a simple limit cycle.svg",
                 "sourceDescription": "The vector field and some trajectories of the system: x ˙ = x − y − x ( x 2 + y 2 ) y ˙ = x + y − y ( x 2 + y 2 ) This system of differential equations can be converted to polar coordinates r and θ as follows: r ˙ = r ( 1 − r 2 ) θ ˙ = 1 The system has limit cycle of unit circle around the origin of x-y (or r-θ ) phase plane.",
                 "credit": "Yapparina",
@@ -509,18 +543,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Vector and coordinates, unit vectors of coordinates",
                 "labelsFa": [
                   {
-                    "en": "Vector and coordinates, unit vectors of coordinates",
-                    "fa": "بردارهای واحد مختصات"
+                    "en": "Vector field and trajectories of a simple limit cycle.svg",
+                    "fa": "میدان برداری و مسیرهای یک چرخه حدی ساده"
                   }
                 ],
                 "sha1": "f278332098fdcd22aa94a6ca5367a4d75baedceb",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch05_s03_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch05_s03_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «بردارهای واحد مختصات» از فصل «بردار و مختصات» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Vector-cartesian-components.svg»؛ برای بررسی مفهوم «بردارهای واحد مختصات» در این بخش.",
+                "caption": "مولفه‌های دکارتی بردار؛ تصویر مرتبط با «بردارهای واحد مختصات».",
                 "sourceTitle": "Vector-cartesian-components.svg",
                 "sourceDescription": "Showing the conventions for using unit vectors on a 3D Cartesian coordinate system.",
                 "credit": "No machine-readable author provided. Uranther assumed (based on copyright claims).",
@@ -530,12 +565,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Vector and coordinates, unit vectors of coordinates",
                 "labelsFa": [
                   {
-                    "en": "Vector and coordinates, unit vectors of coordinates",
-                    "fa": "بردارهای واحد مختصات"
+                    "en": "Vector-cartesian-components.svg",
+                    "fa": "مولفه‌های دکارتی بردار"
                   }
                 ],
                 "sha1": "41680ff9f068f971143589647bfece55724d9e39",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           }
@@ -590,7 +626,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch06_s03_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch06_s03_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «مثلث‌های هم‌نهشت» از فصل «مثلث» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Sallows triangle theorem.svg»؛ برای بررسی مفهوم «مثلث‌های هم‌نهشت» در این بخش.",
+                "caption": "قضیه مثلث سالو؛ تصویر مرتبط با «مثلث‌های هم‌نهشت».",
                 "sourceTitle": "Sallows triangle theorem.svg",
                 "sourceDescription": "Visual proof of Lee Sallows's triangle theorem by CMG Lee. 1. Lines from midpoints of edges of length a , b and c (circles) to the opposite vertex split the triangle into 6 regions. 2. Each region is rotated 90 degrees outwards about its hinge, yielding 3 congruent triangles with sides equal and perpendicular to the line segments between the original triangle's vertices and its centroid (2 x , 2 y and 2 z ). 3. The process can be repeated on each smaller triangle. 4. Each resulting triangle has sides a /3, b /3 and c /3, similar to but 1/9 the area of the original.",
                 "credit": "Cmglee",
@@ -600,18 +636,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Triangle, congruent triangles",
                 "labelsFa": [
                   {
-                    "en": "Triangle, congruent triangles",
-                    "fa": "مثلث‌های هم‌نهشت"
+                    "en": "Sallows triangle theorem.svg",
+                    "fa": "قضیه مثلث سالو"
                   }
                 ],
                 "sha1": "c0382dabaf1f43c6f38d457c46e4167822dacc6f",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch06_s03_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch06_s03_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «مثلث‌های هم‌نهشت» از فصل «مثلث» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Cong triangle.png»؛ برای بررسی مفهوم «مثلث‌های هم‌نهشت» در این بخش.",
+                "caption": "مثلث هم‌نهشت؛ تصویر مرتبط با «مثلث‌های هم‌نهشت».",
                 "sourceTitle": "Cong triangle.png",
                 "sourceDescription": "The reasons and definition of congruent triangles.",
                 "credit": "Sap00acm",
@@ -621,12 +658,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Triangle, congruent triangles",
                 "labelsFa": [
                   {
-                    "en": "Triangle, congruent triangles",
-                    "fa": "مثلث‌های هم‌نهشت"
+                    "en": "Cong triangle.png",
+                    "fa": "مثلث هم‌نهشت"
                   }
                 ],
                 "sha1": "2bd6d05867d57bd3b7051e0cd8120b8c4334d002",
-                "afterSentence": 1
+                "afterSentence": 1,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -673,7 +711,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «ThinkPad T430 1vyrain BIOS - Advanced - PCI Express Root Port 1 (southbridge chipset pcie power acpi).webp»؛ برای بررسی مفهوم «توان» در این بخش.",
+                "caption": "ThinkPad T430 1vyrain BIOS - پیشرفته - پورت ریشه PCI Express 1 (چیپست پل جنوبی pcie power acpi)؛ تصویر مرتبط با «توان».",
                 "sourceTitle": "ThinkPad T430 1vyrain BIOS - Advanced - PCI Express Root Port 1 (southbridge chipset pcie power acpi).webp",
                 "sourceDescription": "Photo of the 1vyrain custom UEFI BIOS setup utility on a Lenovo ThinkPad T430, showing the unlocked Advanced → PCI Express Root Port 1 (PCI Express Root Port 1) menu (hidden in the stock Lenovo BIOS). Depicts the PCI Express Root Port 1 submenu (opened from SB PCI Express Config) under the unlocked 1vyrain Advanced tab, with the top-level PCI Express Root Port 1 toggle selected and set to Enabled. This submenu enables or disables PCH PCIe Root Port 1 and exposes its link speed (PCIe Speed), Active State Power Management (ASPM), HOT PLUG capability (Enabled), PCIe error reporting flags (URR, FER, NFER, CER, SEFE, SENFE, SECE), and Power Management Event routing (PME Interrupt and PME SCI). Disabling an unused port saves power, while keeping it enabled with HOT PLUG and PME SCI active supports hot-pluggable PCIe devices and ACPI wake signaling. Compared to the stock Lenovo ThinkPad T430 BI",
                 "credit": "Vitaly Zdanevich",
@@ -683,18 +721,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Power and root, power",
                 "labelsFa": [
                   {
-                    "en": "Power and root, power",
-                    "fa": "توان"
+                    "en": "ThinkPad T430 1vyrain BIOS - Advanced - PCI Express Root Port 1 (southbridge chipset pcie power acpi).webp",
+                    "fa": "ThinkPad T430 1vyrain BIOS - پیشرفته - پورت ریشه PCI Express 1 (چیپست پل جنوبی pcie power acpi)"
                   }
                 ],
                 "sha1": "ca9bbc648c7ed3e12d918a1080b7bf111aa52244",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «HP-15C calculator, power on, showing square root of 88 (24623476512).jpg»؛ برای بررسی مفهوم «توان» در این بخش.",
+                "caption": "ماشین‌حساب HP-15C، روشن، نمایش جذر 88 (24623476512)؛ تصویر مرتبط با «توان».",
                 "sourceTitle": "HP-15C calculator, power on, showing square root of 88 (24623476512).jpg",
                 "sourceDescription": "A well-used HP-15C from 1988 that can still tackle daily calculating chores.",
                 "credit": "striegel",
@@ -704,12 +743,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Power and root, power",
                 "labelsFa": [
                   {
-                    "en": "Power and root, power",
-                    "fa": "توان"
+                    "en": "HP-15C calculator, power on, showing square root of 88 (24623476512).jpg",
+                    "fa": "ماشین‌حساب HP-15C، روشن، نمایش جذر 88 (24623476512)"
                   }
                 ],
                 "sha1": "f48069d486b5aa1591f5fe8253f2647fc5d37040",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -838,7 +878,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s01_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s01_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «خط و دایره» از فصل «دایره» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Inner Circle Line Brunswick Street North March 2023 1.jpg»؛ برای بررسی مفهوم «خط و دایره» در این بخش.",
+                "caption": "خط دایره‌ای داخلی خیابان برانزویک شمالی مارس 2023 1؛ تصویر مرتبط با «خط و دایره».",
                 "sourceTitle": "Inner Circle Line Brunswick Street North March 2023 1.jpg",
                 "sourceDescription": "Former railway crossing of the Inner Circle Line at Brunswick Street North, Fitzroy North. The railway line is now a shared path.",
                 "credit": "Marcnut1996",
@@ -848,18 +888,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Circle, line, and circle",
                 "labelsFa": [
                   {
-                    "en": "Circle, line, and circle",
-                    "fa": "خط و دایره"
+                    "en": "Inner Circle Line Brunswick Street North March 2023 1.jpg",
+                    "fa": "خط دایره‌ای داخلی خیابان برانزویک شمالی مارس 2023 1"
                   }
                 ],
                 "sha1": "6ac917ab8f473cbc42c37f19cb5355da204773ca",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s01_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s01_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «خط و دایره» از فصل «دایره» در کتاب «ریاضی هشتم»",
-                "caption": "نمای تصویری از «Circle Line train interior.jpg»؛ برای بررسی مفهوم «خط و دایره» در این بخش.",
+                "caption": "نمای داخلی قطار خط دایره‌ای؛ تصویر مرتبط با «خط و دایره».",
                 "sourceTitle": "Circle Line train interior.jpg",
                 "sourceDescription": "Circle line train",
                 "credit": "APK",
@@ -869,12 +910,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Circle, line, and circle",
                 "labelsFa": [
                   {
-                    "en": "Circle, line, and circle",
-                    "fa": "خط و دایره"
+                    "en": "Circle Line train interior.jpg",
+                    "fa": "نمای داخلی قطار خط دایره‌ای"
                   }
                 ],
                 "sha1": "b9cca794054ad4bffbd07ff0b1619b63b727ea51",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -894,7 +936,52 @@ window.DanaFarazCourseContent =
             "question": "زاویهٔ محاطی متکی بر کمان ۱۲۰ درجه چند درجه است؟",
             "answer": "۶۰ درجه.",
             "answerExplanation": "زاویهٔ محاطی رأسش روی محیط دایره قرار دارد و دو ضلع آن وترند.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s03_01.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s03_01.webp",
+                "alt": "تصویر آموزشی مرتبط با «زاویه‌های محاطی» از فصل «دایره» در کتاب «ریاضی هشتم»",
+                "caption": "دایره محاطی در مثلث؛ تصویر مرتبط با «زاویه‌های محاطی».",
+                "sourceTitle": "Inscribed circle in a triangle.png",
+                "sourceDescription": "Inscribed circle in a triangle ABC with angles alpha, beta and gamma.",
+                "credit": "Colifom",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Inscribed_circle_in_a_triangle.png",
+                "searchTitleEn": "Circle, inscribed angles",
+                "labelsFa": [
+                  {
+                    "en": "Inscribed circle in a triangle.png",
+                    "fa": "دایره محاطی در مثلث"
+                  }
+                ],
+                "imageTitleTranslated": true,
+                "sha1": "e4a48e217782a2c55a67f5d3e73fb20080fa70f1",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s03_02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s03_02.webp",
+                "alt": "تصویر آموزشی مرتبط با «زاویه‌های محاطی» از فصل «دایره» در کتاب «ریاضی هشتم»",
+                "caption": "بخش‌های زاویه محاطی؛ تصویر مرتبط با «زاویه‌های محاطی».",
+                "sourceTitle": "Inscribed angle parts.png",
+                "sourceDescription": "An inscribed angle is formed from two chords of a circle which intersect at a common point",
+                "credit": "Jacobolus",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Inscribed_angle_parts.png",
+                "searchTitleEn": "Circle, inscribed angles",
+                "labelsFa": [
+                  {
+                    "en": "Inscribed angle parts.png",
+                    "fa": "بخش‌های زاویه محاطی"
+                  }
+                ],
+                "imageTitleTranslated": true,
+                "sha1": "d0fd7718666bfca16ca4dfe24ebfb07067366ae8",
+                "afterSentence": 2
+              }
+            ]
           }
         ],
         "example": "اگر زاویهٔ مرکزی روبه‌روی یک کمان ۸۰ درجه باشد، زاویهٔ محاطی‌ای که همان کمان را می‌بیند ۴۰ درجه است. این رابطه وقتی قابل استفاده است که هر دو زاویه به یک کمان مشترک تکیه داشته باشند.",
@@ -7139,7 +7226,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch08_s02_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch08_s02_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «انرژی و شکل‌های آن» از فصل «انرژی و تبدیل‌های آن» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «Formation of coal.png»؛ برای بررسی مفهوم «انرژی و شکل‌های آن» در این بخش.",
+                "caption": "تشکیل زغال‌سنگ؛ تصویر مرتبط با «انرژی و شکل‌های آن».",
                 "sourceTitle": "Formation of coal.png",
                 "sourceDescription": "Formation of coal: (a) accumulation of organic matter within a swampy area; (b) the organic matter is covered and compressed by deposition of a new layer of clastic sediments; (c) with greater burial, lignite coal forms; and (d) at even greater depths, bituminous and eventually anthracite coal form",
                 "credit": "Steven Earle",
@@ -7149,12 +7236,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Energy and its transformations, energy and its forms",
                 "labelsFa": [
                   {
-                    "en": "Energy and its transformations, energy and its forms",
-                    "fa": "انرژی و شکل‌های آن"
+                    "en": "Formation of coal.png",
+                    "fa": "تشکیل زغال‌سنگ"
                   }
                 ],
                 "sha1": "0241dcf0c55124bd887814ec4e04314088827ef2",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -7208,7 +7296,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s01_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s01_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «منابع تجدیدپذیر و تجدیدناپذیر» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «World net electricity generation from renewable energy sources, 2012 and 2040 (28533185414).png»؛ برای بررسی مفهوم «منابع تجدیدپذیر و تجدیدناپذیر» در این بخش.",
+                "caption": "تولید خالص برق جهان از منابع انرژی تجدیدپذیر، ۲۰۱۲ و ۲۰۴۰ (28533185414)؛ تصویر مرتبط با «منابع تجدیدپذیر و تجدیدناپذیر».",
                 "sourceTitle": "World net electricity generation from renewable energy sources, 2012 and 2040 (28533185414).png",
                 "sourceDescription": "Hydroelectric potential in the OECD region is much lower than in the non-OECD region, because most of the economically exploitable hydroelectric resources in OECD countries already have been developed. Except in a few cases—notably, Canada and Turkey—there are few opportunities to expand large- and mid-scale hydroelectric power projects in the OECD. Instead, most renewable energy growth in OECD countries comes from wind and solar resources. Many OECD countries, particularly those in Europe, have government policies (including feed-in tariffs, tax incentives, and market share quotas) that encourage construction of wind and other nonhydropower renewable electricity facilities. In the IEO2016 Reference case, 82% of the growth in OECD renewable energy consumption is attributed to nonhydropower renewables. http://www.eia.gov/forecasts/ieo/world.cfm \" rel=\"nofollow\">www.eia.gov/forecasts/ieo/w",
                 "credit": "U.S. Energy Information Administration",
@@ -7218,18 +7306,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Energy sources, renewable and non-renewable sources",
                 "labelsFa": [
                   {
-                    "en": "Energy sources, renewable and non-renewable sources",
-                    "fa": "منابع تجدیدپذیر و تجدیدناپذیر"
+                    "en": "World net electricity generation from renewable energy sources, 2012 and 2040 (28533185414).png",
+                    "fa": "تولید خالص برق جهان از منابع انرژی تجدیدپذیر، ۲۰۱۲ و ۲۰۴۰ (28533185414)"
                   }
                 ],
                 "sha1": "2b0297883a3462727a4795f95b861440933f35d1",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s01_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s01_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «منابع تجدیدپذیر و تجدیدناپذیر» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «20210119 Renewable energy investment - 2004- BloombergNEF.svg»؛ برای بررسی مفهوم «منابع تجدیدپذیر و تجدیدناپذیر» در این بخش.",
+                "caption": "20210119 سرمایه‌گذاری در انرژی‌های تجدیدپذیر - 2004- BloombergNEF؛ تصویر مرتبط با «منابع تجدیدپذیر و تجدیدناپذیر».",
                 "sourceTitle": "20210119 Renewable energy investment - 2004- BloombergNEF.svg",
                 "sourceDescription": "Graph of global investment for renewable energy, electrified heat and transport, and other non-fossil-fuel energy sources (energy storage, carbon capture utilization, hydrogen, etc) Source for Version 7 (2025 data): BloombergNEF Finds Global Energy Transition Investment Reached Record $2.3 Trillion in 2025, Up 8% from 2024 . BloombergNEF ( 26 January 2026 ). Archived from the original on 28 January 2026 . Source for Version 6 (2024 data): Energy Transition Investment Trends 2025 / Abridged report 9. BloombergNEF ( 30 January 2025 ). Archived from the original on 2 February 2025 . Data source for Version 5 (data through 2023): Global Clean Energy Investment Jumps 17%, Hits $1.8 Trillion in 2023, According to BloombergNEF Report . BNEF.com . Bloomberg NEF ( 30 January 2024 ). Archived from the original on June 28, 2024 . \"Start years differ by sector but all sectors are present from 2020 o",
                 "credit": "RCraig09",
@@ -7239,12 +7328,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Energy sources, renewable and non-renewable sources",
                 "labelsFa": [
                   {
-                    "en": "Energy sources, renewable and non-renewable sources",
-                    "fa": "منابع تجدیدپذیر و تجدیدناپذیر"
+                    "en": "20210119 Renewable energy investment - 2004- BloombergNEF.svg",
+                    "fa": "20210119 سرمایه‌گذاری در انرژی‌های تجدیدپذیر - 2004- BloombergNEF"
                   }
                 ],
                 "sha1": "a0028b8c71a15df95c83206fcc00e9320a5f3223",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -7260,7 +7350,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s02_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s02_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «سوخت‌های فسیلی» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «2015- Clean energy vs fossil fuel investment - IEA.svg»؛ برای بررسی مفهوم «سوخت‌های فسیلی» در این بخش.",
+                "caption": "2015- سرمایه‌گذاری در انرژی پاک در مقابل سوخت فسیلی - آژانس بین‌المللی انرژی؛ تصویر مرتبط با «سوخت‌های فسیلی».",
                 "sourceTitle": "2015- Clean energy vs fossil fuel investment - IEA.svg",
                 "sourceDescription": "Chart comparing investment in clean energy vs fossil fuels over time Data source: World Energy Investment 2023 / Overview and key findings . International Energy Agency (IEA) ( 25 May 2023 ). Archived from the original on 31 May 2023 . \"Global energy investment in clean energy and in fossil fuels, 2015-2023 (chart)\" — From pages 8 and 12 of World Energy Investment 2023 ( archive ). Source states: \"The recovery from the Covid-19 pandemic and the response to the global energy crisis have provided a major boost to global clean energy investment.\" Sources state re their bar chart: \"IEA. Licence: CC BY 4.0\" and \"IEA. CC BY 4.0.\" Suggested caption (based on p. 12 of World Energy Investment 2023 ): \"Clean energy investment has benefited from post-pandemic economic recovery, a global energy crisis involving high fossil fuel prices, and growing policy support across various nations.\" Technical no",
                 "credit": "RCraig09",
@@ -7270,18 +7360,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Energy sources, fossil fuels",
                 "labelsFa": [
                   {
-                    "en": "Energy sources, fossil fuels",
-                    "fa": "سوخت‌های فسیلی"
+                    "en": "2015- Clean energy vs fossil fuel investment - IEA.svg",
+                    "fa": "2015- سرمایه‌گذاری در انرژی پاک در مقابل سوخت فسیلی - آژانس بین‌المللی انرژی"
                   }
                 ],
                 "sha1": "49a9bd0f5aa9eb0979c65a0e1fb9342231b7b976",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s02_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s02_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «سوخت‌های فسیلی» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «Fossil fuel vs. low-carbon energy shares (substitution method), OWID.svg»؛ برای بررسی مفهوم «سوخت‌های فسیلی» در این بخش.",
+                "caption": "سهم سوخت‌های فسیلی در مقایسه با انرژی‌های کم‌کربن (روش جایگزینی)، OWID؛ تصویر مرتبط با «سوخت‌های فسیلی».",
                 "sourceTitle": "Fossil fuel vs. low-carbon energy shares (substitution method), OWID.svg",
                 "sourceDescription": ": Fossil fuel vs. low-carbon energy shares (substitution method) Global energy consumption by fossil fuels (coal, oil and gas) versus low-carbon sources (nuclear and renewables), as measured by the substitution method. The substitution method corrects primary energy consumption for efficiency losses in the use of fossil energy sources (and is a closer, but not exact, approximation of final energy). It therefore represents a closer approximation of the quantity of energy necessary for total substitution with non-fossil sources.",
                 "credit": "Our World In Data",
@@ -7291,12 +7382,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Energy sources, fossil fuels",
                 "labelsFa": [
                   {
-                    "en": "Energy sources, fossil fuels",
-                    "fa": "سوخت‌های فسیلی"
+                    "en": "Fossil fuel vs. low-carbon energy shares (substitution method), OWID.svg",
+                    "fa": "سهم سوخت‌های فسیلی در مقایسه با انرژی‌های کم‌کربن (روش جایگزینی)، OWID"
                   }
                 ],
                 "sha1": "eebf3664fc98831e219843e0d5c479a2d18ecbaa",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -7312,7 +7404,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s03_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s03_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «انرژی خورشیدی، بادی و آبی» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «Sweden energy consumption.svg»؛ برای بررسی مفهوم «انرژی خورشیدی، بادی و آبی» در این بخش.",
+                "caption": "مصرف انرژی سوئد؛ تصویر مرتبط با «انرژی خورشیدی، بادی و آبی».",
                 "sourceTitle": "Sweden energy consumption.svg",
                 "sourceDescription": "Sources: Energimyndigheten \"energiläget i siffror\" tabel 1.2 and 6.2 (1970-2019) Kander, Astrid 2002 \"Economic growth, energy consumption and CO2 emissions in Sweden 1800-2000.\" (biomass, coal, oil 1800-1970) SCB, Statistisk årsbok för Sverige, Statistiska översiktstabeller (hydropower 1930-1970) This chart differs from the \"Energifillförsel\" data from Energimyndigheten by only counting electricity generated be Nuclear power, instead of the energy content of the fuel. The same way solar and wind is only counted for their secondary energy.",
                 "credit": "Kaj Tallungs",
@@ -7322,18 +7414,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Energy sources, solar, wind and hydropower",
                 "labelsFa": [
                   {
-                    "en": "Energy sources, solar, wind and hydropower",
-                    "fa": "انرژی خورشیدی، بادی و آبی"
+                    "en": "Sweden energy consumption.svg",
+                    "fa": "مصرف انرژی سوئد"
                   }
                 ],
                 "sha1": "ad39e58dcffeebd802442ff87c9fab486b113d53",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch09_s03_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch09_s03_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «انرژی خورشیدی، بادی و آبی» از فصل «منابع انرژی» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «Low-carbon-share-energy.svg»؛ برای بررسی مفهوم «انرژی خورشیدی، بادی و آبی» در این بخش.",
+                "caption": "انرژی با سهم کربن کم؛ تصویر مرتبط با «انرژی خورشیدی، بادی و آبی».",
                 "sourceTitle": "Low-carbon-share-energy.svg",
                 "sourceDescription": "Low-carbon energy is defined as the sum of nuclear and renewable sources. Renewable sources include hydropower, solar, wind, geothermal, wave and tidal and bioenergy. Traditional biofuels are not included. Note: Primary energy is calculated using the 'substitution method' which takes account of the inefficiencies energy production from fossil fuels. Raw data on energy consumption is sourced from the BP Statistical Review of World Energy. Available at: http://www.bp.com/statisticalreview Primary energy in Mtoe has been converted to TWh by Our World in Data based on a conversion factor of 11.63. Each source's share of energy based on the \"substitution method\" were calculated by Our World in Data by taking all energy sources' energy normalised to Mtoe – this takes account of the inefficiencies in fossil fuel production and is a better approximation of \"final energy\" consumption. Additional ",
                 "credit": "Hannah Ritchie and Max Roser",
@@ -7343,12 +7436,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Energy sources, solar, wind and hydropower",
                 "labelsFa": [
                   {
-                    "en": "Energy sources, solar, wind and hydropower",
-                    "fa": "انرژی خورشیدی، بادی و آبی"
+                    "en": "Low-carbon-share-energy.svg",
+                    "fa": "انرژی با سهم کربن کم"
                   }
                 ],
                 "sha1": "21f9ce677df72642d2f5a0ee31b1e5705fa657fd",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -7478,7 +7572,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch11_s04_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch11_s04_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «از یاخته تا بافت و اندام» از فصل «یاخته و سازمان‌بندی آن» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «Tissue- and organ-level bioelectric patterns.png»؛ برای بررسی مفهوم «از یاخته تا بافت و اندام» در این بخش.",
+                "caption": "الگوهای بیوالکتریک در سطح بافت و اندام؛ تصویر مرتبط با «از یاخته تا بافت و اندام».",
                 "sourceTitle": "Tissue- and organ-level bioelectric patterns.png",
                 "sourceDescription": "(A) Spatial distributions of Vmem across tissue can be visualized by voltage-sensitive reporter dyes to reveal the depolarized head end and hyperpolarized tail end of the bioelectric circuit in a planarian flatworm fragment that determines its future regenerative anatomical polarity. (B) Endogenous prepatterns instructively guide morphogenesis, such as this‘ ‘bioelectric face’’ distribution on the early frog ectoderm that determines the gene-expression domains and the borders of the compartments for the eyes, mouth, arches, etc. (white signal demarcates depolarized cells, such as the embryo’s right eye, appearing slightly earlier than the left). Drugs, ion-channel misexpression, or optogenetics can be used to alter this pattern resulting in predictable changes in the domains of expression of craniofacial patterning genes and subsequent head anatomy. (C) Individual cells transforming into",
                 "credit": "Istpoir",
@@ -7488,12 +7582,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "The cell and its organization, from cell to tissue and organ",
                 "labelsFa": [
                   {
-                    "en": "The cell and its organization, from cell to tissue and organ",
-                    "fa": "از یاخته تا بافت و اندام"
+                    "en": "Tissue- and organ-level bioelectric patterns.png",
+                    "fa": "الگوهای بیوالکتریک در سطح بافت و اندام"
                   }
                 ],
                 "sha1": "e9c54c31dd12d071e6e7bf082637101de3d72816",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               }
             ]
           }
@@ -7530,7 +7625,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch12_s01_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch12_s01_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «مواد مغذی در غذا» از فصل «سفرهٔ سلامت» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «Food Nutrient Group Chart.png»؛ برای بررسی مفهوم «مواد مغذی در غذا» در این بخش.",
+                "caption": "نمودار گروه مواد مغذی موجود در غذا؛ تصویر مرتبط با «مواد مغذی در غذا».",
                 "sourceTitle": "Food Nutrient Group Chart.png",
                 "sourceDescription": "When managing IBD — or just aiming for optimal health — how we think about food matters. Most of us grew up hearing about the food group model (I.e. sorting only by grains, fruits, vegetables, dairy, and meat.) While useful as a broad introduction, this system isn’t the most practical or accurate — especially for those of us managing chronic conditions that makes digestion, absorption and food tolerance highly individual. Instead, a better method is using a nutrient group chart model as it's more clear, adaptable, and better reflects what our bodies actually need —understanding more than just how to sort a food by it’s “type”, but by it’s nutritional content and impact on our health. Nutrient Groups Include: • Proteins: Vital for building and repairing tissues, making enzymes, hormones, and supporting immune function. Found in meat, fish, eggs, tofu, beans, and lentils. • Dietary Fibre: ",
                 "credit": "Ryanimage",
@@ -7540,18 +7635,19 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Healthy diet, nutrients in food",
                 "labelsFa": [
                   {
-                    "en": "Healthy diet, nutrients in food",
-                    "fa": "مواد مغذی در غذا"
+                    "en": "Food Nutrient Group Chart.png",
+                    "fa": "نمودار گروه مواد مغذی موجود در غذا"
                   }
                 ],
                 "sha1": "789da7d7ac8c77da885e58ce1f1ab1789359b076",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               },
               {
                 "src": "../assets/images/lesson-library/middle-school/7_science_ch12_s01_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_science_ch12_s01_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «مواد مغذی در غذا» از فصل «سفرهٔ سلامت» در کتاب «علوم تجربی هفتم»",
-                "caption": "نمای تصویری از «Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements.jpg»؛ برای بررسی مفهوم «مواد مغذی در غذا» در این بخش.",
+                "caption": "روش بهبود یافته پخت برنج برای حداکثر کردن حذف آرسنیک با حفظ عناصر مغذی؛ تصویر مرتبط با «مواد مغذی در غذا».",
                 "sourceTitle": "Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements.jpg",
                 "sourceDescription": "Highlights from the study: \" Parboiled and absorbed (PBA) method removed 54% & 73% iAs from brown & white rice. Washing and pre-soaking prior to absorption cooking reduced iAs in white rice only. PBA raised MOE by 3.7 and 2.2 times for white and brown rice, respectively. Brown rice retained more nutrients than white rice under absorption methods. Absorption methods preserved micronutrient such as Zn in brown & white rice. \"",
                 "credit": "Authors of the study: Manoj Menon, Wanrong Dong, Xumin Chen, Joseph Hufton, Edward J. Rhodes",
@@ -7561,12 +7657,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Healthy diet, nutrients in food",
                 "labelsFa": [
                   {
-                    "en": "Healthy diet, nutrients in food",
-                    "fa": "مواد مغذی در غذا"
+                    "en": "Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements.jpg",
+                    "fa": "روش بهبود یافته پخت برنج برای حداکثر کردن حذف آرسنیک با حفظ عناصر مغذی"
                   }
                 ],
                 "sha1": "3b364d1a55c2ad8de6b9132fd689f468e19986e8",
-                "afterSentence": 2
+                "afterSentence": 2,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -7803,7 +7900,8 @@ window.DanaFarazCourseContent =
             "example": "در واژهٔ «كتاب»، حروف از راست به چپ خوانده می‌شوند: ک، ت، ا، ب.",
             "question": "جهت معمول خواندن متن عربی کدام است؟",
             "answer": "از راست به چپ.",
-            "answerExplanation": "هر حرف نام و صدای ویژه‌ای دارد و بعضی حروف در آغاز، میان یا پایان واژه شکل نوشتاری متفاوتی پیدا می‌کنند."
+            "answerExplanation": "هر حرف نام و صدای ویژه‌ای دارد و بعضی حروف در آغاز، میان یا پایان واژه شکل نوشتاری متفاوتی پیدا می‌کنند.",
+            "visuals": []
           },
           {
             "title": "نام و صدای حروف",
@@ -7817,7 +7915,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/7_arabic_ch01_s02_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/7_arabic_ch01_s02_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «نام و صدای حروف» از فصل «الحروف العربية — حروف عربی» در کتاب «عربی، زبان قرآن هفتم»",
-                "caption": "نمای تصویری از «Arabic letter Seen with three dots below and three dots above.svg»؛ برای بررسی مفهوم «نام و صدای حروف» در این بخش.",
+                "caption": "حرف عربی سین با سه نقطه در زیر و سه نقطه در بالا؛ تصویر مرتبط با «نام و صدای حروف».",
                 "sourceTitle": "Arabic letter Seen with three dots below and three dots above.svg",
                 "sourceDescription": "Arabic letter Seen with three dots below and three dots above",
                 "credit": "Szczecinolog",
@@ -7827,12 +7925,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Arabic Letters — Arabic letters, their names and sounds",
                 "labelsFa": [
                   {
-                    "en": "Arabic Letters — Arabic letters, their names and sounds",
-                    "fa": "نام و صدای حروف"
+                    "en": "Arabic letter Seen with three dots below and three dots above.svg",
+                    "fa": "حرف عربی سین با سه نقطه در زیر و سه نقطه در بالا"
                   }
                 ],
                 "sha1": "501ab6b5ab3d1328b85b3e856d9e0f7fb5c7c3f9",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -7842,7 +7941,8 @@ window.DanaFarazCourseContent =
             "example": "حروف ب، ت و ث شکل پایهٔ مشابهی دارند، اما تعداد و جای نقطه‌هایشان متفاوت است.",
             "question": "برای تشخیص «ب» از «ت» به چه چیزی توجه می‌کنیم؟",
             "answer": "به تعداد و جای نقطه‌ها.",
-            "answerExplanation": "بسیاری از حروف عربی به حرف پس از خود متصل می‌شوند، اما برخی حروف به حرف بعدی نمی‌پیوندند."
+            "answerExplanation": "بسیاری از حروف عربی به حرف پس از خود متصل می‌شوند، اما برخی حروف به حرف بعدی نمی‌پیوندند.",
+            "visuals": []
           },
           {
             "title": "روخوانی دقیق و پیوسته",
@@ -7999,7 +8099,8 @@ window.DanaFarazCourseContent =
             "example": "«طالِبٌ» دانش‌آموز پسر و «طالِبَةٌ» دانش‌آموز دختر است.",
             "question": "تفاوت دو واژهٔ «طالِب» و «طالِبَة» چیست؟",
             "answer": "اولی مذکر و دومی مؤنث است.",
-            "answerExplanation": "در جمله باید اسم را همراه با اسم اشاره و واژه‌های وابسته بررسی کنیم."
+            "answerExplanation": "در جمله باید اسم را همراه با اسم اشاره و واژه‌های وابسته بررسی کنیم.",
+            "visuals": []
           },
           {
             "title": "اسم مذکر و مؤنث",
@@ -8099,7 +8200,8 @@ window.DanaFarazCourseContent =
             "example": "«هؤلاءِ طُلّابٌ» یعنی این‌ها دانش‌آموزند.",
             "question": "«هؤلاء» معمولاً به چه چیزی اشاره می‌کند؟",
             "answer": "به چند شخص یا چند مورد نزدیک.",
-            "answerExplanation": "در متن این پایه، «هؤلاء» برای اشاره به جمع نزدیک به کار می‌رود."
+            "answerExplanation": "در متن این پایه، «هؤلاء» برای اشاره به جمع نزدیک به کار می‌رود.",
+            "visuals": []
           },
           {
             "title": "تشخیص مفرد، مثنی و جمع",
@@ -8617,7 +8719,8 @@ window.DanaFarazCourseContent =
             "example": "«ما كَتَبْنا الرِّسالَةَ» یعنی ما نامه را ننوشتیم.",
             "question": "در تحلیل یک فعل ماضی، چه دو ویژگی را باید جداگانه بررسی کنیم؟",
             "answer": "شخص و زمان فعل، و مثبت یا منفی بودن آن.",
-            "answerExplanation": "برای ترجمهٔ جملهٔ ماضی اول‌شخص جمع، ابتدا فاعل «ما» را از شناسه تشخیص بده، سپس نشانهٔ منفی را بررسی کن."
+            "answerExplanation": "برای ترجمهٔ جملهٔ ماضی اول‌شخص جمع، ابتدا فاعل «ما» را از شناسه تشخیص بده، سپس نشانهٔ منفی را بررسی کن.",
+            "visuals": []
           }
         ],
         "diagram": {
@@ -8888,7 +8991,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/9_math_ch02_s02_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/9_math_ch02_s02_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «عددهای حقیقی» از فصل «فصل دوم: عددهای حقیقی» در کتاب «ریاضی نهم»",
-                "caption": "نمای تصویری از «Sets of numbers-ar.svg»؛ برای بررسی مفهوم «عددهای حقیقی» در این بخش.",
+                "caption": "مجموعه‌های اعداد-ar؛ تصویر مرتبط با «عددهای حقیقی».",
                 "sourceTitle": "Sets of numbers-ar.svg",
                 "sourceDescription": "Sets of numbers",
                 "credit": "Michel Bakni",
@@ -8898,12 +9001,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Chapter 2: Real Numbers, Real Numbers",
                 "labelsFa": [
                   {
-                    "en": "Chapter 2: Real Numbers, Real Numbers",
-                    "fa": "عددهای حقیقی"
+                    "en": "Sets of numbers-ar.svg",
+                    "fa": "مجموعه‌های اعداد-ar"
                   }
                 ],
                 "sha1": "0916dff8a8898dbda02f4c7f13f3aa8192a749d5",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               }
             ]
           },
@@ -9886,7 +9990,7 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/middle-school/9_science_ch06_s01_01.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/9_science_ch06_s01_01.webp",
                 "alt": "تصویر آموزشی مرتبط با «ساختار زمین و ورقه‌ها» از فصل «فصل 6: زمین‌ساخت ورقه‌ای» در کتاب «علوم تجربی نهم»",
-                "caption": "نمای تصویری از «Tectonic structure North American craton.svg»؛ برای بررسی مفهوم «ساختار زمین و ورقه‌ها» در این بخش.",
+                "caption": "ساختار تکتونیکی کراتون آمریکای شمالی؛ تصویر مرتبط با «ساختار زمین و ورقه‌ها».",
                 "sourceTitle": "Tectonic structure North American craton.svg",
                 "sourceDescription": "Tectonic subdivisions in the North American craton. Platform areas where the craton is exposed are hatched. This map is based on Hoffman (1988), Williams et al. (1991), and Gorbatschev and Bogdanova (1993), except that it is updated with information from more recent sources, especially for the platform areas and the extreme margins in the Canadian Arctic, the Yukon, Alaska, and Greenland. Greenland is shown in a position before the opening of the Labrador Sea and Baffin Bay around 60 million years ago, based on St-Onge et al. (2009). Complete list of sources used to create this map: .mw-parser-output .smallcaps{font-variant:small-caps} Aspler, L.B.; Pikington, M. and Miles, W.F. , 2003 : Interpretations of Precambrian basement based on recent aeromagnetic data, Mackenzie Valley, Northwest Territories , Current Research 2003-C2, Geological Survey of Canada, PDF Bogdanova, S.V.; Bingen, B.",
                 "credit": "Woudloper",
@@ -9896,12 +10000,13 @@ window.DanaFarazCourseContent =
                 "searchTitleEn": "Chapter 6: Plate Tectonics, Earth's Structure, and Plates",
                 "labelsFa": [
                   {
-                    "en": "Chapter 6: Plate Tectonics, Earth's Structure, and Plates",
-                    "fa": "ساختار زمین و ورقه‌ها"
+                    "en": "Tectonic structure North American craton.svg",
+                    "fa": "ساختار تکتونیکی کراتون آمریکای شمالی"
                   }
                 ],
                 "sha1": "99f66f577c084bf765a54a2329bb01d6de5ab6d8",
-                "afterSentence": 0
+                "afterSentence": 0,
+                "imageTitleTranslated": true
               }
             ]
           },
