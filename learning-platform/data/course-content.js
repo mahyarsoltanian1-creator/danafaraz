@@ -496,6 +496,38 @@ window.DanaFarazCourseContent =
                 "src": "../assets/images/lesson-library/8-science/ch01-s01-01.jpg",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s01-01.jpg",
                 "alt": "تصویر علمی مرتبط با «مادهٔ خالص و مخلوط» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "نمونهٔ عنصر مس در جدول تناوبی و شکل عنصری آن.",
+                "sourceTitle": "Copper (Element - 29).jpg",
+                "sourceDescription": "Copper (Cu) is # 29 on the Periodic Table of Elements. Elemental copper is an orangish-colored metal, although it is often nicknamed the \"red metal\". Copper-rich ore minerals include chalcopyrite (CuFeS2, copper iron sulfide), chalcocite (Cu2S, copper sulfide), and native copper (Cu). Chalcopyrite and chalcocite are often in hydrothermal veins, which can be enriched by weathering. Native copper famously occurs in the Upper Peninsula of Michigan, often in basaltic host rocks and as fracture fillings. Thirty isotopes of copper are known - two are naturally-occurring. Copper-63 is the most common variety. About 31% of Cu is copper-65. Info. at: en.wikipedia.org/wiki/Copper and en.wikipedia.org/",
+                "credit": "James St. John",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Copper_(Element_-_29).jpg",
+                "labelsFa": [
+                  {
+                    "en": "Pure substance",
+                    "fa": "مادهٔ خالص"
+                  },
+                  {
+                    "en": "Element",
+                    "fa": "عنصر"
+                  },
+                  {
+                    "en": "Compound",
+                    "fa": "ترکیب"
+                  },
+                  {
+                    "en": "Mixture",
+                    "fa": "مخلوط"
+                  }
+                ],
+                "sha1": "d17aba3ca35c1909d02defbf3a3611f238ea1ab5",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s01-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s01-02.jpg",
+                "alt": "تصویر علمی مرتبط با «مادهٔ خالص و مخلوط» از فصل «مخلوط و جداسازی مواد»",
                 "caption": "بلور سولفات مس؛ نمونه‌ای از یک ترکیب خالص با ساختار بلوری.",
                 "sourceTitle": "Copper Sulfate Crystal.jpg",
                 "sourceDescription": "Copper Sulfate Crystal",
@@ -522,7 +554,39 @@ window.DanaFarazCourseContent =
                   }
                 ],
                 "sha1": "68cb864fb678d37fb6dfff99da78d5bf93374909",
-                "afterSentence": 0
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s01-03.jpg",
+                "alt": "تصویر علمی مرتبط با «مادهٔ خالص و مخلوط» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "نمونهٔ مس طبیعی؛ مس یک عنصر و مادهٔ خالص است.",
+                "sourceTitle": "NatCopper.jpg",
+                "sourceDescription": "Macro of native copper about 1 ½ inches (4 cm) in size.",
+                "credit": "Native_Copper_Macro_Digon3.jpg : “Jonathan Zander ( Digon3 )\" derivative work: Materialscientist ( talk )",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:NatCopper.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Pure substance",
+                    "fa": "مادهٔ خالص"
+                  },
+                  {
+                    "en": "Element",
+                    "fa": "عنصر"
+                  },
+                  {
+                    "en": "Compound",
+                    "fa": "ترکیب"
+                  },
+                  {
+                    "en": "Mixture",
+                    "fa": "مخلوط"
+                  }
+                ],
+                "sha1": "d7f8c02a722c4f1fdb8a1d1360aae1d6ae093984",
+                "afterSentence": 3
               }
             ]
           },
@@ -564,6 +628,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "4cb68b3c6e6bc144cc6b72fef73b7f7411b741e8",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s02-02.jpg",
+                "alt": "تصویر علمی مرتبط با «مخلوط همگن و ناهمگن» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "نمونهٔ آب و روغن که به دو لایهٔ جدا تقسیم می‌شوند؛ مخلوط ناهمگن.",
+                "sourceTitle": "Oil and water.jpg",
+                "sourceDescription": "Oil and water",
+                "credit": "neekoh.fi",
+                "license": "CC BY 2.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Oil_and_water.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Homogeneous",
+                    "fa": "همگن"
+                  },
+                  {
+                    "en": "Heterogeneous",
+                    "fa": "ناهمگن"
+                  },
+                  {
+                    "en": "Phase",
+                    "fa": "فاز"
+                  },
+                  {
+                    "en": "Component",
+                    "fa": "جزء"
+                  }
+                ],
+                "sha1": "f22d20c9bf58dcd851835da0e211703ec6c756e1",
+                "afterSentence": 2
               }
             ]
           },
@@ -575,70 +671,6 @@ window.DanaFarazCourseContent =
             "answer": "آب؛ نمک حل‌شونده است.",
             "answerExplanation": "محلول مخلوط همگنی است که در آن یک یا چند ماده به نام حل‌شونده در ماده‌ای به نام حلال پخش می‌شود.",
             "visuals": [
-              {
-                "src": "../assets/images/lesson-library/8-science/ch01-s03-01.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s03-01.jpg",
-                "alt": "تصویر علمی مرتبط با «محلول و حلالیت» از فصل «مخلوط و جداسازی مواد»",
-                "caption": "نمونهٔ محلول نمک در آب.",
-                "sourceTitle": "SoluzioneSale.jpg",
-                "sourceDescription": "a solution of NaCl in water.",
-                "credit": "Poecus",
-                "license": "Public domain",
-                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-                "source": "https://commons.wikimedia.org/wiki/File:SoluzioneSale.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Solute",
-                    "fa": "حل‌شونده"
-                  },
-                  {
-                    "en": "Solvent",
-                    "fa": "حلال"
-                  },
-                  {
-                    "en": "Solubility",
-                    "fa": "حلالیت"
-                  },
-                  {
-                    "en": "Saturated solution",
-                    "fa": "محلول سیرشده"
-                  }
-                ],
-                "sha1": "f2628f18884b1d496dd81426cbbf62baf5200833",
-                "afterSentence": 0
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch01-s03-02.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s03-02.jpg",
-                "alt": "تصویر علمی مرتبط با «محلول و حلالیت» از فصل «مخلوط و جداسازی مواد»",
-                "caption": "نمای مولکولی حل شدن سدیم‌کلرید در آب و تشکیل یون‌های آب‌پوشیده.",
-                "sourceTitle": "214 Dissociation of Sodium Chloride in Water-01.jpg",
-                "sourceDescription": "Illustration from Anatomy & Physiology, Connexions Web site. http://cnx.org/contents/e4e45509-bfc0-4aee-b73e-17b7582bf7e1@4 , Jun 19, 2013.",
-                "credit": "OpenStax College",
-                "license": "CC BY 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:214_Dissociation_of_Sodium_Chloride_in_Water-01.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Solute",
-                    "fa": "حل‌شونده"
-                  },
-                  {
-                    "en": "Solvent",
-                    "fa": "حلال"
-                  },
-                  {
-                    "en": "Solubility",
-                    "fa": "حلالیت"
-                  },
-                  {
-                    "en": "Saturated solution",
-                    "fa": "محلول سیرشده"
-                  }
-                ],
-                "sha1": "7cccfec2bc1e80c63da935575b010018e2f71a7a",
-                "afterSentence": 2
-              },
               {
                 "src": "../assets/images/lesson-library/8-science/ch01-s03-03.png",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s03-03.png",
@@ -669,6 +701,70 @@ window.DanaFarazCourseContent =
                   }
                 ],
                 "sha1": "9c39dfc478fd0bc3cc198606a3c739c9fdf9d83f",
+                "afterSentence": 3
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s03-02.jpg",
+                "alt": "تصویر علمی مرتبط با «محلول و حلالیت» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "نمونهٔ محلول نمک در آب.",
+                "sourceTitle": "SoluzioneSale.jpg",
+                "sourceDescription": "a solution of NaCl in water.",
+                "credit": "Poecus",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:SoluzioneSale.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Solute",
+                    "fa": "حل‌شونده"
+                  },
+                  {
+                    "en": "Solvent",
+                    "fa": "حلال"
+                  },
+                  {
+                    "en": "Solubility",
+                    "fa": "حلالیت"
+                  },
+                  {
+                    "en": "Saturated solution",
+                    "fa": "محلول سیرشده"
+                  }
+                ],
+                "sha1": "f2628f18884b1d496dd81426cbbf62baf5200833",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch01-s03-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch01-s03-03.jpg",
+                "alt": "تصویر علمی مرتبط با «محلول و حلالیت» از فصل «مخلوط و جداسازی مواد»",
+                "caption": "نمای مولکولی حل شدن سدیم‌کلرید در آب و تشکیل یون‌های آب‌پوشیده.",
+                "sourceTitle": "214 Dissociation of Sodium Chloride in Water-01.jpg",
+                "sourceDescription": "Illustration from Anatomy & Physiology, Connexions Web site. http://cnx.org/contents/e4e45509-bfc0-4aee-b73e-17b7582bf7e1@4 , Jun 19, 2013.",
+                "credit": "OpenStax College",
+                "license": "CC BY 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:214_Dissociation_of_Sodium_Chloride_in_Water-01.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Solute",
+                    "fa": "حل‌شونده"
+                  },
+                  {
+                    "en": "Solvent",
+                    "fa": "حلال"
+                  },
+                  {
+                    "en": "Solubility",
+                    "fa": "حلالیت"
+                  },
+                  {
+                    "en": "Saturated solution",
+                    "fa": "محلول سیرشده"
+                  }
+                ],
+                "sha1": "7cccfec2bc1e80c63da935575b010018e2f71a7a",
                 "afterSentence": 3
               }
             ]
@@ -1026,6 +1122,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "95d4d25a8cd1f4f011c902994557461ea97a38a1",
                 "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s03-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s03-03.jpg",
+                "alt": "تصویر علمی مرتبط با «واکنش‌دهنده و فرآورده» از فصل «تغییرهای شیمیایی در خدمت زندگی»",
+                "caption": "نمای واکنش شیمیایی و تبدیل واکنش‌دهنده‌ها به فرآورده‌ها.",
+                "sourceTitle": "Chemical reaction.jpg",
+                "sourceDescription": "the interaction of potassium permanganate with hydrogen peroxide, acetic acid and sodium hydrogen carbonate.",
+                "credit": "Daria55",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Chemical_reaction.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Reactants",
+                    "fa": "واکنش‌دهنده‌ها"
+                  },
+                  {
+                    "en": "Products",
+                    "fa": "فرآورده‌ها"
+                  },
+                  {
+                    "en": "Chemical equation",
+                    "fa": "معادلهٔ شیمیایی"
+                  },
+                  {
+                    "en": "Conservation of mass",
+                    "fa": "پایستگی جرم"
+                  }
+                ],
+                "sha1": "2211dac7f65d9bed33a868228c65fe172ae2e64a",
+                "afterSentence": 3
               }
             ]
           },
@@ -1039,6 +1167,38 @@ window.DanaFarazCourseContent =
               {
                 "src": "../assets/images/lesson-library/8-science/ch02-s04-01.jpg",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s04-01.jpg",
+                "alt": "تصویر علمی مرتبط با «نقش تغییرهای شیمیایی در زندگی» از فصل «تغییرهای شیمیایی در خدمت زندگی»",
+                "caption": "نان تهیه‌شده با کمک مخمر؛ نمونه‌ای از کاربرد تغییرهای شیمیایی و تخمیر در زندگی.",
+                "sourceTitle": "Fresh Yeast Breads.jpg",
+                "sourceDescription": "Learn more about high altitude baking! www.ext.colostate.edu/pubs/foodnut/p41.html",
+                "credit": "Colorado State University Extension",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Fresh_Yeast_Breads.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Fermentation",
+                    "fa": "تخمیر"
+                  },
+                  {
+                    "en": "Combustion",
+                    "fa": "سوختن"
+                  },
+                  {
+                    "en": "Battery",
+                    "fa": "باتری"
+                  },
+                  {
+                    "en": "Food processing",
+                    "fa": "فرآوری مواد غذایی"
+                  }
+                ],
+                "sha1": "74eca2b7ea6373330dd1d221f78ffec73a312972",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch02-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s04-02.jpg",
                 "alt": "تصویر علمی مرتبط با «نقش تغییرهای شیمیایی در زندگی» از فصل «تغییرهای شیمیایی در خدمت زندگی»",
                 "caption": "سوختن شمع؛ نمونه‌ای از تغییر شیمیایی در زندگی روزمره.",
                 "sourceTitle": "Burning-candle.jpg",
@@ -1066,7 +1226,7 @@ window.DanaFarazCourseContent =
                   }
                 ],
                 "sha1": "182f401f3233c97feed441e4371b5a20fe514d18",
-                "afterSentence": 0
+                "afterSentence": 2
               }
             ]
           }
@@ -1384,8 +1544,40 @@ window.DanaFarazCourseContent =
             "answerExplanation": "اگر اتم الکترون از دست بدهد یا الکترون بگیرد، تعداد بارهای مثبت و منفی آن برابر نمی‌ماند و ذرهٔ باردار به نام یون تشکیل می‌شود.",
             "visuals": [
               {
-                "src": "../assets/images/lesson-library/8-science/ch03-s04-01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s04-01.webp",
+                "src": "../assets/images/lesson-library/8-science/ch03-s04-01.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s04-01.jpg",
+                "alt": "تصویر علمی مرتبط با «یون و ایزوتوپ» از فصل «از درون اتم چه خبر؟»",
+                "caption": "مقایسهٔ اتم خنثی، یون مثبت و یون منفی بر پایهٔ گرفتن یا از دست دادن الکترون.",
+                "sourceTitle": "Ionic States.jpg",
+                "sourceDescription": "The number of electrons determine whether the atom is an ion. The image with three protons and four electrons is an anion. The image with three protons and two electrons is a cation.",
+                "credit": "SCB2024",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Ionic_States.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Ion",
+                    "fa": "یون"
+                  },
+                  {
+                    "en": "Cation",
+                    "fa": "یون مثبت"
+                  },
+                  {
+                    "en": "Anion",
+                    "fa": "یون منفی"
+                  },
+                  {
+                    "en": "Electron transfer",
+                    "fa": "انتقال الکترون"
+                  }
+                ],
+                "sha1": "656c11b50ab1e177b44b40b07d80184eb2f71a20",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch03-s04-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch03-s04-02.webp",
                 "alt": "تصویر علمی مرتبط با «یون و ایزوتوپ» از فصل «از درون اتم چه خبر؟»",
                 "caption": "نمودار ایزوتوپ کربن-۱۴ و تعداد پروتون‌ها و نوترون‌های هسته.",
                 "sourceTitle": "Carbon-14.svg",
@@ -1413,7 +1605,7 @@ window.DanaFarazCourseContent =
                   }
                 ],
                 "sha1": "220258aa8e0706753810b94e8a36f09dfc3b6bc8",
-                "afterSentence": 0
+                "afterSentence": 2
               }
             ]
           }
@@ -1513,14 +1705,14 @@ window.DanaFarazCourseContent =
               {
                 "src": "../assets/images/lesson-library/8-science/ch04-s01-03.jpg",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s01-03.jpg",
-                "alt": "دستگاه عصبی مرکزی و محیطی — Prawn - Nervous system.jpg",
-                "caption": "نمای تصویری مرتبط با «دستگاه عصبی مرکزی و محیطی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Prawn - Nervous system.jpg",
-                "sourceDescription": "A prawn's nervous system is made up of the central nervous system, peripheral nervous system, and sympathetic nervous system",
-                "credit": "Kuttykrishnan Photos",
-                "license": "CC0",
-                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-                "source": "https://commons.wikimedia.org/wiki/File:Prawn_-_Nervous_system.jpg",
+                "alt": "تصویر علمی مرتبط با «دستگاه عصبی مرکزی و محیطی» از فصل «تنظیم عصبی»",
+                "caption": "نمای علمی مرتبط با «دستگاه عصبی مرکزی و محیطی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
+                "sourceTitle": "The human brain and associated nerves Wellcome L0074578.jpg",
+                "sourceDescription": "An illustration showing the central nervous system (brain, spinal cord) and some peripheral nerves branching off. Medical Photographic Library Keywords: Brain; Spinal Nerves; Spinal Cord; Central Nervous System",
+                "credit": "https://wellcomeimages.org/indexplus/obf_images/ad/75/388d3e448550e90f653f0c016b1d.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0074578.html Wellcome Collection gallery (2018-04-03): https://wellcomecollection.org/works/nxt458b5 CC-BY-4.0",
+                "license": "CC BY 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:The_human_brain_and_associated_nerves_Wellcome_L0074578.jpg",
                 "labelsFa": [
                   {
                     "en": "Central nervous system",
@@ -1539,7 +1731,7 @@ window.DanaFarazCourseContent =
                     "fa": "نخاع"
                   }
                 ],
-                "sha1": "0fd3d0d02b4749cdb5dd6aacd5aff7bc233e1dd1",
+                "sha1": "efbe0bf09229b4b13e3c9ebb66a368a577e6be1a",
                 "afterSentence": 3
               }
             ]
@@ -1551,7 +1743,80 @@ window.DanaFarazCourseContent =
             "question": "کدام بخش نورون معمولاً پیام را از جسم یاخته‌ای دور می‌کند؟",
             "answer": "آکسون.",
             "answerExplanation": "نورون یا یاختهٔ عصبی واحد اصلی ساختاری و عملکردی دستگاه عصبی است.",
-            "visuals": []
+            "visuals": [
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s02-01.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s02-01.png",
+                "alt": "تصویر علمی مرتبط با «نورون و پیام عصبی» از فصل «تنظیم عصبی»",
+                "caption": "نورون چندقطبی با دندریت‌ها، جسم یاخته‌ای، آکسون و پایانه‌های عصبی.",
+                "sourceTitle": "Blausen 0657 MultipolarNeuron.png",
+                "sourceDescription": "Multipolar Neuron. See a full animation [ dead link ] of this medical topic.",
+                "credit": "BruceBlaus",
+                "license": "CC BY 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png",
+                "labelsFa": [
+                  {
+                    "en": "Dendrite",
+                    "fa": "دندریت"
+                  },
+                  {
+                    "en": "Cell body / Soma",
+                    "fa": "جسم یاخته‌ای"
+                  },
+                  {
+                    "en": "Axon",
+                    "fa": "آکسون"
+                  },
+                  {
+                    "en": "Myelin sheath",
+                    "fa": "غلاف میلین"
+                  },
+                  {
+                    "en": "Synapse",
+                    "fa": "سیناپس"
+                  }
+                ],
+                "sha1": "47b6cd522087052081faeb141ef5ae33cb9742f6",
+                "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch04-s02-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch04-s02-02.webp",
+                "alt": "تصویر علمی مرتبط با «نورون و پیام عصبی» از فصل «تنظیم عصبی»",
+                "caption": "طرح ساختار نورون و مسیر پیام از دندریت تا آکسون و پایانهٔ عصبی.",
+                "sourceTitle": "Simple neuron scheme.svg",
+                "sourceDescription": "1) dendrites; 2) neuron body (or the nucleus); 3) axon; 4) myelin sheath; 5) Ranvier notches; 6) synapse",
+                "credit": "Tomáš Kebert & umimeto.org",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Simple_neuron_scheme.svg",
+                "labelsFa": [
+                  {
+                    "en": "Dendrite",
+                    "fa": "دندریت"
+                  },
+                  {
+                    "en": "Cell body / Soma",
+                    "fa": "جسم یاخته‌ای"
+                  },
+                  {
+                    "en": "Axon",
+                    "fa": "آکسون"
+                  },
+                  {
+                    "en": "Myelin sheath",
+                    "fa": "غلاف میلین"
+                  },
+                  {
+                    "en": "Synapse",
+                    "fa": "سیناپس"
+                  }
+                ],
+                "sha1": "1d9f650cbde269d65c30ee80b23bd0f3b7e1ac76",
+                "afterSentence": 2
+              }
+            ]
           },
           {
             "title": "مغز و نخاع",
@@ -1841,6 +2106,42 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "117a47e983f86a50e3b1734d6e588c2c6f65f27a",
                 "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s01-03.jpg",
+                "alt": "تصویر علمی مرتبط با «اندام‌های حسی» از فصل «حس و حرکت»",
+                "caption": "ساختار گوش انسان و بخش‌های بیرونی، میانی و درونی آن.",
+                "sourceTitle": "Anatomy of the ear.jpg",
+                "sourceDescription": "Anatomy of the human ear. This photo shows the right ear of a man (19 years old) whose external components are labeled for training. Below is the anatomy of the inside of the ear and its components.",
+                "credit": "Hatuso1992",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_ear.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Sight",
+                    "fa": "بینایی"
+                  },
+                  {
+                    "en": "Hearing",
+                    "fa": "شنوایی"
+                  },
+                  {
+                    "en": "Smell",
+                    "fa": "بویایی"
+                  },
+                  {
+                    "en": "Taste",
+                    "fa": "چشایی"
+                  },
+                  {
+                    "en": "Touch",
+                    "fa": "لامسه"
+                  }
+                ],
+                "sha1": "8cf48cb2ce30fd0785e39596ff819e21d232e485",
+                "afterSentence": 3
               }
             ]
           },
@@ -1887,6 +2188,42 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "ccbcb88218e8c0ca395f23530b5a43a94aee9ff1",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s02-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s02-02.webp",
+                "alt": "تصویر علمی مرتبط با «دریافت و تفسیر محرک» از فصل «حس و حرکت»",
+                "caption": "مسیر پیام شنوایی از حلزون گوش تا بخش شنوایی مغز.",
+                "sourceTitle": "Auditory pathway.svg",
+                "sourceDescription": "The auditory pathway from the inner ear (cochlea) to the auditory cortex (temporal lobe).",
+                "credit": "Wittiko",
+                "license": "CC0",
+                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "https://commons.wikimedia.org/wiki/File:Auditory_pathway.svg",
+                "labelsFa": [
+                  {
+                    "en": "Retina",
+                    "fa": "شبکیه"
+                  },
+                  {
+                    "en": "Rods",
+                    "fa": "یاخته‌های استوانه‌ای"
+                  },
+                  {
+                    "en": "Cones",
+                    "fa": "یاخته‌های مخروطی"
+                  },
+                  {
+                    "en": "Cochlea",
+                    "fa": "حلزون گوش"
+                  },
+                  {
+                    "en": "Receptor",
+                    "fa": "گیرنده"
+                  }
+                ],
+                "sha1": "f6567745f539e70a0da974a9ed790adfa1fb6f85",
+                "afterSentence": 2
               }
             ]
           },
@@ -1898,42 +2235,6 @@ window.DanaFarazCourseContent =
             "answer": "مفصل.",
             "answerExplanation": "اسکلت به بدن شکل می‌دهد، از اندام‌های حساس محافظت می‌کند و همراه ماهیچه‌ها حرکت را ممکن می‌سازد.",
             "visuals": [
-              {
-                "src": "../assets/images/lesson-library/8-science/ch05-s03-01.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s03-01.jpg",
-                "alt": "تصویر علمی مرتبط با «استخوان و مفصل» از فصل «حس و حرکت»",
-                "caption": "نمای اسکلت و شش نوع مفصل زلالی؛ زیرنویس اصلی اسپانیایی است و راهنمای فارسی کنار آن می‌آید.",
-                "sourceTitle": "909 Types of Synovial Joints esp.jpg",
-                "sourceDescription": "Esquema en el que se representa el esqueleto humano y los seis tipos de articulaciones sinoviales.",
-                "credit": "OpenStax College",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:909_Types_of_Synovial_Joints_esp.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Skeleton",
-                    "fa": "اسکلت"
-                  },
-                  {
-                    "en": "Joint",
-                    "fa": "مفصل"
-                  },
-                  {
-                    "en": "Cartilage",
-                    "fa": "غضروف"
-                  },
-                  {
-                    "en": "Ligament",
-                    "fa": "رباط"
-                  },
-                  {
-                    "en": "Bone",
-                    "fa": "استخوان"
-                  }
-                ],
-                "sha1": "896f37c1f627de6b6246929be9787e0f8d25f250",
-                "afterSentence": 0
-              },
               {
                 "src": "../assets/images/lesson-library/8-science/ch05-s03-02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s03-02.webp",
@@ -1969,6 +2270,78 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "b94b33a2d45f7afbac5fb377c4970a37b36354f4",
                 "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s03-02.jpg",
+                "alt": "تصویر علمی مرتبط با «استخوان و مفصل» از فصل «حس و حرکت»",
+                "caption": "نمای اسکلت و شش نوع مفصل زلالی؛ زیرنویس اصلی اسپانیایی است و راهنمای فارسی کنار آن می‌آید.",
+                "sourceTitle": "909 Types of Synovial Joints esp.jpg",
+                "sourceDescription": "Esquema en el que se representa el esqueleto humano y los seis tipos de articulaciones sinoviales.",
+                "credit": "OpenStax College",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:909_Types_of_Synovial_Joints_esp.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Skeleton",
+                    "fa": "اسکلت"
+                  },
+                  {
+                    "en": "Joint",
+                    "fa": "مفصل"
+                  },
+                  {
+                    "en": "Cartilage",
+                    "fa": "غضروف"
+                  },
+                  {
+                    "en": "Ligament",
+                    "fa": "رباط"
+                  },
+                  {
+                    "en": "Bone",
+                    "fa": "استخوان"
+                  }
+                ],
+                "sha1": "896f37c1f627de6b6246929be9787e0f8d25f250",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s03-03.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s03-03.webp",
+                "alt": "تصویر علمی مرتبط با «استخوان و مفصل» از فصل «حس و حرکت»",
+                "caption": "نمای روبه‌روی اسکلت انسان و استخوان‌های اصلی بدن.",
+                "sourceTitle": "Human skeleton front en.svg",
+                "sourceDescription": "diagram of a human female skeleton. the red lines point to individual bones and the names are written in the singular the blue lines point to groups of bones and the names are written in the plural (except cranium and pelvic girdle)",
+                "credit": "LadyofHats Mariana Ruiz Villarreal",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Human_skeleton_front_en.svg",
+                "labelsFa": [
+                  {
+                    "en": "Skeleton",
+                    "fa": "اسکلت"
+                  },
+                  {
+                    "en": "Joint",
+                    "fa": "مفصل"
+                  },
+                  {
+                    "en": "Cartilage",
+                    "fa": "غضروف"
+                  },
+                  {
+                    "en": "Ligament",
+                    "fa": "رباط"
+                  },
+                  {
+                    "en": "Bone",
+                    "fa": "استخوان"
+                  }
+                ],
+                "sha1": "e2475bb11c83f8e73fc7641b16707333c0eb42c5",
+                "afterSentence": 3
               }
             ]
           },
@@ -2011,6 +2384,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "86ea61f9cc667f8fdba8e214b3cefcb16b60676e",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch05-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch05-s04-02.jpg",
+                "alt": "تصویر علمی مرتبط با «ماهیچه و حرکت» از فصل «حس و حرکت»",
+                "caption": "ساختار ماهیچهٔ دوسر بازویی و چگونگی انقباض آن برای حرکت ساعد.",
+                "sourceTitle": "Biceps Brachii Muscle Contraction.jpg",
+                "sourceDescription": "The large mass at the center of a muscle is called the belly. Tendons emerge from both ends of the belly and connect the muscle to the bones, allowing the skeleton to move. The tendons of the bicep connect to the upper arm and the forearm. (credit: Victoria Garcia)",
+                "credit": "OpenStax College",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Biceps_Brachii_Muscle_Contraction.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Skeletal muscle",
+                    "fa": "ماهیچهٔ اسکلتی"
+                  },
+                  {
+                    "en": "Tendon",
+                    "fa": "زردپی"
+                  },
+                  {
+                    "en": "Contraction",
+                    "fa": "انقباض"
+                  },
+                  {
+                    "en": "Relaxation",
+                    "fa": "انبساط"
+                  }
+                ],
+                "sha1": "e20b37a60aa838edaa716676c6b0713597698d8f",
+                "afterSentence": 2
               }
             ]
           }
@@ -2433,6 +2838,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "22b70ac0fc5c55ddb47096ca69109fc00e003e43",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s01-02.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s01-02.png",
+                "alt": "تصویر علمی مرتبط با «زیست‌فناوری چیست؟» از فصل «الفبای زیست‌فناوری»",
+                "caption": "ظرف کشت پتری برای نگهداری و مطالعهٔ سلول‌ها و ریزجانداران.",
+                "sourceTitle": "Petri Dish (NIH BioArt 404).png",
+                "sourceDescription": "Culture plate.",
+                "credit": "Courtesy of NIAID Ryan Kissinger",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Petri_Dish_(NIH_BioArt_404).png",
+                "labelsFa": [
+                  {
+                    "en": "Biotechnology",
+                    "fa": "زیست‌فناوری"
+                  },
+                  {
+                    "en": "Cell culture",
+                    "fa": "کشت سلولی"
+                  },
+                  {
+                    "en": "Microscope",
+                    "fa": "میکروسکوپ"
+                  },
+                  {
+                    "en": "Laboratory",
+                    "fa": "آزمایشگاه"
+                  }
+                ],
+                "sha1": "5f788c99736ac4dd8e57f5bb3e1542e09e9a70c6",
+                "afterSentence": 2
               }
             ]
           },
@@ -2474,6 +2911,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "6e3faf7001efa2add49d5c0fd7dc0be454852e19",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s02-02.jpg",
+                "alt": "تصویر علمی مرتبط با «استفاده از جانداران و سلول‌ها» از فصل «الفبای زیست‌فناوری»",
+                "caption": "کلنی‌های باکتری روی محیط کشت جامد؛ نمونه‌ای از استفاده از جانداران میکروسکوپی.",
+                "sourceTitle": "Bacteria on agar plate.jpg",
+                "sourceDescription": "Pseudomonas aeruginosa, Enterococcus faecalis and Staphylococcus aureus on Tryptic Soy Agar. Cultivation 24 hours, 37°C.",
+                "credit": "HansN.",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Bacteria_on_agar_plate.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Microorganism",
+                    "fa": "ریزجاندار"
+                  },
+                  {
+                    "en": "Bacteria",
+                    "fa": "باکتری"
+                  },
+                  {
+                    "en": "Yeast",
+                    "fa": "مخمر"
+                  },
+                  {
+                    "en": "Fermentation",
+                    "fa": "تخمیر"
+                  }
+                ],
+                "sha1": "0a15d29efd6bb383031a25a67a537b4738958931",
+                "afterSentence": 2
               }
             ]
           },
@@ -2515,6 +2984,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "c690c506d124c1d3246d91051ff5efc2651365c8",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch07-s03-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch07-s03-02.webp",
+                "alt": "تصویر علمی مرتبط با «کاربردهای پزشکی و کشاورزی» از فصل «الفبای زیست‌فناوری»",
+                "caption": "طرح کلی تولید انسولین در یاخته‌ها؛ نمونه‌ای از کاربرد زیست‌فناوری پزشکی.",
+                "sourceTitle": "Insulin biosynthesis.svg",
+                "sourceDescription": "Схема біосинтезу інсуліну",
+                "credit": "Zlir'a",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Insulin_biosynthesis.svg",
+                "labelsFa": [
+                  {
+                    "en": "Vaccine",
+                    "fa": "واکسن"
+                  },
+                  {
+                    "en": "Insulin",
+                    "fa": "انسولین"
+                  },
+                  {
+                    "en": "Tissue culture",
+                    "fa": "کشت بافت"
+                  },
+                  {
+                    "en": "Genetic engineering",
+                    "fa": "مهندسی ژنتیک"
+                  }
+                ],
+                "sha1": "7a07e6b1f5580916a4f621bf6b7bae9eeca17abe",
+                "afterSentence": 2
               }
             ]
           },
@@ -2652,6 +3153,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "bb768a153d948e65088d5717c11d1095927c0cca",
                 "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s01-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s01-03.jpg",
+                "alt": "تصویر علمی مرتبط با «اهمیت تولیدمثل» از فصل «تولیدمثل در جانداران»",
+                "caption": "چرخهٔ زندگی پروانهٔ مونارک از تخم تا حشرهٔ بالغ؛ نمونه‌ای از اهمیت تولیدمثل در تداوم گونه.",
+                "sourceTitle": "Monarch life-cycle.jpg",
+                "sourceDescription": "Life-cycle of monarch butterfly, from egg through caterpillar larvae to pupa and adult",
+                "credit": "Chiswick Chap",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Monarch_life-cycle.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Reproduction",
+                    "fa": "تولیدمثل"
+                  },
+                  {
+                    "en": "Offspring",
+                    "fa": "زاده"
+                  },
+                  {
+                    "en": "Life cycle",
+                    "fa": "چرخهٔ زندگی"
+                  },
+                  {
+                    "en": "Species",
+                    "fa": "گونه"
+                  }
+                ],
+                "sha1": "fd4eb899a50feb24679779276365ef7e55863b1b",
+                "afterSentence": 3
               }
             ]
           },
@@ -2771,6 +3304,78 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "141c91ebd767c57db556f3874fb0e7a5ea9c56d1",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s03-02.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s03-02.webp",
+                "alt": "تصویر علمی مرتبط با «تولیدمثل جنسی» از فصل «تولیدمثل در جانداران»",
+                "caption": "گرده‌افشانی و لقاح در گل و رسیدن سلول جنسی نر به تخمک.",
+                "sourceTitle": "Flower fertilisation diagram.svg",
+                "sourceDescription": "A flower's ovules are fertilised by sperm cells from pollen grains.",
+                "credit": "Chiswick Chap",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Flower_fertilisation_diagram.svg",
+                "labelsFa": [
+                  {
+                    "en": "Sexual reproduction",
+                    "fa": "تولیدمثل جنسی"
+                  },
+                  {
+                    "en": "Gamete",
+                    "fa": "گامت"
+                  },
+                  {
+                    "en": "Sperm",
+                    "fa": "اسپرم"
+                  },
+                  {
+                    "en": "Egg cell",
+                    "fa": "تخمک"
+                  },
+                  {
+                    "en": "Pollination",
+                    "fa": "گرده‌افشانی"
+                  }
+                ],
+                "sha1": "9367e7f3978baf3c62b7d698c059f17abcee2f37",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch08-s03-03.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch08-s03-03.jpg",
+                "alt": "تصویر علمی مرتبط با «تولیدمثل جنسی» از فصل «تولیدمثل در جانداران»",
+                "caption": "زنبور در حال گرده‌افشانی گل؛ یکی از مراحل تولیدمثل جنسی در گیاهان گل‌دار.",
+                "sourceTitle": "Bee Pollination.jpg",
+                "sourceDescription": "This photograph shows a bee pollinating a flower. If the bee was taking nectar without pollinating the flower, or if the flower was nectarless, the organisms would be cheating. This photograph shows a bee pollinating a flower. If the bee was taking nectar without pollinating the flower, or if the flower was nectarless, the organisms would be cheating.",
+                "credit": "Monique Bessette",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Bee_Pollination.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Sexual reproduction",
+                    "fa": "تولیدمثل جنسی"
+                  },
+                  {
+                    "en": "Gamete",
+                    "fa": "گامت"
+                  },
+                  {
+                    "en": "Sperm",
+                    "fa": "اسپرم"
+                  },
+                  {
+                    "en": "Egg cell",
+                    "fa": "تخمک"
+                  },
+                  {
+                    "en": "Pollination",
+                    "fa": "گرده‌افشانی"
+                  }
+                ],
+                "sha1": "050aa68177736c3a6829c969407faf6c3f4cf63b",
+                "afterSentence": 3
               }
             ]
           },
@@ -3226,6 +3831,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "6bf8451cfad268d8aebdce10077824d04073b4c6",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch09-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch09-s04-02.jpg",
+                "alt": "تصویر علمی مرتبط با «جریان و رسانایی» از فصل «الکتریسیته»",
+                "caption": "سیم‌های مسی؛ نمونه‌ای از رساناهای الکتریکی پرکاربرد.",
+                "sourceTitle": "Copper wires.JPG",
+                "sourceDescription": "Copper wires.",
+                "credit": "Mauro Cateb",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Copper_wires.JPG",
+                "labelsFa": [
+                  {
+                    "en": "Electric current",
+                    "fa": "جریان الکتریکی"
+                  },
+                  {
+                    "en": "Conductor",
+                    "fa": "رسانا"
+                  },
+                  {
+                    "en": "Insulator",
+                    "fa": "نارسانا"
+                  },
+                  {
+                    "en": "Resistance",
+                    "fa": "مقاومت"
+                  }
+                ],
+                "sha1": "f3238fcd7f1cff2b53f6864a7a63f67cc9910c2b",
+                "afterSentence": 2
               }
             ]
           }
@@ -3791,6 +4428,42 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "259f69674b794ab0838f51ac159502e43a040248",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s02-02.jpg",
+                "alt": "تصویر علمی مرتبط با «ویژگی‌های شناسایی کانی» از فصل «کانی‌ها»",
+                "caption": "نمونه‌های بلوری پیریت و کلسیت؛ مقایسهٔ ظاهر و جلای دو کانی.",
+                "sourceTitle": "Pyrite, calcite.JPG",
+                "sourceDescription": "crystals of pyrite, crystals of calcite : Potosi Mine, Santa Eulalia, Chihuahua, Mexico",
+                "credit": "Parent Géry",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Pyrite,_calcite.JPG",
+                "labelsFa": [
+                  {
+                    "en": "Luster",
+                    "fa": "جلا"
+                  },
+                  {
+                    "en": "Cleavage",
+                    "fa": "رخ"
+                  },
+                  {
+                    "en": "Fracture",
+                    "fa": "شکستگی"
+                  },
+                  {
+                    "en": "Streak",
+                    "fa": "رنگ خاکه"
+                  },
+                  {
+                    "en": "Density",
+                    "fa": "چگالی"
+                  }
+                ],
+                "sha1": "77048ee27dfab261dce5cbcc9196338596733405",
+                "afterSentence": 2
               }
             ]
           },
@@ -3865,6 +4538,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "8ab3b9024de33a0d5cca778c896caec1537003ab",
                 "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s03-03.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s03-03.webp",
+                "alt": "تصویر علمی مرتبط با «سختی و رنگ خاکه» از فصل «کانی‌ها»",
+                "caption": "مقیاس سختی موس برای مقایسهٔ سختی کانی‌ها.",
+                "sourceTitle": "Mohs-Hardness-Graph.svg",
+                "sourceDescription": "Mohs Hardness Scale versus Absolute Hardness with Mineral Labels.",
+                "credit": "Kilawyn Punx",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Mohs-Hardness-Graph.svg",
+                "labelsFa": [
+                  {
+                    "en": "Hardness",
+                    "fa": "سختی"
+                  },
+                  {
+                    "en": "Mohs scale",
+                    "fa": "مقیاس موس"
+                  },
+                  {
+                    "en": "Scratch test",
+                    "fa": "آزمون خراش"
+                  },
+                  {
+                    "en": "Streak plate",
+                    "fa": "صفحهٔ رنگ خاکه"
+                  }
+                ],
+                "sha1": "aeeb5e8b9a58609693d887b98518e1dd3e6b0f84",
+                "afterSentence": 3
               }
             ]
           },
@@ -3907,6 +4612,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "5d6d9d84187d667fe10d7805c039a3d2679af308",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch11-s04-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch11-s04-02.jpg",
+                "alt": "تصویر علمی مرتبط با «کاربرد کانی‌ها» از فصل «کانی‌ها»",
+                "caption": "نمونه‌هایی از کاربردهای کوارتز در فناوری و زندگی روزمره.",
+                "sourceTitle": "A showcase about the applications of quartz.jpg",
+                "sourceDescription": "A showcase about the applications of quartz.",
+                "credit": "Ronald Werner",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:A_showcase_about_the_applications_of_quartz.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Ore",
+                    "fa": "سنگ معدن"
+                  },
+                  {
+                    "en": "Graphite",
+                    "fa": "گرافیت"
+                  },
+                  {
+                    "en": "Gypsum",
+                    "fa": "سنگ گچ"
+                  },
+                  {
+                    "en": "Quartz",
+                    "fa": "کوارتز"
+                  }
+                ],
+                "sha1": "4577e4cb9ab3ddbdae1e4906396de82b757df5f3",
+                "afterSentence": 2
               }
             ]
           }
@@ -4091,6 +4828,42 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "d9a23d64d281d65239047da2503715b47bf5e9b4",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch12-s02-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s02-02.jpg",
+                "alt": "تصویر علمی مرتبط با «سنگ رسوبی» از فصل «سنگ‌ها»",
+                "caption": "لایه‌های سنگ رسوبی؛ نمونه‌ای از تشکیل سنگ بر اثر انباشته شدن رسوبات.",
+                "sourceTitle": "Mudstone sandstone layers.jpg",
+                "sourceDescription": "",
+                "credit": "Wikimedia Commons contributor",
+                "license": "Public domain",
+                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+                "source": "https://commons.wikimedia.org/wiki/File:Mudstone_sandstone_layers.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Sedimentary rock",
+                    "fa": "سنگ رسوبی"
+                  },
+                  {
+                    "en": "Sediment",
+                    "fa": "رسوب"
+                  },
+                  {
+                    "en": "Layer",
+                    "fa": "لایه"
+                  },
+                  {
+                    "en": "Fossil",
+                    "fa": "سنگواره"
+                  },
+                  {
+                    "en": "Sandstone",
+                    "fa": "ماسه‌سنگ"
+                  }
+                ],
+                "sha1": "e718079a12c8c7a1a9207f99018d90ad8d93e668",
+                "afterSentence": 2
               }
             ]
           },
@@ -4354,38 +5127,6 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "614debe017fc7027cf6d1a790421b2e1aa508106",
                 "afterSentence": 0
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch13-s01-02.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s01-02.jpg",
-                "alt": "تصویر علمی مرتبط با «هوازدگی فیزیکی» از فصل «هوازدگی»",
-                "caption": "نمای علمی مرتبط با «هوازدگی فیزیکی»؛ جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده.",
-                "sourceTitle": "Mount Aulietau, Kazakhstan, Karaganda region, June 2025.jpg",
-                "sourceDescription": "This photograph captures the mystical silhouette of Mount Aulietau (often referred to locally as the \"Holy Mountain\"), located near the village of Bolshovik in the Karaganda Region of Kazakhstan. Technical and Artistic Context Location: The mountain stands as a solitary sentinel, geologically separated from the main mountain massifs of the region. Timing & Light: Captured in June 2026 at dawn. The photographer utilized backlighting (contre-jour), which creates a soft, ethereal rim-light around the rock formations while casting the foreground stream and meadow in the gentle, cool tones of the early morning. Equipment: Shot with a Canon 6D and a Canon 24-105mm L series lens. This combination p",
-                "credit": "Astrobond",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Mount_Aulietau,_Kazakhstan,_Karaganda_region,_June_2025.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Physical weathering",
-                    "fa": "هوازدگی فیزیکی"
-                  },
-                  {
-                    "en": "Freeze-thaw",
-                    "fa": "یخ‌زدن و ذوب"
-                  },
-                  {
-                    "en": "Crack",
-                    "fa": "ترک"
-                  },
-                  {
-                    "en": "Expansion",
-                    "fa": "انبساط"
-                  }
-                ],
-                "sha1": "0f5beee8cf3e06013f2290d1d5c99072c2e205b2",
-                "afterSentence": 2
               }
             ]
           },
@@ -4501,6 +5242,38 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "643483feb2c39e718967dff74a27393b80c1bbec",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch13-s03-02.jpg",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch13-s03-02.jpg",
+                "alt": "تصویر علمی مرتبط با «هوازدگی زیستی» از فصل «هوازدگی»",
+                "caption": "ریشه‌های گیاه فیکوس که در شکاف سنگ رشد کرده‌اند؛ نمونهٔ هوازدگی زیستی.",
+                "sourceTitle": "Ficus roots weathering.jpg",
+                "sourceDescription": "breakdown of rocks by Ficus roots. Biligirirangans, India",
+                "credit": "Shyamal",
+                "license": "CC BY-SA 3.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Ficus_roots_weathering.jpg",
+                "labelsFa": [
+                  {
+                    "en": "Biological weathering",
+                    "fa": "هوازدگی زیستی"
+                  },
+                  {
+                    "en": "Root",
+                    "fa": "ریشه"
+                  },
+                  {
+                    "en": "Lichen",
+                    "fa": "گلسنگ"
+                  },
+                  {
+                    "en": "Moss",
+                    "fa": "خزه"
+                  }
+                ],
+                "sha1": "fcccc1c1040d84878bf1899f7b7cdf479d492529",
+                "afterSentence": 2
               }
             ]
           },
@@ -5135,6 +5908,70 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "cd1b368f8c1467a928e0d074dca91693b36d765c",
                 "afterSentence": 0
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s03-02.png",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s03-02.png",
+                "alt": "تصویر علمی مرتبط با «عدسی و کاربرد آن» از فصل «شکست نور»",
+                "caption": "مسیر پرتوها در عدسی واگرا و محل کانون مجازی آن.",
+                "sourceTitle": "Divergent lens diagram with focus point.png",
+                "sourceDescription": "Diagram containing the light ray trajectories of rays going through a divergent lens",
+                "credit": "WiredAlexandria",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Divergent_lens_diagram_with_focus_point.png",
+                "labelsFa": [
+                  {
+                    "en": "Convex lens",
+                    "fa": "عدسی همگرا"
+                  },
+                  {
+                    "en": "Concave lens",
+                    "fa": "عدسی واگرا"
+                  },
+                  {
+                    "en": "Focal point",
+                    "fa": "کانون"
+                  },
+                  {
+                    "en": "Optical axis",
+                    "fa": "محور اصلی"
+                  }
+                ],
+                "sha1": "6cc3919353c3780f5954aa2a2e583cd19ed84afb",
+                "afterSentence": 2
+              },
+              {
+                "src": "../assets/images/lesson-library/8-science/ch15-s03-03.webp",
+                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch15-s03-03.webp",
+                "alt": "تصویر علمی مرتبط با «عدسی و کاربرد آن» از فصل «شکست نور»",
+                "caption": "مسیر پرتوهای نوری در عدسی و جایگاه کانون.",
+                "sourceTitle": "Lens focus diagram.svg",
+                "sourceDescription": "The red and purple lines illustrate that light through the center of a lens is undeflected. The green line illustrates that light parallel to the optical axis passes through the focal point. The blue line is parallel to the red line and illustrates that all light entering with that direction will pass through the same point in the focal plane.",
+                "credit": "JeanBizHertzberg",
+                "license": "CC BY-SA 4.0",
+                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "https://commons.wikimedia.org/wiki/File:Lens_focus_diagram.svg",
+                "labelsFa": [
+                  {
+                    "en": "Convex lens",
+                    "fa": "عدسی همگرا"
+                  },
+                  {
+                    "en": "Concave lens",
+                    "fa": "عدسی واگرا"
+                  },
+                  {
+                    "en": "Focal point",
+                    "fa": "کانون"
+                  },
+                  {
+                    "en": "Optical axis",
+                    "fa": "محور اصلی"
+                  }
+                ],
+                "sha1": "e0bf4f96af9547592e5384e983a67a9960d208ce",
+                "afterSentence": 3
               }
             ]
           },
