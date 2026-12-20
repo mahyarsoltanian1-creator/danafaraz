@@ -352,7 +352,8 @@
   // maps/photos. Do not substitute the generic humanities atlas.
   if(/geography|جغرافیا/.test(slug+" "+book))return null;
   if(/اقلیت|ادیان الهی|اخلاق ویژه/.test(words)){
-   const panel=index%2===0?4:1;
+   const panel=has(/فرهنگ|جامعه|همزیستی|مردم|آداب|هویت/)?4:has(/متن|تاریخ|میراث|نسخه|ادبیات/)?1:-1;
+   if(panel<0)return null;
    return make("secondary-humanities-atlas.svg",panel,"تصویر فرهنگی و تاریخی بی‌طرفانه برای "+topic,
     panel===4?"فرهنگ، جامعه و همزیستی اجتماعی":"میراث مکتوب و منابع تاریخی");
   }
