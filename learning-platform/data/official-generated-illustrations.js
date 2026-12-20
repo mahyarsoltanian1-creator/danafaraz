@@ -255,69 +255,6 @@
  add("112242",9,[H(5,"اندیشه و پرسش‌های معاصر","روشنفکری دینی در دورهٔ معاصر")]);
  add("112242",10,[H(5,"مکتب‌های فکری و استدلال","لیبرالیسم متأخر")]);
 
- // تکمیل تصویرهای کتاب‌های تفصیلی معارف، عربی، تاریخ اسلام و فرهنگ
- // اطلس‌ها به‌صورت پنل‌های مستقل انتخاب می‌شوند؛ هر پنل فقط به موضوع نزدیک خود متصل می‌شود.
- function I(panel,alt,caption){return item("../assets/images/secondary-islamic-culture-atlas.svg",alt,caption,panel);}
- function F(panel,alt,caption){return item("../assets/images/secondary-family-skills-atlas.svg",alt,caption,panel);}
- function X(panel,alt,caption){return item("../assets/images/secondary-humanities-atlas.svg",alt,caption,panel);}
- function addMissing(code,kind){
-  const list=packs[code];
-  if(!Array.isArray(list))return;
-  list.forEach((chapter,index)=>{
-   if(!chapter||chapter.image||Array.isArray(chapter.images)&&chapter.images.length)return;
-   const title=String(chapter.title||"");
-   let image;
-   if(kind==="arabic"){
-    const panel=/متن|شعر|داستان|قرآن|ترجمه|واژگان|خواندن/.test(title)?0:(index%2===0?2:0);
-    image=I(panel,panel===0?"نسخهٔ خطی رنگی و صفحهٔ متنی برای خواندن و تحلیل زبان عربی":"کتابخانهٔ آموزشی و فضای مطالعه برای آموزش زبان عربی",
-      panel===0?"نسخهٔ خطی و خواندن متن؛ پیوند واژگان، ساختار و معنا":"فضای مطالعه و یادگیری زبان؛ خواندن، تمرین و فهم متن");
-   }else if(kind==="religion"){
-    const panel=/اخلاق|مسئولیت|جامعه|همکاری|خانواده/.test(title)?4:(/عبادت|نماز|دعا|نیایش/.test(title)?3:(index%3===0?1:3));
-    image=I(panel,["","","","","","",""][panel]||"تصویر فرهنگی و آموزشی مرتبط با درس دین و زندگی",
-      panel===4?"همیاری اجتماعی و مسئولیت اخلاقی":panel===3?"فضای نیایش و عبادت": "معماری و میراث فرهنگی دینی");
-   }else if(kind==="ethics"){
-    const panel=/خانواده|گفت.?وگو|ارتباط/.test(title)?0:(/هیجان|احساس|خشم|آرامش/.test(title)?1:(/مالی|هزینه|اقتصاد/.test(title)?3:(index%2===0?4:5)));
-    image=F(panel,"تصویر رنگی مهارت زندگی دربارهٔ "+title,
-      panel===0?"گفت‌وگوی خانوادگی و شنیدن فعال":panel===1?"شناخت و مدیریت هیجان‌ها":panel===3?"برنامه‌ریزی مالی و انتخاب مسئولانه":panel===4?"حل اختلاف با احترام و گفت‌وگو":"برنامه‌ریزی هدفمند و تصمیم‌گیری");
-   }else if(kind==="history"){
-    const panel=/جامعه|مردم|فرهنگ|تمدن/.test(title)?0:(index%2===0?1:2);
-    image=X(panel,"تصویر تاریخی و میراث فرهنگی مرتبط با "+title,
-      panel===0?"میراث معماری و آثار تمدن‌ها":panel===1?"اسناد تاریخی، نسخه‌ها و پژوهش آرشیوی":"چشم‌انداز جغرافیایی و زمینهٔ تاریخی");
-   }else if(kind==="culture"){
-    const panel=/روان|ذهن|اندیشه|فکر|باور/.test(title)?5:(index%2===0?4:2);
-    image=X(panel,"تصویر جامعه و فرهنگ مرتبط با "+title,
-      panel===5?"اندیشه، روان‌شناسی و تحلیل":panel===4?"زندگی اجتماعی، فرهنگ و هویت":"جغرافیای انسانی و بستر فرهنگی");
-   }else if(kind==="minority"){
-    const panel=index%2===0?4:1;
-    image=X(panel,"تصویر فرهنگی و تاریخی بی‌طرفانه برای درس "+title,
-      panel===4?"فرهنگ، جامعه و همزیستی اجتماعی":"میراث مکتوب و منابع تاریخی");
-   }else if(kind==="sunni"){
-    const panel=/قرآن|متن|ترجمه|عربی/.test(title)?0:(index%2===0?3:4);
-    image=I(panel,panel===0?"نسخهٔ خطی و متن عربی برای مطالعه":"فضای نیایش و همیاری اجتماعی",
-      panel===0?"متن، واژگان و خواندن":"فرهنگ دینی و مسئولیت اجتماعی");
-   }
-   if(image)chapter.images=[image];
-  });
- }
- addMissing("111205","religion");
- addMissing("112205","religion");
- addMissing("111207","arabic");
- addMissing("111208","arabic");
- addMissing("112207","arabic");
- addMissing("112208","arabic");
- addMissing("111227","religion");
- addMissing("111232","religion");
- addMissing("111233","history");
- addMissing("111234","sunni");
- addMissing("111235","ethics");
- addMissing("112227","religion");
- addMissing("112232","religion");
- addMissing("112234","sunni");
- addMissing("112235","ethics");
- addMissing("111228","minority");
- addMissing("112228","minority");
- addMissing("111238","sunni");
- addMissing("112223","culture");
 
  // پیوند طبیعت، محیط‌زیست و سلامت با اطلس‌های مرتبط
  add("111237",0,[H(2,"چشم‌انداز کوهستان و ساختار زمین","ساختار زمین و پدیده‌های زمین‌شناختی")]);
@@ -458,6 +395,71 @@
  add("111268",4,[H(4,"همکاری اجتماعی در پاکیزگی محیط","زباله و مسئولیت محیط‌زیستی")]);
  add("111268",5,[BIO2(4,"گل و تنوع زیستی گیاهان","تنوع زیستی؛ گونه‌ها و زیست‌بوم")]);
  add("111268",6,[H(2,"چشم‌انداز طبیعی و مسیر گردشگری","محیط زیست و گردشگری مسئولانه")]);
+
+ // Fallback images are applied only after topic-specific mappings, so they never override a closer match.
+ // تکمیل تصویرهای کتاب‌های تفصیلی معارف، عربی، تاریخ اسلام و فرهنگ
+ // اطلس‌ها به‌صورت پنل‌های مستقل انتخاب می‌شوند؛ هر پنل فقط به موضوع نزدیک خود متصل می‌شود.
+ function I(panel,alt,caption){return item("../assets/images/secondary-islamic-culture-atlas.svg",alt,caption,panel);}
+ function F(panel,alt,caption){return item("../assets/images/secondary-family-skills-atlas.svg",alt,caption,panel);}
+ function X(panel,alt,caption){return item("../assets/images/secondary-humanities-atlas.svg",alt,caption,panel);}
+ function addMissing(code,kind){
+  const list=packs[code];
+  if(!Array.isArray(list))return;
+  list.forEach((chapter,index)=>{
+   if(!chapter||chapter.image||Array.isArray(chapter.images)&&chapter.images.length)return;
+   const title=String(chapter.title||"");
+   let image;
+   if(kind==="arabic"){
+    const panel=/متن|شعر|داستان|قرآن|ترجمه|واژگان|خواندن/.test(title)?0:(index%2===0?2:0);
+    image=I(panel,panel===0?"نسخهٔ خطی رنگی و صفحهٔ متنی برای خواندن و تحلیل زبان عربی":"کتابخانهٔ آموزشی و فضای مطالعه برای آموزش زبان عربی",
+      panel===0?"نسخهٔ خطی و خواندن متن؛ پیوند واژگان، ساختار و معنا":"فضای مطالعه و یادگیری زبان؛ خواندن، تمرین و فهم متن");
+   }else if(kind==="religion"){
+    const panel=/اخلاق|مسئولیت|جامعه|همکاری|خانواده/.test(title)?4:(/عبادت|نماز|دعا|نیایش/.test(title)?3:(index%3===0?1:3));
+    image=I(panel,["","","","","","",""][panel]||"تصویر فرهنگی و آموزشی مرتبط با درس دین و زندگی",
+      panel===4?"همیاری اجتماعی و مسئولیت اخلاقی":panel===3?"فضای نیایش و عبادت": "معماری و میراث فرهنگی دینی");
+   }else if(kind==="ethics"){
+    const panel=/خانواده|گفت.?وگو|ارتباط/.test(title)?0:(/هیجان|احساس|خشم|آرامش/.test(title)?1:(/مالی|هزینه|اقتصاد/.test(title)?3:(index%2===0?4:5)));
+    image=F(panel,"تصویر رنگی مهارت زندگی دربارهٔ "+title,
+      panel===0?"گفت‌وگوی خانوادگی و شنیدن فعال":panel===1?"شناخت و مدیریت هیجان‌ها":panel===3?"برنامه‌ریزی مالی و انتخاب مسئولانه":panel===4?"حل اختلاف با احترام و گفت‌وگو":"برنامه‌ریزی هدفمند و تصمیم‌گیری");
+   }else if(kind==="history"){
+    const panel=/جامعه|مردم|فرهنگ|تمدن/.test(title)?0:(index%2===0?1:2);
+    image=X(panel,"تصویر تاریخی و میراث فرهنگی مرتبط با "+title,
+      panel===0?"میراث معماری و آثار تمدن‌ها":panel===1?"اسناد تاریخی، نسخه‌ها و پژوهش آرشیوی":"چشم‌انداز جغرافیایی و زمینهٔ تاریخی");
+   }else if(kind==="culture"){
+    const panel=/روان|ذهن|اندیشه|فکر|باور/.test(title)?5:(index%2===0?4:2);
+    image=X(panel,"تصویر جامعه و فرهنگ مرتبط با "+title,
+      panel===5?"اندیشه، روان‌شناسی و تحلیل":panel===4?"زندگی اجتماعی، فرهنگ و هویت":"جغرافیای انسانی و بستر فرهنگی");
+   }else if(kind==="minority"){
+    const panel=index%2===0?4:1;
+    image=X(panel,"تصویر فرهنگی و تاریخی بی‌طرفانه برای درس "+title,
+      panel===4?"فرهنگ، جامعه و همزیستی اجتماعی":"میراث مکتوب و منابع تاریخی");
+   }else if(kind==="sunni"){
+    const panel=/قرآن|متن|ترجمه|عربی/.test(title)?0:(index%2===0?3:4);
+    image=I(panel,panel===0?"نسخهٔ خطی و متن عربی برای مطالعه":"فضای نیایش و همیاری اجتماعی",
+      panel===0?"متن، واژگان و خواندن":"فرهنگ دینی و مسئولیت اجتماعی");
+   }
+   if(image)chapter.images=[image];
+  });
+ }
+ addMissing("111205","religion");
+ addMissing("112205","religion");
+ addMissing("111207","arabic");
+ addMissing("111208","arabic");
+ addMissing("112207","arabic");
+ addMissing("112208","arabic");
+ addMissing("111227","religion");
+ addMissing("111232","religion");
+ addMissing("111233","history");
+ addMissing("111234","sunni");
+ addMissing("111235","ethics");
+ addMissing("112227","religion");
+ addMissing("112232","religion");
+ addMissing("112234","sunni");
+ addMissing("112235","ethics");
+ addMissing("111228","minority");
+ addMissing("112228","minority");
+ addMissing("111238","sunni");
+ addMissing("112223","culture");
 
  window.DanaFarazGeneratedLessonIllustrations={
   atlases:[atlasBio,atlasAnatomy,atlasChem,atlasPhysics],
