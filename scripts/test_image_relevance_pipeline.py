@@ -88,4 +88,6 @@ assert "sectionIndex%8" not in illustrations
 assert 'if(/geography|جغرافیا/.test(slug+" "+book))return null;' in illustrations
 assert "imageIndex%sectionList.length" not in renderer
 assert "if(!image)return;" in illustrations
+assert "generatedIllustration:true" in illustrations
+assert "image&&!image.generatedIllustration" in renderer
 print("Verified no arbitrary fallback routing remains.")
