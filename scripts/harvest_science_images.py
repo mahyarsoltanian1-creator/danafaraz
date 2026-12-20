@@ -26,7 +26,7 @@ CREDITS_PATH = ROOT / "learning-platform/data/lesson-image-credit-register-8-sci
 API_URL = "https://commons.wikimedia.org/w/api.php"
 USER_AGENT = "RahDanesh-LessonImageHarvester/1.1 (+https://github.com/mahyarsoltanian1-creator/welcome-demo; educational open-media integration)"
 MAX_DOWNLOAD_BYTES = 4 * 1024 * 1024
-ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif"}
+ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif", "image/svg+xml"}
 STOPWORDS = {
     "with", "from", "into", "and", "the", "for", "photo", "image",
     "diagram", "educational", "science", "model", "illustration",
@@ -191,7 +191,7 @@ def extension_for(mime: str, response_type: str, url: str) -> str:
     ext = mimetypes.guess_extension(chosen or "") or ""
     if ext == ".jpe":
         ext = ".jpg"
-    if ext not in {".jpg", ".jpeg", ".png", ".webp", ".gif"}:
+    if ext not in {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"}:
         suffix = Path(urllib.parse.urlparse(url).path).suffix.lower()
         ext = suffix if suffix in {".jpg", ".jpeg", ".png", ".webp", ".gif"} else ".jpg"
     return ext
