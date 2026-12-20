@@ -170,21 +170,24 @@ def is_blocked_topic(*values: str) -> bool:
     return any(marker in text for marker in markers)
 
 
-def science_visual_dedupe_key(image: dict) -> str:
-    """Collapse language/edit variants of the same Commons illustration."""
+def science_visual_dedupe_keys(image: dict) -> set[str]:
+    """Collapse exact files and language/edit variants of the same illustration."""
+    keys = set()
     sha1 = str(image.get("sha1") or "").strip().lower()
     if sha1:
-        return "sha1:" + sha1
+        keys.add("sha1:" + sha1)
     source = str(image.get("source") or "").strip().lower()
     if source:
-        return "source:" + source
+        keys.add("source:" + source)
     title = str(image.get("sourceTitle") or "").lower()
     title = re.sub(r"\\.(svg|png|jpe?g|webp|gif)$", "", title)
     words = re.findall(r"[a-z0-9]+", title)
     suffixes = {"de", "en", "edit", "edited", "copy", "final", "version", "rev"}
     while words and (words[-1] in suffixes or words[-1].isdigit()):
         words.pop()
-    return "title:" + " ".join(words)
+    if words:
+        keys.add("title:" + " ".join(words))
+    return keys
 
 
 def topic_matches(record: dict, must_match: list[str]) -> bool:
@@ -381,8 +384,8 @@ def main() -> int:
         valid_current = []
         for image in current:
             local_rel = image.get("localPath")
-            visual_key = science_visual_dedupe_key(image)
-            if visual_key and visual_key in used_visual_keys:
+            visual_keys = science_visual_dedupe_keys(image)
+            if visual_keys & used_visual_keys:
                 continue
             if image.get("sha1") and image.get("sha1") in used_sha1:
                 continue
@@ -394,8 +397,7 @@ def main() -> int:
             )
             if local_rel and (ROOT / local_rel).exists() and complete_record and clean_topic:
                 valid_current.append(image)
-                if visual_key:
-                    used_visual_keys.add(visual_key)
+                used_visual_keys.update(visual_keys)
                 if image.get("sha1"):
                     used_sha1.add(image["sha1"])
         if len(valid_current) >= target_count:
