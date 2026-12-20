@@ -1018,10 +1018,12 @@
         "regulation"
       ],
       "manualFiles": [
-        "Homeostasis of blood sugar feedback diagram.svg"
+        "Homeostasis of blood sugar feedback diagram.svg",
+        "Daily changes in glucose, insulin, and glucagon.png"
       ],
       "manualCaptions": {
-        "Homeostasis of blood sugar feedback diagram.svg": "تنظیم قند خون با همکاری هورمون‌ها و سازوکار بازخورد منفی."
+        "Homeostasis of blood sugar feedback diagram.svg": "تنظیم قند خون با همکاری هورمون‌ها و سازوکار بازخورد منفی.",
+        "Daily changes in glucose, insulin, and glucagon.png": "نمودار تغییرات گلوکز، انسولین و گلوکاگون؛ نمونه‌ای از تنظیم هورمونیِ قند خون."
       }
     },
     {
@@ -1102,12 +1104,14 @@
       "manualFiles": [
         "Bacterial cell culture on agar plate (Microscope conformation).jpg",
         "Petri Dish (NIH BioArt 404).png",
-        "Bioreactor vessel.jpg"
+        "Bioreactor vessel.jpg",
+        "Biotechnology.jpg"
       ],
       "manualCaptions": {
         "Bacterial cell culture on agar plate (Microscope conformation).jpg": "تصویر ظرف کشت حاوی محیط آگار؛ نمونه‌ای از محیط رشد ریزجانداران در پژوهش زیستی.",
         "Petri Dish (NIH BioArt 404).png": "ظرف کشت پتری برای نگهداری و مطالعهٔ سلول‌ها و ریزجانداران.",
-        "Bioreactor vessel.jpg": "زیست‌راکتور؛ ظرف کنترل‌شده برای رشد سلول‌ها یا ریزجانداران در زیست‌فناوری."
+        "Bioreactor vessel.jpg": "زیست‌راکتور؛ ظرف کنترل‌شده برای رشد سلول‌ها یا ریزجانداران در زیست‌فناوری.",
+        "Biotechnology.jpg": "پژوهشگر در مرکز پژوهش کشاورزی در حال توضیح فناوری کشت بافت؛ نمونه‌ای از زیست‌فناوری."
       }
     },
     {
@@ -1197,11 +1201,13 @@
       ],
       "manualFiles": [
         "Insulin biosynthesis.svg",
-        "Plant micropropagation.jpg"
+        "Plant micropropagation.jpg",
+        "Bioreactor Schema (7152180669).jpg"
       ],
       "manualCaptions": {
         "Insulin biosynthesis.svg": "طرح کلی تولید انسولین در یاخته‌ها؛ نمونه‌ای از کاربرد زیست‌فناوری پزشکی.",
-        "Plant micropropagation.jpg": "تکثیر ریزازدیادی گیاهان در محیط کشت؛ نمونه‌ای از کاربرد زیست‌فناوری کشاورزی."
+        "Plant micropropagation.jpg": "تکثیر ریزازدیادی گیاهان در محیط کشت؛ نمونه‌ای از کاربرد زیست‌فناوری کشاورزی.",
+        "Bioreactor Schema (7152180669).jpg": "طرح زیست‌راکتور برای رشد و بررسی بافت مهندسی‌شده؛ نمونه‌ای از کاربردهای پزشکی زیست‌فناوری."
       }
     },
     {
@@ -1243,11 +1249,13 @@
       ],
       "manualFiles": [
         "GMO maize test.jpg",
-        "Genetically modified maize field.jpg"
+        "Genetically modified maize field.jpg",
+        "Btcornafrica.jpg"
       ],
       "manualCaptions": {
         "GMO maize test.jpg": "نمونه‌ای از آزمون ذرت تغییر‌یافتهٔ ژنتیکی؛ تصویری برای گفت‌وگو دربارهٔ کاربردها و ملاحظات زیست‌فناوری.",
-        "Genetically modified maize field.jpg": "نمونه‌ای از کشت محصول تغییر‌یافتهٔ ژنتیکی برای گفت‌وگو دربارهٔ فایده‌ها و ملاحظات اخلاقی."
+        "Genetically modified maize field.jpg": "نمونه‌ای از کشت محصول تغییر‌یافتهٔ ژنتیکی برای گفت‌وگو دربارهٔ فایده‌ها و ملاحظات اخلاقی.",
+        "Btcornafrica.jpg": "نمونه‌ای از ذرت Bt در کشاورزی؛ تصویر برای بررسی کاربردها و ملاحظات محصولات تغییر‌یافتهٔ ژنتیکی."
       }
     },
     {
@@ -2151,10 +2159,14 @@
         "wedging"
       ],
       "manualFiles": [
-        "Mechanical weathering.png"
+        "Mechanical weathering.png",
+        "Weathering freeze thaw action iceland.jpg",
+        "BétonDégradéParGelGlaceF Lamiot.jpg"
       ],
       "manualCaptions": {
-        "Mechanical weathering.png": "هوازدگی فیزیکی و خرد شدن سنگ بر اثر یخ‌زدن آب در شکاف‌ها."
+        "Mechanical weathering.png": "هوازدگی فیزیکی و خرد شدن سنگ بر اثر یخ‌زدن آب در شکاف‌ها.",
+        "Weathering freeze thaw action iceland.jpg": "هوازدگی یخ‌زدگی در سنگ؛ آب در شکاف‌ها یخ می‌زند و به خرد شدن سنگ کمک می‌کند.",
+        "BétonDégradéParGelGlaceF Lamiot.jpg": "آسیب بتن بر اثر یخ‌زدگی و انبساط آب؛ نمونه‌ای از هوازدگی فیزیکی."
       }
     },
     {
@@ -2193,7 +2205,13 @@
         "oxidation",
         "dissolution",
         "limestone"
-      ]
+      ],
+      "manualFiles": [
+        "Kalkfjellforvitring.jpg"
+      ],
+      "manualCaptions": {
+        "Kalkfjellforvitring.jpg": "هوازدگی شیمیایی سنگ آهک در نروژ؛ نمونهٔ انحلال و تغییر شیمیایی سنگ."
+      }
     },
     {
       "chapterIndex": 12,
@@ -2240,7 +2258,7 @@
       "manualCaptions": {
         "Lichen weathering.jpg": "اثر گلسنگ بر سطح سنگ؛ نمونه‌ای از هوازدگی زیستی.",
         "Ficus roots weathering.jpg": "ریشه‌های گیاه فیکوس که در شکاف سنگ رشد کرده‌اند؛ نمونهٔ هوازدگی زیستی.",
-        "Ficus on rock.jpg": "رشد گیاه روی سنگ و اثر ریشه‌ها بر خرد شدن تدریجی آن."
+        "Ficus on rock.jpg": "رشد گیاه فیکوس روی سنگ و اثر ریشه‌ها بر شکاف‌های سنگ؛ نمونه‌ای از هوازدگی زیستی."
       }
     },
     {
@@ -2283,7 +2301,15 @@
         "rainfall",
         "temperature",
         "vegetation"
-      ]
+      ],
+      "manualFiles": [
+        "Ventifact at the northern rim of Dyngyujökull glacier.jpg",
+        "Boulder of gneiss eroded by the wind in the Qilian mountains, China.jpg"
+      ],
+      "manualCaptions": {
+        "Ventifact at the northern rim of Dyngyujökull glacier.jpg": "سنگ تراشیده‌شده بر اثر فرسایش بادی در نزدیکی یخچال؛ نمونه‌ای از نقش باد و اقلیم در تغییر سطح سنگ.",
+        "Boulder of gneiss eroded by the wind in the Qilian mountains, China.jpg": "تخته‌سنگ گنیس فرسوده‌شده بر اثر باد؛ نمونه‌ای برای بررسی نقش اقلیم در هوازدگی."
+      }
     },
     {
       "chapterIndex": 13,
@@ -2325,12 +2351,16 @@
       "manualFiles": [
         "Pinhole Camera Diagram.png",
         "Straight line propagation of light.svg",
-        "Light rays straight line experiment.jpg"
+        "Light rays straight line experiment.jpg",
+        "Laser LY-RGBW01 internals optical table shining in smoke PC301993.webp",
+        "Туман и лазер.JPG"
       ],
       "manualCaptions": {
         "Pinhole Camera Diagram.png": "ساختار دوربین سوراخ‌سوزنی و تشکیل تصویر با حرکت نور در مسیر مستقیم.",
         "Straight line propagation of light.svg": "نمایش انتشار نور در مسیر مستقیم در یک محیط شفاف و یکنواخت.",
-        "Light rays straight line experiment.jpg": "آزمایش انتشار مستقیم نور و تشکیل سایه پشت جسم کدر."
+        "Light rays straight line experiment.jpg": "آزمایش انتشار مستقیم نور و تشکیل سایه پشت جسم کدر.",
+        "Laser LY-RGBW01 internals optical table shining in smoke PC301993.webp": "پرتوهای لیزر در دود دیده می‌شوند؛ ذرات معلق مسیر نور را آشکار می‌کنند.",
+        "Туман и лазер.JPG": "پرتو لیزر در بخار آب؛ نمونه‌ای تصویری برای مشاهدهٔ مسیر انتشار نور."
       }
     },
     {
@@ -2373,7 +2403,13 @@
         "incident",
         "reflected",
         "angle"
-      ]
+      ],
+      "manualFiles": [
+        "Law of Reflection Demonstration Apparatus.jpg"
+      ],
+      "manualCaptions": {
+        "Law of Reflection Demonstration Apparatus.jpg": "ابزار نمایشی قانون بازتاب که تفاوت بازتاب از آینه‌های تخت، کاو و کوژ را نشان می‌دهد."
+      }
     },
     {
       "chapterIndex": 13,
