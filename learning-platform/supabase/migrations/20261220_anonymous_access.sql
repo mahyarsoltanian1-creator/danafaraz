@@ -136,3 +136,155 @@ create policy "events_insert_own" on public.activity_events
     auth.uid() = user_id
     and coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
   );
+
+-- If the optional school module has already been installed, require a permanent
+-- (email-confirmed) account for every school table as well.
+do $anonymous_school_guard$
+begin
+  if to_regclass('public.schools') is not null then
+    execute 'drop policy if exists schools_select_member on public.schools';
+    execute $policy$create policy schools_select_member on public.schools
+      for select to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_active_school_member(id)
+      )$policy$;
+
+    execute 'drop policy if exists schools_admin_manage on public.schools';
+    execute $policy$create policy schools_admin_manage on public.schools
+      for all to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(id)
+      )
+      with check (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(id)
+      )$policy$;
+
+    execute 'drop policy if exists academic_years_select_member on public.academic_years';
+    execute $policy$create policy academic_years_select_member on public.academic_years
+      for select to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_active_school_member(school_id)
+      )$policy$;
+
+    execute 'drop policy if exists academic_years_admin_manage on public.academic_years';
+    execute $policy$create policy academic_years_admin_manage on public.academic_years
+      for all to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )
+      with check (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )$policy$;
+
+    execute 'drop policy if exists school_memberships_select_scoped on public.school_memberships';
+    execute $policy$create policy school_memberships_select_scoped on public.school_memberships
+      for select to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and (user_id = auth.uid() or public.is_school_admin(school_id))
+      )$policy$;
+
+    execute 'drop policy if exists school_memberships_admin_manage on public.school_memberships';
+    execute $policy$create policy school_memberships_admin_manage on public.school_memberships
+      for all to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )
+      with check (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )$policy$;
+
+    execute 'drop policy if exists classes_select_related on public.classes';
+    execute $policy$create policy classes_select_related on public.classes
+      for select to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.can_access_class(id)
+      )$policy$;
+
+    execute 'drop policy if exists classes_admin_manage on public.classes';
+    execute $policy$create policy classes_admin_manage on public.classes
+      for all to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )
+      with check (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )$policy$;
+
+    execute 'drop policy if exists class_enrollments_select_related on public.class_enrollments';
+    execute $policy$create policy class_enrollments_select_related on public.class_enrollments
+      for select to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.can_view_student_in_school(school_id, student_user_id)
+      )$policy$;
+
+    execute 'drop policy if exists class_enrollments_admin_manage on public.class_enrollments';
+    execute $policy$create policy class_enrollments_admin_manage on public.class_enrollments
+      for all to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )
+      with check (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )$policy$;
+
+    execute 'drop policy if exists teaching_assignments_select_related on public.teaching_assignments';
+    execute $policy$create policy teaching_assignments_select_related on public.teaching_assignments
+      for select to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and (teacher_user_id = auth.uid() or public.is_school_admin(school_id))
+      )$policy$;
+
+    execute 'drop policy if exists teaching_assignments_admin_manage on public.teaching_assignments';
+    execute $policy$create policy teaching_assignments_admin_manage on public.teaching_assignments
+      for all to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )
+      with check (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )$policy$;
+
+    execute 'drop policy if exists parent_student_links_select_related on public.parent_student_links';
+    execute $policy$create policy parent_student_links_select_related on public.parent_student_links
+      for select to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and (
+          parent_user_id = auth.uid()
+          or student_user_id = auth.uid()
+          or public.is_school_admin(school_id)
+        )
+      )$policy$;
+
+    execute 'drop policy if exists parent_student_links_admin_manage on public.parent_student_links';
+    execute $policy$create policy parent_student_links_admin_manage on public.parent_student_links
+      for all to authenticated
+      using (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )
+      with check (
+        coalesce((auth.jwt() ->> 'is_anonymous')::boolean, false) = false
+        and public.is_school_admin(school_id)
+      )$policy$;
+  end if;
+end
+$anonymous_school_guard$;
