@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import re
 import runpy
+import sys
 import time
 from pathlib import Path
 from typing import Any
@@ -189,7 +190,135 @@ def main() -> int:
     skipped = []
     topic_count = 0
 
-    for code, outline in outlines.items():
+    extracted_path = Path(sys.argv[1]) if len(sys.argv) > 1 else None
+    if extracted_path and extracted_path.exists():
+        extracted = json.loads(extracted_path.read_text(encoding="utf-8"))
+        target_rows = list(extracted.get("topics") or [])
+        print(
+            "Using extracted lesson-section topics:",
+            len(target_rows),
+            "| detailed sections:",
+            sum(1 for row in target_rows if row.get("source") == "lesson-section"),
+            "| outline-only topics:",
+            sum(1 for row in target_rows if row.get("source") == "official-outline"),
+            flush=True,
+        )
+    else:
+        target_rows = []
+        for code, outline in outlines.items():
+            book = books_by_code.get(str(code), {})
+            title = str(book.get("title") or outline.get("name") or code)
+            if "geography" in str(book.get("slug") or "").lower() or "جغرافیا" in title:
+                continue
+            for chapter_index, chapter in enumerate(outline.get("chapters") or []):
+                for section_index, topic_value in enumerate(chapter.get("topics") or []):
+                    target_rows.append({
+                        "code": str(code),
+                        "grade": str(book.get("grade") or ""),
+                        "bookTitle": title,
+                        "slug": str(book.get("slug") or ""),
+                        "chapterIndex": chapter_index,
+                        "sectionIndex": section_index,
+                        "chapterTitle": str(chapter.get("title") or ""),
+                        "sectionTitle": clean_html(topic_value),
+                        "source": "official-outline",
+                    })
+
+    for row in target_rows:
+        code = str(row.get("code") or "")
+        chapter_index = int(row.get("chapterIndex", 0))
+        section_index = int(row.get("sectionIndex", 0))
+        topic = clean_html(row.get("sectionTitle") or "")
+        book = books_by_code.get(code, {})
+        title = str(row.get("bookTitle") or book.get("title") or code)
+        slug = str(row.get("slug") or book.get("slug") or "").lower()
+        # Geography uses its own region-aware harvester, not the broad fallback below.
+        if code in {"110218", "111218", "112218"} or "geography" in slug or "جغرافیا" in title:
+            continue
+        if len(topic) < 3:
+            continue
+        hint_book = {**book, "slug": slug, "title": title}
+        hint = subject_hint(hint_book)
+        hint_terms = tokens(hint)
+        chapter_title = str(row.get("chapterTitle") or "")
+        topic_count += 1
+        targeted += 1
+        english = translate_title(topic, "fa|en")
+        if not english:
+            skipped.append(f"No English topic translation: {code}/{chapter_index}/{section_index} {topic}")
+            continue
+        translated += 1
+        topic_terms = tokens(english) - GENERIC_TOPIC_WORDS
+        if not topic_terms:
+            skipped.append(f"No specific search terms: {code}/{chapter_index}/{section_index} {topic}")
+            continue
+        query = f"{english} {hint}"
+        print(f"Search {code} | {topic} | {query}", flush=True)
+        try:
+            candidates = commons_candidates(query, topic_terms)
+        except Exception as exc:
+            skipped.append(f"Commons search failed: {code}/{chapter_index}/{section_index} {topic}: {exc}")
+            continue
+        chosen = next(
+            (
+                candidate for candidate in candidates
+                if candidate_matches(candidate, topic_terms, hint_terms)
+                and (candidate.get("sha1") or candidate.get("source")) not in used_sha1
+                and min(int(candidate.get("width", 0)), int(candidate.get("height", 0))) >= 420
+            ),
+            None,
+        )
+        if not chosen:
+            rejected += len(candidates)
+            skipped.append(f"No verified relevant open image: {code}/{chapter_index}/{section_index} {topic}")
+            continue
+
+        filename = f"{code}_ch{chapter_index+1:02d}_s{section_index+1:02d}.webp"
+        destination = IMAGE_DIR / filename
+        try:
+            if not download_as_webp(chosen["image_url"], destination):
+                skipped.append(f"Image conversion failed: {chosen['title']}")
+                continue
+        except Exception as exc:
+            skipped.append(f"Download failed: {chosen['title']} / {exc}")
+            continue
+
+        sha1 = chosen.get("sha1") or chosen["source"]
+        used_sha1.add(sha1)
+        relative_path = destination.relative_to(ROOT).as_posix()
+        record = {
+            "src": "../assets/images/lesson-library/secondary-curriculum/" + filename,
+            "localPath": relative_path,
+            "alt": f"تصویر مرتبط با «{topic}» در کتاب «{title}»",
+            "caption": f"تصویر آموزشی مرتبط با زیرموضوع «{topic}».",
+            "sourceTitle": chosen["title"],
+            "sourceDescription": str(chosen.get("description") or "")[:900],
+            "credit": chosen.get("artist") or "مشارکت‌کنندهٔ ویکی‌مدیا",
+            "license": chosen.get("license") or "",
+            "licenseUrl": chosen.get("license_url") or "",
+            "source": chosen["source"],
+            "sha1": sha1,
+            "sectionTitle": topic,
+            "labelsFa": [{"en": chosen["title"][:140], "fa": topic[:180]}],
+        }
+        if row.get("source") == "lesson-section":
+            record["sectionIndex"] = section_index
+        pack.setdefault(code, {}).setdefault(chapter_index, []).append(record)
+        credit_rows.append(
+            "| {} | {} | {} | {} | {} | {} | [منبع]({}) |".format(
+                safe_cell(str(row.get("grade") or book.get("grade") or "")),
+                safe_cell(title),
+                safe_cell(chapter_title),
+                safe_cell(topic),
+                safe_cell(str(record["credit"])),
+                safe_cell(str(record["license"])),
+                record["source"],
+            )
+        )
+        downloaded += 1
+        print(f"  Added: {chosen['title']} [{record['license']}]", flush=True)
+        time.sleep(0.10)
+
         book = books_by_code.get(str(code), {})
         title = str(book.get("title") or outline.get("name") or code)
         slug = str(book.get("slug") or "").lower()
