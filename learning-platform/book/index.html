@@ -933,7 +933,8 @@ const objectives=makeLearningPanel("هدف‌های یادگیری",extra.object
 const prereq=makeLearningPanel("پیش‌نیازهای این فصل",extra.prerequisites,"");
 if(prereq)detail.append(prereq);
 if(chapter.diagram){const visual=makeDiagram(chapter.diagram);if(visual)detail.append(visual);}
-const isAtlasFallbackImage=image=>!!image&&(image.generatedIllustration===true||/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||"")));\nconst imageItems=[];if(extra.image&&!isAtlasFallbackImage(extra.image))imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images.filter(image=>image&&!isAtlasFallbackImage(image)));
+const isAtlasFallbackImage=image=>!!image&&(image.generatedIllustration===true||/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||"")));
+const imageItems=[];if(extra.image&&!isAtlasFallbackImage(extra.image))imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images.filter(image=>image&&!isAtlasFallbackImage(image)));
 const imageAssignments=new Map();
 const sectionList=Array.isArray(chapter.sections)?chapter.sections:[];
 const imageWords=value=>String(value||"").toLowerCase().replace(/[^\u0600-\u06FFa-z0-9]+/gi," ").split(/\s+/).filter(word=>word.length>2);
