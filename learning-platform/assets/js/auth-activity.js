@@ -1102,6 +1102,7 @@
     safeWrite(upgradePendingKey(user.id), true);
     safeWrite("email-updates-consent:" + user.id, updatesOptIn);
     message(status, "پیوند تأیید برایت فرستاده شد. آن را در همین مرورگر باز کن؛ با این کار حساب موقت و سوابق فعلی‌ات حفظ می‌شود. دریافت خبرهای آموزشی فقط در صورت انتخاب گزینهٔ اختیاری فعال خواهد شد.", false);
+    refreshPendingUpgradeSession();
   }
 
   async function submitUpgradePassword(event) {
