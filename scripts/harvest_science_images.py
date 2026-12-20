@@ -234,6 +234,66 @@ def commons_candidates(query: str, must_match: list[str] | None = None) -> list[
     return found
 
 
+def commons_file_candidate(file_title: str) -> dict | None:
+    """Resolve one curated Commons filename and accept it only with an open license."""
+    params = {
+        "action": "query",
+        "format": "json",
+        "titles": "File:" + file_title,
+        "prop": "imageinfo",
+        "iiprop": "url|extmetadata|size|mime|sha1",
+        "iiextmetadatafilter": "Artist|Credit|ImageDescription|LicenseShortName|LicenseUrl",
+        "iiurlwidth": "900",
+        "maxlag": "5",
+    }
+    url = API_URL + "?" + urllib.parse.urlencode(params)
+    payload = request_json(url)
+    pages = payload.get("query", {}).get("pages", {})
+    for page in pages.values():
+        if "missing" in page:
+            return None
+        infos = page.get("imageinfo") or []
+        if not infos:
+            return None
+        info = infos[0]
+        mime = str(info.get("mime", "")).lower()
+        if mime not in ALLOWED_MIME and mime != "image/svg+xml":
+            return None
+        width = int(info.get("width", 0) or 0)
+        height = int(info.get("height", 0) or 0)
+        if min(width, height) < 280:
+            return None
+        meta = info.get("extmetadata") or {}
+        allowed, license_name, license_url = license_allowed(meta)
+        if not allowed:
+            return None
+        description = clean_html(meta.get("ImageDescription"))
+        title = str(page.get("title", "")).replace("File:", "", 1)
+        artist = clean_html(meta.get("Artist")) or clean_html(meta.get("Credit")) or ""
+        if is_ai_generated(title, description, artist) or is_blocked_topic(title, description):
+            return None
+        image_url = info.get("thumburl") or info.get("url")
+        source_page = info.get("descriptionurl")
+        if not image_url or not source_page:
+            return None
+        return {
+            "title": title,
+            "description": description,
+            "mime": mime,
+            "width": width,
+            "height": height,
+            "sha1": info.get("sha1", ""),
+            "imageUrl": image_url,
+            "source": source_page,
+            "license": license_name,
+            "licenseUrl": license_url,
+            "credit": artist or "Wikimedia Commons contributor",
+            "score": 10000,
+            "curated": True,
+        }
+    return None
+
+
 def extension_for(mime: str, response_type: str, url: str) -> str:
     chosen = response_type if response_type in ALLOWED_MIME else mime
     ext = mimetypes.guess_extension(chosen or "") or ""
@@ -308,14 +368,25 @@ def main() -> int:
 
         selected = list(valid_current)
         candidates: list[dict] = []
+        for exact_file in entry.get("manualFiles", []):
+            try:
+                manual_candidate = commons_file_candidate(exact_file)
+                if manual_candidate:
+                    candidates.append(manual_candidate)
+                else:
+                    warnings.append(f"Curated Commons file unavailable or not openly licensed: {exact_file}")
+            except Exception as exc:
+                warnings.append(f"Curated file {exact_file}: {exc}")
+            time.sleep(0.15)
+
         query_variants = entry.get("queries") or [entry["query"]]
         for query in query_variants:
+            if len(candidates) >= (target_count - len(selected)) * 3:
+                break
             try:
                 candidates.extend(commons_candidates(query, must_match))
             except Exception as exc:
                 warnings.append(f"{chapter['title']} / {section['title']}: {exc}")
-            if len(candidates) >= (target_count - len(selected)) * 3:
-                break
             time.sleep(0.25)
         candidates.sort(key=lambda item: (item["score"], min(item["width"], item["height"])), reverse=True)
 
@@ -360,8 +431,11 @@ def main() -> int:
                 "localPath": local_path,
                 "alt": f"تصویر علمی مرتبط با «{section['title']}» از فصل «{chapter['title']}»",
                 "caption": (
-                    f"نمای علمی مرتبط با «{section['title']}»؛ "
-                    f"جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده."
+                    (entry.get("manualCaptions") or {}).get(candidate["title"])
+                    or (
+                        f"نمای علمی مرتبط با «{section['title']}»؛ "
+                        f"جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده."
+                    )
                 ),
                 "sourceTitle": candidate["title"],
                 "sourceDescription": candidate["description"][:700],
