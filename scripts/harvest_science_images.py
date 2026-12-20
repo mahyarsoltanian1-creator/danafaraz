@@ -1,0 +1,356 @@
+#!/usr/bin/env python3
+"""Download openly licensed, topic-matched Commons images for grade 8 science lessons.
+
+The script is run by GitHub Actions, where outbound downloads are available. It
+adds local image files and source/license metadata to each matching lesson section.
+"""
+from __future__ import annotations
+
+import html
+import json
+import mimetypes
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+PLAN_PATH = ROOT / "learning-platform/data/lesson-image-plan-8-science.json"
+COURSE_PATH = ROOT / "learning-platform/data/course-content.js"
+IMAGE_DIR = ROOT / "learning-platform/assets/images/lesson-library/8-science"
+CREDITS_PATH = ROOT / "learning-platform/data/lesson-image-credit-register-8-science.md"
+API_URL = "https://commons.wikimedia.org/w/api.php"
+USER_AGENT = "RahDanesh-LessonImageHarvester/1.0 (educational open-media integration)"
+MAX_DOWNLOAD_BYTES = 7 * 1024 * 1024
+ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif"}
+STOPWORDS = {
+    "with", "from", "into", "and", "the", "for", "photo", "image",
+    "diagram", "educational", "science", "model", "illustration",
+    "human", "system", "sample", "samples", "experiment", "laboratory",
+}
+
+
+def clean_html(value: Any) -> str:
+    if isinstance(value, dict):
+        value = value.get("value", "")
+    text = html.unescape(str(value or ""))
+    text = re.sub(r"<br\s*/?>", " ", text, flags=re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"\{\{[^}]+\}\}", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def load_course() -> tuple[dict, str, str]:
+    text = COURSE_PATH.read_text(encoding="utf-8")
+    marker = "window.DanaFarazCourseContent"
+    start = text.find(marker)
+    if start < 0:
+        raise RuntimeError("Could not find DanaFarazCourseContent assignment")
+    eq = text.find("=", start)
+    end = text.rfind(";")
+    if eq < 0 or end < eq:
+        raise RuntimeError("Course-content JS wrapper is malformed")
+    data = json.loads(text[eq + 1:end].strip())
+    return data, text[:eq + 1], text[end:]
+
+
+def request_json(url: str, attempts: int = 5) -> dict:
+    for attempt in range(attempts):
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+            if attempt + 1 >= attempts:
+                raise
+            delay = min(2 ** attempt, 12)
+            print(f"Retrying Commons request in {delay}s: {exc}", flush=True)
+            time.sleep(delay)
+    raise RuntimeError("Commons API request failed")
+
+
+def request_bytes(url: str, attempts: int = 4) -> tuple[bytes, str]:
+    for attempt in range(attempts):
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": USER_AGENT,
+                "Accept": "image/avif,image/webp,image/png,image/jpeg,*/*;q=0.8",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=40) as response:
+                content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
+                data = response.read(MAX_DOWNLOAD_BYTES + 1)
+                if len(data) > MAX_DOWNLOAD_BYTES:
+                    raise ValueError("Image thumbnail exceeds size limit")
+                return data, content_type
+        except (urllib.error.URLError, TimeoutError, ValueError) as exc:
+            if attempt + 1 >= attempts:
+                raise
+            time.sleep(min(2 ** attempt, 8))
+    raise RuntimeError("Image download failed")
+
+
+def license_allowed(meta: dict) -> tuple[bool, str, str]:
+    short = clean_html(meta.get("LicenseShortName"))
+    usage = clean_html(meta.get("UsageTerms"))
+    license_name = short or usage
+    normalized = license_name.lower()
+    allowed = (
+        normalized.startswith("cc by ")
+        or normalized.startswith("cc by-sa ")
+        or normalized.startswith("cc0")
+        or "public domain" in normalized
+        or "public domain mark" in normalized
+    )
+    license_url = clean_html(meta.get("LicenseUrl"))
+    return allowed, license_name, license_url
+
+
+def tokenize(value: str) -> set[str]:
+    return {
+        token for token in re.findall(r"[a-z0-9]+", value.lower())
+        if len(token) > 2 and token not in STOPWORDS
+    }
+
+
+def commons_candidates(query: str) -> list[dict]:
+    params = {
+        "action": "query",
+        "format": "json",
+        "generator": "search",
+        "gsrnamespace": "6",
+        "gsrlimit": "35",
+        "gsrsearch": query,
+        "prop": "imageinfo",
+        "iiprop": "url|extmetadata|size|mime|sha1",
+        "iiurlwidth": "1000",
+    }
+    url = API_URL + "?" + urllib.parse.urlencode(params)
+    payload = request_json(url)
+    pages = payload.get("query", {}).get("pages", {})
+    query_tokens = tokenize(query)
+    found = []
+    for page in pages.values():
+        infos = page.get("imageinfo") or []
+        if not infos:
+            continue
+        info = infos[0]
+        mime = str(info.get("mime", "")).lower()
+        if mime not in ALLOWED_MIME and mime != "image/svg+xml":
+            continue
+        width = int(info.get("width", 0) or 0)
+        height = int(info.get("height", 0) or 0)
+        if min(width, height) < 280:
+            continue
+        meta = info.get("extmetadata") or {}
+        allowed, license_name, license_url = license_allowed(meta)
+        if not allowed:
+            continue
+        description = clean_html(meta.get("ImageDescription"))
+        title = str(page.get("title", "")).replace("File:", "", 1)
+        corpus = tokenize(title + " " + description)
+        score = len(query_tokens.intersection(corpus))
+        if score < 1:
+            continue
+        image_url = info.get("thumburl") or info.get("url")
+        source_page = info.get("descriptionurl")
+        if not image_url or not source_page:
+            continue
+        found.append({
+            "title": title,
+            "description": description,
+            "mime": mime,
+            "width": width,
+            "height": height,
+            "sha1": info.get("sha1", ""),
+            "imageUrl": image_url,
+            "source": source_page,
+            "license": license_name,
+            "licenseUrl": license_url,
+            "credit": (
+                clean_html(meta.get("Artist"))
+                or clean_html(meta.get("Credit"))
+                or "Wikimedia Commons contributor"
+            ),
+            "score": score,
+        })
+    found.sort(key=lambda item: (item["score"], min(item["width"], item["height"])), reverse=True)
+    return found
+
+
+def extension_for(mime: str, response_type: str, url: str) -> str:
+    chosen = response_type if response_type in ALLOWED_MIME else mime
+    ext = mimetypes.guess_extension(chosen or "") or ""
+    if ext == ".jpe":
+        ext = ".jpg"
+    if ext not in {".jpg", ".jpeg", ".png", ".webp", ".gif"}:
+        suffix = Path(urllib.parse.urlparse(url).path).suffix.lower()
+        ext = suffix if suffix in {".jpg", ".jpeg", ".png", ".webp", ".gif"} else ".jpg"
+    return ext
+
+
+def split_sentences(text: str) -> list[str]:
+    parts = re.split(r"(?<=[.!؟?])\s+", text.strip())
+    return [part.strip() for part in parts if part.strip()]
+
+
+def main() -> int:
+    if not PLAN_PATH.exists():
+        raise FileNotFoundError(PLAN_PATH)
+    plan = json.loads(PLAN_PATH.read_text(encoding="utf-8"))
+    data, prefix, suffix = load_course()
+    course = data.get(plan["courseId"])
+    if not course:
+        raise RuntimeError("Course not found: " + plan["courseId"])
+
+    IMAGE_DIR.mkdir(parents=True, exist_ok=True)
+    used_sha1: set[str] = set()
+    total_added = 0
+    total_reused = 0
+    warnings: list[str] = []
+    credit_rows: list[str] = [
+        "# دفتر منابع و مجوز تصاویر علوم هشتم",
+        "",
+        "تصاویر از Wikimedia Commons دریافت شده‌اند. برای هر فایل، پدیدآورنده، صفحهٔ منبع و نوع مجوز ثبت شده است.",
+        "",
+        "| فصل / زیرعنوان | فایل محلی | پدیدآورنده | مجوز | منبع |",
+        "|---|---|---|---|---|",
+    ]
+
+    for entry in plan["entries"]:
+        ci = int(entry["chapterIndex"])
+        si = int(entry["sectionIndex"])
+        chapter = course["chapters"][ci]
+        section = chapter["sections"][si]
+        target_count = int(entry["count"])
+        current = section.get("visuals") or []
+        valid_current = []
+        for image in current:
+            local_rel = image.get("localPath")
+            if local_rel and (ROOT / local_rel).exists():
+                valid_current.append(image)
+                if image.get("sha1"):
+                    used_sha1.add(image["sha1"])
+        if len(valid_current) >= target_count:
+            section["visuals"] = valid_current[:target_count]
+            for image in section["visuals"]:
+                credit_rows.append(
+                    "| {} / {} | {} | {} | {} | [منبع]({}) |".format(
+                        chapter["title"], section["title"], image.get("localPath", ""),
+                        image.get("credit", ""), image.get("license", ""), image.get("source", "")
+                    )
+                )
+            total_reused += len(section["visuals"])
+            continue
+
+        selected = list(valid_current)
+        candidates: list[dict] = []
+        query_variants = [
+            entry["query"],
+            entry["query"] + " photograph",
+            entry["query"] + " educational figure",
+        ]
+        for query in query_variants:
+            try:
+                candidates.extend(commons_candidates(query))
+            except Exception as exc:
+                warnings.append(f"{chapter['title']} / {section['title']}: {exc}")
+            if len(candidates) >= (target_count - len(selected)) * 4:
+                break
+            time.sleep(0.25)
+
+        seen_for_entry: set[str] = set()
+        for candidate in candidates:
+            if len(selected) >= target_count:
+                break
+            sha1 = candidate.get("sha1") or candidate["source"]
+            if sha1 in used_sha1 or sha1 in seen_for_entry:
+                continue
+            seen_for_entry.add(sha1)
+            file_no = len(selected) + 1
+            base_name = f"ch{ci + 1:02d}-s{si + 1:02d}-{file_no:02d}"
+            try:
+                binary, response_type = request_bytes(candidate["imageUrl"])
+            except Exception as exc:
+                warnings.append(f"Download failed {candidate['title']}: {exc}")
+                continue
+            if len(binary) < 4000:
+                warnings.append(f"Skipped very small image: {candidate['title']}")
+                continue
+            ext = extension_for(candidate["mime"], response_type, candidate["imageUrl"])
+            filename = base_name + ext
+            destination = IMAGE_DIR / filename
+            destination.write_bytes(binary)
+            local_path = destination.relative_to(ROOT).as_posix()
+            relative_src = "../assets/images/lesson-library/8-science/" + filename
+            labels = entry.get("labelsFa") or []
+            image_record = {
+                "src": relative_src,
+                "localPath": local_path,
+                "alt": f"{section['title']} — {candidate['title']}",
+                "caption": (
+                    f"نمای تصویری مرتبط با «{section['title']}»؛ "
+                    f"جزئیات آن را با توضیح همین بخش مقایسه کن."
+                ),
+                "sourceTitle": candidate["title"],
+                "sourceDescription": candidate["description"][:700],
+                "credit": candidate["credit"],
+                "license": candidate["license"],
+                "licenseUrl": candidate["licenseUrl"],
+                "source": candidate["source"],
+                "labelsFa": labels,
+                "sha1": candidate["sha1"],
+                "afterSentence": [0, 1, 2][file_no - 1] if target_count == 3 else ([0, 2][file_no - 1]),
+            }
+            selected.append(image_record)
+            used_sha1.add(sha1)
+            total_added += 1
+            credit_rows.append(
+                "| {} / {} | {} | {} | {} | [منبع]({}) |".format(
+                    chapter["title"], section["title"], local_path,
+                    candidate["credit"], candidate["license"], candidate["source"]
+                )
+            )
+            time.sleep(0.15)
+
+        section["visuals"] = selected
+        if len(selected) < target_count:
+            warnings.append(
+                f"Only {len(selected)}/{target_count} images for "
+                f"{chapter['title']} / {section['title']}"
+            )
+
+    serialized = json.dumps(data, ensure_ascii=False, indent=2)
+    COURSE_PATH.write_text(prefix + "\n" + serialized + suffix, encoding="utf-8")
+    CREDITS_PATH.write_text("\n".join(credit_rows) + "\n", encoding="utf-8")
+
+    per_chapter = []
+    for chapter in course["chapters"]:
+        count = sum(len(section.get("visuals") or []) for section in chapter["sections"])
+        per_chapter.append((chapter["title"], count))
+    print("Image collection summary")
+    print(f"New image files downloaded: {total_added}")
+    print(f"Existing local image files reused: {total_reused}")
+    print(f"Inline image records across all sections: {sum(count for _, count in per_chapter)}")
+    for title, count in per_chapter:
+        print(f"- {title}: {count} inline images")
+    print(f"Image credit register: {CREDITS_PATH.relative_to(ROOT)}")
+    if warnings:
+        print("Warnings:")
+        for warning in warnings:
+            print(" - " + warning)
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as error:
+        print(f"Image harvesting failed: {error}", file=sys.stderr)
+        raise
