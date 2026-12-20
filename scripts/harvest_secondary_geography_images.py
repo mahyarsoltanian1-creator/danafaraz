@@ -63,15 +63,15 @@ TOPICS = [
     ("111218",3,3,"خلیج فارس و اتحادیهٔ اروپا","Persian Gulf map European Union countries political map",("persian gulf","iran","european union","europe","eu"),("map","gulf","strait","country","political","union"),"جایگاه خلیج فارس و اتحادیهٔ اروپا در جغرافیای سیاسی جهان."),
 
     # Grade 12 — Applied geography
-    ("112218",0,0,"شهرها و روستاها","urban rural settlements city village aerial geography photograph",("world","earth","settlement"),("urban","rural","settlement","city","village","aerial","geography"),"نمونه‌هایی از سکونتگاه‌های شهری و روستایی و تفاوت الگوی آن‌ها."),
-    ("112218",0,1,"مدیریت شهر و روستا","urban planning city master plan rural planning aerial map",("world","earth","settlement"),("urban","planning","city","rural","management","map","aerial"),"برنامه‌ریزی و مدیریت سکونتگاه‌ها؛ کاربری زمین و خدمات شهری."),
-    ("112218",0,2,"فنون و مهارت‌های جغرافیایی","GIS cartography topographic map contour lines remote sensing",("world","earth","geography"),("gis","cartography","topographic","map","contour","remote sensing","geographic"),"مهارت‌های جغرافیایی؛ خواندن نقشه، منحنی میزان و داده‌های مکانی."),
-    ("112218",1,0,"ویژگی‌ها و انواع شیوه‌های حمل‌ونقل","transport modes road rail air maritime shipping transport geography",("world","global","earth"),("transport","road","rail","air","maritime","shipping","network"),"شیوه‌های حمل‌ونقل جاده‌ای، ریلی، هوایی و دریایی."),
-    ("112218",1,1,"مدیریت حمل‌ونقل","transport planning traffic management public transit logistics map",("world","earth","city"),("transport","planning","traffic","management","public","transit","logistics","map"),"مدیریت شبکهٔ حمل‌ونقل، ترافیک و جابه‌جایی مسافر و کالا."),
-    ("112218",1,2,"فنون و مهارت‌های جغرافیایی","transport network map GIS route planning cartography",("world","earth","geography"),("transport","network","map","gis","route","cartography"),"کاربرد نقشه و سامانه‌های اطلاعات جغرافیایی در مطالعهٔ حمل‌ونقل."),
-    ("112218",2,0,"ویژگی‌ها و انواع مخاطرات طبیعی","natural hazards earthquake flood drought landslide hazard map",("world","earth","global"),("hazard","earthquake","flood","drought","landslide","volcano","map"),"مخاطرات طبیعی؛ نمونه‌هایی از زمین‌لرزه، سیل، خشکسالی و لغزش زمین."),
-    ("112218",2,1,"مدیریت مخاطرات طبیعی","disaster risk management flood risk earthquake preparedness map",("world","earth","global"),("disaster","risk","management","preparedness","flood","earthquake","map"),"مدیریت خطر و کاهش آسیب‌پذیری در برابر مخاطرات طبیعی."),
-    ("112218",2,2,"فنون و مهارت‌های جغرافیایی","hazard risk map geographic information systems remote sensing",("world","earth","geography"),("hazard","risk","map","gis","remote sensing","geographic"),"خواندن نقشه‌های خطر و به‌کارگیری داده‌های مکانی در مدیریت بحران."),
+    ("112218",0,0,"شهرها و روستاها","urban rural settlements city village aerial geography photograph",(),("urban","rural","settlement","city","village","aerial","geography"),"نمونه‌هایی از سکونتگاه‌های شهری و روستایی و تفاوت الگوی آن‌ها."),
+    ("112218",0,1,"مدیریت شهر و روستا","urban planning city master plan rural planning aerial map",(),("urban","planning","city","rural","management","map","aerial"),"برنامه‌ریزی و مدیریت سکونتگاه‌ها؛ کاربری زمین و خدمات شهری."),
+    ("112218",0,2,"فنون و مهارت‌های جغرافیایی","GIS cartography topographic map contour lines remote sensing",(),("gis","cartography","topographic","map","contour","remote sensing","geographic"),"مهارت‌های جغرافیایی؛ خواندن نقشه، منحنی میزان و داده‌های مکانی."),
+    ("112218",1,0,"ویژگی‌ها و انواع شیوه‌های حمل‌ونقل","transport modes road rail air maritime shipping transport geography",(),("transport","road","rail","air","maritime","shipping","network"),"شیوه‌های حمل‌ونقل جاده‌ای، ریلی، هوایی و دریایی."),
+    ("112218",1,1,"مدیریت حمل‌ونقل","transport planning traffic management public transit logistics map",(),("transport","planning","traffic","management","public","transit","logistics","map"),"مدیریت شبکهٔ حمل‌ونقل، ترافیک و جابه‌جایی مسافر و کالا."),
+    ("112218",1,2,"فنون و مهارت‌های جغرافیایی","transport network map GIS route planning cartography",(),("transport","network","map","gis","route","cartography"),"کاربرد نقشه و سامانه‌های اطلاعات جغرافیایی در مطالعهٔ حمل‌ونقل."),
+    ("112218",2,0,"ویژگی‌ها و انواع مخاطرات طبیعی","natural hazards earthquake flood drought landslide hazard map",(),("hazard","earthquake","flood","drought","landslide","volcano","map"),"مخاطرات طبیعی؛ نمونه‌هایی از زمین‌لرزه، سیل، خشکسالی و لغزش زمین."),
+    ("112218",2,1,"مدیریت مخاطرات طبیعی","disaster risk management flood risk earthquake preparedness map",(),("disaster","risk","management","preparedness","flood","earthquake","map"),"مدیریت خطر و کاهش آسیب‌پذیری در برابر مخاطرات طبیعی."),
+    ("112218",2,2,"فنون و مهارت‌های جغرافیایی","hazard risk map geographic information systems remote sensing",(),("hazard","risk","map","gis","remote sensing","geographic"),"خواندن نقشه‌های خطر و به‌کارگیری داده‌های مکانی در مدیریت بحران."),
 ]
 
 def assignment_object(path: Path, marker: str) -> dict:
@@ -92,7 +92,7 @@ def candidate_matches(candidate: dict, region_terms: tuple[str, ...], topic_cues
     title = str(candidate.get("title", ""))
     description = str(candidate.get("description", ""))
     corpus = norm(title + " " + description)
-    region_ok = any(norm(term) in corpus for term in region_terms)
+    region_ok = not region_terms or any(norm(term) in corpus for term in region_terms)
     cue_ok = any(norm(term) in corpus for term in topic_cues)
     if not (region_ok and cue_ok):
         return False
