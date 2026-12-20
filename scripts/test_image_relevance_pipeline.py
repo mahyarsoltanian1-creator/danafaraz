@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Regression tests for source matching and image placement."""
+from __future__ import annotations
+
+import runpy
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+harvester = runpy.run_path(
+    str(ROOT / "scripts/harvest_middle_school_images.py"),
+    run_name="middle_school_relevance_test",
+)
+geography = runpy.run_path(
+    str(ROOT / "scripts/harvest_secondary_geography_images.py"),
+    run_name="secondary_geography_relevance_test",
+)
+
+candidate_matches = geography["candidate_matches"]
+topics = geography["TOPICS"]
+science = runpy.run_path(
+    str(ROOT / "scripts/harvest_science_images.py"),
+    run_name="grade8_science_relevance_test",
+)
+blocked_science_image = science["is_blocked_topic"]
+
+checks = [
+    (
+        True,
+        {"title": "Asia physical geography relief map", "description": "Topographic map of the Himalaya and Tibetan Plateau in Asia."},
+        ("asia", "asian", "himalaya"),
+        ("map", "relief", "topographic"),
+    ),
+    (
+        False,
+        {"title": "PIIGS Mk 4 map", "description": "Map of European sovereign debt and Commonwealth Games medals."},
+        ("iran", "iranian", "persia"),
+        ("tourism", "landmark", "map"),
+    ),
+    (
+        False,
+        {"title": "Circle Line train interior", "description": "Interior of a railway train."},
+        ("asia", "asian"),
+        ("relief", "map", "landform"),
+    ),
+    (
+        True,
+        {"title": "Iran physical relief map", "description": "Topographic map showing the Alborz and Zagros mountain ranges."},
+        ("iran", "iranian", "zagros"),
+        ("relief", "mountain", "topographic"),
+    ),
+    (
+        False,
+        {"title": "European Union political map", "description": "Member countries and political borders of Europe."},
+        ("africa", "african"),
+        ("relief", "climate", "physical"),
+    ),
+]
+for expected, candidate, regions, cues in checks:
+    actual = candidate_matches(candidate, regions, cues)
+    if actual != expected:
+        raise SystemExit(f"Geography candidate check failed: expected {expected}, got {actual}: {candidate}")
+print(f"Passed {len(checks)} geography relevance cases.")
+
+# Every listed geography topic must match an existing, official heading.
+catalog = geography["assignment_object"](
+    geography["CATALOG_PATH"], "window.DanaFarazOfficialCatalog"
+)
+grade10 = geography["assignment_object"](
+    geography["GRADE10_PATH"], "window.DanaFarazOfficialOutlines"
+)
+upper = geography["assignment_object"](
+    geography["UPPER_PATH"], "window.DanaFarazUpperSecondaryOutlines"
+)
+outlines = {**grade10, **upper}
+for code, chapter_index, section_index, title_fa, *_ in topics:
+    course = outlines.get(code)
+    assert course, f"Missing outline for {code}"
+    chapter = course["chapters"][chapter_index]
+    assert chapter["topics"][section_index] == title_fa, (
+        f"Official heading changed for {code}/{chapter_index}/{section_index}: "
+        f"{chapter['topics'][section_index]} != {title_fa}"
+    )
+assert len(topics) == 33, f"Expected 33 mapped geography sections, got {len(topics)}"
+assert {t[0] for t in topics} == {"110218", "111218", "112218"}
+print(f"Verified {len(topics)} topic mappings against official outlines.")
+
+# Ensure no code path assigns an arbitrary modulo image or appends unmatched
+# chapter images at the top of a lesson.
+illustrations = (ROOT / "learning-platform/data/official-generated-illustrations.js").read_text(encoding="utf-8")
+renderer = (ROOT / "learning-platform/book/index.html").read_text(encoding="utf-8")
+assert "sectionIndex%15" not in illustrations
+assert "sectionIndex%8" not in illustrations
+assert 'if(/geography|جغرافیا/.test(slug+" "+book))return null;' in illustrations
+assert "imageIndex%sectionList.length" not in renderer
+assert "if(!image)return;" in illustrations
+assert "generatedIllustration:true" in illustrations
+assert "image&&!image.generatedIllustration" in renderer
+print("Verified no arbitrary fallback routing remains.")
+
+# Guard against known false matches and advanced/off-topic images in science.
+for bad in (
+    "Chemical and physical change after reclamation.png",
+    "EntropyFirstGraph.jpg",
+    "Laron syndrome 01.jpg",
+    "Reinterpreting Electric Current: tetrons",
+    "Circuit diagram of four-power analyzer method",
+    "Tectonic structure North American craton.svg",
+    "Improved rice cooking approach to maximise arsenic removal",
+):
+    assert blocked_science_image(bad), f"Known off-topic science image was not blocked: {bad}"
+print("Verified known misleading science images are blocked.")

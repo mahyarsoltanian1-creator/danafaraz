@@ -147,7 +147,18 @@ def is_ai_generated(*values: str) -> bool:
 
 def is_blocked_topic(*values: str) -> bool:
     text = " ".join(values).lower()
-    markers = ("semen", "pentylenetetrazol", "cocaine", "methamphetamine", "heroin", "prawn", "brabazon", "river is dying", "grazing incidence", "x-ray telescope")
+    markers = (
+        "semen", "pentylenetetrazol", "cocaine", "methamphetamine", "heroin",
+        "prawn", "brabazon", "river is dying", "grazing incidence", "x-ray telescope",
+        # Previously identified off-topic or misleading items in school lessons.
+        "chemical and physical change after reclamation",
+        "entropyfirstgraph",
+        "laron syndrome",
+        "tetrons",
+        "four-power analyzer method",
+        "tectonic structure north american craton",
+        "improved rice cooking approach to maximise arsenic removal",
+    )
     return any(marker in text for marker in markers)
 
 
