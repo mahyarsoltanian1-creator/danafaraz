@@ -56,6 +56,8 @@
 .rd-guest-box{padding-top:15px;margin-top:16px;border-top:1px solid var(--line)}
 .rd-secondary-btn{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px;background:var(--card);color:var(--ink);font:700 12px "Vazirmatn",Tahoma,sans-serif;cursor:pointer}
 .rd-user-card{padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--card);margin:16px 0}
+.rd-consent{display:flex;align-items:flex-start;gap:9px;margin:12px 0;color:var(--muted);font-size:11px;line-height:1.9;cursor:pointer}
+.rd-consent input{flex:0 0 16px;width:16px;height:16px;margin:3px 0 0;accent-color:#0284c7}
 .rd-user-card strong{display:block;margin-bottom:5px}
 .rd-notes{margin:24px 0 10px;padding:18px;border:1px solid var(--rd-brand-line);border-right:5px solid #38bdf8;border-radius:17px;background:var(--card);box-shadow:0 8px 24px rgba(2,132,199,.06)}
 .rd-notes h4{margin:0 0 5px;color:#0284c7!important;font-size:16px}
