@@ -417,6 +417,32 @@
  fillOutlineImagePacks(window.DanaFarazOfficialOutlines);
  fillOutlineImagePacks(window.DanaFarazUpperSecondaryOutlines);
 
+ function fillCatalogCourseContentImagePacks(){
+  const streams=window.DanaFarazOfficialCatalog?.streams||{};
+  const catalogCourses=window.DanaFarazCourseContent||{};
+  const processed=new Set();
+  for(const stream of Object.values(streams)){
+   for(const books of Object.values(stream.grades||{})){
+    for(const book of books||[]){
+     const code=String(book.code||"");
+     if(!code||processed.has(code))continue;
+     processed.add(code);
+     const key=String(book.grade||"")+"-"+String(book.slug||"");
+     const course=catalogCourses[key];
+     const chapters=Array.isArray(course?.chapters)?course.chapters:[];
+     if(!chapters.length)continue;
+     const existing=Array.isArray(packs[code])?packs[code]:[];
+     packs[code]=chapters.map((chapter,index)=>{
+      const current=existing[index]||{};
+      if(current.image||(Array.isArray(current.images)&&current.images.length))return current;
+      return {...current,images:[outlineImage(code,chapter,index)]};
+     });
+    }
+   }
+  }
+ }
+ fillCatalogCourseContentImagePacks();
+
  // پیوند طبیعت، محیط‌زیست و سلامت با اطلس‌های مرتبط
  add("111237",0,[H(2,"چشم‌انداز کوهستان و ساختار زمین","ساختار زمین و پدیده‌های زمین‌شناختی")]);
  add("111237",1,[C(2,"بلورهای معدنی و سطوح بلوری","کانی‌ها و ویژگی‌های فیزیکی آن‌ها")]);
