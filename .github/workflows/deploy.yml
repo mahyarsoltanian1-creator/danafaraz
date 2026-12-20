@@ -4,6 +4,12 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+    inputs:
+      harvest_images:
+        description: "Also harvest lesson-topic images before deploying"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   actions: read
@@ -13,7 +19,7 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -25,22 +31,30 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
       - name: Install image optimization dependency
+        if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: python3 -m pip install --quiet Pillow
       - name: Download and place open-licensed grade 8 science images
+        if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: python3 scripts/harvest_science_images.py
       - name: Add topic-matched images to middle-school lessons
+        if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: python3 scripts/harvest_middle_school_images.py
       - name: Download open-licensed geography images for grades 10–12
+        if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: python3 scripts/harvest_secondary_geography_images.py
       - name: Setup Node.js for curriculum topic extraction
+        if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         uses: actions/setup-node@v4
         with:
           node-version: "22"
       - name: Extract real secondary lesson section titles
+        if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: node scripts/extract_secondary_lesson_topics.js "$RUNNER_TEMP/secondary-curriculum-topics.json"
       - name: Download open-licensed images for secondary curriculum lesson topics
+        if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: python3 scripts/harvest_secondary_curriculum_images.py "$RUNNER_TEMP/secondary-curriculum-topics.json"
       - name: Save downloaded images and their source register
+        if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
