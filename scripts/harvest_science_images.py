@@ -109,6 +109,8 @@ def license_allowed(meta: dict) -> tuple[bool, str, str]:
         or "public domain mark" in normalized
     )
     license_url = clean_html(meta.get("LicenseUrl"))
+    if not license_url and "public domain" in normalized:
+        license_url = "https://creativecommons.org/publicdomain/mark/1.0/"
     return allowed, license_name, license_url
 
 
@@ -143,7 +145,26 @@ def is_ai_generated(*values: str) -> bool:
     return any(marker in text for marker in markers)
 
 
-def commons_candidates(query: str) -> list[dict]:
+def is_blocked_topic(*values: str) -> bool:
+    text = " ".join(values).lower()
+    markers = ("semen", "pentylenetetrazol", "cocaine", "methamphetamine", "heroin")
+    return any(marker in text for marker in markers)
+
+
+def topic_matches(record: dict, must_match: list[str]) -> bool:
+    if not must_match:
+        return True
+    content = " ".join([
+        str(record.get("sourceTitle", "")),
+        str(record.get("sourceDescription", "")),
+        str(record.get("alt", "")),
+    ])
+    corpus = tokenize(content)
+    required = tokenize(" ".join(must_match))
+    return bool(required.intersection(corpus))
+
+
+def commons_candidates(query: str, must_match: list[str] | None = None) -> list[dict]:
     params = {
         "action": "query",
         "format": "json",
@@ -161,6 +182,7 @@ def commons_candidates(query: str) -> list[dict]:
     payload = request_json(url)
     pages = payload.get("query", {}).get("pages", {})
     query_tokens = tokenize(query)
+    required_tokens = tokenize(" ".join(must_match or []))
     found = []
     for page in pages.values():
         infos = page.get("imageinfo") or []
@@ -181,11 +203,14 @@ def commons_candidates(query: str) -> list[dict]:
         description = clean_html(meta.get("ImageDescription"))
         title = str(page.get("title", "")).replace("File:", "", 1)
         artist = clean_html(meta.get("Artist")) or clean_html(meta.get("Credit")) or ""
-        if is_ai_generated(title, description, artist):
+        if is_ai_generated(title, description, artist) or is_blocked_topic(title, description):
             continue
         corpus = tokenize(title + " " + description)
+        if required_tokens and not required_tokens.intersection(corpus):
+            continue
         score = len(query_tokens.intersection(corpus))
-        if score < 1:
+        minimum_score = 2 if len(query_tokens) >= 2 else 1
+        if score < minimum_score:
             continue
         image_url = info.get("thumburl") or info.get("url")
         source_page = info.get("descriptionurl")
@@ -255,10 +280,17 @@ def main() -> int:
         section = chapter["sections"][si]
         target_count = int(entry["count"])
         current = section.get("visuals") or []
+        must_match = entry.get("mustMatch") or []
         valid_current = []
         for image in current:
             local_rel = image.get("localPath")
-            if local_rel and (ROOT / local_rel).exists():
+            if image.get("license") and "public domain" in str(image.get("license", "")).lower() and not image.get("licenseUrl"):
+                image["licenseUrl"] = "https://creativecommons.org/publicdomain/mark/1.0/"
+            complete_record = all(image.get(field) for field in ("source", "credit", "license", "licenseUrl"))
+            clean_topic = topic_matches(image, must_match) and not is_blocked_topic(
+                image.get("sourceTitle", ""), image.get("sourceDescription", "")
+            )
+            if local_rel and (ROOT / local_rel).exists() and complete_record and clean_topic:
                 valid_current.append(image)
                 if image.get("sha1"):
                     used_sha1.add(image["sha1"])
@@ -276,19 +308,16 @@ def main() -> int:
 
         selected = list(valid_current)
         candidates: list[dict] = []
-        query_variants = [
-            entry["query"],
-            entry["query"] + " photograph",
-            entry["query"] + " educational figure",
-        ]
+        query_variants = entry.get("queries") or [entry["query"]]
         for query in query_variants:
             try:
-                candidates.extend(commons_candidates(query))
+                candidates.extend(commons_candidates(query, must_match))
             except Exception as exc:
                 warnings.append(f"{chapter['title']} / {section['title']}: {exc}")
-            if len(candidates) >= (target_count - len(selected)) * 2:
+            if len(candidates) >= (target_count - len(selected)) * 3:
                 break
             time.sleep(0.25)
+        candidates.sort(key=lambda item: (item["score"], min(item["width"], item["height"])), reverse=True)
 
         seen_for_entry: set[str] = set()
         authors_for_entry = {
@@ -329,10 +358,10 @@ def main() -> int:
             image_record = {
                 "src": relative_src,
                 "localPath": local_path,
-                "alt": f"{section['title']} — {candidate['title']}",
+                "alt": f"تصویر علمی مرتبط با «{section['title']}» از فصل «{chapter['title']}»",
                 "caption": (
-                    f"نمای تصویری مرتبط با «{section['title']}»؛ "
-                    f"جزئیات آن را با توضیح همین بخش مقایسه کن."
+                    f"نمای علمی مرتبط با «{section['title']}»؛ "
+                    f"جزئیات تصویر را با توضیح همین زیرعنوان تطبیق بده."
                 ),
                 "sourceTitle": candidate["title"],
                 "sourceDescription": candidate["description"][:700],
@@ -367,6 +396,17 @@ def main() -> int:
     serialized = json.dumps(data, ensure_ascii=False, indent=2)
     COURSE_PATH.write_text(prefix + "\n" + serialized + suffix, encoding="utf-8")
     CREDITS_PATH.write_text("\n".join(credit_rows) + "\n", encoding="utf-8")
+
+    active_paths = {
+        str(image.get("localPath"))
+        for chapter in course["chapters"]
+        for section in chapter["sections"]
+        for image in (section.get("visuals") or [])
+        if image.get("localPath")
+    }
+    for old_file in IMAGE_DIR.iterdir():
+        if old_file.is_file() and old_file.relative_to(ROOT).as_posix() not in active_paths:
+            old_file.unlink()
 
     per_chapter = []
     for chapter in course["chapters"]:
