@@ -906,7 +906,19 @@ function renderDetail(chapter,index){
 detail.innerHTML="";
 const codeEnhancement=officialCode?(window.DanaFarazOfficialCodeEnhancements||{})[officialCode]?.[index]:null;
 const regularEnhancement=(window.DanaFarazEnhancements||{})[key]?.[index]||{};
-const extra=codeEnhancement?{...regularEnhancement,...codeEnhancement}:regularEnhancement;
+const mergedSectionCount=Math.max(
+ Array.isArray(regularEnhancement.sections)?regularEnhancement.sections.length:0,
+ Array.isArray(codeEnhancement?.sections)?codeEnhancement.sections.length:0
+);
+const mergedSections=mergedSectionCount?Array.from({length:mergedSectionCount},(_,sectionIndex)=>({
+ ...(regularEnhancement.sections?.[sectionIndex]||{}),
+ ...(codeEnhancement?.sections?.[sectionIndex]||{})
+})):undefined;
+const extra=codeEnhancement?{
+ ...regularEnhancement,
+ ...codeEnhancement,
+ ...(mergedSections?{sections:mergedSections}:{})
+}:regularEnhancement;
 const kind=document.createElement("div");kind.className="unit-kind";
 kind.textContent=getUnitHeading(chapter,index);
 const h=document.createElement("h3");h.textContent=stripUnitPrefix(chapter.title);
