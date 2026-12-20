@@ -8,7 +8,7 @@
  const credit="تصویرسازی اختصاصی دانافراز";
  const license="تصویرسازی برداری اختصاصی آموزشی";
  function item(src,alt,caption,panel){
-  const value={src,alt,caption,credit,license};
+  const value={src,alt,caption,credit,license,generatedIllustration:true};
   if(Number.isInteger(panel))value.panel=panel;
   return value;
  }
@@ -522,6 +522,7 @@
    caption:caption+"؛ مرتبط با «"+String(section?.title||chapter?.title||"")+"».",
    credit:"تصویرسازی آموزشی اختصاصی مسیر دانش",
    license:"تصویرسازی برداری اختصاصی آموزشی",
+   generatedIllustration:true,
    afterSentence:0
   });
   const has=(pattern)=>pattern.test(title);
