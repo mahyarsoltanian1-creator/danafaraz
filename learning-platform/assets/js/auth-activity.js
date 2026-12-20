@@ -837,10 +837,10 @@
         '<button class="rd-close" type="button" aria-label="بستن">×</button>' +
         '<div class="rd-dialog-top"><img class="rd-dialog-logo" src="' + logoUrl + '" alt=""><div><h2 id="rdModalTitle">حساب دانافراز</h2><p>پیشرفت و یادداشت‌هایت را نگه دار.</p></div></div>' +
         '<div class="rd-tabs"><button id="rdTabSignIn" type="button" class="active">ورود</button><button id="rdTabSignUp" type="button">ثبت‌نام</button></div>' +
-        '<form id="rdAuthForm">' +
+        '<form id="rdAuthForm" novalidate>' +
           '<label class="rd-field" id="rdNameWrap" hidden>نام و نام خانوادگی<input id="rdDisplayName" autocomplete="name" maxlength="80" placeholder="مثلاً احمد آبکیان"></label>' +
-          '<label class="rd-field">ایمیل (اختیاری)<input id="rdEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>' +
-          '<label class="rd-field">گذرواژه<input id="rdPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="حداقل ۸ نویسه"></label>' +
+          '<label class="rd-field">ایمیل (اختیاری)<input id="rdEmail" type="email" autocomplete="email" placeholder="name@example.com"></label>' +
+          '<label class="rd-field">گذرواژه<input id="rdPassword" type="password" minlength="8" autocomplete="current-password" placeholder="حداقل ۸ نویسه"></label>' +
           '<label class="rd-consent" id="rdSignupUpdatesWrap" hidden><input id="rdSignupUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های دانافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
           '<div id="rdAuthMessage" class="rd-auth-message" role="status"></div>' +
           '<button id="rdAuthSubmit" class="rd-primary-btn" type="submit" style="width:100%">ورود به حساب</button>' +
@@ -1178,6 +1178,26 @@
       await startLimitedSession(anonymousDisplayName);
       anonymousSubmit.disabled = false;
       anonymousSubmit.textContent = "ساخت حساب کاربری";
+      return;
+    }
+    if (!email) {
+      message(status, "برای ورود به حساب قبلی، ایمیل را وارد کن؛ برای ثبت‌نام می‌توانی ایمیل را خالی بگذاری.", true);
+      document.getElementById("rdEmail").focus();
+      return;
+    }
+    if (!document.getElementById("rdEmail").checkValidity()) {
+      message(status, "نشانی ایمیل واردشده معتبر نیست.", true);
+      document.getElementById("rdEmail").focus();
+      return;
+    }
+    if (!password) {
+      message(status, "گذرواژه را وارد کن.", true);
+      document.getElementById("rdPassword").focus();
+      return;
+    }
+    if (password.length < 8) {
+      message(status, "گذرواژه باید دست‌کم ۸ نویسه داشته باشد.", true);
+      document.getElementById("rdPassword").focus();
       return;
     }
     if (!supabaseClient) {
