@@ -171,7 +171,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <div class="note" id="sourceNote">درس‌نامه‌ها بر اساس منابع آموزشی و PDF رسمی کتاب تکمیل می‌شوند. متن توضیحات با بیان آموزشی مستقل نوشته خواهد شد.</div>
 </section>
 </main><footer class="wrap">دانافراز <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
-<script src="../data/course-content.js?v=20261220-inline-science-images-1"></script>
+<script src="../data/course-content.js?v=20261220-middle-school-image-harvest-1"></script>
 <script src="../data/lesson-enhancements.js?v=20261219-topic-images-2"></script>
 <script src="../data/grade10-content.js?v=20261219-df1"></script>
 <script src="../data/gifted-grade10-content.js?v=20261219-df1"></script>
@@ -200,7 +200,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <script src="../data/official-lesson-refinement.js?v=20261219-4"></script>
 <script src="../data/official-grade10-minority-provisional.js?v=20261219-3"></script>
 <script src="../data/official-pack-coverage.js?v=20261219-3"></script>
-<script src="../data/official-generated-illustrations.js?v=20261219-5"></script>
+<script src="../data/official-generated-illustrations.js?v=20261220-complete-secondary-image-maps-1"></script>
 
 <script src="../data/official-answer-quality.js?v=20261219-8"></script>
 <script>
@@ -904,7 +904,7 @@ return wrap;
 
 function renderDetail(chapter,index){
 detail.innerHTML="";
-const codeEnhancement=officialCodeCourse?(window.DanaFarazOfficialCodeEnhancements||{})[officialCode]?.[index]:null;
+const codeEnhancement=officialCode?(window.DanaFarazOfficialCodeEnhancements||{})[officialCode]?.[index]:null;
 const extra=codeEnhancement || (window.DanaFarazEnhancements||{})[key]?.[index] || {};
 const kind=document.createElement("div");kind.className="unit-kind";
 kind.textContent=getUnitHeading(chapter,index);
