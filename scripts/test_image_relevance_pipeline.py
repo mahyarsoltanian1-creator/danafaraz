@@ -97,6 +97,30 @@ assert "generatedIllustration:true" in illustrations
 assert "image&&!image.generatedIllustration" in renderer
 print("Verified no arbitrary fallback routing remains.")
 
+# Test strict subject/topic matching for the broader secondary curriculum.
+secondary = runpy.run_path(
+    str(ROOT / "scripts/harvest_secondary_curriculum_images.py"),
+    run_name="secondary_curriculum_quality_test",
+)
+secondary_match = secondary["candidate_matches"]
+assert secondary_match(
+    {"title": "Neuron structure and nerve cell", "description": "Biological cell and neural anatomy."},
+    {"neuron", "structure", "nerve"},
+    {"biology", "anatomy", "cell"},
+)
+assert not secondary_match(
+    {"title": "Power chord on guitar", "description": "Music instrument chord positions."},
+    {"power", "exponent", "root"},
+    {"mathematics", "algebra", "geometry"},
+)
+assert not secondary_match(
+    {"title": "Random abstract logo", "description": "AI-generated illustration."},
+    {"molecule", "chemical", "reaction"},
+    {"chemistry", "laboratory", "molecular"},
+)
+print("Verified strict secondary subject/topic image matching.")
+
+
 # Verify the backup translator response parser and per-run translation cache.
 parse_google = harvester["parse_google_translation"]
 assert parse_google([[["Sun", "خورشید"], ["and", "و"], ["Earth", "زمین"]], None]) == "Sun and Earth"
