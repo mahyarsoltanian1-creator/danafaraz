@@ -22,7 +22,9 @@ jobs:
       - name: Install image processing dependency
         run: python -m pip install --quiet Pillow
       - name: Check Python syntax
-        run: python -m py_compile scripts/harvest_middle_school_images.py
+        run: python -m py_compile scripts/harvest_middle_school_images.py scripts/harvest_secondary_geography_images.py scripts/test_image_relevance_pipeline.py
+      - name: Test lesson image relevance and routing
+        run: python scripts/test_image_relevance_pipeline.py
       - name: Test relevance of currently stored Commons images
         run: python scripts/audit_middle_school_commons_relevance.py
       - name: Test relevant and off-topic Commons matches
