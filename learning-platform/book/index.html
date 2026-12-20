@@ -917,7 +917,24 @@ const objectives=makeLearningPanel("هدف‌های یادگیری",extra.object
 const prereq=makeLearningPanel("پیش‌نیازهای این فصل",extra.prerequisites,"");
 if(prereq)detail.append(prereq);
 if(chapter.diagram){const visual=makeDiagram(chapter.diagram);if(visual)detail.append(visual);}
-const imageItems=[];if(extra.image)imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images);imageItems.forEach(image=>{const imageBox=makeChapterImage(image);if(imageBox)detail.append(imageBox);});
+const imageItems=[];if(extra.image)imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images);
+const imageAssignments=new Map();
+const sectionList=Array.isArray(chapter.sections)?chapter.sections:[];
+const imageWords=value=>String(value||"").toLowerCase().replace(/[^\u0600-\u06FFa-z0-9]+/gi," ").split(/\s+/).filter(word=>word.length>2);
+const imageStopwords=new Set(["برای","های","است","این","آن","یک","از","در","به","با","که","را","و","یا","روی","تا","می","شود","the","and","for","with","from","into","this","that","its","are"]);
+const sectionTerms=sectionList.map(section=>new Set(imageWords((section.title||"")+" "+(section.body||"").slice(0,700)).filter(word=>!imageStopwords.has(word))));
+imageItems.forEach((image,imageIndex)=>{
+ let target=Number.isInteger(image.sectionIndex)?image.sectionIndex:-1;
+ if(target<0&&image.sectionTitle){target=sectionList.findIndex(section=>String(section.title||"").trim()===String(image.sectionTitle).trim());}
+ if(target<0&&sectionList.length){
+  const imageTermList=imageWords([image.alt,image.caption,image.sourceTitle,...(image.labelsFa||[]).flatMap(item=>[item.en,item.fa])].filter(Boolean).join(" "));
+  let bestScore=0;
+  sectionTerms.forEach((terms,index)=>{const score=imageTermList.reduce((sum,word)=>sum+(terms.has(word)?1:0),0);if(score>bestScore){bestScore=score;target=index;}});
+ }
+ if(target<0||target>=sectionList.length)target=sectionList.length?imageIndex%sectionList.length:-1;
+ if(target>=0){if(!imageAssignments.has(target))imageAssignments.set(target,[]);imageAssignments.get(target).push(image);}
+ else {const imageBox=makeChapterImage(image);if(imageBox)detail.append(imageBox);}
+});
 const keyPoints=makeLearningPanel("نکات کلیدی",extra.keyPoints,"key-points");if(keyPoints)detail.append(keyPoints);
 const deep=makeLearningParagraphs("شرح تکمیلی و پیوند مفاهیم",extra.deepDive,"");if(deep)detail.append(deep);
 const deepPages=renderDeepLessonPages(extra);if(deepPages)detail.append(deepPages);
@@ -936,7 +953,9 @@ const no=document.createElement("span");no.className="lesson-section-no";no.text
 const sh=document.createElement("h4");sh.textContent=section.title;
 head.append(no,sh);
 box.appendChild(head);
-appendSectionBodyWithVisuals(box,section);
+const routedVisuals=[...(Array.isArray(section.visuals)?section.visuals:[]),...(imageAssignments.get(i)||[])];
+const sectionWithVisuals=routedVisuals.length?{...section,visuals:routedVisuals}:section;
+appendSectionBodyWithVisuals(box,sectionWithVisuals);
 const sectionExtra=extra.sections?.[i];
 if(sectionExtra){
 const expansion=document.createElement("div");expansion.className="lesson-expansion";
