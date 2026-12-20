@@ -44,7 +44,13 @@
         "pure",
         "element",
         "compound"
-      ]
+      ],
+      "manualFiles": [
+        "Copper Sulfate Crystal.jpg"
+      ],
+      "manualCaptions": {
+        "Copper Sulfate Crystal.jpg": "بلور سولفات مس؛ نمونه‌ای از یک ترکیب خالص با ساختار بلوری."
+      }
     },
     {
       "chapterIndex": 0,
@@ -81,7 +87,13 @@
         "heterogeneous",
         "solution",
         "mixture"
-      ]
+      ],
+      "manualFiles": [
+        "Immiscible.jpg"
+      ],
+      "manualCaptions": {
+        "Immiscible.jpg": "دو مایع امتزاج‌ناپذیرِ آب و روغن؛ نمونه‌ای از مخلوط ناهمگن."
+      }
     },
     {
       "chapterIndex": 0,
@@ -118,7 +130,17 @@
         "solute",
         "solvent",
         "dissolving"
-      ]
+      ],
+      "manualFiles": [
+        "NaCl dissolving.png",
+        "214 Dissociation of Sodium Chloride in Water-01.jpg",
+        "SoluzioneSale.jpg"
+      ],
+      "manualCaptions": {
+        "NaCl dissolving.png": "حل شدن بلور نمک در آب و آب‌پوشی یون‌های سدیم و کلرید.",
+        "214 Dissociation of Sodium Chloride in Water-01.jpg": "نمای مولکولی حل شدن سدیم‌کلرید در آب و تشکیل یون‌های آب‌پوشیده.",
+        "SoluzioneSale.jpg": "نمونهٔ محلول نمک در آب."
+      }
     },
     {
       "chapterIndex": 0,
@@ -159,7 +181,17 @@
         "distillation",
         "separation",
         "chromatography"
-      ]
+      ],
+      "manualFiles": [
+        "Separatory funnel.jpg",
+        "Simple distillation apparatus.png",
+        "Faltenfilter in Trichter.jpg"
+      ],
+      "manualCaptions": {
+        "Separatory funnel.jpg": "قیف جداکننده برای جداسازی دو مایع امتزاج‌ناپذیر با چگالی متفاوت.",
+        "Simple distillation apparatus.png": "دستگاه تقطیر ساده برای جداسازی مواد بر اساس تفاوت دمای جوش.",
+        "Faltenfilter in Trichter.jpg": "کاغذ صافی چین‌دار درون قیف؛ ابزار جداسازی جامد نامحلول از مایع."
+      }
     },
     {
       "chapterIndex": 1,
@@ -235,7 +267,17 @@
         "precipitate",
         "gas",
         "color"
-      ]
+      ],
+      "manualFiles": [
+        "Color experiment.jpg",
+        "Kalknachweis (Essigessenz).jpg",
+        "Reazione di precipitazione.jpg"
+      ],
+      "manualCaptions": {
+        "Color experiment.jpg": "آزمایش تغییر رنگ در محیط آزمایشگاه؛ یکی از نشانه‌های احتمالی واکنش شیمیایی.",
+        "Kalknachweis (Essigessenz).jpg": "تشکیل حباب هنگام واکنش اسید استیک با سنگ آهک؛ نشانهٔ آزاد شدن گاز.",
+        "Reazione di precipitazione.jpg": "تشکیل رسوب در واکنش شیمیایی دو محلول."
+      }
     },
     {
       "chapterIndex": 1,
@@ -310,7 +352,13 @@
         "battery",
         "food",
         "chemistry"
-      ]
+      ],
+      "manualFiles": [
+        "Burning-candle.jpg"
+      ],
+      "manualCaptions": {
+        "Burning-candle.jpg": "سوختن شمع؛ نمونه‌ای از تغییر شیمیایی در زندگی روزمره."
+      }
     },
     {
       "chapterIndex": 2,
@@ -457,7 +505,13 @@
         "cation",
         "anion",
         "electron"
-      ]
+      ],
+      "manualFiles": [
+        "Carbon-14.svg"
+      ],
+      "manualCaptions": {
+        "Carbon-14.svg": "نمودار ایزوتوپ کربن-۱۴ و تعداد پروتون‌ها و نوترون‌های هسته."
+      }
     },
     {
       "chapterIndex": 3,
@@ -615,7 +669,17 @@
         "spinal",
         "sensory",
         "motor"
-      ]
+      ],
+      "manualFiles": [
+        "Reflex Arc.svg",
+        "General Reflex Diagram.png",
+        "Img arc reflex muda.svg"
+      ],
+      "manualCaptions": {
+        "Reflex Arc.svg": "قوس انعکاسی: مسیر پیام از گیرنده و نورون حسی تا نخاع، نورون حرکتی و ماهیچه.",
+        "General Reflex Diagram.png": "نمای سادهٔ مسیر بازتابی از ورودی حسی تا پاسخ حرکتی.",
+        "Img arc reflex muda.svg": "مراحل قوس انعکاسی و مسیر پیام عصبی از انگشت تا ماهیچه."
+      }
     },
     {
       "chapterIndex": 4,
@@ -701,7 +765,13 @@
         "sensory",
         "rods",
         "cones"
-      ]
+      ],
+      "manualFiles": [
+        "Diagram of the visual pathway.png"
+      ],
+      "manualCaptions": {
+        "Diagram of the visual pathway.png": "مسیر بینایی از شبکیه و عصب بینایی تا بخش‌های پردازش‌کننده در مغز."
+      }
     },
     {
       "chapterIndex": 4,
@@ -743,7 +813,15 @@
         "bone",
         "cartilage",
         "ligament"
-      ]
+      ],
+      "manualFiles": [
+        "Knee anatomy.svg",
+        "909 Types of Synovial Joints esp.jpg"
+      ],
+      "manualCaptions": {
+        "Knee anatomy.svg": "ساختار مفصل زانو و جایگاه استخوان‌ها، غضروف و رباط‌ها.",
+        "909 Types of Synovial Joints esp.jpg": "نمای اسکلت و شش نوع مفصل زلالی؛ زیرنویس اصلی اسپانیایی است و راهنمای فارسی کنار آن می‌آید."
+      }
     },
     {
       "chapterIndex": 4,
@@ -974,7 +1052,13 @@
         "laboratory",
         "cell",
         "culture"
-      ]
+      ],
+      "manualFiles": [
+        "Bacterial cell culture on agar plate (Microscope conformation).jpg"
+      ],
+      "manualCaptions": {
+        "Bacterial cell culture on agar plate (Microscope conformation).jpg": "تصویر ظرف کشت حاوی محیط آگار؛ نمونه‌ای از محیط رشد ریزجانداران در پژوهش زیستی."
+      }
     },
     {
       "chapterIndex": 6,
@@ -1012,7 +1096,13 @@
         "microorganism",
         "fermentation",
         "culture"
-      ]
+      ],
+      "manualFiles": [
+        "Plant tissue culture.jpg"
+      ],
+      "manualCaptions": {
+        "Plant tissue culture.jpg": "کشت بافت گیاهی در محیط آزمایشگاهی؛ روشی برای تکثیر و مطالعهٔ سلول‌های گیاهی."
+      }
     },
     {
       "chapterIndex": 6,
@@ -1090,7 +1180,13 @@
         "genetically",
         "modified",
         "biotechnology"
-      ]
+      ],
+      "manualFiles": [
+        "GMO maize test.jpg"
+      ],
+      "manualCaptions": {
+        "GMO maize test.jpg": "نمونه‌ای از آزمون ذرت تغییر‌یافتهٔ ژنتیکی؛ تصویری برای گفت‌وگو دربارهٔ کاربردها و ملاحظات زیست‌فناوری."
+      }
     },
     {
       "chapterIndex": 7,
@@ -1169,7 +1265,15 @@
         "binary",
         "fission",
         "vegetative"
-      ]
+      ],
+      "manualFiles": [
+        "Hydra Budding.svg",
+        "Binary fission2.svg"
+      ],
+      "manualCaptions": {
+        "Hydra Budding.svg": "جوانه‌زنی در هیدرا؛ نمونه‌ای از تولیدمثل غیرجنسی.",
+        "Binary fission2.svg": "تقسیم دوتایی یک یاخته و تشکیل دو یاختهٔ دختر."
+      }
     },
     {
       "chapterIndex": 7,
@@ -1412,7 +1516,13 @@
         "conductor",
         "insulator",
         "conductivity"
-      ]
+      ],
+      "manualFiles": [
+        "Electrical insulator.jpg"
+      ],
+      "manualCaptions": {
+        "Electrical insulator.jpg": "مقره‌های برق؛ نمونه‌ای از مواد نارسانا در سامانه‌های الکتریکی."
+      }
     },
     {
       "chapterIndex": 9,
@@ -1890,7 +2000,15 @@
         "igneous",
         "sedimentary",
         "metamorphic"
-      ]
+      ],
+      "manualFiles": [
+        "Rock Cycle Illustration.png",
+        "Rock Cycle (32594947852).jpg"
+      ],
+      "manualCaptions": {
+        "Rock Cycle Illustration.png": "چرخهٔ سنگ و فرایندهای تشکیل سنگ‌های آذرین، رسوبی و دگرگونی.",
+        "Rock Cycle (32594947852).jpg": "چرخهٔ سنگ و ارتباط فرایندهای زمین‌شناختی با سه گروه اصلی سنگ."
+      }
     },
     {
       "chapterIndex": 12,
@@ -2005,7 +2123,13 @@
         "lichen",
         "root",
         "moss"
-      ]
+      ],
+      "manualFiles": [
+        "Lichen weathering.jpg"
+      ],
+      "manualCaptions": {
+        "Lichen weathering.jpg": "اثر گلسنگ بر سطح سنگ؛ نمونه‌ای از هوازدگی زیستی."
+      }
     },
     {
       "chapterIndex": 12,
@@ -2085,7 +2209,13 @@
         "straight",
         "pinhole",
         "ray"
-      ]
+      ],
+      "manualFiles": [
+        "Pinhole Camera Diagram.png"
+      ],
+      "manualCaptions": {
+        "Pinhole Camera Diagram.png": "ساختار دوربین سوراخ‌سوزنی و تشکیل تصویر با حرکت نور در مسیر مستقیم."
+      }
     },
     {
       "chapterIndex": 13,
@@ -2323,7 +2453,15 @@
         "focal",
         "converging",
         "diverging"
-      ]
+      ],
+      "manualFiles": [
+        "Convex lens - perfect.svg",
+        "Convex lens diagram.svg"
+      ],
+      "manualCaptions": {
+        "Convex lens - perfect.svg": "تمرکز پرتوهای موازی به‌وسیلهٔ عدسی همگرا در نقطهٔ کانونی.",
+        "Convex lens diagram.svg": "نمودار عدسی همگرا و مسیر پرتوهای نور."
+      }
     },
     {
       "chapterIndex": 14,
