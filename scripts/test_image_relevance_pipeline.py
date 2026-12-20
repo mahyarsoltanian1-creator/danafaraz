@@ -155,6 +155,23 @@ assert translate_cached("sun", "en|fa") == "خورشید"
 print("Verified backup translation parsing and cache.")
 
 
+# The current 8-science image set also contains duplicate/advanced matches.
+dedupe_keys = science["science_visual_dedupe_keys"]
+first_helium = dedupe_keys({"sourceTitle": "Helium atom QM.svg", "source": "https://commons.wikimedia.org/wiki/File:Helium_atom_QM.svg"})
+second_helium = dedupe_keys({"sourceTitle": "Helium atom QM DE.svg", "source": "https://commons.wikimedia.org/wiki/File:Helium_atom_QM_DE.svg"})
+third_helium = dedupe_keys({"sourceTitle": "Helium atom QM edit 1.svg", "source": "https://commons.wikimedia.org/wiki/File:Helium_atom_QM_edit_1.svg"})
+assert first_helium & second_helium, "German-language duplicate atom image was not detected"
+assert first_helium & third_helium, "Edited duplicate atom image was not detected"
+for bad in (
+    "Liver Tissue PFK-2 Regulation.png",
+    "Microbiota-gut-brain axis",
+    "Lightsprint-Penumbra-shadows.jpg",
+    "OCI Multi-Lens Array Fiber Disconnection.jpeg",
+    "DCRA ray diagram.png",
+    "Sweden energy consumption.svg",
+):
+    assert blocked_science_image(bad), f"Advanced or mismatched grade-8 science image was not blocked: {bad}"
+
 # Guard against known false matches and advanced/off-topic images in science.
 for bad in (
     "Chemical and physical change after reclamation.png",
