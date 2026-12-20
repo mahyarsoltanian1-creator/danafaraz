@@ -788,6 +788,10 @@
     if (submit) submit.textContent = authMode === "signup" ? "ساخت حساب کاربری" : "ورود به حساب";
     var resend = document.getElementById("rdResendConfirmation");
     var updatesWrap = document.getElementById("rdSignupUpdatesWrap");
+    var emailInput = document.getElementById("rdEmail");
+    var passwordInput = document.getElementById("rdPassword");
+    if (emailInput) emailInput.required = authMode === "signin";
+    if (passwordInput) passwordInput.required = authMode === "signin" || !!(emailInput && emailInput.value.trim());
     if (resend) resend.style.display = authMode === "signup" ? "block" : "none";
     if (updatesWrap) updatesWrap.hidden = authMode !== "signup";
     if (signIn) signIn.classList.toggle("active", authMode === "signin");
@@ -875,6 +879,10 @@
     document.getElementById("rdTabSignIn").addEventListener("click", function () { setAuthMode("signin"); });
     document.getElementById("rdTabSignUp").addEventListener("click", function () { setAuthMode("signup"); });
     document.getElementById("rdAuthForm").addEventListener("submit", submitAuth);
+    document.getElementById("rdEmail").addEventListener("input", function () {
+      var passwordInput = document.getElementById("rdPassword");
+      passwordInput.required = authMode === "signin" || !!this.value.trim();
+    });
     document.getElementById("rdResendConfirmation").addEventListener("click", resendSignupConfirmation);
     document.getElementById("rdUpgradeEmailForm").addEventListener("submit", submitUpgradeEmail);
     document.getElementById("rdUpgradePasswordForm").addEventListener("submit", submitUpgradePassword);
@@ -1027,11 +1035,11 @@
     return "عملیات انجام نشد. اطلاعات را بررسی کن و دوباره تلاش کن.";
   }
 
-  async function startLimitedSession() {
+  async function startLimitedSession(displayNameOverride) {
     var status = document.getElementById("rdAuthMessage");
     var button = document.getElementById("rdContinueGuest");
     var oldGuest = guestProfile();
-    var displayName = (document.getElementById("rdGuestName").value || "").trim() || "دانش‌آموز";
+    var displayName = (displayNameOverride || document.getElementById("rdGuestName").value || "").trim() || "دانش‌آموز";
     if (!supabaseClient) {
       message(status, "اتصال حساب موقت هنوز آماده نیست. فعلاً از درس‌ها استفاده کن و بعداً دوباره امتحان کن.", true);
       return;
@@ -1157,6 +1165,21 @@
     var status = document.getElementById("rdAuthMessage");
     var email = document.getElementById("rdEmail").value.trim();
     var password = document.getElementById("rdPassword").value;
+    if (authMode === "signup" && !email) {
+      var anonymousDisplayName = document.getElementById("rdDisplayName").value.trim();
+      if (!anonymousDisplayName) {
+        message(status, "برای ساخت حساب محدود، نام نمایشی را وارد کن.", true);
+        document.getElementById("rdDisplayName").focus();
+        return;
+      }
+      var anonymousSubmit = document.getElementById("rdAuthSubmit");
+      anonymousSubmit.disabled = true;
+      anonymousSubmit.textContent = "در حال ساخت حساب محدود...";
+      await startLimitedSession(anonymousDisplayName);
+      anonymousSubmit.disabled = false;
+      anonymousSubmit.textContent = "ساخت حساب کاربری";
+      return;
+    }
     if (!supabaseClient) {
       message(status, "ورود با ایمیل فعلاً آماده نیست. می‌توانی از محتوای آموزشی استفاده کنی و بعداً دوباره برای ساخت حساب تلاش کنی.", true);
       return;
