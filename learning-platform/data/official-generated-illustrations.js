@@ -319,6 +319,98 @@
  addMissing("111238","sunni");
  addMissing("112223","culture");
 
+
+ // تصویرگذاری تکمیلی برای کتاب‌های متوسطهٔ دوم که فعلاً فقط فهرست فصل دارند.
+ // منبع انتخاب تصویر، کد و عنوان رسمی کتاب و عنوان همان فصل است.
+ function outlineBookMeta(code){
+  const streams=window.DanaFarazOfficialCatalog?.streams||{};
+  for(const stream of Object.values(streams)){
+   for(const books of Object.values(stream.grades||{})){
+    const found=(books||[]).find(book=>String(book.code||"")===String(code));
+    if(found)return found;
+   }
+  }
+  return {};
+ }
+ function outlineImage(code,chapter,index){
+  const meta=outlineBookMeta(code);
+  const slug=String(meta.slug||"").toLowerCase();
+  const book=String(meta.title||"");
+  const topic=String(chapter?.title||"");
+  const words=(book+" "+topic).toLowerCase();
+  const make=(file,panel,alt,caption)=>item("../assets/images/"+file,alt,caption,panel);
+  const has=(pattern)=>pattern.test(words);
+  if(/اقلیت|ادیان الهی|اخلاق ویژه/.test(words)){
+   const panel=index%2===0?4:1;
+   return make("secondary-humanities-atlas.svg",panel,"تصویر فرهنگی و تاریخی بی‌طرفانه برای "+topic,
+    panel===4?"فرهنگ، جامعه و همزیستی اجتماعی":"میراث مکتوب و منابع تاریخی");
+  }
+  if(/biology|زیست|علوم تجربی/.test(slug+" "+book) && /زیست|biology/.test(slug+" "+book)){
+   if(has(/مغز|عصب|نورون|دستگاه عصبی/))return make("secondary-biology-atlas.svg",has(/نورون|عصب/)?1:0,"مغز و نورون؛ ساختار دستگاه عصبی","مغز و سلول‌های عصبی؛ ساختار و ارتباط نورونی");
+   if(has(/dna|دی.?ان.?ای|وراثت|ژن|مولکول/))return make("secondary-biology-atlas.svg",5,"ساختار سه‌بعدی DNA","مولکول DNA و اطلاعات وراثتی");
+   if(has(/یاخته|سلول/))return make("secondary-biology-atlas.svg",has(/گیاه/)?2:3,"یاخته و اندامک‌های آن","ساختار یاخته و اندامک‌ها");
+   if(has(/قلب|گردش خون/))return make("secondary-biology-atlas.svg",4,"قلب و دستگاه گردش خون","قلب و مسیر گردش خون");
+   if(has(/شش|تنفس|گوارش|کلیه|چشم|برگ|گل/)){
+    const panel=has(/شش|تنفس/)?0:has(/چشم/)?1:has(/کلیه/)?2:has(/گوارش/)?3:has(/گل/)?4:5;
+    return make("secondary-anatomy-atlas.svg",panel,"ساختار اندام زیستی مرتبط با "+topic,"ساختار و کارکرد اندام زیستی");
+   }
+   const panel=/هورمون|غدد/.test(words)?1:/ایمنی/.test(words)?2:/حرکت|ماهیچه|استخوان/.test(words)?0:/تولیدمثل|گیاه/.test(words)?4:5;
+   return make("secondary-biology2-atlas.svg",panel,"تصویر تکمیلی زیست‌شناسی دربارهٔ "+topic,"ساختار و فرایندهای زیستی");
+  }
+  if(/chemistry|شیمی/.test(slug+" "+book)){
+   const panel=has(/آزمایش|اندازه.?گیری|آزمایشگاه/)?0:has(/مولکول|پیوند|واکنش|ترکیب/)?1:has(/بلور|کانی|جامد|عنصر/)?2:1;
+   return make("secondary-chemistry-physics-atlas.svg",panel,"تصویر علمی شیمی دربارهٔ "+topic,
+    panel===0?"ابزار آزمایشگاهی و مشاهدهٔ علمی":panel===1?"مدل مولکولی و پیوندهای شیمیایی":"بلورها و ساختار مواد");
+  }
+  if(/physics|فیزیک/.test(slug+" "+book)){
+   const panel=has(/الکتریسیته|بار الکتریکی|الکتروستاتیک/)?0:has(/مغناطیس|آهنربا/)?1:has(/القای|جریان متناوب/)?2:has(/حرکت|نیرو|تکانه|کار و انرژی/)?3:has(/گرما|دما|ترمودینامیک/)?4:has(/اتم|هسته|کوانتوم/)?5:index%6;
+   return make("secondary-physics-atlas.svg",panel,"تصویر آموزشی فیزیک دربارهٔ "+topic,
+    ["الکتریسیتهٔ ساکن و بار الکتریکی","مغناطیس و میدان مغناطیسی","القای الکترومغناطیسی","حرکت، نیرو و انرژی","گرما و ترمودینامیک","ساختار اتم"][panel]);
+  }
+  if(/math|geometry|statistics|calculus|آمار|ریاضی|هندسه|حسابان|گسسته/.test(slug+" "+book)){
+   const panel=has(/مثلث|هندسه|چندضلعی|دایره/)?1:has(/مثلثات|زاویه/)?2:has(/مشتق|حد|پیوستگی/)?3:has(/آمار|داده|احتمال|شمارش/)?(has(/احتمال|شمارش/)?5:4):0;
+   return make("secondary-mathematics-atlas.svg",panel,"نمای تصویری ریاضی دربارهٔ "+topic,
+    ["تابع و نمودار","ساخت هندسی و تشابه مثلث‌ها","دایرهٔ مثلثاتی","مشتق و خط مماس","آمار و توزیع داده‌ها","درخت احتمال"][panel]);
+  }
+  if(/arabic|عربی|قرآن|quran/.test(slug+" "+book)){
+   const panel=has(/قرآن|عبادت|دعا|نیایش/)?3:(index%2===0?0:2);
+   return make("secondary-islamic-culture-atlas.svg",panel,"نسخه و متن عربی برای آموزش "+topic,
+    panel===3?"فضای نیایش و عبادت":"نسخهٔ خطی، خواندن متن و مطالعهٔ زبان");
+  }
+  if(/religion|دین|معارف|احکام|عقاید|اسلام|اخلاق اسلامی/.test(slug+" "+book)){
+   const panel=has(/اخلاق|مسئولیت|همکاری|جامعه/)?4:has(/قرآن|متن|آیه/)?0:has(/عبادت|نماز|نیایش/)?3:1;
+   return make("secondary-islamic-culture-atlas.svg",panel,"میراث فرهنگی و آموزشی مرتبط با "+topic,
+    panel===4?"همیاری اجتماعی و مسئولیت اخلاقی":panel===3?"فضای نیایش و عبادت":panel===0?"نسخهٔ خطی و خواندن متن":"معماری و میراث فرهنگی دینی");
+  }
+  if(/family|مهارت|سبک زندگی|سلامت|بهداشت|روان‌شناسی/.test(slug+" "+book)){
+   const panel=has(/هیجان|احساس|خشم/)?1:has(/مالی|هزینه|اقتصاد/)?3:has(/اختلاف|گفت.?وگو/)?4:has(/هدف|برنامه/)?5:0;
+   return make("secondary-family-skills-atlas.svg",panel,"مهارت زندگی مرتبط با "+topic,
+    ["گفت‌وگوی خانوادگی","شناخت و مدیریت هیجان","همکاری روزمره","برنامه‌ریزی مالی","حل اختلاف","برنامه‌ریزی هدفمند"][panel]);
+  }
+  if(/english|literature|writing|persian|فارسی|نگارش|ادبی|زبان|هنر|art/.test(slug+" "+book)){
+   const panel=has(/شعر|متن|نویسنده|ادبیات|کتاب/)?1:has(/گفت.?وگو|زبان|ارتباط/)?4:0;
+   return make("secondary-humanities-atlas.svg",panel,"کتاب، متن و میراث ادبی مرتبط با "+topic,
+    panel===1?"نسخه‌های خطی و منابع ادبی":"زندگی اجتماعی و ارتباط فرهنگی");
+  }
+  const panel=has(/جغرافیا|زمین|ناحیه|آب و هوا|محیط زیست/)?2:has(/اقتصاد|بازار|تولید|کارآفرینی/)?3:has(/جامعه|فرهنگ|هویت|رسانه/)?4:has(/روان|اندیشه|منطق|فلسفه/)?5:has(/تاریخ|تمدن|ایران|جهان/)?0:1;
+  return make("secondary-humanities-atlas.svg",panel,"تصویر علوم انسانی مرتبط با "+topic,
+   ["میراث تاریخی و معماری","اسناد تاریخی و نسخه‌های خطی","جغرافیای طبیعی و انسانی","اقتصاد و بازار","زندگی اجتماعی و فرهنگ","روان‌شناسی و استدلال"][panel]);
+ }
+ function fillOutlineImagePacks(outlines){
+  Object.entries(outlines||{}).forEach(([code,course])=>{
+   const chapters=Array.isArray(course?.chapters)?course.chapters:[];
+   if(!chapters.length)return;
+   const existing=Array.isArray(packs[code])?packs[code]:[];
+   packs[code]=chapters.map((chapter,index)=>{
+    const current=existing[index]||{};
+    if(current.image||(Array.isArray(current.images)&&current.images.length))return current;
+    return {...current,images:[outlineImage(code,chapter,index)]};
+   });
+  });
+ }
+ fillOutlineImagePacks(window.DanaFarazOfficialOutlines);
+ fillOutlineImagePacks(window.DanaFarazUpperSecondaryOutlines);
+
  // پیوند طبیعت، محیط‌زیست و سلامت با اطلس‌های مرتبط
  add("111237",0,[H(2,"چشم‌انداز کوهستان و ساختار زمین","ساختار زمین و پدیده‌های زمین‌شناختی")]);
  add("111237",1,[C(2,"بلورهای معدنی و سطوح بلوری","کانی‌ها و ویژگی‌های فیزیکی آن‌ها")]);
