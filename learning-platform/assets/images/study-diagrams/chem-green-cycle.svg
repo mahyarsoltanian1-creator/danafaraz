@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="چرخهٔ شیمی پایدار">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#17466b" flood-opacity=".14"/></filter>
+ <marker id="arB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#0284c7"/></marker>
+ <marker id="arG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/></marker>
+ <marker id="arR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#e11d48"/></marker>
+</defs>
+<rect x="7" y="7" width="746" height="346" rx="25" fill="url(#bg)" stroke="#d7e9f8" stroke-width="2"/>
+<circle cx="690" cy="90" r="95" fill="#bae6fd" opacity=".18"/><circle cx="86" cy="294" r="90" fill="#c4b5fd" opacity=".10"/>
+<text x="710" y="39" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="21" font-weight="800" fill="#0c4a6e">چرخهٔ شیمی پایدار</text>
+<text x="710" y="62" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="11" fill="#52748e">از انتخاب مادهٔ اولیه تا تولید، مصرف و بازیافت باید به کل چرخهٔ عمر توجه کرد</text>
+
+<g filter="url(#shadow)">
+ <g fill="#dcfce7" stroke="#15803d" stroke-width="3"><circle cx="380" cy="111" r="49"/><circle cx="578" cy="190" r="49"/><circle cx="380" cy="278" r="49"/><circle cx="182" cy="190" r="49"/></g>
+ <g fill="none" stroke="#15803d" stroke-width="7" marker-end="url(#arG)"><path d="M427 129Q510 130 539 156"/><path d="M550 234Q480 281 427 284"/><path d="M332 280Q250 259 217 231"/><path d="M217 151Q275 108 331 111"/></g>
+ <g font-family="Vazirmatn,Tahoma,sans-serif" font-size="14" fill="#14532d" text-anchor="middle" direction="rtl"><text x="380" y="116">مادهٔ اولیه</text><text x="578" y="194">تولید کم‌پسماند</text><text x="380" y="283">محصول ایمن‌تر</text><text x="182" y="194">بازیافت و بازگشت</text></g>
+ <g fill="#16a34a"><path d="M358 52Q380 18 403 51Q383 67 358 52Z"/><path d="M552 135Q574 108 596 136Q574 155 552 135Z"/><path d="M358 226Q382 196 404 227Q382 244 358 226Z"/></g>
+</g>
+<text x="380" y="340" text-anchor="middle" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="13" fill="#166534">پیشگیری از تولید آلودگی معمولاً بهتر از پاک‌سازی آن پس از تولید است.</text></svg>
