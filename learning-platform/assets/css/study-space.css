@@ -100,3 +100,13 @@ body.study-focus .topbar,body.study-focus .study-hero,body.study-focus .study-st
  .study-main,.chapter-detail,.lesson-section,.lesson-visual,.chapter-image{overflow-wrap:anywhere}
  .lesson-visual svg,.chapter-image img{display:block;width:100%;max-width:100%;height:auto}
 }
+
+@media(max-width:600px){
+ .study-hero{overflow:hidden!important}
+ .study-hero-visual{overflow:hidden!important;contain:paint;border-radius:15px}
+ .study-orbit-ring{width:96px;height:48px}
+ .study-orbit-ring.ring-two{width:110px;height:54px}
+ .study-orbit-core{transform:scale(.72)}
+ .study-orbit-chip{display:none}
+ .study-hero-book{filter:none}
+}
