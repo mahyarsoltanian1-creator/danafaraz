@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="القای الکترومغناطیسی">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#17466b" flood-opacity=".14"/></filter>
+ <marker id="arrowB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#0284c7"/></marker>
+ <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#e11d48"/></marker>
+ <marker id="arrowG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/></marker>
+</defs>
+<rect x="7" y="7" width="746" height="346" rx="25" fill="url(#bg)" stroke="#d7e9f8" stroke-width="2"/>
+<circle cx="690" cy="90" r="95" fill="#bae6fd" opacity=".18"/><circle cx="86" cy="294" r="90" fill="#c4b5fd" opacity=".10"/>
+<text x="710" y="39" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="21" font-weight="800" fill="#0c4a6e">القای الکترومغناطیسی</text>
+<text x="710" y="62" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="11" fill="#52748e">تغییر شار مغناطیسی عبوری از سیم‌پیچ می‌تواند نیروی محرکه و جریان القایی ایجاد کند</text>
+
+<g filter="url(#shadow)">
+ <rect x="290" y="118" width="210" height="124" rx="24" fill="#f1f5f9" stroke="#94a3b8" stroke-width="3"/>
+ <g stroke="#d97706" stroke-width="9" fill="none"><path d="M302 131 C266 131 266 229 302 229"/><path d="M330 121 C294 121 294 239 330 239"/><path d="M358 121 C322 121 322 239 358 239"/><path d="M386 121 C350 121 350 239 386 239"/><path d="M414 121 C378 121 378 239 414 239"/><path d="M442 121 C406 121 406 239 442 239"/></g>
+ <g transform="rotate(-9 205 180)"><rect x="72" y="150" width="150" height="58" rx="13" fill="url(#blue)" stroke="#075985" stroke-width="3"/><rect x="72" y="150" width="72" height="58" rx="12" fill="#ef4444"/><text x="108" y="187" font-size="25" text-anchor="middle" fill="#fff" font-family="Arial">N</text><text x="181" y="187" font-size="25" text-anchor="middle" fill="#fff" font-family="Arial">S</text></g>
+ <path d="M222 179H277" stroke="#0284c7" stroke-width="6" marker-end="url(#arrowB)"/>
+ <path d="M500 180H567" stroke="#0f766e" stroke-width="5"/>
+ <circle cx="623" cy="180" r="52" fill="#e0f2fe" stroke="#0284c7" stroke-width="4"/>
+ <path d="M596 180H650 M623 153V207" stroke="#0284c7" stroke-width="3"/>
+ <path d="M580 180 A43 43 0 0 1 666 180" fill="none" stroke="#15803d" stroke-width="4" marker-end="url(#arrowG)"/>
+</g>
+<g font-family="Vazirmatn,Tahoma,sans-serif" font-size="13" fill="#164e63" text-anchor="middle" direction="rtl">
+ <text x="145" y="253">آهنربای متحرک</text><text x="394" y="281">سیم‌پیچ</text><text x="623" y="255">گالوانومتر</text><text x="250" y="115" fill="#0369a1">حرکت آهنربا</text>
+</g>
+
+</svg>
