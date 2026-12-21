@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="انتقال آب و مواد آلی در گیاه">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#17466b" flood-opacity=".14"/></filter>
+ <marker id="arrowB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#0284c7"/></marker>
+ <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#e11d48"/></marker>
+ <marker id="arrowG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/></marker>
+</defs>
+<rect x="7" y="7" width="746" height="346" rx="25" fill="url(#bg)" stroke="#d7e9f8" stroke-width="2"/>
+<circle cx="690" cy="90" r="95" fill="#bae6fd" opacity=".18"/><circle cx="86" cy="294" r="90" fill="#c4b5fd" opacity=".10"/>
+<text x="710" y="39" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="21" font-weight="800" fill="#0c4a6e">انتقال آب و مواد آلی در گیاه</text>
+<text x="710" y="62" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="11" fill="#52748e">آوند چوبی آب و یون‌ها را عمدتاً رو به بالا و آوند آبکشی مواد آلی را جابه‌جا می‌کند</text>
+
+<g filter="url(#shadow)">
+ <path d="M382 286 C375 227 378 166 380 97" fill="none" stroke="#a16207" stroke-width="32" stroke-linecap="round"/>
+ <path d="M370 275 C353 224 327 189 289 158 M393 247 C420 203 452 174 493 152" fill="none" stroke="#a16207" stroke-width="17" stroke-linecap="round"/>
+ <path d="M380 106 C330 81 284 49 221 54 C250 104 310 122 380 106Z" fill="#86efac" stroke="#15803d" stroke-width="4"/>
+ <path d="M382 106 C435 68 492 41 559 54 C525 106 459 125 382 106Z" fill="#4ade80" stroke="#15803d" stroke-width="4"/>
+ <path d="M380 106 L221 54 M382 106 L559 54" stroke="#166534" stroke-width="2" fill="none"/>
+ <path d="M382 299 C330 305 274 315 226 324 M382 299 C434 305 493 315 538 324" stroke="#a16207" stroke-width="12" fill="none"/>
+ <path d="M361 262 V129 M401 262 V129" stroke="#0284c7" stroke-width="5" marker-end="url(#arrowB)" fill="none"/>
+ <path d="M349 151 V236 M414 150 V235" stroke="#e11d48" stroke-width="5" marker-end="url(#arrowR)" fill="none"/>
+ <g fill="#bfdbfe" stroke="#2563eb" stroke-width="2"><circle cx="349" cy="237" r="8"/><circle cx="361" cy="204" r="6"/><circle cx="401" cy="172" r="7"/><circle cx="414" cy="208" r="6"/></g>
+ <g fill="#fda4af" stroke="#be123c" stroke-width="2"><circle cx="349" cy="158" r="6"/><circle cx="414" cy="151" r="6"/></g>
+</g>
+<g font-family="Vazirmatn,Tahoma,sans-serif" font-size="13" fill="#164e63" text-anchor="middle" direction="rtl">
+ <text x="390" y="83">برگ</text><text x="380" y="348">ریشه</text><text x="315" y="190" fill="#0369a1">آوند چوبی ↑</text><text x="470" y="229" fill="#be123c">آوند آبکشی</text><text x="140" y="270">آب و یون‌های معدنی</text><text x="616" y="270">مواد آلی</text>
+</g>
+
+</svg>
