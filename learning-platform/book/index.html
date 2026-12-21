@@ -151,12 +151,17 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 </style>
 <link rel="icon" type="image/webp" href="../assets/images/danafaraz-logo.webp">
 <link rel="stylesheet" href="../assets/css/brand-system.css?v=20261221-visual-refresh-1">
+<link rel="stylesheet" href="../assets/css/study-space.css?v=20261221-study-space-1">
 </head>
 <title>دانافراز | محیط اختصاصی کتاب</title>
 <body>
+<div class="study-reading-progress"><span id="studyReadProgressFill"></span></div>
 <header class="topbar wrap"><nav class="nav"><div class="brand"><div class="brand-mark"><img src="../assets/images/danafaraz-logo.webp" alt="لوگوی دانافراز"></div></div><div class="nav-actions"><a class="back-link" id="backGrade" href="../grades/">بازگشت به پایه</a><span class="nav-tag">درس‌نامه و فصل‌ها</span></div></nav></header>
 <main class="wrap">
-<section class="hero"><div class="eyebrow"><span></span> محیط اختصاصی کتاب</div><h1 id="bookTitle">کتاب درسی</h1><p id="bookIntro">فصل‌ها، آموزش مفهومی و نکات تکمیلی این کتاب</p><section class="theme-picker" aria-label="تنظیم رنگ پس‌زمینه"><div class="theme-picker-title">رنگ پس‌زمینه را انتخاب کن</div><div class="theme-options">
+<section class="hero study-hero">
+<div class="study-hero-copy"><div class="eyebrow"><span></span> محیط اختصاصی کتاب</div><h1 id="bookTitle">کتاب درسی</h1><p id="bookIntro">فصل‌ها، آموزش مفهومی و نکات تکمیلی این کتاب</p></div>
+<div class="study-hero-visual" aria-hidden="true"><div class="study-orbit-ring ring-one"></div><div class="study-orbit-ring ring-two"></div><div class="study-orbit-core"><div class="study-hero-book"><span class="study-hero-book-spine"></span><span class="study-hero-book-cover"><b>دانافراز</b><small>دفتر یادگیری</small><i>✦</i></span><span class="study-hero-book-pages"></span></div></div><span class="study-orbit-chip chip-one">فهم عمیق</span><span class="study-orbit-chip chip-two">✦</span></div>
+<section class="theme-picker" aria-label="تنظیم ظاهر مطالعه"><div class="theme-picker-title">ظاهر مطالعه</div><div class="theme-options">
 <button class="theme-option" data-theme-choice="light" aria-pressed="false"><i class="theme-dot" style="background:#fff"></i> سفید</button>
 <button class="theme-option" data-theme-choice="dark" aria-pressed="false"><i class="theme-dot" style="background:#242238"></i> مشکی</button>
 <button class="theme-option" data-theme-choice="blue" aria-pressed="false"><i class="theme-dot" style="background:#8fc5f3"></i> آبی</button>
@@ -164,13 +169,15 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <button class="theme-option" data-theme-choice="green" aria-pressed="false"><i class="theme-dot" style="background:#8ac6a9"></i> سبز</button>
 <button class="theme-option" data-theme-choice="cream" aria-pressed="false"><i class="theme-dot" style="background:#e9d8a8"></i> کرم</button>
 </div></section></section>
-<section class="panel"><div class="course-breadcrumb"><a id="crumbGrade" href="../grades/">پایه</a><span>←</span><span id="crumbBook">کتاب</span></div>
+<section class="panel study-panel"><div class="course-breadcrumb"><a id="crumbGrade" href="../grades/">پایه</a><span>←</span><span id="crumbBook">کتاب</span></div>
+<div class="study-status"><div class="study-status-icon">✦</div><div class="study-status-copy"><small>مسیر یادگیری</small><strong id="studyStatusTitle">آماده‌سازی محیط مطالعه</strong></div><div class="study-status-progress"><span id="studyStatusCount">۰ از ۰ فصل تکمیل شده</span><div class="study-progress-track"><i id="studyProgressFill"></i></div></div></div>
+<div class="study-layout"><aside class="study-sidebar" id="studySidebar" aria-label="ناوبری مطالعه"></aside><div class="study-main">
 <div class="section-heading"><div class="step">۱</div><div><h2>فصل‌های کتاب</h2><p>برای باز کردن درس‌نامه، فصل موردنظرت را انتخاب کن.</p></div></div>
 <div class="chapter-list" id="chapterList"></div>
 <article class="chapter-detail hidden" id="chapterDetail" aria-live="polite"></article>
 <div class="note" id="sourceNote">درس‌نامه‌ها بر اساس منابع آموزشی و PDF رسمی کتاب تکمیل می‌شوند. متن توضیحات با بیان آموزشی مستقل نوشته خواهد شد.</div>
-</section>
-</main><footer class="wrap">دانافراز <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
+</div></div></section>
+</main><button type="button" class="study-focus-exit" id="studyFocusExit">خروج از حالت تمرکز</button><footer class="wrap">دانافراز <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
 <script src="../data/course-content.js?v=20261220-social-images-safety-filter-2"></script>
 <script src="../data/lesson-enhancements.js?v=20261220-social-images-safety-filter-2"></script>
 <script src="../data/grade10-content.js?v=20261219-df1"></script>
@@ -242,6 +249,70 @@ if(officialCode && !courseIsExcluded){
 }
 const chapterList=document.getElementById("chapterList");
 const detail=document.getElementById("chapterDetail");
+const studySidebar=document.getElementById("studySidebar");
+const studyStatusTitle=document.getElementById("studyStatusTitle");
+const studyStatusCount=document.getElementById("studyStatusCount");
+const studyProgressFill=document.getElementById("studyProgressFill");
+const studyReadProgressFill=document.getElementById("studyReadProgressFill");
+function studyCompletionKey(){return "danafaraz-study-completed-v1:"+grade+":"+slug+":"+(branch||"general");}
+function readCompletedUnits(){try{const v=JSON.parse(localStorage.getItem(studyCompletionKey())||"[]");return new Set(Array.isArray(v)?v.filter(n=>Number.isInteger(n)&&n>=0):[]);}catch(e){return new Set();}}
+function writeCompletedUnits(set){try{localStorage.setItem(studyCompletionKey(),JSON.stringify([...set].sort((a,b)=>a-b)));}catch(e){}}
+function updateStudyReadProgress(){if(!studyReadProgressFill)return;const root=document.documentElement;const total=Math.max(1,root.scrollHeight-window.innerHeight);const p=Math.max(0,Math.min(100,(window.scrollY||root.scrollTop)/total*100));studyReadProgressFill.style.width=p.toFixed(2)+"%";}
+if(!window.__danafarazStudyReadProgressBound){window.__danafarazStudyReadProgressBound=true;window.addEventListener("scroll",updateStudyReadProgress,{passive:true});window.addEventListener("resize",updateStudyReadProgress);}
+function buildStudyChrome(activeIndex){
+ if(!course||!studySidebar)return;
+ const chapters=Array.isArray(course.chapters)?course.chapters:[];
+ const completed=readCompletedUnits(),doneCount=completed.size;
+ const percent=chapters.length?Math.round(doneCount/chapters.length*100):0;
+ const active=activeIndex>=0&&activeIndex<chapters.length;
+ if(studyStatusTitle)studyStatusTitle.textContent=active?getUnitHeading(chapters[activeIndex],activeIndex)+" · "+stripUnitPrefix(chapters[activeIndex].title):"مسیر یادگیری · "+(course.name||title);
+ if(studyStatusCount)studyStatusCount.textContent=toPersianNumber(doneCount)+" از "+toPersianNumber(chapters.length)+" فصل تکمیل شده";
+ if(studyProgressFill)studyProgressFill.style.width=percent+"%";
+ studySidebar.innerHTML="";
+ const card=document.createElement("section");card.className="study-side-card";
+ const brand=document.createElement("div");brand.className="study-side-brand";
+ const orb=document.createElement("span");orb.className="study-side-orb";orb.textContent="✦";
+ const copy=document.createElement("span"),brandTitle=document.createElement("strong"),brandSub=document.createElement("small");
+ brandTitle.textContent=active?"راهنمای مطالعه":"نقشهٔ مسیر یادگیری";brandSub.textContent=course.name||title;copy.append(brandTitle,brandSub);brand.append(orb,copy);card.appendChild(brand);
+ const label=document.createElement("div");label.className="study-side-progress";
+ const labelText=document.createElement("span"),labelValue=document.createElement("b");
+ labelText.textContent="پیشرفت این کتاب";labelValue.textContent=toPersianNumber(percent)+"٪";label.append(labelText,labelValue);card.appendChild(label);
+ const track=document.createElement("div");track.className="study-progress-track";const bar=document.createElement("i");bar.style.width=percent+"%";track.appendChild(bar);card.appendChild(track);
+ if(active){
+  const done=completed.has(activeIndex),mark=document.createElement("button");mark.type="button";mark.className="study-side-complete";
+  mark.setAttribute("aria-pressed",String(done));mark.textContent=done?"✓ این درس تکمیل شده":"علامت‌گذاری به‌عنوان درس تکمیل‌شده";
+  mark.addEventListener("click",()=>{const set=readCompletedUnits();if(set.has(activeIndex))set.delete(activeIndex);else set.add(activeIndex);writeCompletedUnits(set);buildStudyChrome(activeIndex);});
+  card.appendChild(mark);
+  const titleEl=document.createElement("div");titleEl.className="study-side-nav-title";titleEl.textContent="فصل‌ها و درس‌های کتاب";card.appendChild(titleEl);
+  const nav=document.createElement("nav");nav.className="study-side-units";nav.setAttribute("aria-label","فهرست فصل‌های کتاب");
+  chapters.forEach((chapter,index)=>{
+   const q=new URLSearchParams(location.search);q.set("unit",String(index+1));
+   const link=document.createElement("a");link.className="study-side-unit";if(index===activeIndex)link.classList.add("active");if(completed.has(index))link.classList.add("done");
+   link.href=location.pathname+"?"+q.toString();link.setAttribute("aria-current",index===activeIndex?"page":"false");
+   const number=document.createElement("span");number.className="study-side-unit-index";number.textContent=completed.has(index)?"✓":toPersianNumber(index+1);
+   const nameBox=document.createElement("span");nameBox.className="study-side-unit-copy";
+   const name=document.createElement("b");name.textContent=getUnitHeading(chapter,index);
+   const small=document.createElement("small");small.textContent=stripUnitPrefix(chapter.title);nameBox.append(name,small);link.append(number,nameBox);
+   nav.appendChild(link);
+  });
+  card.appendChild(nav);
+  const divider=document.createElement("div");divider.className="study-side-divider";card.appendChild(divider);
+  const tocTitle=document.createElement("div");tocTitle.className="study-side-toc-title";tocTitle.textContent="فهرست این درس";card.appendChild(tocTitle);
+  const slot=document.createElement("div");slot.className="study-side-toc-slot";slot.id="studySideTocSlot";card.appendChild(slot);
+ }else{
+  const stats=document.createElement("div");stats.className="study-side-stats";
+  [[chapters.length,"فصل / درس"],[doneCount,"تکمیل‌شده"]].forEach(item=>{const box=document.createElement("div");box.className="study-side-stat";const value=document.createElement("strong"),caption=document.createElement("small");value.textContent=toPersianNumber(item[0]);caption.textContent=item[1];box.append(value,caption);stats.appendChild(box);});
+  card.appendChild(stats);
+  const hint=document.createElement("p");hint.className="study-side-hint";hint.textContent="برای شروع، یکی از فصل‌ها را از فهرست روبه‌رو انتخاب کن. بعد از مطالعه می‌توانی آن را تکمیل‌شده علامت بزنی.";card.appendChild(hint);
+ }
+ const actions=document.createElement("div");actions.className="study-side-actions";
+ const focus=document.createElement("button");focus.type="button";focus.className="study-side-action";focus.textContent="◉ حالت تمرکز";focus.addEventListener("click",()=>document.body.classList.add("study-focus"));
+ const notes=document.createElement("button");notes.type="button";notes.className="study-side-action";notes.textContent="✎ یادداشت‌ها";
+ notes.addEventListener("click",()=>{const target=document.querySelector(".rd-notes");if(target){target.scrollIntoView({behavior:"smooth",block:"center"});const area=target.querySelector("textarea");if(area)area.focus({preventScroll:true});}else{const hint=document.createElement("p");hint.className="study-side-hint";hint.textContent="یادداشت‌ها در پایین محتوای درس قرار دارند.";card.appendChild(hint);}});
+ actions.append(focus,notes);card.appendChild(actions);studySidebar.appendChild(card);updateStudyReadProgress();
+}
+document.getElementById("studyFocusExit")?.addEventListener("click",()=>document.body.classList.remove("study-focus"));
+
 function svgEl(tag,attrs,parent){
 const node=document.createElementNS("http://www.w3.org/2000/svg",tag);
 Object.keys(attrs||{}).forEach(k=>node.setAttribute(k,attrs[k]));
@@ -717,6 +788,7 @@ const isLesson=course?.unitLabel==="درس" || /^\s*درس\s/.test(chapter?.titl
 return (isLesson?"درس ":"فصل ")+toPersianNumber(index+1);
 }
 function renderBookCatalog(){
+buildStudyChrome(-1);
 chapterList.classList.remove("hidden");
 document.querySelector(".section-heading").classList.remove("hidden");
 document.getElementById("sourceNote").classList.remove("hidden");
@@ -733,6 +805,7 @@ chapterList.appendChild(button);
 }
 function renderUnitPage(index){
 if(index<0 || index>=course.chapters.length){
+buildStudyChrome(-1);
 document.querySelector(".section-heading").classList.add("hidden");
 chapterList.classList.add("hidden");
 detail.classList.remove("hidden");
@@ -751,6 +824,7 @@ const unitLabel=getUnitHeading(chapter,index);
 const cleanTitle=stripUnitPrefix(chapter.title);
 document.getElementById("bookIntro").textContent=unitLabel+(chapter.isSupplementary?"":" · "+cleanTitle)+(chapter.page?" · صفحهٔ "+chapter.page:"")+(course.outlineOnly?" · سرفصل رسمی؛ درس‌نامه در حال تکمیل":" · توضیحات چندبخشی، مثال و خودآزمایی");
 document.title="دانافراز | "+course.name+" | "+unitLabel;
+buildStudyChrome(index);
 renderDetail(chapter,index);
 }
 function makeLearningPanel(title,items,kind){
@@ -973,7 +1047,8 @@ const b=document.createElement("button");b.type="button";b.textContent=(i+1)+" �
 b.addEventListener("click",()=>{const target=document.getElementById("lesson-section-"+i);if(target)target.scrollIntoView({behavior:"smooth",block:"start"});});
 toc.appendChild(b);
 });
-detail.append(toc);
+const tocSlot=document.getElementById("studySideTocSlot");
+if(tocSlot){toc.classList.add("study-side-toc");tocSlot.appendChild(toc);}else{detail.append(toc);}
 chapter.sections.forEach((section,i)=>{
 const box=document.createElement("section");box.className="lesson-section";box.id="lesson-section-"+i;
 const head=document.createElement("div");head.className="lesson-section-head";
@@ -1068,6 +1143,12 @@ const next=document.createElement("button");next.type="button";next.textContent=
 next.disabled=index===course.chapters.length-1;next.addEventListener("click",()=>openUnitPage(index+1));
 nav.append(prev,next);detail.append(nav);
 detail.classList.remove("hidden");
+if(window.IntersectionObserver&&document.getElementById("studySideTocSlot")){
+ const tocButtons=[...document.querySelectorAll(".study-side-toc button")];
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){const i=Number(entry.target.id.replace("lesson-section-",""));tocButtons.forEach((button,j)=>button.classList.toggle("active",j===i));}}),{rootMargin:"-18% 0px -68% 0px",threshold:0});
+ document.querySelectorAll(".lesson-section[id^=lesson-section-]").forEach(section=>observer.observe(section));
+}
+updateStudyReadProgress();
 }
 
 if(course){
