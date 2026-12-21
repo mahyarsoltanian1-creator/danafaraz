@@ -126,3 +126,18 @@ body.study-focus .topbar,body.study-focus .study-hero,body.study-focus .study-st
  0%,100%{transform:scale(.55) translateY(0)}
  50%{transform:scale(.55) translateY(-4px)}
 }
+
+/* Final phone hero scale: avoid nested transforms shrinking the 3D book twice */
+@media(max-width:600px){
+ .study-hero{grid-template-columns:minmax(0,1fr) 96px!important;grid-template-areas:"copy visual" "themes themes"!important;gap:6px!important}
+ .study-hero-visual{width:96px!important;height:120px!important;min-width:96px!important;transform:none!important;overflow:hidden!important;contain:paint;border-radius:16px}
+ .study-orbit-ring{width:92px!important;height:46px!important}
+ .study-orbit-ring.ring-two{width:102px!important;height:52px!important}
+ .study-orbit-core{width:125px!important;height:130px!important;transform:scale(.68)!important;animation:studyBookFloatMobileV2 5.5s ease-in-out infinite!important}
+ .study-orbit-chip{display:none!important}
+ .study-hero-book{filter:none}
+}
+@keyframes studyBookFloatMobileV2{
+ 0%,100%{transform:scale(.68) translateY(0)}
+ 50%{transform:scale(.68) translateY(-4px)}
+}
