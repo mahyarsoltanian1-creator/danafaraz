@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="چشم و گوش؛ گیرنده‌های حسی">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#17466b" flood-opacity=".14"/></filter>
+ <marker id="arB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#0284c7"/></marker>
+ <marker id="arG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/></marker>
+ <marker id="arR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#e11d48"/></marker>
+</defs>
+<rect x="7" y="7" width="746" height="346" rx="25" fill="url(#bg)" stroke="#d7e9f8" stroke-width="2"/>
+<circle cx="690" cy="90" r="95" fill="#bae6fd" opacity=".18"/><circle cx="86" cy="294" r="90" fill="#c4b5fd" opacity=".10"/>
+<text x="710" y="39" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="21" font-weight="800" fill="#0c4a6e">چشم و گوش؛ گیرنده‌های حسی</text>
+<text x="710" y="62" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="11" fill="#52748e">نور و ارتعاش به پیام عصبی تبدیل می‌شوند</text>
+
+<g filter="url(#shadow)">
+ <path d="M55 170 Q164 65 270 170 Q164 275 55 170Z" fill="#fff" stroke="#0284c7" stroke-width="4"/>
+ <ellipse cx="163" cy="170" rx="58" ry="70" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+ <ellipse cx="163" cy="170" rx="30" ry="42" fill="#0f766e" stroke="#064e3b" stroke-width="3"/>
+ <circle cx="163" cy="170" r="17" fill="#0f172a"/>
+ <path d="M215 110 Q249 169 214 230" fill="none" stroke="#fb7185" stroke-width="12"/>
+ <path d="M275 170H322" stroke="#0284c7" stroke-width="5" marker-end="url(#arB)"/>
+ <path d="M405 103 C373 126 391 157 423 157 C452 157 470 126 451 103 C432 84 416 84 405 103Z" fill="#fbcfe8" stroke="#db2777" stroke-width="3"/>
+ <path d="M425 157 C395 191 398 236 432 256 C465 239 473 202 445 171" fill="none" stroke="#e879a7" stroke-width="10"/>
+ <path d="M454 128 C496 120 518 157 505 186 C494 211 460 219 445 198" fill="none" stroke="#0284c7" stroke-width="6"/>
+ <path d="M524 145 C552 107 604 111 624 147 C643 182 616 223 582 221 C553 221 531 196 540 172" fill="none" stroke="#0f766e" stroke-width="9"/>
+ <path d="M630 168H687" stroke="#0284c7" stroke-width="5" marker-end="url(#arB)"/>
+</g>
+<g font-family="Vazirmatn,Tahoma,sans-serif" font-size="13" fill="#164e63" text-anchor="middle" direction="rtl">
+ <text x="164" y="285">چشم: عدسی، شبکیه و عصب بینایی</text><text x="445" y="285">گوش داخلی و حلزون شنوایی</text><text x="300" y="134" fill="#0369a1">نور</text><text x="600" y="105" fill="#0f766e">ارتعاش</text>
+ <text x="380" y="326" fill="#64748b">گیرندهٔ حسی محرک را به پیام عصبی تبدیل می‌کند.</text>
+</g></svg>
