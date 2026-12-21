@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="ساختار پلیمرها و الیاف">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#17466b" flood-opacity=".14"/></filter>
+ <marker id="arrowB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#0284c7"/></marker>
+ <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#e11d48"/></marker>
+ <marker id="arrowG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/></marker>
+</defs>
+<rect x="7" y="7" width="746" height="346" rx="25" fill="url(#bg)" stroke="#d7e9f8" stroke-width="2"/>
+<circle cx="690" cy="90" r="95" fill="#bae6fd" opacity=".18"/><circle cx="86" cy="294" r="90" fill="#c4b5fd" opacity=".10"/>
+<text x="710" y="39" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="21" font-weight="800" fill="#0c4a6e">ساختار پلیمرها و الیاف</text>
+<text x="710" y="62" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="11" fill="#52748e">واحدهای کوچک‌تر با پیوندهای شیمیایی زنجیره‌های بلند می‌سازند</text>
+
+<g filter="url(#shadow)">
+ <g stroke="#2563eb" stroke-width="6" fill="none"><path d="M65 143 C95 98 125 188 155 143 S215 98 245 143 S305 188 335 143"/></g>
+ <g fill="#bfdbfe" stroke="#2563eb" stroke-width="3"><circle cx="65" cy="125" r="16"/><circle cx="103" cy="175" r="16"/><circle cx="141" cy="125" r="16"/><circle cx="179" cy="175" r="16"/><circle cx="217" cy="125" r="16"/><circle cx="255" cy="175" r="16"/><circle cx="293" cy="125" r="16"/><circle cx="331" cy="175" r="16"/></g>
+ <path d="M370 160H421" stroke="#0284c7" stroke-width="5" marker-end="url(#arrowB)"/>
+ <g stroke="#15803d" stroke-width="6" fill="none"><path d="M440 110 C470 60 500 210 530 160 S590 60 620 110 S680 210 710 160"/><path d="M440 210 C470 260 500 110 530 160 S590 260 620 210 S680 110 710 160"/></g>
+ <g fill="#bbf7d0" stroke="#15803d" stroke-width="3"><circle cx="440" cy="125" r="13"/><circle cx="478" cy="195" r="13"/><circle cx="516" cy="125" r="13"/><circle cx="554" cy="195" r="13"/><circle cx="592" cy="125" r="13"/><circle cx="630" cy="195" r="13"/><circle cx="668" cy="125" r="13"/><circle cx="706" cy="195" r="13"/></g>
+ <g stroke="#d97706" stroke-width="4" fill="none"><path d="M465 260V304 M520 260V304 M575 260V304 M630 260V304 M685 260V304"/></g>
+</g>
+<g font-family="Vazirmatn,Tahoma,sans-serif" font-size="14" fill="#164e63" text-anchor="middle" direction="rtl"><text x="197" y="72">واحدهای سازنده</text><text x="573" y="72">زنجیرهٔ پلیمری</text><text x="200" y="330">مونومرها</text><text x="575" y="330">پلیمر</text></g>
+
+</svg>
