@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="ماشین گرمایی و انتقال انرژی">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#17466b" flood-opacity=".14"/></filter>
+ <marker id="arrowB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#0284c7"/></marker>
+ <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#e11d48"/></marker>
+ <marker id="arrowG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/></marker>
+</defs>
+<rect x="7" y="7" width="746" height="346" rx="25" fill="url(#bg)" stroke="#d7e9f8" stroke-width="2"/>
+<circle cx="690" cy="90" r="95" fill="#bae6fd" opacity=".18"/><circle cx="86" cy="294" r="90" fill="#c4b5fd" opacity=".10"/>
+<text x="710" y="39" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="21" font-weight="800" fill="#0c4a6e">ماشین گرمایی و انتقال انرژی</text>
+<text x="710" y="62" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="11" fill="#52748e">ماشین گرمایی بخشی از گرمای دریافتی را به کار تبدیل می‌کند و بخشی را به منبع سرد می‌دهد</text>
+
+<g filter="url(#shadow)">
+ <rect x="54" y="107" width="172" height="148" rx="22" fill="#fee2e2" stroke="#ef4444" stroke-width="3"/>
+ <rect x="536" y="107" width="172" height="148" rx="22" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+ <rect x="289" y="125" width="182" height="118" rx="20" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/>
+ <rect x="323" y="91" width="114" height="38" rx="11" fill="#64748b"/><path d="M345 90V65H414V90" stroke="#475569" stroke-width="7" fill="none"/>
+ <path d="M226 156H289" stroke="#e11d48" stroke-width="8" marker-end="url(#arrowR)"/>
+ <path d="M471 156H536" stroke="#2563eb" stroke-width="8" marker-end="url(#arrowB)"/>
+ <path d="M379 125V61" stroke="#15803d" stroke-width="8" marker-end="url(#arrowG)"/>
+ <path d="M325 180H435" stroke="#0f766e" stroke-width="5"/>
+ <circle cx="380" cy="181" r="25" fill="#a7f3d0" stroke="#0f766e" stroke-width="3"/>
+ <g font-family="Vazirmatn,Tahoma,sans-serif" font-size="15" text-anchor="middle" direction="rtl" fill="#164e63"><text x="140" y="171">منبع گرم</text><text x="140" y="201" fill="#be123c">Qh</text><text x="380" y="215">موتور گرمایی</text><text x="622" y="171">منبع سرد</text><text x="622" y="201" fill="#1d4ed8">Qc</text><text x="422" y="50" fill="#15803d">کار W</text></g>
+</g>
+<text x="380" y="305" text-anchor="middle" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="13" fill="#164e63">انرژی حفظ می‌شود: گرمای دریافتی میان کار و گرمای دفع‌شده تقسیم می‌شود.</text>
+
+</svg>
