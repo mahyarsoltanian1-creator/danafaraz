@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="مولکول‌های مهم در مواد غذایی">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#17466b" flood-opacity=".14"/></filter>
+ <marker id="arrowB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#0284c7"/></marker>
+ <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#e11d48"/></marker>
+ <marker id="arrowG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/></marker>
+</defs>
+<rect x="7" y="7" width="746" height="346" rx="25" fill="url(#bg)" stroke="#d7e9f8" stroke-width="2"/>
+<circle cx="690" cy="90" r="95" fill="#bae6fd" opacity=".18"/><circle cx="86" cy="294" r="90" fill="#c4b5fd" opacity=".10"/>
+<text x="710" y="39" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="21" font-weight="800" fill="#0c4a6e">مولکول‌های مهم در مواد غذایی</text>
+<text x="710" y="62" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="11" fill="#52748e">کربوهیدرات، چربی و پروتئین از نظر ساختار و نقش زیستی تفاوت دارند</text>
+
+<g filter="url(#shadow)">
+ <rect x="52" y="100" width="190" height="180" rx="20" fill="#fff" stroke="#bfdbfe" stroke-width="3"/>
+ <rect x="285" y="100" width="190" height="180" rx="20" fill="#fff" stroke="#fde68a" stroke-width="3"/>
+ <rect x="518" y="100" width="190" height="180" rx="20" fill="#fff" stroke="#bbf7d0" stroke-width="3"/>
+ <g fill="#60a5fa" stroke="#1d4ed8" stroke-width="2"><circle cx="108" cy="164" r="25"/><circle cx="163" cy="164" r="25"/><circle cx="135" cy="213" r="25"/></g>
+ <path d="M108 164L135 213L163 164Z" stroke="#1d4ed8" stroke-width="5" fill="none"/>
+ <path d="M318 171 C340 108 362 227 385 171 S431 112 450 177" fill="none" stroke="#d97706" stroke-width="7" stroke-linecap="round"/>
+ <g fill="#f59e0b"><circle cx="318" cy="171" r="8"/><circle cx="385" cy="171" r="8"/><circle cx="450" cy="177" r="8"/></g>
+ <path d="M552 222 C565 125 588 130 600 210 S631 247 643 155 S675 130 680 190" fill="none" stroke="#15803d" stroke-width="7" stroke-linecap="round"/>
+ <g fill="#86efac" stroke="#15803d" stroke-width="2"><circle cx="553" cy="222" r="9"/><circle cx="600" cy="210" r="9"/><circle cx="643" cy="155" r="9"/><circle cx="680" cy="190" r="9"/></g>
+</g>
+<g font-family="Vazirmatn,Tahoma,sans-serif" font-size="14" fill="#164e63" text-anchor="middle" direction="rtl"><text x="147" y="305">کربوهیدرات‌ها</text><text x="380" y="305">چربی‌ها</text><text x="612" y="305">پروتئین‌ها</text><text x="147" y="85" fill="#1d4ed8">انرژی سریع و ذخیره</text><text x="380" y="85" fill="#b45309">ذخیرهٔ انرژی و غشا</text><text x="612" y="85" fill="#15803d">ساختار و آنزیم‌ها</text></g>
+
+</svg>
