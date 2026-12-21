@@ -75,3 +75,28 @@ body.study-focus .topbar,body.study-focus .study-hero,body.study-focus .study-st
   .lesson-visual svg,.chapter-image img{display:block;width:100%;max-width:100%;height:auto}
   .study-focus-exit{max-width:calc(100% - 24px)}
 }
+
+/* Final narrow-screen containment and stacked header */
+@media(max-width:600px){
+ html,body{width:100%;max-width:100%;overflow-x:hidden!important}
+ .wrap{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important;margin-inline:auto}
+ .topbar,.nav,main,.study-hero,.study-panel,.study-status,.study-layout,.study-sidebar,.study-main,.study-side-card,.chapter-list,.chapter-detail,.lesson-section,.lesson-visual,.chapter-image,.note{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box}
+ .nav{display:grid!important;grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:8px;padding:9px 10px!important}
+ .nav .brand{width:100%;max-width:100%;min-width:0;justify-content:flex-start}
+ .nav .nav-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;width:100%;max-width:100%;min-width:0}
+ .nav .back-link,.nav .nav-tag,.nav .rd-account-btn{max-width:100%;white-space:normal}
+ .study-hero{grid-template-columns:minmax(0,1fr) 70px;grid-template-areas:"copy visual" "themes themes";gap:6px}
+ .study-hero-visual{width:70px;height:105px;overflow:visible}
+ .study-hero .theme-picker{width:100%;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+ .study-hero .theme-options{display:flex;flex-wrap:wrap;justify-content:flex-start;min-width:0;max-width:100%}
+ .study-status{display:flex;flex-wrap:wrap;gap:8px;padding:10px}
+ .study-status-copy{max-width:calc(100% - 55px);min-width:0}
+ .study-status-progress{flex:1 1 100%;width:100%;max-width:100%;margin-inline-start:0}
+ .study-layout{display:block}
+ .study-sidebar{position:static;max-height:none;overflow:visible}
+ .study-side-card{overflow:hidden;padding:13px}
+ .study-side-units,.study-side-toc{grid-template-columns:minmax(0,1fr)!important;min-width:0;max-width:100%}
+ .study-side-unit,.study-side-toc button{min-width:0;max-width:100%}
+ .study-main,.chapter-detail,.lesson-section,.lesson-visual,.chapter-image{overflow-wrap:anywhere}
+ .lesson-visual svg,.chapter-image img{display:block;width:100%;max-width:100%;height:auto}
+}
