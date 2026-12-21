@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="تنفس یاخته‌ای و فتوسنتز">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#17466b" flood-opacity=".14"/></filter>
+ <marker id="arB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#0284c7"/></marker>
+ <marker id="arG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/></marker>
+ <marker id="arR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#e11d48"/></marker>
+</defs>
+<rect x="7" y="7" width="746" height="346" rx="25" fill="url(#bg)" stroke="#d7e9f8" stroke-width="2"/>
+<circle cx="690" cy="90" r="95" fill="#bae6fd" opacity=".18"/><circle cx="86" cy="294" r="90" fill="#c4b5fd" opacity=".10"/>
+<text x="710" y="39" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="21" font-weight="800" fill="#0c4a6e">تنفس یاخته‌ای و فتوسنتز</text>
+<text x="710" y="62" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="11" fill="#52748e">کلروپلاست انرژی نور را ذخیره می‌کند؛ میتوکندری انرژی شیمیایی مواد را در دسترس یاخته قرار می‌دهد</text>
+
+<g filter="url(#shadow)">
+ <ellipse cx="205" cy="180" rx="132" ry="84" fill="#bbf7d0" stroke="#15803d" stroke-width="4"/>
+ <g fill="#4ade80" stroke="#166534" stroke-width="3"><path d="M118 146 Q146 119 177 145 Q202 169 170 183 Q141 199 118 174Z"/><path d="M177 197 Q204 167 237 190 Q257 210 224 227 Q195 239 177 217Z"/><path d="M215 130 Q246 106 278 134 Q298 154 265 173 Q236 187 215 160Z"/></g>
+ <g stroke="#166534" stroke-width="3"><path d="M132 155H170 M192 203H226 M230 141H265"/></g>
+ <ellipse cx="555" cy="180" rx="130" ry="84" fill="#fbcfe8" stroke="#be185d" stroke-width="4"/>
+ <path d="M444 178 C470 105 505 104 528 176 S579 244 604 176 S653 103 669 175" fill="none" stroke="#be185d" stroke-width="9"/>
+ <path d="M444 195 C469 260 505 256 528 186 S578 113 604 184 S652 255 669 193" fill="none" stroke="#e879a7" stroke-width="7"/>
+ <g stroke="#0284c7" stroke-width="4" fill="none" marker-end="url(#arB)"><path d="M205 72V103"/><path d="M555 72V103"/></g>
+ <path d="M337 181H425" stroke="#15803d" stroke-width="5" marker-end="url(#arG)"/>
+</g>
+<g font-family="Vazirmatn,Tahoma,sans-serif" font-size="14" fill="#164e63" text-anchor="middle" direction="rtl">
+ <text x="205" y="300">کلروپلاست</text><text x="555" y="300">میتوکندری</text><text x="205" y="55" fill="#15803d">نور + آب + CO₂</text><text x="555" y="55" fill="#be185d">مواد آلی + O₂</text>
+ <text x="205" y="326" fill="#166534">ساخت مواد آلی و ذخیرهٔ انرژی</text><text x="555" y="326" fill="#be185d">آزادسازی انرژی قابل استفاده</text>
+</g></svg>
