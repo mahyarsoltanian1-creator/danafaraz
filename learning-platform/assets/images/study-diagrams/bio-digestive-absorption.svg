@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="جذب مواد در پرز رودهٔ باریک">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#eaf5ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#17466b" flood-opacity=".14"/></filter>
+ <marker id="arrowB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#0284c7"/></marker>
+ <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#e11d48"/></marker>
+ <marker id="arrowG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/></marker>
+</defs>
+<rect x="7" y="7" width="746" height="346" rx="25" fill="url(#bg)" stroke="#d7e9f8" stroke-width="2"/>
+<circle cx="690" cy="90" r="95" fill="#bae6fd" opacity=".18"/><circle cx="86" cy="294" r="90" fill="#c4b5fd" opacity=".10"/>
+<text x="710" y="39" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="21" font-weight="800" fill="#0c4a6e">جذب مواد در پرز رودهٔ باریک</text>
+<text x="710" y="62" text-anchor="end" direction="rtl" font-family="Vazirmatn,Tahoma,sans-serif" font-size="11" fill="#52748e">چین‌ها، پرزها و ریزپرزها سطح تماس را افزایش می‌دهند</text>
+
+<g filter="url(#shadow)">
+ <path d="M80 285 C120 250 155 250 195 285 S270 320 310 285 S385 250 425 285 S500 320 540 285 S615 250 680 285" fill="none" stroke="#e879a7" stroke-width="25" stroke-linecap="round"/>
+ <g fill="#f9a8d4" stroke="#db2777" stroke-width="3">
+  <path d="M130 270 C105 219 112 153 146 119 C178 152 184 218 159 270Z"/>
+  <path d="M250 278 C224 221 238 150 270 112 C308 150 311 225 282 278Z"/>
+  <path d="M380 278 C354 225 366 164 399 126 C433 165 443 226 413 278Z"/>
+  <path d="M510 278 C483 222 498 154 532 117 C566 158 575 222 545 278Z"/>
+ </g>
+ <g stroke="#dc2626" stroke-width="7" fill="none" stroke-linecap="round"><path d="M145 248 C145 210 152 190 151 151"/><path d="M267 252 C264 215 277 188 278 145"/><path d="M397 251 C391 219 401 184 400 155"/><path d="M527 250 C524 215 536 185 533 145"/></g>
+ <g stroke="#2563eb" stroke-width="7" fill="none" stroke-linecap="round"><path d="M147 245 C120 219 125 188 135 158"/><path d="M269 252 C246 218 248 185 259 150"/><path d="M400 252 C373 221 379 187 389 158"/><path d="M531 251 C503 221 508 185 520 153"/></g>
+ <g fill="#fef3c7" stroke="#d97706" stroke-width="3"><path d="M145 205 C159 195 171 193 181 204 C184 229 166 248 150 245Z"/><path d="M276 205 C291 195 304 196 313 207 C312 230 295 247 278 244Z"/><path d="M405 207 C418 197 433 198 441 210 C440 234 423 248 406 244Z"/></g>
+ <g stroke="#0284c7" stroke-width="3" fill="none" marker-end="url(#arrowB)"><path d="M150 85V134"/><path d="M275 77V127"/><path d="M400 84V134"/><path d="M530 80V127"/></g>
+</g>
+<g font-family="Vazirmatn,Tahoma,sans-serif" font-size="13" fill="#164e63" text-anchor="middle" direction="rtl">
+ <text x="400" y="327">دیوارهٔ روده</text><text x="151" y="98">قندهای ساده و آمینواسیدها</text><text x="530" y="99">اسیدهای چرب و گلیسرول</text>
+ <text x="151" y="181" fill="#b91c1c">مویرگ خونی</text><text x="275" y="181" fill="#b45309">رگ لنفی</text><text x="528" y="181" fill="#1d4ed8">مویرگ خونی</text>
+</g>
+
+</svg>
