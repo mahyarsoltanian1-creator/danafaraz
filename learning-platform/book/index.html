@@ -1061,6 +1061,7 @@ const sectionExtra=extra.sections?.[i];
 const sectionExtraVisuals=[];
 if(sectionExtra?.image&&!isBlockedImageFallback(sectionExtra.image))sectionExtraVisuals.push(sectionExtra.image);
 if(Array.isArray(sectionExtra?.images))sectionExtraVisuals.push(...sectionExtra.images.filter(image=>image&&!isBlockedImageFallback(image)));
+if(Array.isArray(sectionExtra?.visuals))sectionExtraVisuals.push(...sectionExtra.visuals.filter(image=>image&&!isBlockedImageFallback(image)));
 const routedVisuals=[...(Array.isArray(section.visuals)?section.visuals.filter(image=>image&&!isBlockedImageFallback(image)):[]),...(imageAssignments.get(i)||[]),...sectionExtraVisuals.filter(image=>!isBlockedImageFallback(image))];
 const sectionWithVisuals=routedVisuals.length?{...section,visuals:routedVisuals}:section;
 appendSectionBodyWithVisuals(box,sectionWithVisuals);
