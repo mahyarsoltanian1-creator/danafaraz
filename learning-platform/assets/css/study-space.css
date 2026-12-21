@@ -110,3 +110,19 @@ body.study-focus .topbar,body.study-focus .study-hero,body.study-focus .study-st
  .study-orbit-chip{display:none}
  .study-hero-book{filter:none}
 }
+
+
+/* Mobile 3D book: scale the animated transform itself, not just its base state */
+@media(max-width:600px){
+ .study-hero{grid-template-columns:minmax(0,1fr) 88px!important;grid-template-areas:"copy visual" "themes themes"!important;gap:6px!important}
+ .study-hero-visual{width:88px!important;height:112px!important;min-width:88px!important;overflow:hidden!important;contain:paint;border-radius:16px}
+ .study-orbit-ring{width:82px!important;height:42px!important}
+ .study-orbit-ring.ring-two{width:90px!important;height:46px!important}
+ .study-orbit-core{width:140px;height:145px;transform:scale(.55);animation:studyBookFloatMobile 5.5s ease-in-out infinite!important}
+ .study-orbit-chip{display:none!important}
+ .study-hero-book{filter:none}
+}
+@keyframes studyBookFloatMobile{
+ 0%,100%{transform:scale(.55) translateY(0)}
+ 50%{transform:scale(.55) translateY(-4px)}
+}
