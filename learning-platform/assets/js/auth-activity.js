@@ -75,6 +75,10 @@
     }
     return guestProfile();
   }
+  function hasCloudSession(user) {
+    return !!(supabaseClient && activeSession && activeSession.user &&
+      user && activeSession.user.id === user.id);
+  }
   function migrateLocalGuestData(fromId, toId) {
     if (!fromId || !toId || fromId === toId) return;
     var moves = [
@@ -261,7 +265,7 @@
       client_timezone: (Intl.DateTimeFormat().resolvedOptions().timeZone || "unknown"),
       client_occurred_at: new Date().toISOString()
     };
-    if (user.guest) {
+    if (!hasCloudSession(user)) {
       var localEvents = safeRead("events:" + user.id, []);
       localEvents.push(Object.assign({ id: id(), display_name: user.name }, row));
       safeWrite("events:" + user.id, localEvents.slice(-500));
@@ -317,15 +321,23 @@
     };
     safeWrite(localProgressKey(user, data.resource_key), data);
     safeWrite("last-progress:" + user.id, data);
-    if (supabaseClient && activeSession && !user.guest) {
+    if (hasCloudSession(user)) {
       var row = Object.assign({ user_id: user.id }, data);
-      supabaseClient.from("learning_progress").upsert(row, { onConflict: "user_id,resource_key" });
+      supabaseClient.from("learning_progress")
+        .upsert(row, { onConflict: "user_id,resource_key" })
+        .then(function (result) {
+          if (result && result.error) safeWrite("pending-progress:" + user.id + ":" + data.resource_key, data);
+          else {
+            try { localStorage.removeItem(STORE + "pending-progress:" + user.id + ":" + data.resource_key); } catch (ignored) {}
+          }
+        })
+        .catch(function () { safeWrite("pending-progress:" + user.id + ":" + data.resource_key, data); });
     }
   }
   async function getSavedProgress(key) {
     var user = currentUser();
     var local = safeRead(localProgressKey(user, key), null);
-    if (supabaseClient && activeSession && !user.guest) {
+    if (hasCloudSession(user)) {
       var result = await supabaseClient.from("learning_progress").select("*")
         .eq("user_id", user.id).eq("resource_key", key).maybeSingle();
       if (!result.error && result.data) return result.data;
@@ -338,7 +350,7 @@
     var status = panel.querySelector(".rd-note-status");
     var local = safeRead("note:" + user.id + ":" + key, "");
     area.value = typeof local === "string" ? local : "";
-    if (supabaseClient && activeSession && !user.guest) {
+    if (hasCloudSession(user)) {
       var result = await supabaseClient.from("study_notes").select("body,updated_at")
         .eq("user_id", user.id).eq("note_key", key).maybeSingle();
       if (!result.error && result.data) {
@@ -357,7 +369,7 @@
     var key = panel.dataset.resourceKey;
     var body = area.value;
     safeWrite("note:" + user.id + ":" + key, body);
-    if (supabaseClient && activeSession && !user.guest) {
+    if (hasCloudSession(user)) {
       var row = {
         user_id: user.id,
         note_key: key,
@@ -511,12 +523,79 @@
     if (isLessonPage() || !document.querySelector(".hero")) return;
     var user = currentUser();
     var progress = safeRead("last-progress:" + user.id, null);
-    if (supabaseClient && activeSession && !user.guest) {
+    if (hasCloudSession(user)) {
       var result = await supabaseClient.from("learning_progress").select("*")
         .eq("user_id", user.id).order("last_opened_at", { ascending: false }).limit(1).maybeSingle();
       if (!result.error && result.data) progress = result.data;
     }
     addContinueCard(progress);
+  }
+
+  function addAnnouncementStyles() {
+    if (document.getElementById("rdNewsStyles")) return;
+    var style = document.createElement("style");
+    style.id = "rdNewsStyles";
+    style.textContent =
+      ".rd-news-strip{display:grid;gap:10px;margin:16px auto 22px;max-width:1080px}" +
+      ".rd-news-heading{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:900;color:var(--ink,#20364f)}" +
+      ".rd-news-heading:before{content:'';width:9px;height:9px;border-radius:50%;background:#38bdf8;box-shadow:0 0 0 4px rgba(56,189,248,.13)}" +
+      ".rd-news-item{padding:14px 16px;border:1px solid var(--line,#dce9f7);border-radius:16px;background:var(--paper,#fff);box-shadow:0 7px 22px rgba(25,70,110,.05)}" +
+      ".rd-news-item strong{display:block;font-size:13px;margin-bottom:5px;color:var(--ink,#20364f)}" +
+      ".rd-news-item p{margin:0;color:var(--muted,#647d98);font-size:12px;line-height:2}" +
+      ".rd-news-item details{margin-top:8px;font-size:12px;line-height:2;color:var(--ink,#20364f)}" +
+      ".rd-news-item summary{cursor:pointer;color:#0284c7;font-weight:800}" +
+      ".rd-news-meta{display:block;margin-top:7px;font-size:10px;color:var(--muted,#647d98)}";
+    document.head.appendChild(style);
+  }
+
+  async function loadAnnouncements() {
+    if (!supabaseClient || document.querySelector(".rd-news-strip")) return;
+    var anchor = document.querySelector(".hero") || document.querySelector("main");
+    if (!anchor) return;
+    try {
+      var result = await supabaseClient.from("announcements")
+        .select("id,title,summary,body,category,published_at")
+        .eq("is_published", true)
+        .lte("published_at", new Date().toISOString())
+        .order("published_at", { ascending: false })
+        .limit(3);
+      if (result.error || !Array.isArray(result.data) || !result.data.length) return;
+      addAnnouncementStyles();
+      var section = document.createElement("section");
+      section.className = "rd-news-strip";
+      section.setAttribute("aria-label", "خبرها و اطلاعیه‌های داناافراز");
+      var heading = document.createElement("div");
+      heading.className = "rd-news-heading";
+      heading.textContent = "خبرها و اطلاعیه‌های داناافراز";
+      section.appendChild(heading);
+      result.data.forEach(function (news) {
+        var article = document.createElement("article");
+        article.className = "rd-news-item";
+        var title = document.createElement("strong");
+        title.textContent = (news.category ? news.category + " · " : "") + (news.title || "اطلاعیه");
+        article.appendChild(title);
+        if (news.summary) {
+          var summary = document.createElement("p");
+          summary.textContent = news.summary;
+          article.appendChild(summary);
+        }
+        if (news.body) {
+          var details = document.createElement("details");
+          var summaryLabel = document.createElement("summary");
+          summaryLabel.textContent = "متن کامل خبر";
+          var body = document.createElement("p");
+          body.textContent = news.body;
+          details.append(summaryLabel, body);
+          article.appendChild(details);
+        }
+        var stamp = document.createElement("small");
+        stamp.className = "rd-news-meta";
+        stamp.textContent = dashboardDate(news.published_at);
+        article.appendChild(stamp);
+        section.appendChild(article);
+      });
+      anchor.insertAdjacentElement("afterend", section);
+    } catch (error) {}
   }
 
   function dashboardEl(tag, className, value) {
@@ -577,19 +656,6 @@
       root.appendChild(welcome);
       return;
     }
-    if (isAnonymousAuthUser(activeSession.user)) {
-      var limited = dashboardCard("پنل شخصی با تأیید ایمیل فعال می‌شود", "در حالت بدون ایمیل می‌توانی درس‌ها را بخوانی و یادداشت‌ها را روی همین مرورگر نگه داری. برای مشاهدهٔ گزارش فعالیت‌ها و همگام‌سازی سوابق بین دستگاه‌ها، ایمیلت را تأیید کن.");
-      var upgrade = dashboardEl("button", "rd-primary-btn", "تکمیل حساب با ایمیل");
-      upgrade.type = "button";
-      upgrade.addEventListener("click", function () {
-        var accountButton = document.getElementById("rdAccountBtn");
-        if (accountButton) accountButton.click();
-      });
-      limited.appendChild(upgrade);
-      root.appendChild(limited);
-      return;
-    }
-
     var loading = dashboardCard("وضعیت تحصیلی من", "در حال دریافت سوابق مطالعه و فعالیت‌های حساب تو...");
     root.appendChild(loading);
 
@@ -615,14 +681,22 @@
 
     root.replaceChildren();
 
-    var top = dashboardCard("سلام " + displayName + "، خوش آمدی!", "اینجا می‌توانی سابقهٔ مطالعه، یادداشت‌ها و فعالیت‌های ثبت‌شدهٔ خودت را پیگیری کنی.");
+    var anonymousAccount = isAnonymousAuthUser(activeSession.user);
+    var top = dashboardCard("سلام " + displayName + "، خوش آمدی!",
+      anonymousAccount
+        ? "پیشرفت و یادداشت‌هایت در حساب ابری همین مرورگر ذخیره می‌شوند."
+        : "اینجا می‌توانی سابقهٔ مطالعه، یادداشت‌ها و فعالیت‌های ثبت‌شدهٔ خودت را پیگیری کنی.");
+    if (anonymousAccount) {
+      top.appendChild(dashboardEl("p", "rd-dash-warning",
+        "این حساب بدون ایمیل است؛ اگر داده‌های مرورگر پاک شود یا دستگاهت را عوض کنی، امکان بازیابی همین حساب وجود ندارد. برای حساب قابل‌بازیابی باید بعداً یک روش ورود دائمی پیوند بدهی."));
+    }
     var meta = dashboardEl("div", "rd-dash-meta");
-    meta.appendChild(dashboardEl("span", "", user.email || ""));
+    meta.appendChild(dashboardEl("span", "", user.email || (anonymousAccount ? "ورود بدون ایمیل · همین مرورگر" : "حساب کاربری")));
     if (profile && profile.created_at) meta.appendChild(dashboardEl("span", "", "عضویت از " + dashboardDate(profile.created_at)));
     top.appendChild(meta);
     root.appendChild(top);
 
-    var statusCard = dashboardCard("وضعیت تحصیلی", "آخرین وضعیت ثبت‌شده از فعالیت‌های آموزشی تو.");
+    var statusCard = dashboardCard("پیشرفت مطالعه", "آخرین درس‌نامه‌ها، محل مطالعه و فعالیت‌هایی که برای ادامه ذخیره شده‌اند.");
     if (progressResult && progressResult.error) {
       statusCard.appendChild(dashboardEmpty("دریافت آخرین وضعیت مطالعه با خطا روبه‌رو شد."));
     } else if (progress.length) {
@@ -631,6 +705,8 @@
       latestBox.appendChild(dashboardEl("span", "rd-dash-status-label", "آخرین مسیر مطالعه"));
       latestBox.appendChild(dashboardEl("strong", "rd-dash-status-title", latest.title || "صفحهٔ آموزشی"));
       latestBox.appendChild(dashboardEl("small", "rd-dash-status-date", "آخرین ثبت: " + dashboardDate(latest.last_opened_at)));
+      var ratio = Math.max(0, Math.min(1, Number(latest.scroll_ratio) || 0));
+      latestBox.appendChild(dashboardEl("small", "rd-dash-status-detail", "موقعیت ذخیره‌شده در صفحه: " + Math.round(ratio * 100) + "٪"));
       if (latest.last_interaction) {
         latestBox.appendChild(dashboardEl("p", "rd-dash-status-detail", "آخرین بخش ثبت‌شده: " + latest.last_interaction));
       }
@@ -740,19 +816,23 @@
     }
     grid.appendChild(activityCard);
 
-    var accountCard = dashboardCard("حساب کاربری", "مشخصات و خروج امن از حساب.");
-    accountCard.appendChild(dashboardEl("p", "rd-dash-account-email", user.email || ""));
-    var signOut = dashboardEl("button", "rd-secondary-btn rd-dash-signout", "خروج از حساب");
-    signOut.type = "button";
-    signOut.addEventListener("click", async function () {
-      signOut.disabled = true;
-      var result = await supabaseClient.auth.signOut();
-      if (result && result.error) {
-        signOut.disabled = false;
-        accountCard.appendChild(dashboardEmpty("خروج انجام نشد. دوباره امتحان کن."));
-      }
-    });
-    accountCard.appendChild(signOut);
+    var accountCard = dashboardCard("حساب کاربری", "وضعیت حساب و راه‌های نگه‌داری از اطلاعات.");
+    accountCard.appendChild(dashboardEl("p", "rd-dash-account-email", user.email || "حساب بدون ایمیل"));
+    if (anonymousAccount) {
+      accountCard.appendChild(dashboardEmpty("این نشست برای ذخیرهٔ ابری پیشرفت و یادداشت‌ها فعال است؛ از خروج از آن خودداری کن، چون حساب ناشناس قابل ورود مجدد نیست."));
+    } else {
+      var signOut = dashboardEl("button", "rd-secondary-btn rd-dash-signout", "خروج از حساب");
+      signOut.type = "button";
+      signOut.addEventListener("click", async function () {
+        signOut.disabled = true;
+        var result = await supabaseClient.auth.signOut();
+        if (result && result.error) {
+          signOut.disabled = false;
+          accountCard.appendChild(dashboardEmpty("خروج انجام نشد. دوباره امتحان کن."));
+        }
+      });
+      accountCard.appendChild(signOut);
+    }
     grid.appendChild(accountCard);
 
     root.appendChild(grid);
@@ -771,12 +851,12 @@
     var button = document.getElementById("rdAccountBtn");
     if (!button) return;
     var user = currentUser();
-    if (activeSession && !user.guest) button.textContent = user.name;
-    else if (activeSession && user.guest) button.textContent = "حساب محدود";
+    if (activeSession && user.guest) button.textContent = "حساب بدون ایمیل";
+    else if (activeSession) button.textContent = user.name;
     else button.textContent = "ورود / ثبت‌نام";
     button.title = activeSession ? "حساب کاربری" : "ورود یا ایجاد حساب کاربری";
     var dashboardLink = document.getElementById("rdDashboardLink");
-    if (dashboardLink) dashboardLink.hidden = !(activeSession && !user.guest);
+    if (dashboardLink) dashboardLink.hidden = !activeSession;
   }
   function setAuthMode(mode) {
     authMode = mode === "signup" ? "signup" : "signin";
@@ -846,7 +926,7 @@
           '<label class="rd-consent" id="rdSignupUpdatesWrap" hidden><input id="rdSignupUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های داناافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
           '<div id="rdAuthMessage" class="rd-auth-message" role="status"></div>' +
           '<button id="rdAuthSubmit" class="rd-primary-btn" type="submit" style="width:100%">ورود به حساب</button>' +
-          '<button id="rdContinueWithoutEmail" class="rd-secondary-btn" type="button" style="margin-top:8px" hidden>ادامه بدون ایمیل (حساب محدود)</button>' +
+          '<button id="rdContinueWithoutEmail" class="rd-secondary-btn" type="button" style="margin-top:8px" hidden>ساخت حساب بدون ایمیل</button>' +
           '<button id="rdResendConfirmation" class="rd-secondary-btn" type="button" style="display:none;margin-top:8px">ارسال دوبارهٔ ایمیل فعال‌سازی</button>' +
         '</form>' +
         '<div class="rd-user-card" id="rdSignedIn" hidden></div>' +
@@ -872,8 +952,8 @@
             '</form>' +
           '</div>' +
         '</section>' +
-        '<div class="rd-cloud-hint" id="rdCloudHint">می‌توانی بدون ایمیل هم وارد شوی و از درس‌نامه‌ها استفاده کنی. امکانات حساب دائمی با تأیید ایمیل فعال می‌شوند.</div>' +
-        '<div class="rd-guest-box" id="rdGuestBox"><p>بدون ایمیل هم می‌توانی ادامه بدهی؛ این حساب محدود فقط روی همین مرورگر قابل بازیابی است.</p><label class="rd-field">نام نمایشی (اختیاری)<input id="rdGuestName" maxlength="80" placeholder="نامی که در سایت نمایش داده شود"></label><button class="rd-secondary-btn" id="rdContinueGuest" type="button">ادامه بدون ایمیل (حساب محدود)</button></div>' +
+        '<div class="rd-cloud-hint" id="rdCloudHint">بدون ایمیل هم می‌توانی یک حساب ابری بسازی؛ این حساب به همین مرورگر وابسته است.</div>' +
+        '<div class="rd-guest-box" id="rdGuestBox"><p>بدون ایمیل هم می‌توانی یک حساب ابری بسازی. پیشرفت و یادداشت‌ها روی سرور ذخیره می‌شوند، اما این حساب با پاک‌شدن داده‌های مرورگر یا تعویض دستگاه قابل بازیابی نیست.</p><label class="rd-field">نام نمایشی (اختیاری)<input id="rdGuestName" maxlength="80" placeholder="نامی که در سایت نمایش داده شود"></label><button class="rd-secondary-btn" id="rdContinueGuest" type="button">ساخت حساب بدون ایمیل</button></div>' +
         '<button class="rd-secondary-btn" id="rdSignOut" type="button" hidden>خروج از حساب</button>' +
       '</section>';
     document.body.appendChild(modal);
@@ -896,10 +976,10 @@
         return;
       }
       this.disabled = true;
-      this.textContent = "در حال ساخت حساب محدود...";
+      this.textContent = "در حال ساخت حساب ابری...";
       await startLimitedSession(name);
       this.disabled = false;
-      this.textContent = "ادامه بدون ایمیل (حساب محدود)";
+      this.textContent = "ساخت حساب بدون ایمیل";
     });
     document.getElementById("rdResendConfirmation").addEventListener("click", resendSignupConfirmation);
     document.getElementById("rdUpgradeEmailForm").addEventListener("submit", submitUpgradeEmail);
@@ -976,12 +1056,12 @@
       signOut.hidden = true;
       signed.innerHTML = "";
       var anonName = document.createElement("strong");
-      anonName.textContent = user.name + " · حساب محدود";
+      anonName.textContent = user.name + " · حساب بدون ایمیل";
       var anonInfo = document.createElement("span");
-      anonInfo.textContent = "درس‌نامه‌ها و یادداشت‌های محلی در دسترس‌اند؛ با تأیید ایمیل، سوابق حساب حفظ و امکانات بیشتر فعال می‌شوند.";
+      anonInfo.textContent = "پیشرفت و یادداشت‌ها در حساب ابری همین مرورگر ذخیره می‌شوند. برای بازیابی حساب روی دستگاه دیگر، بعداً باید یک روش ورود دائمی به آن پیوند بدهی.";
       signed.append(anonName, anonInfo);
       if (pendingUpgrade) {
-        message(document.getElementById("rdUpgradeMessage"), "پیوند تأیید به ایمیلت فرستاده شده است. آن را در همین مرورگر باز کن تا همین حساب ارتقا پیدا کند.", false);
+        message(document.getElementById("rdUpgradeMessage"), "درخواست پیوند حساب ثبت شده است. ایمیل تأیید را در همین مرورگر باز کن تا سابقهٔ فعلی حفظ شود.", false);
       } else {
         message(document.getElementById("rdUpgradeMessage"), "", false);
       }
@@ -994,7 +1074,7 @@
       upgradeBox.hidden = true;
       signOut.hidden = true;
       hint.textContent = cloudConfigured
-        ? "می‌توانی با ایمیل ثبت‌نام کنی یا بدون ایمیل وارد حالت محدود شوی. امکانات کامل پس از تأیید ایمیل فعال می‌شوند."
+        ? "می‌توانی با ایمیل یا بدون ایمیل وارد شوی. حساب بدون ایمیل هم پیشرفت و یادداشت‌ها را در فضای ابری همین مرورگر ذخیره می‌کند؛ اما پس از پاک‌شدن داده‌های مرورگر یا تعویض دستگاه قابل بازیابی نیست."
         : "اتصال حساب کاربری هنوز آماده نیست. می‌توانی از محتوای آموزشی استفاده کنی؛ یادداشت‌ها در همین مرورگر نگه‌داری می‌شوند.";
       setAuthMode(authMode);
     }
@@ -1073,7 +1153,7 @@
       result = { error: error };
     }
     button.disabled = false;
-    button.textContent = "ادامه بدون ایمیل (حساب محدود)";
+    button.textContent = "ساخت حساب بدون ایمیل";
     if (result && result.error) {
       message(status, friendlyAuthError(result.error), true);
       return;
@@ -1085,9 +1165,11 @@
     migrateLocalGuestData(oldGuest.id, result.data.user.id);
     safeWrite("guest-profile", { id: result.data.user.id, name: displayName, guest: true });
     activeSession = result.data.session;
+    await syncLocalDataForUser(result.data.user.id);
     updateAccountButton();
     updateAccountModal();
     closeAccountModal();
+    loadDashboard();
     loadContinueCard();
   }
 
@@ -1287,6 +1369,7 @@
         });
       }
       supabaseClient = window.supabase.createClient(CONFIG.supabaseUrl, CONFIG.supabaseAnonKey);
+      loadAnnouncements();
       var result = await supabaseClient.auth.getSession();
       if (result.data) activeSession = result.data.session;
       supabaseClient.auth.onAuthStateChange(function (_event, session) {
@@ -1369,7 +1452,7 @@
   }
   function init() {
     assetRoot = scriptAssetRoot();
-    logoUrl = new URL("images/danafaraz-logo.webp", assetRoot).href;
+    logoUrl = new URL("images/danafaraz-logo.svg", assetRoot).href;
     buildAccountUI();
     updateAccountButton();
     document.addEventListener("click", handleTrackedClick);

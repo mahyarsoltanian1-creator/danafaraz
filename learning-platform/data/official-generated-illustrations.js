@@ -338,6 +338,9 @@
   const slug=String(meta.slug||"").toLowerCase();
   const book=String(meta.title||"");
   const topic=String(chapter?.title||"");
+  const words=(book+" "+topic).toLowerCase();
+  const make=(file,panel,alt,caption)=>item("../assets/images/"+file,alt,caption,panel);
+  const has=(pattern)=>pattern.test(words);
   if(/lab|آزمایشگاه/.test(slug+" "+book)){
    if(!has(/آزمایش|اندازه.?گیری|مشاهده|تجربه|ابزار/))return null;
    return item("../assets/images/secondary-chemistry-physics-atlas.svg","تصویر ابزارهای آزمایشگاهی برای "+topic,"آزمایشگاه، ابزار اندازه‌گیری و مشاهدهٔ علمی",0);
@@ -346,9 +349,6 @@
    if(!has(/بازار|تولید|کارآفرینی|کسب|طرح|مالی|مشتری|فروش/))return null;
    return item("../assets/images/secondary-family-skills-atlas.svg","برنامه‌ریزی و کارآفرینی برای "+topic,"برنامه‌ریزی مالی، تولید و تصمیم‌گیری مسئولانه",3);
   }
-  const words=(book+" "+topic).toLowerCase();
-  const make=(file,panel,alt,caption)=>item("../assets/images/"+file,alt,caption,panel);
-  const has=(pattern)=>pattern.test(words);
   // Geography books are populated from region- and topic-specific, licensed
   // maps/photos. Do not substitute the generic humanities atlas.
   if(/geography|جغرافیا/.test(slug+" "+book))return null;

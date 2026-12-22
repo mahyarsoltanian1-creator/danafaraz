@@ -62,20 +62,22 @@
  function pageTextLength(page){
   const parts=[];
   const add=value=>{if(typeof value==="string"&&value.trim())parts.push(value.trim());};
-  (page.paragraphs||[]).forEach(add);
-  (page.bullets||[]).forEach(add);
+  const list=value=>Array.isArray(value)?value:[];
+  list(page.paragraphs).forEach(add);
+  list(page.bullets).forEach(add);
   add(page.note);
-  if(page.example){
+  if(page.example && typeof page.example==="object"){
    add(page.example.title);add(page.example.prompt);add(page.example.result);
-   (page.example.steps||[]).forEach(add);
+   list(page.example.steps).forEach(add);
   }
-  if(page.diagram){
+  if(page.diagram && typeof page.diagram==="object"){
    add(page.diagram.title);
-   (page.diagram.steps||[]).forEach(add);
-   (page.diagram.labels||[]).forEach(add);
+   list(page.diagram.steps).forEach(add);
+   list(page.diagram.labels).forEach(add);
   }
-  (page.questions||[]).forEach(q=>{add(q.prompt);add(q.answer);add(q.solution);});
-  (page.sections||[]).forEach(section=>{
+  list(page.questions).forEach(q=>{if(q&&typeof q==="object"){add(q.prompt);add(q.answer);add(q.solution);}});
+  list(page.sections).forEach(section=>{
+   if(!section||typeof section!=="object")return;
    add(section.title);add(section.body);add(section.explanation);
    add(section.example);add(section.question);add(section.answer);
   });
