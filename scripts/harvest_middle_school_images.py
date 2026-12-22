@@ -32,7 +32,7 @@ _TRANSLATION_CACHE: dict[tuple[str, str], str] = {}
 _MYMEMORY_RATE_LIMITED = False
 USER_AGENT = (
     "DanaAfraz-LessonImageHarvester/1.0 "
-    "(educational open-media integration; https://github.com/mahyarsoltanian1-creator/danaafraz)"
+    "(educational open-media integration; https://github.com/mahyarsoltanian1-creator/danafaraz)"
 )
 MAX_DOWNLOAD_BYTES = 5 * 1024 * 1024
 ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif", "image/svg+xml"}
