@@ -196,6 +196,23 @@ if (bookCodes.size !== 104) {
   });
 }
 
+// The grade selector must mark only the supported shared-course variants as ready.
+const gradesHtml = fs.readFileSync(path.join(ROOT, "learning-platform", "grades", "index.html"), "utf8");
+const readyMatch = gradesHtml.match(/const readyCourses=new Set\((\[[\s\S]*?\])\);/);
+if (!readyMatch) {
+  failures.push({ reason: "could not read the grade-page ready-course list" });
+} else {
+  const readyCourses = new Set(JSON.parse(readyMatch[1]));
+  for (const key of ["10-media", "12-family-boys"]) {
+    if (!readyCourses.has(key)) {
+      failures.push({ reason: "supported shared course is incorrectly marked pending", key });
+    }
+  }
+  if (readyCourses.has("12-family-girls")) {
+    failures.push({ reason: "family-girls is marked ready without its own completed course content" });
+  }
+}
+
 if (failures.length) {
   console.error(JSON.stringify({
     scriptCount: scriptSources.length,
