@@ -1,4 +1,4 @@
-/* بازبینی محتوایی درسنامه‌ها و تقویت پاسخ‌های تشریحی دانافراز */
+/* بازبینی محتوایی درسنامه‌ها و تقویت پاسخ‌های تشریحی داناافراز */
 (function(){
  const courses=window.DanaFarazOfficialCodeCourses||{};
  const packs=window.DanaFarazOfficialCodeEnhancements||{};
