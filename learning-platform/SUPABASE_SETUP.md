@@ -17,7 +17,7 @@
 3. در Project Settings → API، مقدار Project URL و کلید عمومی `anon / publishable` را کپی کن.
 4. فایل `assets/js/app-config.js` را باز کن و مقدارها را در `supabaseUrl` و `supabaseAnonKey` قرار بده.
 5. در بخش Authentication، ورود با Email را فعال کن و گزینهٔ تأیید ایمیل را روشن نگه دار.
-6. در Authentication → URL Configuration، نشانی اصلی سایت را روی `https://mahyarsoltanian1-creator.github.io/danaafraz/learning-platform/` بگذار و همین نشانی را در فهرست Redirect URLs هم اضافه کن. این نشانی باید با مسیر واقعی GitHub Pages یکی باشد تا پس از کلیک روی ایمیل تأیید، کاربر به صفحهٔ ۴۰۴ نرود.
+6. در Authentication → URL Configuration، نشانی اصلی سایت را روی `https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/` بگذار و همین نشانی را در فهرست Redirect URLs هم اضافه کن. این نشانی باید با مسیر واقعی GitHub Pages یکی باشد تا پس از کلیک روی ایمیل تأیید، کاربر به صفحهٔ ۴۰۴ نرود.
 7. در تنظیمات روش‌های ورود، گزینهٔ Anonymous Sign-ins را فعال کن تا ورود بدون ایمیل ممکن باشد.
 8. فایل `supabase/migrations/20261220_anonymous_access.sql` را در SQL Editor اجرا کن. این migration دسترسی حساب‌های ناشناس به جداول ابری یادداشت‌ها، پیشرفت، فعالیت‌ها و پروفایل را تا زمان تأیید ایمیل محدود می‌کند. اگر از ساختار مدرسه هم استفاده می‌کنی، ابتدا migration مربوط به `20261213_school_structure.sql` را اجرا کن و سپس این فایل را اجرا کن؛ این migration دسترسی حساب‌های ناشناس به جداول مدرسه را هم می‌بندد.
 9. متن‌های فایل `supabase/EMAIL_TEMPLATES.md` را در بخش Authentication → Email Templates، در قالب‌های Confirm signup و Change email address قرار بده.
