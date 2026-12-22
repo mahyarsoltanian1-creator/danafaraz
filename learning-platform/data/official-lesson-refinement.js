@@ -126,7 +126,7 @@
    ch.advanced=(ch.advanced||"")+" برای مطالعهٔ تکمیلی، بخش «"+next1.title+"» را با تمرین «"+next2.title+"» پیوند بده.";
    chapterPacks.push({
     documentTitle:"درس‌نامهٔ تکمیلی ۱۰ صفحه‌ای · "+topic,
-    documentLabel:"داناافراز · محتوای تألیفی",
+    documentLabel:"دانافراز · محتوای تألیفی",
     pages:makePages(ch,meta),
     objectives:["مفهوم اصلی را دقیق تعریف کنی.","دلیل یا شاهد را بررسی کنی.","موضوع را با یک نمونه تحلیل کنی.","نتیجه را با رعایت شرایط و محدودیت بیان کنی."],
     keyPoints:ch.sections.map(x=>x.title),

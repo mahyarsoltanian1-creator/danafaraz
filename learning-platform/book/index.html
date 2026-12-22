@@ -153,14 +153,14 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <link rel="stylesheet" href="../assets/css/brand-system.css?v=20261221-visual-refresh-1">
 <link rel="stylesheet" href="../assets/css/study-space.css?v=20261221-study-space-6">
 </head>
-<title>داناافراز | محیط اختصاصی کتاب</title>
+<title>دانافراز | محیط اختصاصی کتاب</title>
 <body>
 <div class="study-reading-progress"><span id="studyReadProgressFill"></span></div>
-<header class="topbar wrap"><nav class="nav"><div class="brand"><div class="brand-mark"><img src="../assets/images/danafaraz-logo.svg?v=20261222-brand-1" alt="لوگوی داناافراز"></div></div><div class="nav-actions"><a class="back-link" id="backGrade" href="../grades/">بازگشت به پایه</a><a class="back-link" href="../visual-lab/">آزمایشگاه دیداری</a><span class="nav-tag">درس‌نامه و فصل‌ها</span></div></nav></header>
+<header class="topbar wrap"><nav class="nav"><div class="brand"><div class="brand-mark"><img src="../assets/images/danafaraz-logo.svg?v=20261222-brand-1" alt="لوگوی دانافراز"></div></div><div class="nav-actions"><a class="back-link" id="backGrade" href="../grades/">بازگشت به پایه</a><a class="back-link" href="../visual-lab/">آزمایشگاه دیداری</a><span class="nav-tag">درس‌نامه و فصل‌ها</span></div></nav></header>
 <main class="wrap">
 <section class="hero study-hero">
 <div class="study-hero-copy"><div class="eyebrow"><span></span> محیط اختصاصی کتاب</div><h1 id="bookTitle">کتاب درسی</h1><p id="bookIntro">فصل‌ها، آموزش مفهومی و نکات تکمیلی این کتاب</p></div>
-<div class="study-hero-visual" aria-hidden="true"><div class="study-orbit-ring ring-one"></div><div class="study-orbit-ring ring-two"></div><div class="study-orbit-core"><div class="study-hero-book"><span class="study-hero-book-spine"></span><span class="study-hero-book-cover"><b>داناافراز</b><small>دفتر یادگیری</small><i>✦</i></span><span class="study-hero-book-pages"></span></div></div><span class="study-orbit-chip chip-one">فهم عمیق</span><span class="study-orbit-chip chip-two">✦</span></div>
+<div class="study-hero-visual" aria-hidden="true"><div class="study-orbit-ring ring-one"></div><div class="study-orbit-ring ring-two"></div><div class="study-orbit-core"><div class="study-hero-book"><span class="study-hero-book-spine"></span><span class="study-hero-book-cover"><b>دانافراز</b><small>دفتر یادگیری</small><i>✦</i></span><span class="study-hero-book-pages"></span></div></div><span class="study-orbit-chip chip-one">فهم عمیق</span><span class="study-orbit-chip chip-two">✦</span></div>
 <section class="theme-picker" aria-label="تنظیم ظاهر مطالعه"><div class="theme-picker-title">ظاهر مطالعه</div><div class="theme-options">
 <button class="theme-option" data-theme-choice="light" aria-pressed="false"><i class="theme-dot" style="background:#fff"></i> سفید</button>
 <button class="theme-option" data-theme-choice="dark" aria-pressed="false"><i class="theme-dot" style="background:#242238"></i> مشکی</button>
@@ -177,7 +177,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <article class="chapter-detail hidden" id="chapterDetail" aria-live="polite"></article>
 <div class="note" id="sourceNote">درس‌نامه‌ها بر اساس منابع آموزشی و PDF رسمی کتاب تکمیل می‌شوند. متن توضیحات با بیان آموزشی مستقل نوشته خواهد شد.</div>
 </div></div></section>
-</main><button type="button" class="study-focus-exit" id="studyFocusExit">خروج از حالت تمرکز</button><footer class="wrap">داناافراز <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
+</main><button type="button" class="study-focus-exit" id="studyFocusExit">خروج از حالت تمرکز</button><footer class="wrap">دانافراز <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
 <script src="../data/course-content.js?v=20261220-social-images-safety-filter-2"></script>
 <script src="../data/lesson-enhancements.js?v=20261220-social-images-safety-filter-2"></script>
 <script src="../data/grade10-content.js?v=20261219-df1"></script>
@@ -225,7 +225,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 (function(){
 const qs=new URLSearchParams(location.search),grade=Number(qs.get("g")),slug=qs.get("b")||"",title=qs.get("t")||"کتاب درسی",branch=qs.get("branch")||"";
 const names={1:"اول",2:"دوم",3:"سوم",4:"چهارم",5:"پنجم",6:"ششم",7:"هفتم",8:"هشتم",9:"نهم",10:"دهم",11:"یازدهم",12:"دوازدهم"};
-document.title="داناافراز | "+title;
+document.title="دانافراز | "+title;
 document.getElementById("bookTitle").textContent=title;
 document.getElementById("crumbBook").textContent=title;
 document.getElementById("crumbGrade").textContent="پایهٔ "+(names[grade]||"نامشخص");
@@ -832,7 +832,7 @@ const chapter=course.chapters[index];
 const unitLabel=getUnitHeading(chapter,index);
 const cleanTitle=stripUnitPrefix(chapter.title);
 document.getElementById("bookIntro").textContent=unitLabel+(chapter.isSupplementary?"":" · "+cleanTitle)+(chapter.page?" · صفحهٔ "+chapter.page:"")+(course.outlineOnly?" · سرفصل رسمی؛ درس‌نامه در حال تکمیل":" · توضیحات چندبخشی، مثال و خودآزمایی");
-document.title="داناافراز | "+course.name+" | "+unitLabel;
+document.title="دانافراز | "+course.name+" | "+unitLabel;
 buildStudyChrome(index);
 renderDetail(chapter,index);
 }
@@ -868,7 +868,7 @@ const img=document.createElement("img");img.src=image.src;img.alt=image.alt||"ت
 }
 const cap=document.createElement("figcaption");
 const desc=document.createElement("div");desc.className="image-caption";desc.textContent=image.caption||image.alt||"تصویر آموزشی";cap.appendChild(desc);
-const credit=document.createElement("small");credit.className="image-credit";credit.textContent="پدیدآورنده: "+(image.credit||"داناافراز");cap.appendChild(credit);
+const credit=document.createElement("small");credit.className="image-credit";credit.textContent="پدیدآورنده: "+(image.credit||"دانافراز");cap.appendChild(credit);
 if(image.sourceTitle){const sourceTitle=document.createElement("small");sourceTitle.className="image-credit";sourceTitle.textContent="عنوان اصلی در منبع: "+image.sourceTitle;cap.appendChild(sourceTitle);}
 const license=document.createElement("small");license.className="image-credit";
 license.appendChild(document.createTextNode("مجوز: "));
@@ -955,12 +955,12 @@ print.addEventListener("click",()=>{
  window.addEventListener("afterprint",reset,{once:true});
  window.print();
 });
-const source=document.createElement("a");source.className="deep-source-link";source.href=extra.sourceUrl||"#";source.target="_blank";source.rel="noopener noreferrer";source.textContent=extra.sourceUrl?"منبع رسمیِ تطبیق سرفصل‌ها":"مطالب تألیفی داناافراز";toolbar.append(titleBox,source,print);wrap.appendChild(toolbar);
+const source=document.createElement("a");source.className="deep-source-link";source.href=extra.sourceUrl||"#";source.target="_blank";source.rel="noopener noreferrer";source.textContent=extra.sourceUrl?"منبع رسمیِ تطبیق سرفصل‌ها":"مطالب تألیفی دانافراز";toolbar.append(titleBox,source,print);wrap.appendChild(toolbar);
 extra.pages.forEach((page,index)=>{
  const article=document.createElement("article");article.className="deep-print-page";
  const top=document.createElement("div");top.className="deep-page-top";
  const number=document.createElement("span");number.className="deep-page-number";number.textContent=String(index+1);
- const label=document.createElement("span");label.className="deep-page-label";label.textContent="داناافراز · "+(extra.documentLabel||(key.includes("gifted")?"دفتر استعداد درخشان":"درس‌نامهٔ تکمیلی"));
+ const label=document.createElement("span");label.className="deep-page-label";label.textContent="دانافراز · "+(extra.documentLabel||(key.includes("gifted")?"دفتر استعداد درخشان":"درس‌نامهٔ تکمیلی"));
  top.append(number,label);article.appendChild(top);
  const h=document.createElement("h4");h.textContent=page.title||("بخش "+(index+1));article.appendChild(h);
  (page.paragraphs||[]).forEach(text=>{
@@ -1031,7 +1031,7 @@ const intro=document.createElement("section");intro.className="chapter-intro";
 const introHead=document.createElement("h4");introHead.textContent="نگاه کلی به "+(course.unitLabel==="درس"?"درس":"فصل");
 const expl=document.createElement("p");expl.textContent=chapter.explanation||"در این بخش، مفاهیم اصلی را گام‌به‌گام بررسی می‌کنیم.";
 intro.append(introHead,expl);detail.append(intro);
-if(extra.sourceEdition){const edition=document.createElement("div");edition.className="note geography-edition-note";edition.textContent="مبنای تطبیق سرفصل‌ها: "+extra.sourceEdition+". متن آموزشی، مثال‌ها و پرسش‌های تکمیلی این بخش تألیف مستقل داناافراز هستند؛ تصاویر نیز منبع و مجوز جداگانه دارند.";detail.append(edition);}
+if(extra.sourceEdition){const edition=document.createElement("div");edition.className="note geography-edition-note";edition.textContent="مبنای تطبیق سرفصل‌ها: "+extra.sourceEdition+". متن آموزشی، مثال‌ها و پرسش‌های تکمیلی این بخش تألیف مستقل دانافراز هستند؛ تصاویر نیز منبع و مجوز جداگانه دارند.";detail.append(edition);}
 const objectives=makeLearningPanel("هدف‌های یادگیری",extra.objectives,"objectives");if(objectives)detail.append(objectives);
 const prereq=makeLearningPanel("پیش‌نیازهای این فصل",extra.prerequisites,"");
 if(prereq)detail.append(prereq);
@@ -1184,7 +1184,7 @@ updateStudyReadProgress();
 if(course){
 document.getElementById("bookTitle").textContent=course.name;
 document.getElementById("crumbBook").textContent=course.name;
-document.title="داناافراز | "+course.name;
+document.title="دانافراز | "+course.name;
 document.getElementById("bookIntro").textContent=(course.unitLabel==="درس"?"فهرست درس‌ها و درس‌نامه‌های مستقل ":"فهرست فصل‌ها و درس‌نامه‌های مستقل ")+course.name;
 if(course.edition){const meta=document.createElement("div");meta.className="note";meta.textContent=course.edition+" · "+course.sourcePageNote;document.querySelector(".course-breadcrumb").after(meta);}
 const requestedUnit=Number(qs.get("unit"));
@@ -1194,7 +1194,7 @@ renderUnitPage(requestedUnit-1);
 renderBookCatalog();
 }
 }else if(courseIsExcluded){
-document.title="داناافراز | درس در دسترس نیست";
+document.title="دانافراز | درس در دسترس نیست";
 document.getElementById("bookTitle").textContent="این درس در نسخهٔ فعلی ارائه نمی‌شود";
 document.getElementById("crumbBook").textContent="درس خارج از برنامه";
 document.getElementById("bookIntro").textContent="در نسخهٔ فعلی سایت، تمرکز بر درس‌های اصلی و تخصصی است.";

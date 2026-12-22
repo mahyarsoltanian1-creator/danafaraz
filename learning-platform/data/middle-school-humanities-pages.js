@@ -1,4 +1,4 @@
-/* داناافراز | ۸۰ صفحهٔ تکمیلی تاریخ و مدنیات پایه هشتم */
+/* دانافراز | ۸۰ صفحهٔ تکمیلی تاریخ و مدنیات پایه هشتم */
 (function () {
   const bank = window.DanaFarazEnhancements && window.DanaFarazEnhancements["8-social"];
   if (!Array.isArray(bank)) {
@@ -381,7 +381,7 @@
     if (!bank[index] || pages.length !== 10) continue;
     bank[index].pages = pages;
     bank[index].documentTitle = "درس‌نامهٔ تکمیلی تفصیلی · " + bank[index].documentTitle;
-    bank[index].documentLabel = "داناافراز · تاریخ و مدنیات هشتم";
+    bank[index].documentLabel = "دانافراز · تاریخ و مدنیات هشتم";
     minCharacters = Math.min(minCharacters, ...pages.map(item => item.paragraphs.join(" ").length));
     applied++;
   }

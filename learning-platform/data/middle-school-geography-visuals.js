@@ -1,4 +1,4 @@
-/* داناافراز | تصاویر مستند و دارای مجوز برای جغرافیای هشتم */
+/* دانافراز | تصاویر مستند و دارای مجوز برای جغرافیای هشتم */
 (function () {
   const course = window.DanaFarazCourseContent && window.DanaFarazCourseContent["8-social"];
   if (!course || !Array.isArray(course.chapters)) {

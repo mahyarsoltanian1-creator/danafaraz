@@ -4,7 +4,7 @@
   const root="../assets/images/study-diagrams/";
   const make=(file,alt,caption,afterSentence=1)=>({
     src:root+file,alt,caption,afterSentence,
-    credit:"داناافراز — تصویرسازی اختصاصی",
+    credit:"دانافراز — تصویرسازی اختصاصی",
     license:"تصویرسازی برداری اختصاصی آموزشی"
   });
   const placements={

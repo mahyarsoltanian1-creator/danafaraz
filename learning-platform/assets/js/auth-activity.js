@@ -563,10 +563,10 @@
       addAnnouncementStyles();
       var section = document.createElement("section");
       section.className = "rd-news-strip";
-      section.setAttribute("aria-label", "خبرها و اطلاعیه‌های داناافراز");
+      section.setAttribute("aria-label", "خبرها و اطلاعیه‌های دانافراز");
       var heading = document.createElement("div");
       heading.className = "rd-news-heading";
-      heading.textContent = "خبرها و اطلاعیه‌های داناافراز";
+      heading.textContent = "خبرها و اطلاعیه‌های دانافراز";
       section.appendChild(heading);
       result.data.forEach(function (news) {
         var article = document.createElement("article");
@@ -784,7 +784,7 @@
     }
     grid.appendChild(progressCard);
 
-    var activityCard = dashboardCard("فعالیت‌های هفت روز اخیر", "رویدادهایی که در یک هفتهٔ گذشته هنگام استفاده از داناافراز ثبت شده‌اند.");
+    var activityCard = dashboardCard("فعالیت‌های هفت روز اخیر", "رویدادهایی که در یک هفتهٔ گذشته هنگام استفاده از دانافراز ثبت شده‌اند.");
     var labels = {
       page_opened: "بازدید از صفحه",
       grade_selected: "انتخاب پایه",
@@ -887,7 +887,7 @@
     if (mark && logoUrl) {
       var img = document.createElement("img");
       img.src = logoUrl;
-      img.alt = "نشان داناافراز";
+      img.alt = "نشان دانافراز";
       img.decoding = "async";
       mark.replaceChildren(img);
     }
@@ -917,13 +917,13 @@
     modal.innerHTML =
       '<section class="rd-dialog" role="dialog" aria-modal="true" aria-labelledby="rdModalTitle">' +
         '<button class="rd-close" type="button" aria-label="بستن">×</button>' +
-        '<div class="rd-dialog-top"><img class="rd-dialog-logo" src="' + logoUrl + '" alt=""><div><h2 id="rdModalTitle">حساب داناافراز</h2><p>پیشرفت و یادداشت‌هایت را نگه دار.</p></div></div>' +
+        '<div class="rd-dialog-top"><img class="rd-dialog-logo" src="' + logoUrl + '" alt=""><div><h2 id="rdModalTitle">حساب دانافراز</h2><p>پیشرفت و یادداشت‌هایت را نگه دار.</p></div></div>' +
         '<div class="rd-tabs"><button id="rdTabSignIn" type="button" class="active">ورود</button><button id="rdTabSignUp" type="button">ثبت‌نام</button></div>' +
         '<form id="rdAuthForm" novalidate>' +
           '<label class="rd-field" id="rdNameWrap" hidden>نام و نام خانوادگی<input id="rdDisplayName" autocomplete="name" maxlength="80" placeholder="مثلاً احمد آبکیان"></label>' +
           '<label class="rd-field">ایمیل (اختیاری)<input id="rdEmail" type="email" autocomplete="email" placeholder="name@example.com"></label>' +
           '<label class="rd-field">گذرواژه<input id="rdPassword" type="password" minlength="8" autocomplete="current-password" placeholder="حداقل ۸ نویسه"></label>' +
-          '<label class="rd-consent" id="rdSignupUpdatesWrap" hidden><input id="rdSignupUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های داناافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
+          '<label class="rd-consent" id="rdSignupUpdatesWrap" hidden><input id="rdSignupUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های دانافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
           '<div id="rdAuthMessage" class="rd-auth-message" role="status"></div>' +
           '<button id="rdAuthSubmit" class="rd-primary-btn" type="submit" style="width:100%">ورود به حساب</button>' +
           '<button id="rdContinueWithoutEmail" class="rd-secondary-btn" type="button" style="margin-top:8px" hidden>ساخت حساب بدون ایمیل</button>' +
@@ -936,7 +936,7 @@
             '<p>با تأیید ایمیل، حسابت دائمی می‌شود؛ می‌توانی سوابق را بین دستگاه‌ها همگام کنی و اعلان‌های مهم آموزشی و به‌روزرسانی‌ها را دریافت کنی.</p>' +
             '<form id="rdUpgradeEmailForm">' +
               '<label class="rd-field">نشانی ایمیل<input id="rdUpgradeEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>' +
-              '<label class="rd-consent"><input id="rdUpgradeUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های داناافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
+              '<label class="rd-consent"><input id="rdUpgradeUpdatesOptIn" type="checkbox"><span>مایلم خبرهای آموزشی و به‌روزرسانی‌های دانافراز را با ایمیل دریافت کنم. این گزینه اختیاری است.</span></label>' +
               '<div id="rdUpgradeMessage" class="rd-auth-message" role="status"></div>' +
               '<button class="rd-primary-btn" type="submit" style="width:100%">ارسال پیوند تأیید ایمیل</button>' +
             '</form>' +
