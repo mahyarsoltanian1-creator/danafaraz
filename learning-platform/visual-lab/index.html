@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#38bdf8">
+<meta name="description" content="آزمایشگاه دیداری داناافراز؛ شبیه‌سازی‌های تعاملی فیزیک، زیست‌شناسی و شیمی برای یادگیری مفهومی.">
+<title>آزمایشگاه دیداری | داناافراز</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/webp" href="../assets/images/danafaraz-logo.webp">
+<link rel="stylesheet" href="../assets/css/brand-system.css?v=20261221-visual-refresh-1">
+<style>
+:root{
+ --ink:#20364f;--muted:#647d98;--paper:rgba(255,255,255,.91);--card:#fff;
+ --line:#dce9f7;--bg1:#edf7ff;--bg2:#e1f1ff;--soft:#f2f9ff;
+ --blue:#0284c7;--cyan:#38bdf8;--teal:#0d9488;--purple:#7866df;
+ --shadow:0 16px 45px rgba(18,83,128,.08);
+}
+:root[data-theme="dark"]{
+ --ink:#eef7ff;--muted:#a7bfd3;--paper:rgba(20,38,56,.92);--card:#192e43;
+ --line:rgba(181,216,241,.16);--bg1:#101d2a;--bg2:#14283a;--soft:#1c344a;
+ --blue:#38bdf8;--cyan:#7dd3fc;--teal:#5eead4;--purple:#b8a9ff;
+ --shadow:0 18px 48px rgba(0,0,0,.25);
+}
+:root[data-theme="green"]{--bg1:#effaf5;--bg2:#e1f4eb;--soft:#f1fbf6;--blue:#0f8b70;--cyan:#52c5a0;--teal:#16876c}
+:root[data-theme="cream"]{--bg1:#fbf7ed;--bg2:#f4eddf;--soft:#fffaf0;--blue:#976b28;--cyan:#d2a44f;--teal:#638b67}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;background:radial-gradient(circle at 8% 12%,rgba(56,189,248,.15),transparent 28rem),radial-gradient(circle at 92% 22%,rgba(13,148,136,.09),transparent 28rem),linear-gradient(155deg,var(--bg1),var(--bg2))}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+button{cursor:pointer}
+.wrap{width:min(1160px,calc(100% - 32px));margin-inline:auto}
+.topbar{padding:17px 0 12px;position:relative;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 15px;border:1px solid var(--line);border-radius:20px;background:var(--paper);box-shadow:0 8px 28px rgba(2,132,199,.06);backdrop-filter:blur(16px)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900}
+.brand-mark{width:104px;height:69px;flex:0 0 104px;border-radius:10px;overflow:hidden;background:#fff}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
+.nav-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nav-link{display:inline-flex;align-items:center;justify-content:center;padding:9px 13px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:11px;font-weight:800}
+.nav-link.primary{border-color:transparent;background:linear-gradient(110deg,var(--blue),var(--cyan));color:#fff}
+.nav-tag{padding:8px 12px;border-radius:999px;background:rgba(56,189,248,.14);color:var(--blue);font-size:10px;font-weight:900}
+main{padding:23px 0 64px}
+.lab-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(230px,.85fr);gap:22px;align-items:center;padding:clamp(20px,4vw,38px);border:1px solid var(--line);border-radius:28px;background:var(--paper);box-shadow:var(--shadow);overflow:hidden}
+.lab-hero:after{content:"";position:absolute;width:320px;height:320px;left:-120px;bottom:-210px;border-radius:50%;background:rgba(56,189,248,.12);filter:blur(4px);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:rgba(56,189,248,.14);color:var(--blue);font-size:11px;font-weight:900}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(13,148,136,.12)}
+h1{margin:13px 0 8px;font-size:clamp(30px,4.5vw,47px);line-height:1.45;font-weight:900;letter-spacing:-.6px}
+.gradient{background:linear-gradient(90deg,var(--blue),var(--cyan),var(--teal));background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.lab-hero p{max-width:640px;margin:0;color:var(--muted);font-size:13px;line-height:2.35}
+.hero-badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}
+.hero-badges span{padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:10px;color:var(--muted);font-weight:800}
+.hero-art{min-height:205px;display:grid;place-items:center;position:relative}
+.hero-art svg{width:min(100%,340px);height:auto;overflow:visible;filter:drop-shadow(0 16px 20px rgba(2,132,199,.12))}
+.theme-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:16px 0}
+.theme-title{font-size:11px;color:var(--muted);font-weight:800}
+.theme-options{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.theme-option{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 10px;background:var(--paper);color:var(--ink);font-size:10px;font-weight:700}
+.theme-option[aria-pressed="true"]{border:2px solid var(--blue);padding:5px 9px}
+.theme-dot{width:13px;height:13px;border-radius:50%;border:1px solid rgba(0,0,0,.1)}
+.lab-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0 14px}
+.lab-tab{display:flex;align-items:center;gap:12px;min-width:0;padding:14px 16px;border:1px solid var(--line);border-radius:17px;background:var(--paper);color:var(--ink);text-align:right;box-shadow:0 7px 22px rgba(2,132,199,.035);transition:transform .18s,border-color .18s,box-shadow .18s}
+.lab-tab:hover{transform:translateY(-2px);border-color:var(--cyan)}
+.lab-tab[aria-selected="true"]{border:2px solid var(--blue);padding:13px 15px;background:var(--card);box-shadow:0 10px 25px rgba(2,132,199,.1)}
+.tab-icon{display:grid;place-items:center;width:43px;height:43px;flex:0 0 43px;border-radius:14px;background:rgba(56,189,248,.14);font-size:21px}
+.lab-tab strong{display:block;font-size:13px;font-weight:900}
+.lab-tab small{display:block;margin-top:3px;color:var(--muted);font-size:9px;line-height:1.6}
+.lab-panel{display:none;grid-template-columns:minmax(260px,.76fr) minmax(0,1.45fr);gap:14px;align-items:stretch}
+.lab-panel.active{display:grid;animation:panel-in .25s ease-out}
+@keyframes panel-in{from{opacity:.45;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.lab-card{min-width:0;padding:19px;border:1px solid var(--line);border-radius:21px;background:var(--paper);box-shadow:0 10px 28px rgba(2,132,199,.045)}
+.card-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:13px}
+.card-heading h2{margin:0;font-size:16px;font-weight:900}
+.card-heading p{margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.9}
+.mini-label{display:inline-flex;align-items:center;gap:6px;padding:6px 9px;border-radius:999px;background:rgba(13,148,136,.1);color:var(--teal);font-size:9px;font-weight:900;white-space:nowrap}
+.control-group{margin:15px 0}
+.control-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:7px}
+.control-top label{font-size:11px;font-weight:800}
+.control-value{color:var(--blue);font-size:12px;font-weight:900;font-variant-numeric:tabular-nums}
+input[type="range"]{display:block;width:100%;accent-color:var(--blue);cursor:pointer;direction:ltr}
+.scale-ends{direction:ltr}
+.ph-scale,.ph-ticks{direction:ltr}
+.scale-ends{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;margin-top:4px}
+.control-note{margin-top:13px;padding:11px 12px;border-right:4px solid var(--cyan);border-radius:12px;background:var(--soft);color:var(--muted);font-size:11px;line-height:2.1}
+.button-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.action-btn{border:0;border-radius:12px;padding:10px 15px;background:linear-gradient(110deg,var(--blue),var(--cyan));color:#fff;font-size:11px;font-weight:900;box-shadow:0 7px 16px rgba(2,132,199,.15)}
+.action-btn.secondary{border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:none}
+.action-btn:disabled{opacity:.5;cursor:not-allowed}
+.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.metric{padding:10px 7px;border:1px solid var(--line);border-radius:13px;background:var(--card);text-align:center;min-width:0}
+.metric strong{display:block;color:var(--blue);font-size:18px;font-weight:900;font-variant-numeric:tabular-nums}
+.metric span{display:block;margin-top:3px;color:var(--muted);font-size:10px}
+.visual-stage{min-width:0;padding:16px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(155deg,var(--card),var(--soft));overflow:hidden}
+.visual-stage h3{margin:0 0 9px;font-size:12px;font-weight:900}
+.visual-stage svg{display:block;width:100%;height:auto;max-height:280px}
+.stage-caption{margin:8px 0 0;color:var(--muted);font-size:11px;line-height:2}
+.graph-wrap{margin-top:12px;padding:11px;border:1px solid var(--line);border-radius:15px;background:var(--card)}
+.graph-wrap svg{max-height:175px}
+.graph-title{margin:0 0 5px;font-size:10px;font-weight:900}
+.legend{display:flex;gap:13px;flex-wrap:wrap;margin-top:8px;color:var(--muted);font-size:10px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.formula{margin-top:12px;padding:10px 13px;border:1px dashed rgba(2,132,199,.35);border-radius:13px;background:rgba(56,189,248,.07);text-align:center;color:var(--blue);font-size:15px;font-weight:900;direction:ltr}
+.status-line{min-height:27px;margin-top:9px;color:var(--muted);font-size:11px;line-height:1.9}
+.neuron-controls{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+.switch-label{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:10px;font-weight:800}
+.switch-label input{width:17px;height:17px;accent-color:var(--blue)}
+.neuron-svg{background:linear-gradient(180deg,rgba(56,189,248,.04),transparent);border-radius:12px}
+.neuron-svg text{font-family:"Vazirmatn",Tahoma,sans-serif;fill:var(--muted);font-size:12px}
+.neuron-svg .node{fill:var(--card);stroke:var(--teal);stroke-width:4}
+.neuron-svg .node.active{fill:#fbbf24;stroke:#d97706;filter:drop-shadow(0 0 7px rgba(245,158,11,.8))}
+.neuron-svg .myelin{fill:rgba(56,189,248,.23);stroke:var(--blue);stroke-width:2}
+.neuron-svg .axon{fill:none;stroke:var(--blue);stroke-width:9;stroke-linecap:round}
+.neuron-svg .pulse{fill:#fb923c;stroke:#fff;stroke-width:3;filter:drop-shadow(0 0 7px rgba(251,146,60,.8))}
+.neuron-key{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:9px}
+.neuron-key span{display:inline-flex;align-items:center;gap:5px}
+.neuron-key i{width:10px;height:10px;border-radius:50%;background:var(--blue)}
+.neuron-key i.node-key{background:var(--teal)}
+.ph-scale{position:relative;height:28px;margin:20px 3px 8px;border:1px solid rgba(25,58,84,.16);border-radius:999px;background:linear-gradient(90deg,#dc2626 0%,#f97316 18%,#facc15 38%,#22c55e 50%,#0ea5e9 70%,#2563eb 84%,#7c3aed 100%);box-shadow:inset 0 2px 4px rgba(0,0,0,.12)}
+.ph-marker{position:absolute;top:-7px;left:50%;width:4px;height:42px;border-radius:5px;background:var(--ink);box-shadow:0 0 0 3px var(--card);transform:translateX(-50%);transition:left .16s}
+.ph-marker:after{content:"";position:absolute;top:-2px;left:50%;width:11px;height:11px;border-radius:50%;background:var(--ink);transform:translateX(-50%)}
+.ph-ticks{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;padding:0 2px}
+.sample-chip{border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:var(--card);color:var(--ink);font-size:9px;font-weight:800}
+.sample-chip:hover{border-color:var(--cyan)}
+.solution-preview{display:flex;align-items:center;gap:14px;margin-top:17px;padding:15px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.solution-drop{width:72px;height:72px;flex:0 0 72px;border-radius:50% 50% 48% 52%;transform:rotate(45deg);border:5px solid rgba(255,255,255,.75);box-shadow:inset -7px -8px 14px rgba(0,0,0,.12),0 7px 18px rgba(0,0,0,.09);background:#22c55e;transition:background .2s}
+.solution-copy strong{display:block;font-size:13px;font-weight:900}
+.solution-copy p{margin:4px 0 0;color:var(--muted);font-size:10px;line-height:1.9}
+.science-note{margin:18px 0 0;padding:13px 15px;border:1px solid var(--line);border-radius:15px;background:var(--paper);color:var(--muted);font-size:11px;line-height:2.1}
+.science-note strong{color:var(--ink)}
+.bottom-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:17px;border-top:1px solid var(--line)}
+.bottom-actions p{margin:0;color:var(--muted);font-size:10px;line-height:1.9}
+footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
+@media(max-width:850px){
+ .lab-hero{grid-template-columns:minmax(0,1fr) minmax(190px,.7fr);gap:10px}
+ .lab-panel{grid-template-columns:minmax(240px,.8fr) minmax(0,1.2fr)}
+}
+@media(max-width:680px){
+ .wrap{width:calc(100% - 22px)}
+ .topbar{padding-top:9px}
+ .nav{padding:9px 11px;border-radius:17px;flex-wrap:wrap}
+ .brand-mark{width:88px;height:58px;flex-basis:88px}
+ .nav-actions{margin-inline-start:auto}
+ main{padding-top:15px}
+ .lab-hero{grid-template-columns:1fr;padding:20px 16px;gap:3px}
+ .hero-art{min-height:130px;grid-row:1}
+ .hero-art svg{width:210px}
+ .lab-hero-copy{grid-row:2}
+ .lab-tabs{gap:6px}
+ .lab-tab{padding:10px 8px;gap:7px;flex-direction:column;text-align:center}
+ .lab-tab[aria-selected="true"]{padding:9px 7px}
+ .tab-icon{width:36px;height:36px;flex-basis:36px}
+ .lab-tab strong{font-size:11px}
+ .lab-tab small{font-size:8px}
+ .lab-panel,.lab-panel.active{grid-template-columns:1fr}
+ .lab-card{padding:15px}
+ .visual-stage{padding:10px}
+ .metric strong{font-size:16px}
+ .solution-preview{padding:12px}
+}
+@media(max-width:380px){
+ .lab-tabs{grid-template-columns:1fr}
+ .lab-tab{flex-direction:row;text-align:right}
+ .lab-tab small{font-size:9px}
+ .metric-grid{gap:5px}
+ .metric{padding:9px 4px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<header class="topbar wrap">
+ <nav class="nav">
+  <a class="brand" href="../" aria-label="بازگشت به صفحهٔ اصلی داناافراز">
+   <span class="brand-mark"><img src="../assets/images/danafaraz-logo.webp" alt="لوگوی داناافراز"></span>
+  </a>
+  <div class="nav-actions">
+   <a class="nav-link" href="../">صفحهٔ اصلی</a>
+   <span class="nav-tag">آزمایشگاه تعاملی</span>
+  </div>
+ </nav>
+</header>
+<main class="wrap">
+ <section class="lab-hero">
+  <div class="lab-hero-copy">
+   <div class="eyebrow"><i></i> یادگیری با مشاهده و آزمایش</div>
+   <h1>آزمایشگاه <span class="gradient">دیداری</span></h1>
+   <p>مفهوم‌های علمی را فقط نخوان؛ متغیرها را تغییر بده، نتیجه را ببین و رابطهٔ علت و معلول را کشف کن. هر آزمایش یک شبیه‌سازی آموزشی است و با موبایل و رایانه کار می‌کند.</p>
+   <div class="hero-badges">
+    <span>بدون نیاز به نصب</span><span>قابل استفاده با موبایل</span><span>کنترل متغیرها</span>
+   </div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+   <svg viewBox="0 0 340 230" role="img">
+    <defs>
+     <radialGradient id="labGlow"><stop offset="0" stop-color="#7dd3fc" stop-opacity=".45"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/></radialGradient>
+     <linearGradient id="orbBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bae6fd"/><stop offset="1" stop-color="#0284c7"/></linearGradient>
+     <linearGradient id="orbTeal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#99f6e4"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+    </defs>
+    <circle cx="170" cy="112" r="104" fill="url(#labGlow)"/>
+    <ellipse cx="170" cy="112" rx="133" ry="48" fill="none" stroke="#38bdf8" stroke-width="2" opacity=".5" transform="rotate(-25 170 112)"/>
+    <ellipse cx="170" cy="112" rx="133" ry="48" fill="none" stroke="#0d9488" stroke-width="2" opacity=".45" transform="rotate(48 170 112)"/>
+    <ellipse cx="170" cy="112" rx="66" ry="112" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity=".35" transform="rotate(22 170 112)"/>
+    <circle cx="170" cy="112" r="31" fill="url(#orbBlue)" stroke="#fff" stroke-width="4"/>
+    <circle cx="170" cy="112" r="12" fill="#fff" opacity=".65"/>
+    <circle cx="48" cy="74" r="12" fill="url(#orbTeal)" stroke="#fff" stroke-width="3"/>
+    <circle cx="276" cy="64" r="10" fill="#fbbf24" stroke="#fff" stroke-width="3"/>
+    <circle cx="251" cy="177" r="13" fill="url(#orbBlue)" stroke="#fff" stroke-width="3"/>
+    <path d="M55 180l17-17 17 17-17 17z" fill="#a78bfa" stroke="#fff" stroke-width="3"/>
+    <g fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M100 48l9-12 9 12"/><path d="M294 132l8-10 8 10"/><path d="M113 197l7-8 7 8"/></g>
+   </svg>
+  </div>
+ </section>
+
+ <div class="theme-tools">
+  <span class="theme-title">نمای ظاهری آزمایشگاه</span>
+  <div class="theme-options" aria-label="انتخاب پوسته">
+   <button class="theme-option" data-theme-choice="light" aria-pressed="true"><i class="theme-dot" style="background:#fff"></i> روشن</button>
+   <button class="theme-option" data-theme-choice="dark" aria-pressed="false"><i class="theme-dot" style="background:#172b3e"></i> تیره</button>
+   <button class="theme-option" data-theme-choice="green" aria-pressed="false"><i class="theme-dot" style="background:#82cbb0"></i> سبز</button>
+   <button class="theme-option" data-theme-choice="cream" aria-pressed="false"><i class="theme-dot" style="background:#e8d9b6"></i> کرم</button>
+  </div>
+ </div>
+
+ <div class="lab-tabs" role="tablist" aria-label="انتخاب شاخهٔ آزمایش">
+  <button class="lab-tab" id="tab-physics" type="button" role="tab" aria-selected="true" aria-controls="panel-physics" data-lab-tab="physics">
+   <span class="tab-icon">🚗</span><span><strong>فیزیک</strong><small>حرکت و نمودار سرعت–زمان</small></span>
+  </button>
+  <button class="lab-tab" id="tab-biology" type="button" role="tab" aria-selected="false" aria-controls="panel-biology" data-lab-tab="biology">
+   <span class="tab-icon">🧠</span><span><strong>زیست‌شناسی</strong><small>انتقال پیام عصبی</small></span>
+  </button>
+  <button class="lab-tab" id="tab-chemistry" type="button" role="tab" aria-selected="false" aria-controls="panel-chemistry" data-lab-tab="chemistry">
+   <span class="tab-icon">🧪</span><span><strong>شیمی</strong><small>مقیاس pH و شناساگر</small></span>
+  </button>
+ </div>
+
+ <section class="lab-panel active" id="panel-physics" role="tabpanel" aria-labelledby="tab-physics">
+  <div class="lab-card">
+   <div class="card-heading"><div><h2>آزمایش حرکت یکنواخت</h2><p>سرعت و زمان را تغییر بده و جابه‌جایی محاسبه‌شده را ببین.</p></div><span class="mini-label">فیزیک</span></div>
+   <div class="control-group">
+    <div class="control-top"><label for="speed">سرعت حرکت</label><output class="control-value" id="speed-value">۵ m/s</output></div>
+    <input id="speed" type="range" min="1" max="20" step="1" value="5">
+    <div class="scale-ends"><span>۱ متر بر ثانیه</span><span>۲۰ متر بر ثانیه</span></div>
+   </div>
+   <div class="control-group">
+    <div class="control-top"><label for="duration">مدت حرکت</label><output class="control-value" id="duration-value">۵ ثانیه</output></div>
+    <input id="duration" type="range" min="1" max="10" step=".5" value="5">
+    <div class="scale-ends"><span>۱ ثانیه</span><span>۱۰ ثانیه</span></div>
+   </div>
+   <div class="metric-grid">
+    <div class="metric"><strong id="distance-value">۲۵</strong><span>مسافت (متر)</span></div>
+    <div class="metric"><strong id="speed-metric">۵</strong><span>سرعت (m/s)</span></div>
+    <div class="metric"><strong id="time-metric">۵</strong><span>زمان (s)</span></div>
+   </div>
+   <div class="formula" id="motion-formula">d = v × t = 5 × 5 = 25 m</div>
+   <div class="button-row">
+    <button class="action-btn" id="start-motion" type="button">شروع شبیه‌سازی</button>
+    <button class="action-btn secondary" id="reset-motion" type="button">بازنشانی</button>
+   </div>
+   <p class="status-line" id="motion-status" aria-live="polite">سرعت و زمان را تنظیم کن و حرکت را آغاز کن.</p>
+   <div class="control-note">در حرکت یکنواخت، سرعت ثابت است؛ بنابراین مسافت از حاصل‌ضرب سرعت در زمان به دست می‌آید.</div>
+  </div>
+  <div class="lab-card">
+   <div class="visual-stage">
+    <h3>مسیر حرکت جسم</h3>
+    <svg id="motion-scene" viewBox="0 0 760 190" role="img" aria-label="نمای شماتیک جسم متحرک روی مسیر مستقیم">
+     <defs>
+      <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset="1" stop-color="#eff6ff"/></linearGradient>
+      <linearGradient id="carPaint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0284c7"/></linearGradient>
+     </defs>
+     <rect x="20" y="78" width="720" height="67" rx="18" fill="url(#road)" stroke="#bfdbfe"/>
+     <path d="M35 112H725" stroke="#93c5fd" stroke-width="3" stroke-dasharray="15 13"/>
+     <g fill="#64748b" font-size="13" font-family="Vazirmatn,Tahoma,sans-serif"><text x="42" y="65">شروع</text><text x="698" y="65" text-anchor="end">پایان مسیر نمایشی</text></g>
+     <g id="motion-car" transform="translate(48 0)">
+      <ellipse cx="43" cy="137" rx="48" ry="7" fill="#0f172a" opacity=".13"/>
+      <path d="M7 118l8-24q3-8 12-8h37q10 0 15 9l13 23v14H7z" fill="url(#carPaint)" stroke="#0369a1" stroke-width="2"/>
+      <path d="M30 89h28q7 0 11 7l7 13H22l5-14q1-6 3-6z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+      <circle cx="28" cy="132" r="11" fill="#1e293b"/><circle cx="28" cy="132" r="5" fill="#cbd5e1"/>
+      <circle cx="75" cy="132" r="11" fill="#1e293b"/><circle cx="75" cy="132" r="5" fill="#cbd5e1"/>
+     </g>
+     <g fill="#0284c7" opacity=".75"><circle cx="48" cy="151" r="3"/><circle cx="708" cy="151" r="3"/></g>
+    </svg>
+    <p class="stage-caption">جابه‌جایی خودرو در مسیر، نمایشی و بدون مقیاس واقعی است؛ مقدار مسافت دقیق در محاسبهٔ کنار آن نمایش داده می‌شود.</p>
+   </div>
+   <div class="graph-wrap">
+    <p class="graph-title">نمودار سرعت–زمان (v–t)</p>
+    <svg viewBox="0 0 380 190" role="img" aria-label="نمودار سرعت بر حسب زمان برای سرعت ثابت">
+     <path d="M42 18V151H355" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
+     <path d="M42 51H355M42 84H355M42 117H355" stroke="currentColor" stroke-width="1" opacity=".12" stroke-dasharray="4 5"/>
+     <g fill="currentColor" opacity=".65" font-family="Vazirmatn,Tahoma,sans-serif" font-size="10"><text x="27" y="22">v</text><text x="359" y="168">t</text><text x="28" y="155">۰</text><text x="353" y="184" text-anchor="end">زمان</text></g>
+     <path id="graph-area" d="M42 151L42 116L345 116L345 151Z" fill="#38bdf8" opacity=".18"/>
+     <path id="graph-line" d="M42 116H345" fill="none" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
+     <circle id="graph-dot" cx="345" cy="116" r="5" fill="#0d9488" stroke="#fff" stroke-width="2"/>
+    </svg>
+    <div class="legend"><span><i></i> سرعت ثابت</span><span><i style="background:#0d9488"></i> مقدار انتخاب‌شده</span></div>
+   </div>
+   <div class="control-note"><strong>نکتهٔ نموداری:</strong> در نمودار سرعت–زمان، خط افقی نشان‌دهندهٔ سرعت ثابت است و مساحت زیر نمودار، مسافت طی‌شده را نشان می‌دهد.</div>
+  </div>
+ </section>
+
+ <section class="lab-panel" id="panel-biology" role="tabpanel" aria-labelledby="tab-biology">
+  <div class="lab-card">
+   <div class="card-heading"><div><h2>آزمایش انتقال پیام عصبی</h2><p>تفاوت هدایت در آکسون میلین‌دار و بدون میلین را مشاهده کن.</p></div><span class="mini-label">زیست‌شناسی</span></div>
+   <label class="switch-label"><input id="myelin-toggle" type="checkbox" checked> نمایش غلاف میلین</label>
+   <div class="button-row">
+    <button class="action-btn" id="start-impulse" type="button">ارسال پیام عصبی</button>
+    <button class="action-btn secondary" id="reset-impulse" type="button">بازنشانی</button>
+   </div>
+   <div class="metric-grid">
+    <div class="metric"><strong id="impulse-mode">میلین‌دار</strong><span>نوع آکسون</span></div>
+    <div class="metric"><strong id="impulse-gaps">۵</strong><span>گرهٔ رانویهٔ نمایشی</span></div>
+    <div class="metric"><strong id="impulse-state">آماده</strong><span>وضعیت پیام</span></div>
+   </div>
+   <p class="status-line" id="impulse-status" aria-live="polite">برای شروع، پیام عصبی را ارسال کن.</p>
+   <div class="control-note">در آکسون میلین‌دار، پیام عصبی در گره‌های رانویه بازتولید می‌شود و هدایت به‌صورت جهشی انجام می‌گیرد. تصویر، یک مدل ساده‌شدهٔ آموزشی است.</div>
+  </div>
+  <div class="lab-card">
+   <div class="visual-stage">
+    <h3>نمای شماتیک نورون و مسیر پیام</h3>
+    <svg id="neuron-scene" class="neuron-svg" viewBox="0 0 840 300" role="img" aria-label="نورون شامل دندریت‌ها، جسم سلولی، آکسون، غلاف میلین و پایانه‌های آکسونی">
+     <g fill="none" stroke="#0d9488" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M143 151L91 118 58 80M95 120L47 133M112 132L87 62M128 139L117 42M139 155L69 190 42 225M94 179L54 204M148 166L115 235"/>
+      <path d="M155 151L123 112 112 87M127 115L89 99M153 145L162 87"/>
+     </g>
+     <circle cx="183" cy="153" r="46" fill="#c7f9ed" stroke="#0d9488" stroke-width="4"/>
+     <circle cx="189" cy="152" r="15" fill="#0f766e" opacity=".8"/>
+     <path id="axonPath" class="axon" d="M228 153C340 153 455 153 602 153S730 153 770 153"/>
+     <g id="myelin-sheaths">
+      <rect class="myelin" x="278" y="130" width="60" height="46" rx="18"/>
+      <rect class="myelin" x="378" y="130" width="60" height="46" rx="18"/>
+      <rect class="myelin" x="478" y="130" width="60" height="46" rx="18"/>
+      <rect class="myelin" x="578" y="130" width="60" height="46" rx="18"/>
+      <rect class="myelin" x="678" y="130" width="48" height="46" rx="18"/>
+     </g>
+     <g id="ranvier-nodes">
+      <circle class="node" cx="263" cy="153" r="7"/>
+      <circle class="node" cx="363" cy="153" r="7"/>
+      <circle class="node" cx="463" cy="153" r="7"/>
+      <circle class="node" cx="563" cy="153" r="7"/>
+      <circle class="node" cx="663" cy="153" r="7"/>
+     </g>
+     <circle id="impulse-dot" class="pulse" cx="228" cy="153" r="11"/>
+     <g fill="none" stroke="#0d9488" stroke-width="6" stroke-linecap="round">
+      <path d="M770 153l22-23M770 153l25 0M770 153l22 23"/>
+      <path d="M792 130l17-13M795 153l20-2M792 176l17 13"/>
+     </g>
+     <g><text x="116" y="267" text-anchor="middle">دندریت‌ها</text><text x="184" y="220" text-anchor="middle">جسم سلولی</text><text x="475" y="91" text-anchor="middle">آکسون</text><text x="480" y="213" text-anchor="middle">غلاف میلین</text><text x="563" y="251" text-anchor="middle">گره‌های رانویه</text><text x="755" y="88" text-anchor="middle">پایانه‌های آکسونی</text></g>
+    </svg>
+    <div class="neuron-key"><span><i></i> آکسون</span><span><i class="node-key"></i> گرهٔ رانویه</span><span>🟠 پیام عصبی</span></div>
+    <p class="stage-caption">مسیر از دندریت‌ها و جسم سلولی به سوی پایانه‌های آکسونی نشان داده شده است؛ شکل و فاصله‌ها شماتیک‌اند.</p>
+   </div>
+   <div class="control-note">میلین مانند عایق پیرامون بخش‌هایی از آکسون قرار می‌گیرد. در این مدل، با روشن بودن میلین، نقطهٔ پیام بین گره‌ها به‌صورت جهشی نمایش داده می‌شود.</div>
+  </div>
+ </section>
+
+ <section class="lab-panel" id="panel-chemistry" role="tabpanel" aria-labelledby="tab-chemistry">
+  <div class="lab-card">
+   <div class="card-heading"><div><h2>آزمایش مقیاس pH</h2><p>مقدار pH را تغییر بده و رنگ تقریبی شناساگر همگانی را ببین.</p></div><span class="mini-label">شیمی</span></div>
+   <div class="control-group">
+    <div class="control-top"><label for="ph-value">مقدار pH</label><output class="control-value" id="ph-output">۷٫۰</output></div>
+    <input id="ph-value" type="range" min="0" max="14" step=".1" value="7">
+    <div class="scale-ends"><span>۰ · اسیدی‌تر</span><span>۷ · خنثی</span><span>۱۴ · بازی‌تر</span></div>
+   </div>
+   <div class="button-row">
+    <button class="sample-chip" type="button" data-ph="2.5">نمونهٔ اسیدی</button>
+    <button class="sample-chip" type="button" data-ph="7">نمونهٔ خنثی</button>
+    <button class="sample-chip" type="button" data-ph="10.5">نمونهٔ بازی</button>
+   </div>
+   <div class="ph-scale" aria-label="طیف رنگی تقریبی شناساگر همگانی"><span class="ph-marker" id="ph-marker"></span></div>
+   <div class="ph-ticks"><span>۰</span><span>۲</span><span>۴</span><span>۶</span><span>۸</span><span>۱۰</span><span>۱۲</span><span>۱۴</span></div>
+   <div class="solution-preview">
+    <div class="solution-drop" id="solution-drop" aria-hidden="true"></div>
+    <div class="solution-copy"><strong id="ph-category">خنثی</strong><p id="ph-description">در دمای ۲۵ درجهٔ سلسیوس، آب خالص نزدیک pH برابر ۷ دارد.</p></div>
+   </div>
+   <div class="control-note">pH کمتر از ۷ اسیدی، نزدیک ۷ خنثی و بیشتر از ۷ بازی است. رنگ شناساگر همگانی تقریبی است و ممکن است با نوع شناساگر کمی تفاوت داشته باشد.</div>
+  </div>
+  <div class="lab-card">
+   <div class="visual-stage">
+    <h3>چگونه pH را بخوانیم؟</h3>
+    <svg viewBox="0 0 640 260" role="img" aria-label="نمای مفهومی مقیاس pH از اسیدی تا بازی">
+     <defs>
+      <linearGradient id="phGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dc2626"/><stop offset=".2" stop-color="#f97316"/><stop offset=".4" stop-color="#facc15"/><stop offset=".5" stop-color="#22c55e"/><stop offset=".7" stop-color="#0ea5e9"/><stop offset=".85" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+     </defs>
+     <rect x="40" y="86" width="560" height="48" rx="24" fill="url(#phGrad)" stroke="#fff" stroke-width="4"/>
+     <g fill="currentColor" font-family="Vazirmatn,Tahoma,sans-serif" font-size="16" font-weight="800" text-anchor="middle">
+      <text x="80" y="57">اسیدی</text><text x="320" y="57">خنثی</text><text x="560" y="57">بازی</text>
+      <text x="40" y="169">۰</text><text x="320" y="169">۷</text><text x="600" y="169">۱۴</text>
+     </g>
+     <path d="M320 142v28" stroke="#0d9488" stroke-width="3" stroke-linecap="round"/>
+     <circle cx="320" cy="110" r="9" fill="#fff" stroke="#0d9488" stroke-width="4"/>
+     <g fill="currentColor" opacity=".7" font-family="Vazirmatn,Tahoma,sans-serif" font-size="12" text-anchor="middle">
+      <text x="320" y="218">هر واحد pH، مقیاس را ده‌برابر تغییر می‌دهد.</text>
+      <text x="320" y="239">این طیف برای درک مفهوم است، نه اندازه‌گیری یک نمونهٔ واقعی.</text>
+     </g>
+    </svg>
+    <p class="stage-caption">شناساگر همگانی با تغییر pH رنگ عوض می‌کند؛ برای تعیین دقیق pH در آزمایشگاه از ابزار و روش مناسب اندازه‌گیری استفاده می‌شود.</p>
+   </div>
+   <div class="formula">pH = −log₁₀(aH⁺)</div>
+   <div class="control-note">در تعریف دقیق، pH با لگاریتم منفی فعالیت یون هیدروژن مرتبط است. در محلول‌های رقیق، آن را معمولاً با تقریب غلظت یون هیدروژن توضیح می‌دهند.</div>
+  </div>
+ </section>
+
+ <div class="science-note"><strong>یادآوری ایمنی و علمی:</strong> آزمایش‌های این صفحه شبیه‌سازی رایانه‌ای هستند؛ برای یادگیری ساخته شده‌اند و دستور انجام آزمایش واقعی با مواد شیمیایی یا تجهیزات فیزیکی محسوب نمی‌شوند. نمودارها و شکل‌ها ساده‌سازی آموزشی‌اند و نسبت‌های تصویری الزاماً در مقیاس واقعی نیستند.</div>
+ <div class="bottom-actions">
+  <p>آزمایشگاه دیداری داناافراز · نسخهٔ آغازین تعاملی<br>با تغییر هر متغیر، نتیجه را مشاهده و با مفهوم درسی مقایسه کن.</p>
+  <a class="nav-link primary" href="../">بازگشت به انتخاب پایه</a>
+ </div>
+</main>
+<footer class="wrap">داناافراز ✦ یادگیری با مشاهده، پرسش و کشف</footer>
+<script>
+(function(){
+ "use strict";
+ const $=id=>document.getElementById(id);
+ const fmt=(value,digits=0)=>Number(value).toLocaleString("fa-IR",{maximumFractionDigits:digits,minimumFractionDigits:digits});
+ const themeButtons=[...document.querySelectorAll("[data-theme-choice]")];
+ function applyTheme(theme){
+  const allowed=["light","dark","green","cream"];
+  if(!allowed.includes(theme))theme="light";
+  if(theme==="light")document.documentElement.removeAttribute("data-theme");
+  else document.documentElement.dataset.theme=theme;
+  themeButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.themeChoice===theme)));
+  try{localStorage.setItem("danafaraz-theme",theme)}catch(error){}
+ }
+ themeButtons.forEach(button=>button.addEventListener("click",()=>applyTheme(button.dataset.themeChoice)));
+ try{applyTheme(localStorage.getItem("danafaraz-theme")||"light")}catch(error){applyTheme("light")}
+
+ const tabs=[...document.querySelectorAll("[data-lab-tab]")];
+ function activateTab(name,focus){
+  tabs.forEach(tab=>{
+   const selected=tab.dataset.labTab===name;
+   tab.setAttribute("aria-selected",String(selected));
+   tab.tabIndex=selected?0:-1;
+   const panel=$("panel-"+tab.dataset.labTab);
+   panel.classList.toggle("active",selected);
+   panel.hidden=!selected;
+  });
+  try{localStorage.setItem("danafaraz-visual-lab-tab-v1",name)}catch(error){}
+  if(focus){const active=tabs.find(tab=>tab.dataset.labTab===name);if(active)active.focus();}
+ }
+ tabs.forEach((tab,index)=>{
+  tab.addEventListener("click",()=>activateTab(tab.dataset.labTab,false));
+  tab.addEventListener("keydown",event=>{
+   if(!["ArrowLeft","ArrowRight","Home","End"].includes(event.key))return;
+   event.preventDefault();
+   let next=index;
+   if(event.key==="ArrowLeft")next=(index+1)%tabs.length;
+   if(event.key==="ArrowRight")next=(index+tabs.length-1)%tabs.length;
+   if(event.key==="Home")next=0;
+   if(event.key==="End")next=tabs.length-1;
+   activateTab(tabs[next].dataset.labTab,true);
+  });
+ });
+ try{
+  const saved=localStorage.getItem("danafaraz-visual-lab-tab-v1");
+  if(saved&&tabs.some(tab=>tab.dataset.labTab===saved))activateTab(saved,false);
+  else activateTab("physics",false);
+ }catch(error){activateTab("physics",false)}
+
+ // Physics: constant-speed motion and v-t graph.
+ const speed=$("speed"),duration=$("duration"),car=$("motion-car");
+ const startMotion=$("start-motion"),resetMotion=$("reset-motion");
+ let motionFrame=0,motionStart=0,motionRunning=false;
+ function stopMotion(){
+  if(motionFrame)cancelAnimationFrame(motionFrame);
+  motionFrame=0;motionRunning=false;
+  startMotion.disabled=false;startMotion.textContent="شروع شبیه‌سازی";
+ }
+ function updateMotion(){
+  const v=Number(speed.value),t=Number(duration.value),d=v*t;
+  $("speed-value").textContent=fmt(v)+" m/s";
+  $("duration-value").textContent=fmt(t,1)+" ثانیه";
+  $("distance-value").textContent=fmt(d,1);
+  $("speed-metric").textContent=fmt(v);
+  $("time-metric").textContent=fmt(t,1);
+  $("motion-formula").textContent="d = v × t = "+v+" × "+t+" = "+fmt(d,1)+" m";
+  const y=151-(v/20)*102;
+  $("graph-line").setAttribute("d","M42 "+y.toFixed(1)+"H345");
+  $("graph-area").setAttribute("d","M42 151L42 "+y.toFixed(1)+"L345 "+y.toFixed(1)+"L345 151Z");
+  $("graph-dot").setAttribute("cy",y.toFixed(1));
+  $("motion-status").textContent="مسافت نظری: "+fmt(d,1)+" متر. برای دیدن حرکت نمایشی، دکمهٔ شروع را بزن.";
+  if(!motionRunning)car.setAttribute("transform","translate(48 0)");
+ }
+ speed.addEventListener("input",()=>{stopMotion();updateMotion()});
+ duration.addEventListener("input",()=>{stopMotion();updateMotion()});
+ function animateMotion(now){
+  if(!motionRunning)return;
+  if(!motionStart)motionStart=now;
+  const total=Number(duration.value)*1000;
+  const progress=Math.min(1,(now-motionStart)/total);
+  const x=48+(progress*610);
+  car.setAttribute("transform","translate("+x.toFixed(1)+" 0)");
+  $("motion-status").textContent="در حال حرکت… "+fmt(progress*100,0)+"٪ از زمان شبیه‌سازی سپری شده است.";
+  if(progress<1)motionFrame=requestAnimationFrame(animateMotion);
+  else{
+   stopMotion();
+   $("motion-status").textContent="پایان حرکت نمایشی؛ مسافت محاسبه‌شده "+fmt(Number(speed.value)*Number(duration.value),1)+" متر است.";
+  }
+ }
+ startMotion.addEventListener("click",()=>{
+  stopMotion();motionStart=0;
+  if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+   car.setAttribute("transform","translate(658 0)");
+   $("motion-status").textContent="به‌دلیل تنظیم کاهش حرکت، موقعیت نهایی جسم به‌صورت ثابت نمایش داده شد؛ مسافت محاسبه‌شده همان "+fmt(Number(speed.value)*Number(duration.value),1)+" متر است.";
+   return;
+  }
+  motionRunning=true;
+  startMotion.disabled=true;startMotion.textContent="در حال اجرا…";
+  $("motion-status").textContent="شبیه‌سازی آغاز شد.";
+  motionFrame=requestAnimationFrame(animateMotion);
+ });
+ resetMotion.addEventListener("click",()=>{
+  stopMotion();motionStart=0;car.setAttribute("transform","translate(48 0)");updateMotion();
+ });
+ updateMotion();
+
+ // Biology: simplified propagation along an axon.
+ const myelinToggle=$("myelin-toggle"),sheaths=$("myelin-sheaths"),axonPath=$("axonPath");
+ const impulseDot=$("impulse-dot"),nodeEls=[...document.querySelectorAll("#ranvier-nodes .node")];
+ const startImpulse=$("start-impulse"),resetImpulse=$("reset-impulse");
+ let impulseFrame=0,impulseStart=0,impulseRunning=false;
+ function setNodeGlow(index){
+  nodeEls.forEach((node,i)=>node.classList.toggle("active",i===index));
+ }
+ function updateMyelinMode(){
+  const enabled=myelinToggle.checked;
+  sheaths.style.opacity=enabled?"1":"0";
+  $("impulse-mode").textContent=enabled?"میلین‌دار":"بدون میلین";
+  $("impulse-gaps").textContent=enabled?"۵":"۰";
+  $("impulse-status").textContent=enabled
+   ?"غلاف میلین روشن است؛ پیام در این مدل بین گره‌های رانویه جهش می‌کند."
+   :"غلاف میلین خاموش است؛ حرکت پیام در طول آکسون به‌صورت پیوسته نشان داده می‌شود.";
+  if(!impulseRunning){const point=axonPath.getPointAtLength(0);impulseDot.setAttribute("cx",point.x);impulseDot.setAttribute("cy",point.y);setNodeGlow(-1);}
+ }
+ function stopImpulse(){
+  if(impulseFrame)cancelAnimationFrame(impulseFrame);
+  impulseFrame=0;impulseRunning=false;
+  startImpulse.disabled=false;startImpulse.textContent="ارسال پیام عصبی";
+ }
+ function animateImpulse(now){
+  if(!impulseRunning)return;
+  if(!impulseStart)impulseStart=now;
+  const enabled=myelinToggle.checked;
+  const total=enabled?2600:4700;
+  const progress=Math.min(1,(now-impulseStart)/total);
+  let fraction;
+  if(enabled){
+   const stops=[.04,.27,.50,.73,.96];
+   const step=Math.min(stops.length-1,Math.floor(progress*stops.length));
+   fraction=stops[step];
+   setNodeGlow(Math.max(0,Math.min(nodeEls.length-1,step)));
+  }else{
+   fraction=.04+.92*progress;
+   setNodeGlow(-1);
+  }
+  const point=axonPath.getPointAtLength(axonPath.getTotalLength()*fraction);
+  impulseDot.setAttribute("cx",point.x);impulseDot.setAttribute("cy",point.y);
+  $("impulse-state").textContent="در حال حرکت";
+  $("impulse-status").textContent=enabled
+   ?"پیام در حال عبور جهشی از گره‌های رانویه است."
+   :"پیام در حال انتشار پیوسته در طول آکسون است.";
+  if(progress<1)impulseFrame=requestAnimationFrame(animateImpulse);
+  else{
+   stopImpulse();setNodeGlow(-1);
+   $("impulse-state").textContent="رسیده";
+   $("impulse-status").textContent="پیام به پایانهٔ آکسونی رسید. این نمایش، تفاوت الگوی هدایت را به‌صورت مفهومی نشان می‌دهد.";
+  }
+ }
+ myelinToggle.addEventListener("change",()=>{
+  stopImpulse();impulseStart=0;updateMyelinMode();
+ });
+ startImpulse.addEventListener("click",()=>{
+  stopImpulse();impulseStart=0;
+  if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+   const endPoint=axonPath.getPointAtLength(axonPath.getTotalLength()*.96);
+   impulseDot.setAttribute("cx",endPoint.x);impulseDot.setAttribute("cy",endPoint.y);
+   setNodeGlow(myelinToggle.checked?nodeEls.length-1:-1);
+   $("impulse-state").textContent="رسیده";
+   $("impulse-status").textContent="به‌دلیل تنظیم کاهش حرکت، نقطهٔ پایانی پیام مستقیم نمایش داده شد؛ مسیر و اجزای نورون ثابت باقی ماندند.";
+   return;
+  }
+  impulseRunning=true;
+  startImpulse.disabled=true;startImpulse.textContent="در حال ارسال…";
+  $("impulse-state").textContent="آماده‌سازی";
+  impulseFrame=requestAnimationFrame(animateImpulse);
+ });
+ resetImpulse.addEventListener("click",()=>{
+  stopImpulse();impulseStart=0;updateMyelinMode();
+  $("impulse-state").textContent="آماده";
+ });
+ updateMyelinMode();
+
+ // Chemistry: qualitative universal-indicator colour model.
+ const phInput=$("ph-value"),phMarker=$("ph-marker"),drop=$("solution-drop");
+ const stops=[
+  {v:0,c:[220,38,38]},{v:2,c:[239,68,68]},{v:4,c:[249,115,22]},
+  {v:6,c:[234,179,8]},{v:7,c:[34,197,94]},{v:9,c:[20,184,166]},
+  {v:11,c:[37,99,235]},{v:14,c:[124,58,237]}
+ ];
+ function colourForPH(value){
+  let left=stops[0],right=stops[stops.length-1];
+  for(let i=0;i<stops.length-1;i++){if(value>=stops[i].v&&value<=stops[i+1].v){left=stops[i];right=stops[i+1];break;}}
+  const t=(value-left.v)/(right.v-left.v);
+  const rgb=left.c.map((c,i)=>Math.round(c+(right.c[i]-c)*t));
+  return "rgb("+rgb.join(",")+")";
+ }
+ function updatePH(){
+  const value=Number(phInput.value),colour=colourForPH(value);
+  $("ph-output").textContent=fmt(value,1);
+  phMarker.style.left=(value/14*100)+"%";
+  drop.style.background=colour;
+  let title,description;
+  if(value<6.5){
+   title="محلول اسیدی";
+   description="مقدار pH کمتر از ۷ است؛ فعالیت یون هیدروژن نسبت به حالت خنثی بیشتر است.";
+  }else if(value>7.5){
+   title="محلول بازی";
+   description="مقدار pH بیشتر از ۷ است؛ محلول در این بازه خاصیت بازی دارد.";
+  }else{
+   title="نزدیک به خنثی";
+   description="مقدار pH نزدیک ۷ است. در دمای ۲۵ درجهٔ سلسیوس، آب خالص نزدیک این مقدار است.";
+  }
+  $("ph-category").textContent=title;
+  $("ph-description").textContent=description+" رنگ نشان‌داده‌شده تقریبی است.";
+ }
+ phInput.addEventListener("input",updatePH);
+ document.querySelectorAll("[data-ph]").forEach(button=>{
+  button.addEventListener("click",()=>{phInput.value=button.dataset.ph;updatePH();});
+ });
+ updatePH();
+
+ // Honour reduced-motion settings by avoiding autoplay; animations start only on request.
+})();
+</script>
+<script src="../assets/js/app-config.js?v=20261222-danafaraz-lab-1"></script>
+<script src="../assets/js/auth-activity.js?v=20261222-danafaraz-path-2" defer></script>
+</body>
+</html>
+
+[executed on device: ms (9749a580-70e6-4e32-a6f5-3c5f5eb1a288)]
