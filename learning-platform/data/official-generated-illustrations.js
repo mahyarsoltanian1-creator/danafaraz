@@ -1,11 +1,11 @@
-/* تصویرسازی‌های اختصاصی و موضوع‌محور دانافراز */
+/* تصویرسازی‌های اختصاصی و موضوع‌محور داناافراز */
 (function(){
  const packs=window.DanaFarazOfficialCodeEnhancements||{};
  const atlasBio="../assets/images/secondary-biology-atlas.svg";
  const atlasAnatomy="../assets/images/secondary-anatomy-atlas.svg";
  const atlasChem="../assets/images/secondary-chemistry-physics-atlas.svg";
  const atlasPhysics="../assets/images/secondary-physics-atlas.svg";
- const credit="تصویرسازی اختصاصی دانافراز";
+ const credit="تصویرسازی اختصاصی داناافراز";
  const license="تصویرسازی برداری اختصاصی آموزشی";
  function item(src,alt,caption,panel){
   // Generic atlas spritesheets are not sufficiently specific for lesson placement.
