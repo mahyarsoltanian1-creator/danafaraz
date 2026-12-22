@@ -1022,7 +1022,7 @@
       result = await supabaseClient.auth.resend({
         type: "signup",
         email: email,
-        options: { emailRedirectTo: window.location.origin + "/danaafraz/learning-platform/" }
+        options: { emailRedirectTo: window.location.origin + "/danafaraz/learning-platform/" }
       });
     } catch (error) {
       result = { error: error };
@@ -1114,7 +1114,7 @@
     try {
       result = await supabaseClient.auth.updateUser(
         { email: email },
-        { emailRedirectTo: window.location.origin + "/danaafraz/learning-platform/" }
+        { emailRedirectTo: window.location.origin + "/danafaraz/learning-platform/" }
       );
     } catch (error) {
       result = { error: error };
@@ -1243,7 +1243,7 @@
               display_name: displayName,
               product_updates_opt_in: !!document.getElementById("rdSignupUpdatesOptIn").checked
             },
-            emailRedirectTo: window.location.origin + "/danaafraz/learning-platform/"
+            emailRedirectTo: window.location.origin + "/danafaraz/learning-platform/"
           }
         });
         if (!result.error && !result.data.session) {
