@@ -1455,7 +1455,7 @@
   }
   function init() {
     assetRoot = scriptAssetRoot();
-    logoUrl = new URL("images/danafaraz-logo.svg", assetRoot).href;
+    logoUrl = new URL("images/danafaraz-logo.svg?v=20261222-brand-1", assetRoot).href;
     buildAccountUI();
     updateAccountButton();
     document.addEventListener("click", handleTrackedClick);
