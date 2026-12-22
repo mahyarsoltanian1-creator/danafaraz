@@ -1,9 +1,9 @@
-// درس‌نامه‌های دروس عمومی پایه‌های یازدهم و دوازدهم تجربی — دانافراز
+// درس‌نامه‌های دروس عمومی پایه‌های یازدهم و دوازدهم تجربی — داناافراز
 // محتوای تألیفی و تکمیلی است؛ فهرست رسمی چاپی کتاب‌ها را جایگزین نمی‌کند.
 (function(){
  const S=(title,body,example,question,answer,...steps)=>{const solutionSteps=steps.length===1&&Array.isArray(steps[0])?steps[0]:steps;return {title,body,example,question,answer,...(solutionSteps.length?{solutionSteps,solutionTitle:"پاسخ مرحله‌به‌مرحله"}:{})};};
  const C=(title,explanation,advanced,sections,steps)=>({title,explanation,advanced,sections,review:"مفهوم را با زبان خود بازگو کن، برای آن نمونه‌ای تازه بساز و پاسخ را با شواهد یا محاسبه بررسی کن.",...(steps?{diagram:{type:"custom-flow",title:"مسیر یادگیری",steps}}:{})});
- const meta={edition:"درس‌نامهٔ مستقل آموزشی دانافراز",sourcePageNote:"محتوا و مثال‌ها تألیفی‌اند؛ چینش موضوع‌ها لزوماً همان فصل‌بندی کتاب چاپی نیست",unitLabel:"درس",examLabel:"نکتهٔ تکمیلی"};
+ const meta={edition:"درس‌نامهٔ مستقل آموزشی داناافراز",sourcePageNote:"محتوا و مثال‌ها تألیفی‌اند؛ چینش موضوع‌ها لزوماً همان فصل‌بندی کتاب چاپی نیست",unitLabel:"درس",examLabel:"نکتهٔ تکمیلی"};
  Object.assign(window.DanaFarazCourseContent,{
  "11-literature":{
   ...meta,name:"فارسی ۲ · پایه یازدهم",
