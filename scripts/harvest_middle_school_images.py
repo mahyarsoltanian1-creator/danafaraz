@@ -31,8 +31,8 @@ GOOGLE_TRANSLATE_API = "https://translate.googleapis.com/translate_a/single"
 _TRANSLATION_CACHE: dict[tuple[str, str], str] = {}
 _MYMEMORY_RATE_LIMITED = False
 USER_AGENT = (
-    "MasirDanesh-LessonImageHarvester/1.0 "
-    "(educational open-media integration; https://github.com/mahyarsoltanian1-creator/welcome-demo)"
+    "DanaAfraz-LessonImageHarvester/1.0 "
+    "(educational open-media integration; https://github.com/mahyarsoltanian1-creator/danaafraz)"
 )
 MAX_DOWNLOAD_BYTES = 5 * 1024 * 1024
 ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp", "image/gif", "image/svg+xml"}
