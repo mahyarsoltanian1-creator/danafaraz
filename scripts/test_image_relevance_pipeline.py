@@ -18,6 +18,11 @@ assert not middle_school_relevant(
     "Power chord con fondamentale sulla 2a corda chitarra - root on 2nd string guitar.JPG",
     "Power chord root on 2nd string guitar",
 ), "Music imagery must not be accepted for the mathematics topic of powers."
+assert not middle_school_relevant(
+    "8-math", "Power and root, power",
+    "ThinkPad T430 BIOS Advanced PCI Express Root Port 1.webp",
+    "Photo of a laptop custom UEFI BIOS setup utility and chipset menu.",
+), "Computer BIOS imagery must not be accepted for the mathematics topic of powers."
 assert middle_school_relevant(
     "8-math", "Power and root, power",
     "HP-15C calculator, power on, showing square root of 88",
