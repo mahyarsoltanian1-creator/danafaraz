@@ -1372,6 +1372,9 @@
       loadAnnouncements();
       var result = await supabaseClient.auth.getSession();
       if (result.data) activeSession = result.data.session;
+      if (activeSession && activeSession.user) {
+        await syncLocalDataForUser(activeSession.user.id);
+      }
       supabaseClient.auth.onAuthStateChange(function (_event, session) {
         activeSession = session;
         updateAccountButton();
