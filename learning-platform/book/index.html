@@ -215,6 +215,12 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <script src="../data/middle-school-geography-assessment.js?v=20261222-geography-assessment-1"></script>
 <script src="../data/middle-school-geography-page-depth.js?v=20261222-geography-page-depth-1"></script>
 <script src="../data/middle-school-geography-official-alignment.js?v=20261222-geography-alignment-1"></script>
+<script src="../data/middle-school-humanities-premium.js?v=20261222-humanities-premium-1"></script>
+<script src="../data/middle-school-humanities-pages.js?v=20261222-humanities-pages-1"></script>
+<script src="../data/middle-school-humanities-page-depth.js?v=20261222-humanities-depth-1"></script>
+<script src="../data/middle-school-humanities-assessment.js?v=20261222-humanities-assessment-1"></script>
+<script src="../data/middle-school-humanities-visuals.js?v=20261222-humanities-visuals-1"></script>
+<script src="../data/middle-school-humanities-official-alignment.js?v=20261222-humanities-official-alignment-1"></script>
 <script>
 (function(){
 const qs=new URLSearchParams(location.search),grade=Number(qs.get("g")),slug=qs.get("b")||"",title=qs.get("t")||"کتاب درسی",branch=qs.get("branch")||"";
@@ -997,7 +1003,8 @@ extra.pages.forEach((page,index)=>{
  footer.append(ft1,ft2);article.appendChild(footer);
  wrap.appendChild(article);
 });
-return wrap;}
+return wrap;
+}
 
 function renderDetail(chapter,index){
 detail.innerHTML="";
