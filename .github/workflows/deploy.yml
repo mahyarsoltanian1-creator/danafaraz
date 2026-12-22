@@ -30,6 +30,12 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+      - name: Setup Node.js for curriculum integrity checks
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify ten-page packs survive image enrichment
+        run: node scripts/test_deep_pack_image_preservation.cjs
       - name: Install image optimization dependency
         if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: python3 -m pip install --quiet Pillow
@@ -42,11 +48,6 @@ jobs:
       - name: Download open-licensed geography images for grades 10–12
         if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: python3 scripts/harvest_secondary_geography_images.py
-      - name: Setup Node.js for curriculum topic extraction
-        if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
-        uses: actions/setup-node@v4
-        with:
-          node-version: "22"
       - name: Extract real secondary lesson section titles
         if: github.event_name == 'workflow_dispatch' && inputs.harvest_images == true
         run: node scripts/extract_secondary_lesson_topics.js "$RUNNER_TEMP/secondary-curriculum-topics.json"

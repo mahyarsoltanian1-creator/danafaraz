@@ -435,12 +435,21 @@
    ["میراث تاریخی و معماری","اسناد تاریخی و نسخه‌های خطی","جغرافیای طبیعی و انسانی","اقتصاد و بازار","زندگی اجتماعی و فرهنگ","روان‌شناسی و استدلال"][panel]);
  }
  function fillOutlineImagePacks(outlines){
-  Object.entries(outlines||{}).forEach(([code,course])=>{
-   const chapters=Array.isArray(course?.chapters)?course.chapters:[];
+  Object.entries(outlines||{}).forEach(([code,outlineCourse])=>{
+   // Some official outlines group several lessons into one unit, while the
+   // code-keyed course packs store each lesson separately. Never let the
+   // shorter outline array replace and truncate the richer lesson packs.
+   const codeCourse=window.DanaFarazOfficialCodeCourses?.[code];
+   const codeChapters=Array.isArray(codeCourse?.chapters)?codeCourse.chapters:[];
+   const outlineChapters=Array.isArray(outlineCourse?.chapters)?outlineCourse.chapters:[];
+   const chapters=codeChapters.length?codeChapters:outlineChapters;
    if(!chapters.length)return;
    const existing=Array.isArray(packs[code])?packs[code]:[];
-   packs[code]=chapters.map((chapter,index)=>{
+   const packLength=Math.max(chapters.length,existing.length);
+   packs[code]=Array.from({length:packLength},(_,index)=>{
     const current=existing[index]||{};
+    const chapter=chapters[index];
+    if(!chapter)return current;
     if(current.image||(Array.isArray(current.images)&&current.images.length))return current;
     const image=outlineImage(code,chapter,index);
     return image?{...current,images:[image]}:current;

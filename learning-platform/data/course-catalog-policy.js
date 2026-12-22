@@ -1,13 +1,12 @@
-/* سیاست نمایش کتاب‌ها: مسیر فعلی سایت روی درس‌های اصلی و تخصصی متمرکز است.
-   داده‌های درس‌های کنارگذاشته‌شده حفظ شده‌اند تا در توسعه‌های بعدی قابل بازگردانی باشند. */
+/* سیاست نمایش کتاب‌ها: فقط درس‌هایی که فعلاً خارج از دامنهٔ پلتفرم هستند حذف می‌شوند.
+   درس‌های عمومیِ مشترک مانند سواد رسانه‌ای و مدیریت خانواده باید در فهرست کامل کتاب‌ها باقی بمانند. */
 (function(root){
   const excludedSlugs = new Set([
-    "quran", "quranic-sciences", "art", "defense", "media",
+    "quran", "quranic-sciences", "art", "defense",
     "entrepreneurship", "technology", "work-technology", "work-and-technology",
     "thinking", "research", "lifestyle", "thinking-and-research",
     "thinking-lifestyle", "thinking-lifestyle-girls", "thinking-lifestyle-boys",
-    "thinking-lifestyle-shared", "family", "family-girls", "family-boys",
-    "family-shared"
+    "thinking-lifestyle-shared"
   ]);
 
   function normalize(value){
@@ -28,7 +27,7 @@
     if (/^arabic(?:-|$)/i.test(slug) || (/عربی/.test(title) && /قرآن/.test(title))) return false;
     if (excludedSlugs.has(slug)) return true;
 
-    return /قرآن|هنر|تفکر|آمادگی\s*دفاعی|کار\s*و\s*فناوری|کارگاه\s*کارآفرینی(?:\s*و\s*تولید)?|مدیریت\s*خانواده\s*و\s*سبک\s*زندگی/.test(title);
+    return /قرآن|هنر|آمادگی\s*دفاعی|کار\s*و\s*فناوری|کارگاه\s*کارآفرینی(?:\s*و\s*تولید)?/.test(title);
   }
 
   root.RahDaneshCatalogPolicy = Object.freeze({ isExcludedCourse });
