@@ -1,4 +1,4 @@
-/* تنظیمات عمومی دانافراز
+/* تنظیمات عمومی داناافراز
    فقط کلید Publishable برای استفاده در مرورگر قرار می‌گیرد.
    هرگز کلیدهای sb_secret یا service_role را در این فایل نگذار. */
 window.DANAFARAZ_CONFIG = Object.freeze({
