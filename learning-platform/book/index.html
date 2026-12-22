@@ -209,10 +209,12 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <script src="../data/official-pack-coverage.js?v=20261219-3"></script>
 <script src="../data/official-generated-illustrations.js?v=20261220-specific-generated-assets-2"></script>
 <script src="../data/study-illustrations.js?v=20261221-study-illustrations-2"></script>
-<script src="../data/secondary-geography-image-packs.js?v=20261220-geography-source-images-1"></script>
-<script src="../data/secondary-curriculum-image-packs.js?v=20261220-topic-matched-commons-images-1"></script>
-
 <script src="../data/official-answer-quality.js?v=20261219-8"></script>
+<script src="../data/middle-school-geography-premium.js?v=20261222-geography-premium-1"></script>
+<script src="../data/middle-school-geography-visuals.js?v=20261222-geography-visuals-1"></script>
+<script src="../data/middle-school-geography-assessment.js?v=20261222-geography-assessment-1"></script>
+<script src="../data/middle-school-geography-page-depth.js?v=20261222-geography-page-depth-1"></script>
+<script src="../data/middle-school-geography-official-alignment.js?v=20261222-geography-alignment-1"></script>
 <script>
 (function(){
 const qs=new URLSearchParams(location.search),grade=Number(qs.get("g")),slug=qs.get("b")||"",title=qs.get("t")||"کتاب درسی",branch=qs.get("branch")||"";
@@ -881,6 +883,25 @@ fig.appendChild(cap);return fig;
 function appendSectionBodyWithVisuals(container,section){
 const bodyText=String(section.body||"").trim();
 const visuals=Array.isArray(section.visuals)?section.visuals:[];
+if(Array.isArray(section.paragraphs)&&section.paragraphs.length){
+ const placed=new Set();
+ section.paragraphs.forEach((value,paragraphIndex)=>{
+  const p=document.createElement("p");p.className="section-body";p.textContent=String(value||"");container.appendChild(p);
+  visuals.forEach((visual,visualIndex)=>{
+   const target=Number.isInteger(visual.afterParagraph)?visual.afterParagraph:0;
+   if(target!==paragraphIndex)return;
+   const figure=makeChapterImage(visual,visualIndex===0);
+   if(figure){figure.classList.add("lesson-inline-visual");container.appendChild(figure);}
+   placed.add(visualIndex);
+  });
+ });
+ visuals.forEach((visual,visualIndex)=>{
+  if(placed.has(visualIndex))return;
+  const figure=makeChapterImage(visual,visualIndex===0);
+  if(figure){figure.classList.add("lesson-inline-visual");container.appendChild(figure);}
+ });
+ return;
+}
 if(!visuals.length){const p=document.createElement("p");p.className="section-body";p.textContent=bodyText;container.appendChild(p);return;}
 const pieces=bodyText.split(/(?<=[.!؟?])\\s+/).filter(Boolean);
 if(!pieces.length){visuals.forEach((visual,index)=>{const figure=makeChapterImage(visual,index===0);if(figure){figure.classList.add("lesson-inline-visual");container.appendChild(figure);}});return;}
@@ -976,8 +997,7 @@ extra.pages.forEach((page,index)=>{
  footer.append(ft1,ft2);article.appendChild(footer);
  wrap.appendChild(article);
 });
-return wrap;
-}
+return wrap;}
 
 function renderDetail(chapter,index){
 detail.innerHTML="";
@@ -1004,6 +1024,7 @@ const intro=document.createElement("section");intro.className="chapter-intro";
 const introHead=document.createElement("h4");introHead.textContent="نگاه کلی به "+(course.unitLabel==="درس"?"درس":"فصل");
 const expl=document.createElement("p");expl.textContent=chapter.explanation||"در این بخش، مفاهیم اصلی را گام‌به‌گام بررسی می‌کنیم.";
 intro.append(introHead,expl);detail.append(intro);
+if(extra.sourceEdition){const edition=document.createElement("div");edition.className="note geography-edition-note";edition.textContent="مبنای تطبیق سرفصل‌ها: "+extra.sourceEdition+". متن آموزشی، مثال‌ها و پرسش‌های تکمیلی این بخش تألیف مستقل داناافراز هستند؛ تصاویر نیز منبع و مجوز جداگانه دارند.";detail.append(edition);}
 const objectives=makeLearningPanel("هدف‌های یادگیری",extra.objectives,"objectives");if(objectives)detail.append(objectives);
 const prereq=makeLearningPanel("پیش‌نیازهای این فصل",extra.prerequisites,"");
 if(prereq)detail.append(prereq);
@@ -1105,11 +1126,11 @@ if(Array.isArray(extra.practiceQuestions)&&extra.practiceQuestions.length){
  const practiceIntro=document.createElement("p");practiceIntro.textContent="ابتدا خودت مسئله را حل کن؛ سپس پاسخ تشریحی و دلیل را باز کن.";practice.appendChild(practiceIntro);
  extra.practiceQuestions.forEach((item,i)=>{
   const details=document.createElement("details");details.className="practice-question-item";
-  const summary=document.createElement("summary");summary.textContent=(i+1)+" ـ "+item.question+(item.difficulty?" ["+item.difficulty+"]":"");details.appendChild(summary);
+  const summary=document.createElement("summary");const questionText=item.question||item.prompt||"پرسش تکمیلی";const difficulty=item.difficulty||item.level||"";summary.textContent=(i+1)+" ـ "+questionText+(difficulty?" ["+difficulty+"]":"");details.appendChild(summary);
   const answer=document.createElement("div");answer.className="answer";
   const label=document.createElement("strong");label.textContent="پاسخ تشریحی";answer.appendChild(label);
   const p=document.createElement("p");p.textContent=item.answer||"";answer.appendChild(p);
-  if(item.explanation){const why=document.createElement("p");why.className="answer-reasoning";why.textContent="دلیل و نکته: "+item.explanation;answer.appendChild(why);}
+  const reasoning=item.explanation||item.solution;if(reasoning){const why=document.createElement("p");why.className="answer-reasoning";why.textContent="دلیل و مسیر پاسخ: "+reasoning;answer.appendChild(why);}
   details.appendChild(answer);practice.appendChild(details);
  });
  detail.appendChild(practice);
