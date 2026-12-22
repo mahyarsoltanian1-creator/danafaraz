@@ -660,28 +660,6 @@ window.DanaFarazCourseContent =
                 "sha1": "f48069d486b5aa1591f5fe8253f2647fc5d37040",
                 "afterSentence": 2,
                 "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
-                "caption": "آکورد پاور با نت اصلی روی سیم دوم گیتار - نت اصلی روی سیم دوم گیتار؛ تصویر مرتبط با «توان».",
-                "sourceTitle": "Power chord con fondamentale sulla 2a corda chitarra - root on 2nd string guitar.JPG",
-                "sourceDescription": "Power chord root on 2nd string guitar",
-                "credit": "Elenaf",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Power_chord_con_fondamentale_sulla_2a_corda_chitarra_-_root_on_2nd_string_guitar.JPG",
-                "searchTitleEn": "Power and root, power",
-                "labelsFa": [
-                  {
-                    "en": "Power chord con fondamentale sulla 2a corda chitarra - root on 2nd string guitar.JPG",
-                    "fa": "آکورد پاور با نت اصلی روی سیم دوم گیتار - نت اصلی روی سیم دوم گیتار"
-                  }
-                ],
-                "imageTitleTranslated": true,
-                "sha1": "c17dd1185ac6de584401e1a6ea443b08dc597cb2",
-                "afterSentence": 2
               }
             ]
           },

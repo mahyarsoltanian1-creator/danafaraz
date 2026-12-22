@@ -12,6 +12,17 @@ harvester = runpy.run_path(
     str(ROOT / "scripts/harvest_middle_school_images.py"),
     run_name="middle_school_relevance_test",
 )
+middle_school_relevant = harvester["candidate_topic_is_relevant"]
+assert not middle_school_relevant(
+    "8-math", "Power and root, power",
+    "Power chord con fondamentale sulla 2a corda chitarra - root on 2nd string guitar.JPG",
+    "Power chord root on 2nd string guitar",
+), "Music imagery must not be accepted for the mathematics topic of powers."
+assert middle_school_relevant(
+    "8-math", "Power and root, power",
+    "HP-15C calculator, power on, showing square root of 88",
+    "Scientific calculator displaying a square-root calculation.",
+), "A scientific calculator is a relevant visual for powers and roots."
 geography = runpy.run_path(
     str(ROOT / "scripts/harvest_secondary_geography_images.py"),
     run_name="secondary_geography_relevance_test",
@@ -94,10 +105,11 @@ assert "sectionIndex%15" not in illustrations
 assert "sectionIndex%8" not in illustrations
 assert 'if(/geography|جغرافیا/.test(slug+" "+book))return null;' in illustrations
 assert "imageIndex%sectionList.length" not in renderer
-assert "if(!image)return;" in illustrations
+assert "if(!src||/atlas[^/]*\\.svg(?:[?#].*)?$/i.test(String(src)))return null;" in illustrations
+assert "const kept=(Array.isArray(images)?images:[]).filter(image=>image&&image.src);" in illustrations
 assert "generatedIllustration:true" in illustrations
-assert "isAtlasFallbackImage=image=>" in renderer
-assert "image&&!isAtlasFallbackImage(image)" in renderer
+assert "const isBlockedImageFallback=image=>" in renderer
+assert "image&&!isBlockedImageFallback(image)" in renderer
 assert "atlas[^/]*\\.svg" in renderer
 assert "image&&!image.generatedIllustration" not in renderer
 
