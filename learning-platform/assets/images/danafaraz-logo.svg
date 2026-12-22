@@ -1,24 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
-  <title id="title">نشان داناافراز</title>
-  <desc id="desc">جاده‌ای آبی به شکل حرف N</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+  <title id="title">لوگوی داناافراز</title>
+  <desc id="desc">کتاب باز آبی، برگ‌های رو به رشد، قوس صعودی و ستاره طلایی</desc>
   <defs>
-    <linearGradient id="road" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#65d8ff"/>
-      <stop offset=".48" stop-color="#159fe8"/>
-      <stop offset="1" stop-color="#0755bd"/>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#43d3ff"/>
+      <stop offset=".42" stop-color="#078edb"/>
+      <stop offset="1" stop-color="#083d91"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#d9f7ff"/>
-      <stop offset="1" stop-color="#62c8ff"/>
+    <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#168fe1"/>
+      <stop offset="1" stop-color="#063b87"/>
     </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
-      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#07508d" flood-opacity=".22"/>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9beaff"/>
+      <stop offset=".48" stop-color="#30bdf4"/>
+      <stop offset="1" stop-color="#0878ca"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff28c"/>
+      <stop offset=".5" stop-color="#ffc928"/>
+      <stop offset="1" stop-color="#e88712"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#07518d" flood-opacity=".18"/>
     </filter>
   </defs>
-  <rect x="7" y="7" width="146" height="146" rx="39" fill="#eaf8ff"/>
-  <path d="M47 112V48L113 112V48" fill="none" stroke="#063d7b" stroke-width="39" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)"/>
-  <path d="M47 112V48L113 112V48" fill="none" stroke="url(#edge)" stroke-width="35" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M47 112V48L113 112V48" fill="none" stroke="url(#road)" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M47 112V48L113 112V48" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 9" opacity=".96"/>
-  <path d="M31 120C37 126 45 130 53 130H111" fill="none" stroke="#22b8f5" stroke-width="2" stroke-linecap="round" opacity=".42"/>
+  <path d="M54 183 C44 115 86 57 151 43 C203 32 251 53 279 91"
+        fill="none" stroke="url(#cyan)" stroke-width="8" stroke-linecap="round" opacity=".95"/>
+  <g filter="url(#softShadow)">
+    <path d="M91 194 L91 145 Q91 140 96 137 L119 123 L119 203 Z" fill="url(#deep)"/>
+    <path d="M124 197 L124 113 Q124 108 129 105 L153 91 L153 207 Z" fill="url(#blue)"/>
+    <path d="M158 204 L158 86 Q158 81 163 78 L187 65 L187 216 Z" fill="url(#deep)"/>
+  </g>
+  <path d="M99 145 L99 190 M132 114 L132 191 M166 87 L166 197"
+        fill="none" stroke="#b9f2ff" stroke-width="2.5" stroke-linecap="round" opacity=".72"/>
+  <path d="M177 232 C201 191 230 162 255 139 C277 118 290 94 290 66"
+        fill="none" stroke="#e8faff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M177 232 C201 191 230 162 255 139 C277 118 290 94 290 66"
+        fill="none" stroke="url(#blue)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M181 225 C205 189 233 160 257 139"
+        fill="none" stroke="#a8efff" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <path d="M292 25 L300 43 L320 45 L305 58 L309 78 L292 68 L275 78 L279 58 L264 45 L284 43 Z"
+        fill="url(#gold)" stroke="#f2ae1d" stroke-width="1.5" stroke-linejoin="round" filter="url(#softShadow)"/>
+  <path d="M292 29 L292 68 L279 58 L284 43 Z" fill="#fff6b7" opacity=".38"/>
+  <g filter="url(#softShadow)">
+    <path d="M180 244 C145 215 99 199 47 203 L31 222 C88 218 138 233 180 263 Z" fill="url(#deep)"/>
+    <path d="M180 244 C215 215 261 199 313 203 L329 222 C272 218 222 233 180 263 Z" fill="url(#blue)"/>
+    <path d="M43 205 C91 202 136 216 176 243 C133 224 88 216 38 222 Z" fill="#dff8ff"/>
+    <path d="M317 205 C269 202 224 216 184 243 C227 224 272 216 322 222 Z" fill="#b8efff"/>
+    <path d="M180 241 C155 224 117 211 77 211" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+    <path d="M180 241 C205 224 243 211 283 211" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+    <path d="M180 240 L180 265" fill="none" stroke="#063b87" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="180" y="326" text-anchor="middle" direction="rtl" unicode-bidi="plaintext"
+        font-family="Noto Sans Arabic,Tahoma,Arial,sans-serif" font-size="48" font-weight="900"
+        fill="#073d87">داناافراز</text>
+  <path d="M106 345 H254" stroke="url(#cyan)" stroke-width="3" stroke-linecap="round" opacity=".75"/>
 </svg>
