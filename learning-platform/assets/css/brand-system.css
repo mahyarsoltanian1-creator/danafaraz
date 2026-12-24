@@ -398,3 +398,72 @@ footer::before{content:"";display:block;width:min(220px,42%);height:1px;margin:0
 @media(prefers-reduced-motion:reduce){
   .visual-glow,.orbit-a,.orbit-b,.scene-book,.scene-atom,.scene-spark,.scene-formula,.scene-bio,.scene-math{animation:none!important}
 }
+
+
+/* Final responsive header-logo placement */
+.nav{
+  direction:rtl!important;
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:14px!important;
+}
+.brand{
+  display:flex!important;
+  flex:0 0 auto!important;
+  align-items:center!important;
+  min-width:0!important;
+  margin:0!important;
+  order:0!important;
+}
+.brand-mark{
+  display:block!important;
+  position:relative!important;
+  width:clamp(92px, 8vw, 128px)!important;
+  height:auto!important;
+  aspect-ratio:3 / 2!important;
+  flex:0 0 clamp(92px, 8vw, 128px)!important;
+  min-width:0!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:10px!important;
+  background-color:transparent!important;
+  background-image:url("https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/images/danafaraz-logo.jpg?v=20261224-logo-jpg-6")!important;
+  background-repeat:no-repeat!important;
+  background-position:center center!important;
+  background-size:contain!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+.brand-mark img{display:none!important}
+.nav-actions{
+  display:flex!important;
+  flex:1 1 auto!important;
+  min-width:0!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  flex-wrap:wrap!important;
+  gap:8px!important;
+}
+@media(max-width:640px){
+  .nav{
+    flex-wrap:wrap!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    min-height:0!important;
+    padding:10px 12px!important;
+  }
+  .brand-mark{
+    width:88px!important;
+    flex-basis:88px!important;
+  }
+  .nav-actions{
+    flex:1 1 calc(100% - 100px)!important;
+    justify-content:flex-start!important;
+    gap:6px!important;
+  }
+}
