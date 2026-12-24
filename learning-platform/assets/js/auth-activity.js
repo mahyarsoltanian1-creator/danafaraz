@@ -231,6 +231,10 @@
     if (!script) return "";
     return new URL("../", script.src).href;
   }
+  function authRedirectUrl() {
+    var root = assetRoot || scriptAssetRoot();
+    return root ? new URL("../", root).href : new URL("./", location.href).href;
+  }
   function resourceKey() {
     var params = Array.from(new URLSearchParams(location.search).entries()).sort(function (a, b) {
       return a[0].localeCompare(b[0]);
@@ -1102,7 +1106,7 @@
       result = await supabaseClient.auth.resend({
         type: "signup",
         email: email,
-        options: { emailRedirectTo: window.location.origin + "/danafaraz/learning-platform/" }
+        options: { emailRedirectTo: authRedirectUrl() }
       });
     } catch (error) {
       result = { error: error };
@@ -1137,7 +1141,9 @@
     var status = document.getElementById("rdAuthMessage");
     var button = document.getElementById("rdContinueGuest");
     var oldGuest = guestProfile();
-    var displayName = (displayNameOverride || document.getElementById("rdGuestName").value || "").trim() || "دانش‌آموز";
+    var requestedName = typeof displayNameOverride === "string" ? displayNameOverride : "";
+    var guestNameInput = document.getElementById("rdGuestName");
+    var displayName = (requestedName || (guestNameInput && guestNameInput.value) || "").trim() || "دانش‌آموز";
     if (!supabaseClient) {
       message(status, "اتصال حساب موقت هنوز آماده نیست. فعلاً از درس‌ها استفاده کن و بعداً دوباره امتحان کن.", true);
       return;
@@ -1196,7 +1202,7 @@
     try {
       result = await supabaseClient.auth.updateUser(
         { email: email },
-        { emailRedirectTo: window.location.origin + "/danafaraz/learning-platform/" }
+        { emailRedirectTo: authRedirectUrl() }
       );
     } catch (error) {
       result = { error: error };
@@ -1325,7 +1331,7 @@
               display_name: displayName,
               product_updates_opt_in: !!document.getElementById("rdSignupUpdatesOptIn").checked
             },
-            emailRedirectTo: window.location.origin + "/danafaraz/learning-platform/"
+            emailRedirectTo: authRedirectUrl()
           }
         });
         if (!result.error && !result.data.session) {
@@ -1455,7 +1461,7 @@
   }
   function init() {
     assetRoot = scriptAssetRoot();
-    logoUrl = new URL("images/danafaraz-logo.svg?v=20261222-brand-1", assetRoot).href;
+    logoUrl = new URL("images/danafaraz-logo.jpg?v=20261224-logo-jpg-6", assetRoot).href;
     buildAccountUI();
     updateAccountButton();
     document.addEventListener("click", handleTrackedClick);

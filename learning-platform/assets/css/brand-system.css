@@ -432,7 +432,7 @@ footer::before{content:"";display:block;width:min(220px,42%);height:1px;margin:0
   border:0!important;
   border-radius:10px!important;
   background-color:transparent!important;
-  background-image:url("https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/images/danafaraz-logo.jpg?v=20261224-logo-jpg-6")!important;
+  background-image:url("../images/danafaraz-logo.jpg?v=20261224-logo-jpg-6")!important;
   background-repeat:no-repeat!important;
   background-position:center center!important;
   background-size:contain!important;
