@@ -2,13 +2,12 @@
 (() => {
   "use strict";
 
-  const VERSION = "0.1.0";
+  const VERSION = "0.1.1";
   const versionLabel = `نسخه ${VERSION}`;
 
   document.documentElement.dataset.siteVersion = VERSION;
 
-  const nav = document.querySelector(".nav");
-  const topbar = document.querySelector(".topbar") || nav;
+  const topbar = document.querySelector(".topbar");
   if (topbar && !topbar.querySelector(".df-version-top")) {
     const topBadge = document.createElement("span");
     topBadge.className = "df-version-top";

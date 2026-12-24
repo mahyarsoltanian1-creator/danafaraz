@@ -8,8 +8,8 @@
 *{--rd-focus:rgba(56,189,248,.34)}
 :focus-visible{outline:3px solid var(--rd-focus);outline-offset:3px}
 .brand{gap:12px}
-.brand-mark{width:120px!important;height:80px!important;flex:0 0 120px!important;border-radius:10px!important;padding:0!important;overflow:hidden;background:#fff!important;box-shadow:0 5px 16px rgba(2,132,199,.10)!important;color:transparent!important;font-size:0!important}
-.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;background:#fff;border-radius:10px}
+.brand-mark{width:120px!important;height:80px!important;flex:0 0 120px!important;min-width:120px!important;min-height:80px!important;border-radius:10px!important;padding:0!important;overflow:hidden;background:transparent!important;box-shadow:0 5px 16px rgba(2,132,199,.10)!important;color:transparent!important;font-size:0!important}
+.brand-mark img{display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center!important;background:transparent!important;border-radius:10px!important}
 .nav{gap:12px}
 .brand small{line-height:1.6}
 .brand-mark + div{font-weight:900}
@@ -399,13 +399,84 @@ footer::before{content:"";display:block;width:min(220px,42%);height:1px;margin:0
   .visual-glow,.orbit-a,.orbit-b,.scene-book,.scene-atom,.scene-spark,.scene-formula,.scene-bio,.scene-math{animation:none!important}
 }
 
-/* DanaFaraz release-version indicators */
+
+/* Final responsive header-logo placement */
+.nav{
+  direction:rtl!important;
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:14px!important;
+}
+.brand{
+  display:flex!important;
+  flex:0 0 auto!important;
+  align-items:center!important;
+  min-width:0!important;
+  margin:0!important;
+  order:0!important;
+}
+.brand-mark{
+  display:block!important;
+  position:relative!important;
+  width:clamp(92px, 8vw, 128px)!important;
+  height:auto!important;
+  aspect-ratio:3 / 2!important;
+  flex:0 0 clamp(92px, 8vw, 128px)!important;
+  min-width:0!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:10px!important;
+  background-color:transparent!important;
+  background-image:url("https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/images/danafaraz-logo.jpg?v=20261224-logo-jpg-6")!important;
+  background-repeat:no-repeat!important;
+  background-position:center center!important;
+  background-size:contain!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+.brand-mark img{display:none!important}
+.nav-actions{
+  display:flex!important;
+  flex:1 1 auto!important;
+  min-width:0!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  flex-wrap:wrap!important;
+  gap:8px!important;
+}
+@media(max-width:640px){
+  .nav{
+    flex-wrap:wrap!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    min-height:0!important;
+    padding:10px 12px!important;
+  }
+  .brand-mark{
+    width:88px!important;
+    flex-basis:88px!important;
+  }
+  .nav-actions{
+    flex:1 1 calc(100% - 100px)!important;
+    justify-content:flex-start!important;
+    gap:6px!important;
+  }
+}
+
+/* DanaFaraz release-version indicators — independent from header layout */
 .df-version-top {
+  position: absolute;
+  z-index: 110;
+  top: 0;
+  left: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  flex: 0 0 auto;
-  align-self: center;
   padding: 6px 10px;
   border: 1px solid rgba(14, 165, 233, .24);
   border-radius: 999px;
@@ -431,24 +502,5 @@ footer::before{content:"";display:block;width:min(220px,42%);height:1px;margin:0
   pointer-events: none;
 }
 @media (max-width: 520px) {
-  .df-version-top {
-    padding: 5px 7px;
-    font-size: 8px;
-  }
-}
-
-/* Place the top release marker in the true upper-left corner of the header. */
-.nav { position: relative; }
-.df-version-top {
-  position: absolute;
-  left: 12px;
-  top: -8px;
-  z-index: 110;
-}
-
-/* Final placement: topbar's upper-left corner, without changing nav positioning. */
-.nav { position: static; }
-.df-version-top {
-  left: 0;
-  top: 0;
+  .df-version-top { padding: 5px 7px; font-size: 8px; }
 }
