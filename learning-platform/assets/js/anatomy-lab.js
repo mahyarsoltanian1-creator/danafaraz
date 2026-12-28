@@ -96,6 +96,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
   let organsVisible = true;
   let hitMeshes = [];
   let groups = new Map();
+  let highlightedMaterials = [];
 
   const raycaster = new THREE.Raycaster();
   const pointer = new THREE.Vector2();
@@ -163,17 +164,45 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 
   function setHighlight() {
     const selectedGroup = organs[selectedId]?.group;
+    highlightedMaterials = [];
+
     modelRoot?.traverse(object => {
       if (!object.isMesh || !object.material) return;
       const owner = getGroupOwner(object);
       const active = Boolean(selectedGroup && owner?.name === selectedGroup);
       const materials = Array.isArray(object.material) ? object.material : [object.material];
+
       materials.forEach(material => {
         if (!material.emissive) return;
-        material.emissive.set(active ? 0x155f63 : 0x000000);
-        material.emissiveIntensity = active ? 0.52 : 0;
+        if (active) {
+          // A vivid blue base; the render loop gently breathes its intensity.
+          material.emissive.set(0x087dff);
+          material.emissiveIntensity = reducedMotion ? 1.35 : 0.72;
+          highlightedMaterials.push(material);
+        } else {
+          material.emissive.set(0x000000);
+          material.emissiveIntensity = 0;
+        }
       });
     });
+  }
+
+  function animateHighlight(nowMs) {
+    if (!highlightedMaterials.length) return;
+
+    // One smooth, soft pulse every 2.8 seconds (about 0.36 Hz).
+    // No abrupt on/off flashing; honor the operating system's reduced-motion setting.
+    const wave = reducedMotion
+      ? 0.5
+      : 0.5 - 0.5 * Math.cos((nowMs / 2800) * Math.PI * 2);
+    const intensity = reducedMotion ? 1.35 : 0.72 + wave * 1.68;
+
+    highlightedMaterials.forEach(material => {
+      material.emissiveIntensity = intensity;
+    });
+
+    // A small observable value also makes the animation easier to verify in QA.
+    canvas.dataset.highlightIntensity = intensity.toFixed(2);
   }
 
   function selectOrgan(id) {
@@ -385,6 +414,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
         return;
       }
       controls.update();
+      animateHighlight(performance.now());
       renderer.render(scene, camera);
       animationFrame = requestAnimationFrame(render);
     };
