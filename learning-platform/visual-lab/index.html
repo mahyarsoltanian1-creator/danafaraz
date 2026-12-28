@@ -133,6 +133,26 @@ input[type="range"]{display:block;width:100%;accent-color:var(--blue);cursor:poi
 .bottom-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:17px;border-top:1px solid var(--line)}
 .bottom-actions p{margin:0;color:var(--muted);font-size:10px;line-height:1.9}
 footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
+.three-stage{position:relative;isolation:isolate;width:100%;height:clamp(285px,34vw,390px);min-height:285px;overflow:hidden;border:1px solid rgba(115,190,224,.28);border-radius:18px;background:radial-gradient(ellipse at 48% 40%,rgba(27,113,151,.42),transparent 44%),radial-gradient(ellipse at 12% 90%,rgba(13,148,136,.20),transparent 40%),linear-gradient(145deg,#071d2c 0%,#103248 56%,#0a2234 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 16px 32px rgba(6,34,52,.16)}
+.three-stage:before,.three-stage:after{content:'';position:absolute;z-index:-1;border:1px solid rgba(125,211,252,.10);border-radius:50%;pointer-events:none}
+.three-stage:before{width:330px;height:330px;right:-110px;top:-190px}.three-stage:after{width:220px;height:220px;left:-100px;bottom:-155px}
+.three-canvas{display:block;width:100%;height:100%;outline:none;touch-action:pan-y}
+.three-stage-top{position:absolute;z-index:2;top:11px;right:12px;left:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;pointer-events:none}
+.three-stage-chip{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border:1px solid rgba(180,230,252,.22);border-radius:999px;background:rgba(5,25,40,.64);backdrop-filter:blur(12px);color:#eaf8ff;font-size:10px;font-weight:900}
+.three-stage-chip:before{content:'';width:7px;height:7px;border-radius:50%;background:#56e0c0;box-shadow:0 0 12px rgba(86,224,192,.8)}
+.three-stage-hint{padding:6px 9px;border-radius:999px;background:rgba(5,25,40,.52);color:#b4d2e3;font-size:9px;font-weight:700;backdrop-filter:blur(10px)}
+.three-stage-controls{position:absolute;z-index:3;bottom:11px;left:12px;display:flex;gap:7px}
+.three-control{min-height:30px;padding:6px 10px;border:1px solid rgba(179,224,246,.23);border-radius:10px;background:rgba(6,27,42,.72);color:#e4f5ff;font-size:9px;font-weight:800;backdrop-filter:blur(10px);transition:background .18s,border-color .18s,transform .18s}
+.three-control:hover{background:rgba(16,87,120,.82);border-color:rgba(125,211,252,.65);transform:translateY(-1px)}
+.three-control[aria-pressed='true']{border-color:#52d9c0;background:rgba(13,116,111,.78)}
+.three-status{position:absolute;z-index:4;right:50%;top:50%;transform:translate(50%,-50%);max-width:80%;padding:9px 13px;border:1px solid rgba(178,224,245,.24);border-radius:12px;background:rgba(5,25,40,.82);color:#e7f7ff;text-align:center;font-size:10px;line-height:1.9;backdrop-filter:blur(12px);pointer-events:none}
+.three-status.is-hidden{display:none}.three-status[data-state='error']{border-color:rgba(251,146,60,.55);background:rgba(81,39,20,.88);color:#ffedd5}
+.neuron-part-picker{position:absolute;z-index:3;right:12px;bottom:11px;display:flex;flex-wrap:wrap;gap:5px;max-width:calc(100% - 190px)}
+.neuron-part{padding:6px 8px;border:1px solid rgba(179,224,246,.20);border-radius:9px;background:rgba(6,27,42,.68);color:#d7effb;font-size:9px;font-weight:800;backdrop-filter:blur(10px)}
+.neuron-part[aria-pressed='true']{border-color:#5de0cb;background:rgba(12,104,101,.72);color:#fff}
+.legacy-visual-hidden{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;overflow:hidden!important;clip-path:inset(50%)!important;pointer-events:none!important}
+@media(max-width:680px){.three-stage{height:clamp(260px,78vw,340px);min-height:260px}.three-stage-top{top:8px;right:8px;left:8px}.three-stage-hint{font-size:8px;padding:5px 7px}.three-stage-controls{bottom:8px;left:8px}.three-control{min-height:28px;padding:5px 8px;font-size:8px}.neuron-part-picker{right:8px;bottom:45px;left:8px;max-width:none;justify-content:center}.neuron-part{padding:5px 7px;font-size:8px}}
+@media(prefers-reduced-motion:reduce){.three-control{transition:none}}
 @media(max-width:850px){
  .lab-hero{grid-template-columns:minmax(0,1fr) minmax(190px,.7fr);gap:10px}
  .lab-panel{grid-template-columns:minmax(240px,.8fr) minmax(0,1.2fr)}
@@ -171,8 +191,15 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style>
-<script src="../assets/js/site-version.js?v=20261224-version-0.1.2-1" defer></script>
-</head>
+<script src="../assets/js/site-version.js?v=20261228-version-0.2.0-1" defer></script>
+<script type="importmap">
+{
+ "imports": {
+  "three": "../assets/vendor/three/three.module.js",
+  "three/addons/": "../assets/vendor/three/addons/"
+ }
+}
+</script>\n</head>
 <body>
 <header class="topbar wrap">
  <nav class="nav">
@@ -268,7 +295,16 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
   <div class="lab-card">
    <div class="visual-stage">
     <h3>مسیر حرکت جسم</h3>
-    <svg id="motion-scene" viewBox="0 0 760 190" role="img" aria-label="نمای شماتیک جسم متحرک روی مسیر مستقیم">
+    <div class="three-stage" data-3d-stage="physics">
+ <canvas id="physics-3d-canvas" class="three-canvas" role="img" aria-label="مدل سه‌بعدی خودرو"></canvas>
+ <div class="three-stage-top"><span class="three-stage-chip">مدل سه‌بعدی خودرو</span><span class="three-stage-hint">برای چرخاندن بکش؛ برای بزرگ‌نمایی اسکرول کن</span></div>
+ <div class="three-stage-controls">
+  <button class="three-control" type="button" data-3d-reset="physics">مرکزدهی</button>
+  <button class="three-control" type="button" data-3d-auto="physics" aria-pressed="false">چرخش خودکار</button>
+ </div>
+ <div class="three-status" id="physics-3d-status" data-state="loading">در حال بارگذاری مدل...</div>
+ <span id="motion-car" hidden transform="translate(48 0)"></span>
+</div><div class="legacy-visual-hidden" aria-hidden="true"><svg id="motion-scene" viewBox="0 0 760 190" role="img" aria-label="نمای شماتیک جسم متحرک روی مسیر مستقیم">
      <defs>
       <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset="1" stop-color="#eff6ff"/></linearGradient>
       <linearGradient id="carPaint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0284c7"/></linearGradient>
@@ -284,7 +320,8 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
       <circle cx="75" cy="132" r="11" fill="#1e293b"/><circle cx="75" cy="132" r="5" fill="#cbd5e1"/>
      </g>
      <g fill="#0284c7" opacity=".75"><circle cx="48" cy="151" r="3"/><circle cx="708" cy="151" r="3"/></g>
-    </svg>
+     <g fill="#64748b" font-size="10" font-family="Vazirmatn,Tahoma,sans-serif"><text x="42" y="177">0 m</text><text x="698" y="177" text-anchor="end">200 m</text></g>
+    </svg></div>
     <p class="stage-caption">جابه‌جایی خودرو در مسیر، نمایشی و بدون مقیاس واقعی است؛ مقدار مسافت دقیق در محاسبهٔ کنار آن نمایش داده می‌شود.</p>
    </div>
    <div class="graph-wrap">
@@ -322,7 +359,22 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
   <div class="lab-card">
    <div class="visual-stage">
     <h3>نمای شماتیک نورون و مسیر پیام</h3>
-    <svg id="neuron-scene" class="neuron-svg" viewBox="0 0 840 300" role="img" aria-label="نورون شامل دندریت‌ها، جسم سلولی، آکسون، غلاف میلین و پایانه‌های آکسونی">
+    <div class="three-stage" data-3d-stage="biology">
+ <canvas id="neuron-3d-canvas" class="three-canvas" role="img" aria-label="مدل سه‌بعدی نورون"></canvas>
+ <div class="three-stage-top"><span class="three-stage-chip">مدل سه‌بعدی نورون</span><span class="three-stage-hint">برای چرخاندن بکش؛ برای بزرگ‌نمایی اسکرول کن</span></div>
+ <div class="neuron-part-picker" aria-label="مدل سه‌بعدی نورون">
+  <button class="neuron-part" type="button" data-neuron-part="Soma" aria-pressed="true">جسم سلولی</button>
+  <button class="neuron-part" type="button" data-neuron-part="Dendrite" aria-pressed="false">دندریت‌ها</button>
+  <button class="neuron-part" type="button" data-neuron-part="Axon" aria-pressed="false">آکسون</button>
+  <button class="neuron-part" type="button" data-neuron-part="Myelin" aria-pressed="false">غلاف میلین</button>
+  <button class="neuron-part" type="button" data-neuron-part="Node" aria-pressed="false">گره رانویه</button>
+ </div>
+ <div class="three-stage-controls">
+  <button class="three-control" type="button" data-3d-reset="biology">مرکزدهی</button>
+  <button class="three-control" type="button" data-3d-auto="biology" aria-pressed="false">چرخش خودکار</button>
+ </div>
+ <div class="three-status" id="neuron-3d-status" data-state="loading">در حال بارگذاری مدل...</div>
+</div><div class="legacy-visual-hidden" aria-hidden="true"><svg id="neuron-scene" class="neuron-svg" viewBox="0 0 840 300" role="img" aria-label="نورون شامل دندریت‌ها، جسم سلولی، آکسون، غلاف میلین و پایانه‌های آکسونی">
      <g fill="none" stroke="#0d9488" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
       <path d="M143 151L91 118 58 80M95 120L47 133M112 132L87 62M128 139L117 42M139 155L69 190 42 225M94 179L54 204M148 166L115 235"/>
       <path d="M155 151L123 112 112 87M127 115L89 99M153 145L162 87"/>
@@ -350,8 +402,8 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
       <path d="M792 130l17-13M795 153l20-2M792 176l17 13"/>
      </g>
      <g><text x="116" y="267" text-anchor="middle">دندریت‌ها</text><text x="184" y="220" text-anchor="middle">جسم سلولی</text><text x="475" y="91" text-anchor="middle">آکسون</text><text x="480" y="213" text-anchor="middle">غلاف میلین</text><text x="563" y="251" text-anchor="middle">گره‌های رانویه</text><text x="755" y="88" text-anchor="middle">پایانه‌های آکسونی</text></g>
-    </svg>
-    <div class="neuron-key"><span><i></i> آکسون</span><span><i class="node-key"></i> گرهٔ رانویه</span><span>🟠 پیام عصبی</span></div>
+    </svg></div>
+    
     <p class="stage-caption">مسیر از دندریت‌ها و جسم سلولی به سوی پایانه‌های آکسونی نشان داده شده است؛ شکل و فاصله‌ها شماتیک‌اند.</p>
    </div>
    <div class="control-note">میلین مانند عایق پیرامون بخش‌هایی از آکسون قرار می‌گیرد. در این مدل، با روشن بودن میلین، نقطهٔ پیام بین گره‌ها به‌صورت جهشی نمایش داده می‌شود.</div>
@@ -382,22 +434,15 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
   <div class="lab-card">
    <div class="visual-stage">
     <h3>چگونه pH را بخوانیم؟</h3>
-    <svg viewBox="0 0 640 260" role="img" aria-label="نمای مفهومی مقیاس pH از اسیدی تا بازی">
-     <defs>
-      <linearGradient id="phGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dc2626"/><stop offset=".2" stop-color="#f97316"/><stop offset=".4" stop-color="#facc15"/><stop offset=".5" stop-color="#22c55e"/><stop offset=".7" stop-color="#0ea5e9"/><stop offset=".85" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
-     </defs>
-     <rect x="40" y="86" width="560" height="48" rx="24" fill="url(#phGrad)" stroke="#fff" stroke-width="4"/>
-     <g fill="currentColor" font-family="Vazirmatn,Tahoma,sans-serif" font-size="16" font-weight="800" text-anchor="middle">
-      <text x="80" y="57">اسیدی</text><text x="320" y="57">خنثی</text><text x="560" y="57">بازی</text>
-      <text x="40" y="169">۰</text><text x="320" y="169">۷</text><text x="600" y="169">۱۴</text>
-     </g>
-     <path d="M320 142v28" stroke="#0d9488" stroke-width="3" stroke-linecap="round"/>
-     <circle cx="320" cy="110" r="9" fill="#fff" stroke="#0d9488" stroke-width="4"/>
-     <g fill="currentColor" opacity=".7" font-family="Vazirmatn,Tahoma,sans-serif" font-size="12" text-anchor="middle">
-      <text x="320" y="218">هر واحد pH، مقیاس را ده‌برابر تغییر می‌دهد.</text>
-      <text x="320" y="239">این طیف برای درک مفهوم است، نه اندازه‌گیری یک نمونهٔ واقعی.</text>
-     </g>
-    </svg>
+    <div class="three-stage" data-3d-stage="chemistry">
+ <canvas id="flask-3d-canvas" class="three-canvas" role="img" aria-label="ارلن سه‌بعدی"></canvas>
+ <div class="three-stage-top"><span class="three-stage-chip">ارلن سه‌بعدی</span><span class="three-stage-hint">برای چرخاندن بکش؛ برای بزرگ‌نمایی اسکرول کن</span></div>
+ <div class="three-stage-controls">
+  <button class="three-control" type="button" data-3d-reset="chemistry">مرکزدهی</button>
+  <button class="three-control" type="button" data-3d-auto="chemistry" aria-pressed="false">چرخش خودکار</button>
+ </div>
+ <div class="three-status" id="flask-3d-status" data-state="loading">در حال بارگذاری مدل...</div>
+</div>
     <p class="stage-caption">شناساگر همگانی با تغییر pH رنگ عوض می‌کند؛ برای تعیین دقیق pH در آزمایشگاه از ابزار و روش مناسب اندازه‌گیری استفاده می‌شود.</p>
    </div>
    <div class="formula">pH = −log₁₀(aH⁺)</div>
@@ -479,8 +524,10 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
   $("time-metric").textContent=fmt(t,1);
   $("motion-formula").textContent="d = v × t = "+v+" × "+t+" = "+fmt(d,1)+" m";
   const y=151-(v/20)*102;
-  $("graph-line").setAttribute("d","M42 "+y.toFixed(1)+"H345");
-  $("graph-area").setAttribute("d","M42 151L42 "+y.toFixed(1)+"L345 "+y.toFixed(1)+"L345 151Z");
+  const endX=42+(t/10)*303;
+  $("graph-line").setAttribute("d","M42 "+y.toFixed(1)+"H"+endX.toFixed(1));
+  $("graph-area").setAttribute("d","M42 151L42 "+y.toFixed(1)+"L"+endX.toFixed(1)+" "+y.toFixed(1)+"L"+endX.toFixed(1)+" 151Z");
+  $("graph-dot").setAttribute("cx",endX.toFixed(1));
   $("graph-dot").setAttribute("cy",y.toFixed(1));
   $("motion-status").textContent="مسافت نظری: "+fmt(d,1)+" متر. برای دیدن حرکت نمایشی، دکمهٔ شروع را بزن.";
   if(!motionRunning)car.setAttribute("transform","translate(48 0)");
@@ -492,7 +539,9 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
   if(!motionStart)motionStart=now;
   const total=Number(duration.value)*1000;
   const progress=Math.min(1,(now-motionStart)/total);
-  const x=48+(progress*610);
+  const totalDistance=Number(speed.value)*Number(duration.value);
+  const currentDistance=totalDistance*progress;
+  const x=48+(currentDistance/200)*610;
   car.setAttribute("transform","translate("+x.toFixed(1)+" 0)");
   $("motion-status").textContent="در حال حرکت… "+fmt(progress*100,0)+"٪ از زمان شبیه‌سازی سپری شده است.";
   if(progress<1)motionFrame=requestAnimationFrame(animateMotion);
@@ -504,7 +553,9 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
  startMotion.addEventListener("click",()=>{
   stopMotion();motionStart=0;
   if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-   car.setAttribute("transform","translate(658 0)");
+   const reducedDistance=Number(speed.value)*Number(duration.value);
+   const reducedX=48+(reducedDistance/200)*610;
+   car.setAttribute("transform","translate("+reducedX.toFixed(1)+" 0)");
    $("motion-status").textContent="به‌دلیل تنظیم کاهش حرکت، موقعیت نهایی جسم به‌صورت ثابت نمایش داده شد؛ مسافت محاسبه‌شده همان "+fmt(Number(speed.value)*Number(duration.value),1)+" متر است.";
    return;
   }
@@ -614,15 +665,15 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
   phMarker.style.left=(value/14*100)+"%";
   drop.style.background=colour;
   let title,description;
-  if(value<6.5){
+  if(value<7){
    title="محلول اسیدی";
    description="مقدار pH کمتر از ۷ است؛ فعالیت یون هیدروژن نسبت به حالت خنثی بیشتر است.";
-  }else if(value>7.5){
+  }else if(value>7){
    title="محلول بازی";
    description="مقدار pH بیشتر از ۷ است؛ محلول در این بازه خاصیت بازی دارد.";
   }else{
-   title="نزدیک به خنثی";
-   description="مقدار pH نزدیک ۷ است. در دمای ۲۵ درجهٔ سلسیوس، آب خالص نزدیک این مقدار است.";
+   title="محلول خنثی";
+   description="در دمای ۲۵ درجهٔ سلسیوس، آب خالص pH برابر ۷ دارد؛ بنابراین این مقدار خنثی است.";
   }
   $("ph-category").textContent=title;
   $("ph-description").textContent=description+" رنگ نشان‌داده‌شده تقریبی است.";
@@ -638,5 +689,8 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
 </script>
 <script src="../assets/js/app-config.js?v=20261222-danafaraz-lab-1"></script>
 <script src="../assets/js/auth-activity.js?v=20261224-auth-flow-fix-1" defer></script>
+<script type="module" src="../assets/js/visual-lab-3d.js?v=20261228-3d-1"></script>
 </body>
 </html>
+
+[executed on device: ms (9749a580-70e6-4e32-a6f5-3c5f5eb1a288)]
