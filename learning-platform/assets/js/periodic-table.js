@@ -1,8 +1,8 @@
 import * as THREE from "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/three.module.js";
 import { OrbitControls } from "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/addons/controls/OrbitControls.js";
 
-const DATA_URL = new URL("../data/periodic-table-source.json", import.meta.url).href;
-const ISOTOPE_URL = new URL("../data/isotopes-2024.json", import.meta.url).href;
+const DATA_URL = new URL("../data/periodic-table-source.json", import.meta.url).href + "?v=20261228-elements-118-1";
+const ISOTOPE_URL = new URL("../data/isotopes-2024.json", import.meta.url).href + "?v=20261228-isotopes-2024-1";
 const PERSIAN_NAMES = {
 1:"هیدروژن",2:"هلیوم",3:"لیتیوم",4:"بریلیم",5:"بور",6:"کربن",7:"نیتروژن",8:"اکسیژن",9:"فلوئور",10:"نئون",
 11:"سدیم",12:"منیزیم",13:"آلومینیوم",14:"سیلیسیم",15:"فسفر",16:"گوگرد",17:"کلر",18:"آرگون",19:"پتاسیم",20:"کلسیم",
@@ -553,5 +553,3 @@ async function init() {
   }
 }
 init();
-
-[executed on device: ms (9749a580-70e6-4e32-a6f5-3c5f5eb1a288)]
