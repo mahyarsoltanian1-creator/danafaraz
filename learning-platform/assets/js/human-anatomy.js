@@ -534,8 +534,10 @@ import { MeshoptDecoder } from "https://cdn.jsdelivr.net/npm/three@0.188.0/examp
     catalog.filter(item => item.system === "joints" && item.sex === undefined).forEach(item => {
       const anchor = currentSex === "female" ? (item.anchorFemale || item.anchor) : item.anchor;
       if (!Array.isArray(anchor) || anchor.length !== 3) return;
-      const marker = new THREE.Mesh(markerGeometry.clone(), new THREE.MeshBasicMaterial({
-        color:0x6ddcff, transparent:true, opacity:0.72, depthTest:true, depthWrite:false
+      const marker = new THREE.Mesh(markerGeometry.clone(), new THREE.MeshStandardMaterial({
+        color:0x6ddcff, emissive:0x000000, emissiveIntensity:0,
+        roughness:0.35, metalness:0, transparent:true, opacity:0.82,
+        depthTest:true, depthWrite:false
       }));
       marker.position.set(anchor[0], anchor[1], anchor[2]);
       marker.userData.structureKey = item.key;
