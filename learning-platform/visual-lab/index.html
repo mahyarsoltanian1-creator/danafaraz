@@ -190,8 +190,60 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+.explorer-launchers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.explorer-launch-card{display:flex;align-items:center;gap:13px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--paper);box-shadow:0 10px 24px rgba(2,132,199,.045)}
+.explorer-launch-card .launch-icon{display:grid;place-items:center;width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:linear-gradient(145deg,rgba(56,189,248,.18),rgba(13,148,136,.12));font-size:25px}
+.explorer-launch-card h2{margin:0;font-size:13px;font-weight:900}
+.explorer-launch-card p{margin:4px 0 0;color:var(--muted);font-size:10px;line-height:1.9}
+.explorer-launch-card .launch-link{margin-inline-start:auto;white-space:nowrap;padding:8px 11px;border:0;border-radius:10px;background:linear-gradient(110deg,var(--blue),var(--cyan));color:white;font-size:9px;font-weight:900}
+.explorer-launch-card .launch-state{margin-inline-start:auto;white-space:nowrap;padding:7px 9px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:8px;font-weight:800}
+@media(max-width:680px){.explorer-launchers{grid-template-columns:1fr}.explorer-launch-card{padding:13px}.explorer-launch-card .launch-icon{width:42px;height:42px;flex-basis:42px}.explorer-launch-card .launch-link{font-size:8px;padding:7px 8px}}
+
+.experiment-library{margin:18px 0 15px;padding:19px;border:1px solid var(--line);border-radius:22px;background:var(--paper);box-shadow:var(--shadow)}
+.library-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.library-heading h2{margin:3px 0 0;font-size:18px;font-weight:900}
+.library-heading p{margin:4px 0 0;color:var(--muted);font-size:10px;line-height:1.9}
+.library-count{flex:0 0 auto;padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--blue);font-size:9px;font-weight:900}
+.experiment-filters{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 12px}
+.experiment-filter{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted);font-size:9px;font-weight:800;transition:background .16s,border-color .16s,color .16s}
+.experiment-filter:hover{border-color:var(--cyan);color:var(--ink)}
+.experiment-filter[aria-pressed=true]{border-color:var(--blue);background:rgba(56,189,248,.12);color:var(--blue);box-shadow:inset 0 0 0 1px rgba(2,132,199,.08)}
+.experiment-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.experiment-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:190px;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--card);transition:transform .18s,border-color .18s,box-shadow .18s}
+.experiment-card:hover{transform:translateY(-3px);border-color:rgba(56,189,248,.65);box-shadow:0 12px 25px rgba(2,132,199,.08)}
+.experiment-card[hidden]{display:none}
+.experiment-card-icon{display:grid;place-items:center;width:39px;height:39px;margin-bottom:9px;border-radius:12px;font-size:20px}
+.physics-icon{background:rgba(56,189,248,.15)}
+.biology-icon{background:rgba(13,148,136,.13)}
+.chemistry-icon{background:rgba(245,158,11,.13)}
+.periodic-icon{background:rgba(120,102,223,.13)}
+.experiment-card-copy{flex:1}
+.experiment-subject{display:inline-block;margin-bottom:4px;color:var(--blue);font-size:8px;font-weight:900}
+.experiment-card h3{margin:0;color:var(--ink);font-size:11px;font-weight:900;line-height:1.7}
+.experiment-card p{margin:5px 0 11px;color:var(--muted);font-size:9px;line-height:1.9}
+.experiment-open{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:32px;margin-top:auto;padding:7px 10px;border:1px solid transparent;border-radius:10px;background:linear-gradient(110deg,var(--blue),var(--cyan));color:#fff;font-size:9px;font-weight:900;text-decoration:none}
+.experiment-open span{font-size:13px;transition:transform .15s}
+.experiment-open:hover span{transform:translateX(-3px)}
+.experiment-card:not(:has(.experiment-open)) .experiment-open{margin-top:auto}
+.library-empty{margin:12px 0 0;padding:12px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:10px;text-align:center}
+.chemistry-tool-card{display:flex;align-items:center;gap:10px;margin-top:13px;padding:11px;border:1px solid rgba(120,102,223,.20);border-radius:14px;background:linear-gradient(110deg,rgba(120,102,223,.07),rgba(56,189,248,.08));transition:border-color .18s,transform .18s}
+.chemistry-tool-card:hover{transform:translateY(-2px);border-color:rgba(120,102,223,.6)}
+.chemistry-tool-icon{display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:rgba(120,102,223,.13);font-size:20px}
+.chemistry-tool-copy{display:grid;gap:3px;min-width:0}
+.chemistry-tool-copy strong{font-size:10px;font-weight:900;color:var(--ink)}
+.chemistry-tool-copy small{color:var(--muted);font-size:8px;line-height:1.6}
+.chemistry-tool-arrow{margin-inline-start:auto;white-space:nowrap;color:var(--blue);font-size:9px;font-weight:900}
+@media(max-width:980px){.experiment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.experiment-library{padding:14px}.library-heading h2{font-size:15px}.experiment-grid{grid-template-columns:1fr}.experiment-card{min-height:0;display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:9px;align-items:start;padding:11px}.experiment-card-icon{grid-row:1/3;margin:1px 0 0}.experiment-card-copy{grid-column:2}.experiment-card .experiment-open{grid-column:2;justify-self:start;margin-top:6px}.experiment-card p{margin-bottom:2px}.experiment-filters{gap:5px}.experiment-filter{padding:7px 9px;font-size:8px}.chemistry-tool-card{align-items:flex-start}.chemistry-tool-arrow{font-size:8px;padding-top:8px}}
+@media(prefers-reduced-motion:reduce){.experiment-card,.experiment-filter,.chemistry-tool-card,.experiment-open span{transition:none}}
+
+
+.experiment-card-coming{border-style:dashed;background:linear-gradient(145deg,var(--card),var(--soft))}
+.experiment-coming-status{display:inline-flex;align-items:center;margin-top:auto;padding:7px 10px;border:1px solid rgba(120,102,223,.22);border-radius:999px;background:rgba(120,102,223,.08);color:var(--purple);font-size:8px;font-weight:900}
+@media(max-width:560px){.experiment-coming-status{grid-column:2;justify-self:start;margin-top:6px}}
+
 </style>
-<script src="../assets/js/site-version.js?v=20261228-version-0.2.0-1" defer></script>
+<script src="../assets/js/site-version.js?v=20261228-version-0.3.0-1" defer></script>
 <script type="importmap">
 {
  "imports": {
@@ -254,200 +306,45 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
   </div>
  </div>
 
- <div class="lab-tabs" role="tablist" aria-label="انتخاب شاخهٔ آزمایش">
-  <button class="lab-tab" id="tab-physics" type="button" role="tab" aria-selected="true" aria-controls="panel-physics" data-lab-tab="physics">
-   <span class="tab-icon">🚗</span><span><strong>فیزیک</strong><small>حرکت و نمودار سرعت–زمان</small></span>
-  </button>
-  <button class="lab-tab" id="tab-biology" type="button" role="tab" aria-selected="false" aria-controls="panel-biology" data-lab-tab="biology">
-   <span class="tab-icon">🧠</span><span><strong>زیست‌شناسی</strong><small>انتقال پیام عصبی</small></span>
-  </button>
-  <button class="lab-tab" id="tab-chemistry" type="button" role="tab" aria-selected="false" aria-controls="panel-chemistry" data-lab-tab="chemistry">
-   <span class="tab-icon">🧪</span><span><strong>شیمی</strong><small>مقیاس pH و شناساگر</small></span>
-  </button>
- </div>
-
- <section class="lab-panel active" id="panel-physics" role="tabpanel" aria-labelledby="tab-physics">
-  <div class="lab-card">
-   <div class="card-heading"><div><h2>آزمایش حرکت یکنواخت</h2><p>سرعت و زمان را تغییر بده و جابه‌جایی محاسبه‌شده را ببین.</p></div><span class="mini-label">فیزیک</span></div>
-   <div class="control-group">
-    <div class="control-top"><label for="speed">سرعت حرکت</label><output class="control-value" id="speed-value">۵ m/s</output></div>
-    <input id="speed" type="range" min="1" max="20" step="1" value="5">
-    <div class="scale-ends"><span>۱ متر بر ثانیه</span><span>۲۰ متر بر ثانیه</span></div>
-   </div>
-   <div class="control-group">
-    <div class="control-top"><label for="duration">مدت حرکت</label><output class="control-value" id="duration-value">۵ ثانیه</output></div>
-    <input id="duration" type="range" min="1" max="10" step=".5" value="5">
-    <div class="scale-ends"><span>۱ ثانیه</span><span>۱۰ ثانیه</span></div>
-   </div>
-   <div class="metric-grid">
-    <div class="metric"><strong id="distance-value">۲۵</strong><span>مسافت (متر)</span></div>
-    <div class="metric"><strong id="speed-metric">۵</strong><span>سرعت (m/s)</span></div>
-    <div class="metric"><strong id="time-metric">۵</strong><span>زمان (s)</span></div>
-   </div>
-   <div class="formula" id="motion-formula">d = v × t = 5 × 5 = 25 m</div>
-   <div class="button-row">
-    <button class="action-btn" id="start-motion" type="button">شروع شبیه‌سازی</button>
-    <button class="action-btn secondary" id="reset-motion" type="button">بازنشانی</button>
-   </div>
-   <p class="status-line" id="motion-status" aria-live="polite">سرعت و زمان را تنظیم کن و حرکت را آغاز کن.</p>
-   <div class="control-note">در حرکت یکنواخت، سرعت ثابت است؛ بنابراین مسافت از حاصل‌ضرب سرعت در زمان به دست می‌آید.</div>
+ <section class="experiment-library" aria-labelledby="experiment-library-title">
+  <div class="library-heading">
+   <div><span class="section-kicker">کتابخانهٔ آزمایش‌ها</span><h2 id="experiment-library-title">چه چیزی را می‌خواهی کشف کنی؟</h2><p>شاخهٔ علمی را فیلتر کن یا مستقیماً یک آزمایش را باز کن.</p></div>
+   <span class="library-count">۴ فعال · ۱ در حال طراحی</span>
   </div>
-  <div class="lab-card">
-   <div class="visual-stage">
-    <h3>مسیر حرکت جسم</h3>
-    <div class="three-stage" data-3d-stage="physics">
- <canvas id="physics-3d-canvas" class="three-canvas" role="img" aria-label="مدل سه‌بعدی خودرو"></canvas>
- <div class="three-stage-top"><span class="three-stage-chip">مدل سه‌بعدی خودرو</span><span class="three-stage-hint">برای چرخاندن بکش؛ برای بزرگ‌نمایی اسکرول کن</span></div>
- <div class="three-stage-controls">
-  <button class="three-control" type="button" data-3d-reset="physics">مرکزدهی</button>
-  <button class="three-control" type="button" data-3d-auto="physics" aria-pressed="false">چرخش خودکار</button>
- </div>
- <div class="three-status" id="physics-3d-status" data-state="loading">در حال بارگذاری مدل...</div>
- <span id="motion-car" hidden transform="translate(48 0)"></span>
-</div><div class="legacy-visual-hidden" aria-hidden="true"><svg id="motion-scene" viewBox="0 0 760 190" role="img" aria-label="نمای شماتیک جسم متحرک روی مسیر مستقیم">
-     <defs>
-      <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset="1" stop-color="#eff6ff"/></linearGradient>
-      <linearGradient id="carPaint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0284c7"/></linearGradient>
-     </defs>
-     <rect x="20" y="78" width="720" height="67" rx="18" fill="url(#road)" stroke="#bfdbfe"/>
-     <path d="M35 112H725" stroke="#93c5fd" stroke-width="3" stroke-dasharray="15 13"/>
-     <g fill="#64748b" font-size="13" font-family="Vazirmatn,Tahoma,sans-serif"><text x="42" y="65">شروع</text><text x="698" y="65" text-anchor="end">پایان مسیر نمایشی</text></g>
-     <g id="motion-car" transform="translate(48 0)">
-      <ellipse cx="43" cy="137" rx="48" ry="7" fill="#0f172a" opacity=".13"/>
-      <path d="M7 118l8-24q3-8 12-8h37q10 0 15 9l13 23v14H7z" fill="url(#carPaint)" stroke="#0369a1" stroke-width="2"/>
-      <path d="M30 89h28q7 0 11 7l7 13H22l5-14q1-6 3-6z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
-      <circle cx="28" cy="132" r="11" fill="#1e293b"/><circle cx="28" cy="132" r="5" fill="#cbd5e1"/>
-      <circle cx="75" cy="132" r="11" fill="#1e293b"/><circle cx="75" cy="132" r="5" fill="#cbd5e1"/>
-     </g>
-     <g fill="#0284c7" opacity=".75"><circle cx="48" cy="151" r="3"/><circle cx="708" cy="151" r="3"/></g>
-     <g fill="#64748b" font-size="10" font-family="Vazirmatn,Tahoma,sans-serif"><text x="42" y="177">0 m</text><text x="698" y="177" text-anchor="end">200 m</text></g>
-    </svg></div>
-    <p class="stage-caption">جابه‌جایی خودرو در مسیر، نمایشی و بدون مقیاس واقعی است؛ مقدار مسافت دقیق در محاسبهٔ کنار آن نمایش داده می‌شود.</p>
-   </div>
-   <div class="graph-wrap">
-    <p class="graph-title">نمودار سرعت–زمان (v–t)</p>
-    <svg viewBox="0 0 380 190" role="img" aria-label="نمودار سرعت بر حسب زمان برای سرعت ثابت">
-     <path d="M42 18V151H355" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
-     <path d="M42 51H355M42 84H355M42 117H355" stroke="currentColor" stroke-width="1" opacity=".12" stroke-dasharray="4 5"/>
-     <g fill="currentColor" opacity=".65" font-family="Vazirmatn,Tahoma,sans-serif" font-size="10"><text x="27" y="22">v</text><text x="359" y="168">t</text><text x="28" y="155">۰</text><text x="353" y="184" text-anchor="end">زمان</text></g>
-     <path id="graph-area" d="M42 151L42 116L345 116L345 151Z" fill="#38bdf8" opacity=".18"/>
-     <path id="graph-line" d="M42 116H345" fill="none" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
-     <circle id="graph-dot" cx="345" cy="116" r="5" fill="#0d9488" stroke="#fff" stroke-width="2"/>
-    </svg>
-    <div class="legend"><span><i></i> سرعت ثابت</span><span><i style="background:#0d9488"></i> مقدار انتخاب‌شده</span></div>
-   </div>
-   <div class="control-note"><strong>نکتهٔ نموداری:</strong> در نمودار سرعت–زمان، خط افقی نشان‌دهندهٔ سرعت ثابت است و مساحت زیر نمودار، مسافت طی‌شده را نشان می‌دهد.</div>
+  <div class="experiment-filters" role="group" aria-label="فیلتر شاخهٔ علمی">
+   <button class="experiment-filter" type="button" data-experiment-filter="all" aria-pressed="true">همهٔ آزمایش‌ها</button>
+   <button class="experiment-filter" type="button" data-experiment-filter="biology" aria-pressed="false">🧠 زیست‌شناسی</button>
+   <button class="experiment-filter" type="button" data-experiment-filter="chemistry" aria-pressed="false">🧪 شیمی</button>
+   <button class="experiment-filter" type="button" data-experiment-filter="physics" aria-pressed="false">🚗 فیزیک</button>
   </div>
- </section>
-
- <section class="lab-panel" id="panel-biology" role="tabpanel" aria-labelledby="tab-biology">
-  <div class="lab-card">
-   <div class="card-heading"><div><h2>آزمایش انتقال پیام عصبی</h2><p>تفاوت هدایت در آکسون میلین‌دار و بدون میلین را مشاهده کن.</p></div><span class="mini-label">زیست‌شناسی</span></div>
-   <label class="switch-label"><input id="myelin-toggle" type="checkbox" checked> نمایش غلاف میلین</label>
-   <div class="button-row">
-    <button class="action-btn" id="start-impulse" type="button">ارسال پیام عصبی</button>
-    <button class="action-btn secondary" id="reset-impulse" type="button">بازنشانی</button>
-   </div>
-   <div class="metric-grid">
-    <div class="metric"><strong id="impulse-mode">میلین‌دار</strong><span>نوع آکسون</span></div>
-    <div class="metric"><strong id="impulse-gaps">۵</strong><span>گرهٔ رانویهٔ نمایشی</span></div>
-    <div class="metric"><strong id="impulse-state">آماده</strong><span>وضعیت پیام</span></div>
-   </div>
-   <p class="status-line" id="impulse-status" aria-live="polite">برای شروع، پیام عصبی را ارسال کن.</p>
-   <div class="control-note">در آکسون میلین‌دار، پیام عصبی در گره‌های رانویه بازتولید می‌شود و هدایت به‌صورت جهشی انجام می‌گیرد. تصویر، یک مدل ساده‌شدهٔ آموزشی است.</div>
+  <div class="experiment-grid" id="experiment-grid">
+   <article class="experiment-card" data-experiment-card="physics">
+    <div class="experiment-card-icon physics-icon">🚗</div>
+    <div class="experiment-card-copy"><span class="experiment-subject">فیزیک</span><h3>حرکت یکنواخت</h3><p>سرعت و زمان را تغییر بده و حرکت خودرو و نمودار سرعت–زمان را بررسی کن.</p></div>
+    <a class="experiment-open" href="./physics.html">ورود به آزمایش <span>←</span></a>
+   </article>
+   <article class="experiment-card" data-experiment-card="biology">
+    <div class="experiment-card-icon biology-icon">🧠</div>
+    <div class="experiment-card-copy"><span class="experiment-subject">زیست‌شناسی</span><h3>انتقال پیام عصبی</h3><p>نورون سه‌بعدی را بررسی کن و هدایت پیام در حضور یا نبود میلین را مقایسه کن.</p></div>
+    <a class="experiment-open" href="./biology.html">ورود به آزمایش <span>←</span></a>
+   </article>
+   <article class="experiment-card" data-experiment-card="chemistry">
+    <div class="experiment-card-icon chemistry-icon">🧪</div>
+    <div class="experiment-card-copy"><span class="experiment-subject">شیمی</span><h3>آزمایش مقیاس pH</h3><p>مقدار pH را تغییر بده و رفتار تقریبی شناساگر همگانی را ببین.</p></div>
+    <a class="experiment-open" href="./chemistry.html">ورود به آزمایش <span>←</span></a>
+   </article>
+   <article class="experiment-card experiment-card-coming" data-experiment-card="biology">
+    <div class="experiment-card-icon biology-icon">🫀</div>
+    <div class="experiment-card-copy"><span class="experiment-subject">زیست‌شناسی · در حال طراحی</span><h3>کالبدشناسی لایه‌به‌لایه</h3><p>بررسی سه‌بعدی اندام‌ها و بافت‌ها؛ انتخاب هر بخش و مشاهدهٔ توضیح علمی آن.</p></div>
+    <span class="experiment-coming-status">به‌زودی</span>
+   </article>
+   <article class="experiment-card" data-experiment-card="chemistry">
+    <div class="experiment-card-icon periodic-icon">⚛️</div>
+    <div class="experiment-card-copy"><span class="experiment-subject">شیمی</span><h3>کاوشگر سه‌بعدی جدول تناوبی</h3><p>از میان ۱۱۸ عنصر انتخاب کن، ایزوتوپ‌ها را بررسی کن و مدل اتمی را بچرخان.</p></div>
+    <a class="experiment-open" href="./periodic-table/">ورود به کاوشگر <span>←</span></a>
+   </article>
   </div>
-  <div class="lab-card">
-   <div class="visual-stage">
-    <h3>نمای شماتیک نورون و مسیر پیام</h3>
-    <div class="three-stage" data-3d-stage="biology">
- <canvas id="neuron-3d-canvas" class="three-canvas" role="img" aria-label="مدل سه‌بعدی نورون"></canvas>
- <div class="three-stage-top"><span class="three-stage-chip">مدل سه‌بعدی نورون</span><span class="three-stage-hint">برای چرخاندن بکش؛ برای بزرگ‌نمایی اسکرول کن</span></div>
- <div class="neuron-part-picker" aria-label="مدل سه‌بعدی نورون">
-  <button class="neuron-part" type="button" data-neuron-part="Soma" aria-pressed="true">جسم سلولی</button>
-  <button class="neuron-part" type="button" data-neuron-part="Dendrite" aria-pressed="false">دندریت‌ها</button>
-  <button class="neuron-part" type="button" data-neuron-part="Axon" aria-pressed="false">آکسون</button>
-  <button class="neuron-part" type="button" data-neuron-part="Myelin" aria-pressed="false">غلاف میلین</button>
-  <button class="neuron-part" type="button" data-neuron-part="Node" aria-pressed="false">گره رانویه</button>
- </div>
- <div class="three-stage-controls">
-  <button class="three-control" type="button" data-3d-reset="biology">مرکزدهی</button>
-  <button class="three-control" type="button" data-3d-auto="biology" aria-pressed="false">چرخش خودکار</button>
- </div>
- <div class="three-status" id="neuron-3d-status" data-state="loading">در حال بارگذاری مدل...</div>
-</div><div class="legacy-visual-hidden" aria-hidden="true"><svg id="neuron-scene" class="neuron-svg" viewBox="0 0 840 300" role="img" aria-label="نورون شامل دندریت‌ها، جسم سلولی، آکسون، غلاف میلین و پایانه‌های آکسونی">
-     <g fill="none" stroke="#0d9488" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M143 151L91 118 58 80M95 120L47 133M112 132L87 62M128 139L117 42M139 155L69 190 42 225M94 179L54 204M148 166L115 235"/>
-      <path d="M155 151L123 112 112 87M127 115L89 99M153 145L162 87"/>
-     </g>
-     <circle cx="183" cy="153" r="46" fill="#c7f9ed" stroke="#0d9488" stroke-width="4"/>
-     <circle cx="189" cy="152" r="15" fill="#0f766e" opacity=".8"/>
-     <path id="axonPath" class="axon" d="M228 153C340 153 455 153 602 153S730 153 770 153"/>
-     <g id="myelin-sheaths">
-      <rect class="myelin" x="278" y="130" width="60" height="46" rx="18"/>
-      <rect class="myelin" x="378" y="130" width="60" height="46" rx="18"/>
-      <rect class="myelin" x="478" y="130" width="60" height="46" rx="18"/>
-      <rect class="myelin" x="578" y="130" width="60" height="46" rx="18"/>
-      <rect class="myelin" x="678" y="130" width="48" height="46" rx="18"/>
-     </g>
-     <g id="ranvier-nodes">
-      <circle class="node" cx="263" cy="153" r="7"/>
-      <circle class="node" cx="363" cy="153" r="7"/>
-      <circle class="node" cx="463" cy="153" r="7"/>
-      <circle class="node" cx="563" cy="153" r="7"/>
-      <circle class="node" cx="663" cy="153" r="7"/>
-     </g>
-     <circle id="impulse-dot" class="pulse" cx="228" cy="153" r="11"/>
-     <g fill="none" stroke="#0d9488" stroke-width="6" stroke-linecap="round">
-      <path d="M770 153l22-23M770 153l25 0M770 153l22 23"/>
-      <path d="M792 130l17-13M795 153l20-2M792 176l17 13"/>
-     </g>
-     <g><text x="116" y="267" text-anchor="middle">دندریت‌ها</text><text x="184" y="220" text-anchor="middle">جسم سلولی</text><text x="475" y="91" text-anchor="middle">آکسون</text><text x="480" y="213" text-anchor="middle">غلاف میلین</text><text x="563" y="251" text-anchor="middle">گره‌های رانویه</text><text x="755" y="88" text-anchor="middle">پایانه‌های آکسونی</text></g>
-    </svg></div>
-    
-    <p class="stage-caption">مسیر از دندریت‌ها و جسم سلولی به سوی پایانه‌های آکسونی نشان داده شده است؛ شکل و فاصله‌ها شماتیک‌اند.</p>
-   </div>
-   <div class="control-note">میلین مانند عایق پیرامون بخش‌هایی از آکسون قرار می‌گیرد. در این مدل، با روشن بودن میلین، نقطهٔ پیام بین گره‌ها به‌صورت جهشی نمایش داده می‌شود.</div>
-  </div>
- </section>
-
- <section class="lab-panel" id="panel-chemistry" role="tabpanel" aria-labelledby="tab-chemistry">
-  <div class="lab-card">
-   <div class="card-heading"><div><h2>آزمایش مقیاس pH</h2><p>مقدار pH را تغییر بده و رنگ تقریبی شناساگر همگانی را ببین.</p></div><span class="mini-label">شیمی</span></div>
-   <div class="control-group">
-    <div class="control-top"><label for="ph-value">مقدار pH</label><output class="control-value" id="ph-output">۷٫۰</output></div>
-    <input id="ph-value" type="range" min="0" max="14" step=".1" value="7">
-    <div class="scale-ends"><span>۰ · اسیدی‌تر</span><span>۷ · خنثی</span><span>۱۴ · بازی‌تر</span></div>
-   </div>
-   <div class="button-row">
-    <button class="sample-chip" type="button" data-ph="2.5">نمونهٔ اسیدی</button>
-    <button class="sample-chip" type="button" data-ph="7">نمونهٔ خنثی</button>
-    <button class="sample-chip" type="button" data-ph="10.5">نمونهٔ بازی</button>
-   </div>
-   <div class="ph-scale" aria-label="طیف رنگی تقریبی شناساگر همگانی"><span class="ph-marker" id="ph-marker"></span></div>
-   <div class="ph-ticks"><span>۰</span><span>۲</span><span>۴</span><span>۶</span><span>۸</span><span>۱۰</span><span>۱۲</span><span>۱۴</span></div>
-   <div class="solution-preview">
-    <div class="solution-drop" id="solution-drop" aria-hidden="true"></div>
-    <div class="solution-copy"><strong id="ph-category">خنثی</strong><p id="ph-description">در دمای ۲۵ درجهٔ سلسیوس، آب خالص نزدیک pH برابر ۷ دارد.</p></div>
-   </div>
-   <div class="control-note">pH کمتر از ۷ اسیدی، نزدیک ۷ خنثی و بیشتر از ۷ بازی است. رنگ شناساگر همگانی تقریبی است و ممکن است با نوع شناساگر کمی تفاوت داشته باشد.</div>
-  </div>
-  <div class="lab-card">
-   <div class="visual-stage">
-    <h3>چگونه pH را بخوانیم؟</h3>
-    <div class="three-stage" data-3d-stage="chemistry">
- <canvas id="flask-3d-canvas" class="three-canvas" role="img" aria-label="ارلن سه‌بعدی"></canvas>
- <div class="three-stage-top"><span class="three-stage-chip">ارلن سه‌بعدی</span><span class="three-stage-hint">برای چرخاندن بکش؛ برای بزرگ‌نمایی اسکرول کن</span></div>
- <div class="three-stage-controls">
-  <button class="three-control" type="button" data-3d-reset="chemistry">مرکزدهی</button>
-  <button class="three-control" type="button" data-3d-auto="chemistry" aria-pressed="false">چرخش خودکار</button>
- </div>
- <div class="three-status" id="flask-3d-status" data-state="loading">در حال بارگذاری مدل...</div>
-</div>
-    <p class="stage-caption">شناساگر همگانی با تغییر pH رنگ عوض می‌کند؛ برای تعیین دقیق pH در آزمایشگاه از ابزار و روش مناسب اندازه‌گیری استفاده می‌شود.</p>
-   </div>
-   <div class="formula">pH = −log₁₀(aH⁺)</div>
-   <div class="control-note">در تعریف دقیق، pH با لگاریتم منفی فعالیت یون هیدروژن مرتبط است. در محلول‌های رقیق، آن را معمولاً با تقریب غلظت یون هیدروژن توضیح می‌دهند.</div>
-  </div>
+  <p class="library-empty" id="library-empty" hidden>در این شاخه هنوز آزمایش دیگری منتشر نشده است.</p>
  </section>
 
  <div class="science-note"><strong>یادآوری ایمنی و علمی:</strong> آزمایش‌های این صفحه شبیه‌سازی رایانه‌ای هستند؛ برای یادگیری ساخته شده‌اند و دستور انجام آزمایش واقعی با مواد شیمیایی یا تجهیزات فیزیکی محسوب نمی‌شوند. نمودارها و شکل‌ها ساده‌سازی آموزشی‌اند و نسبت‌های تصویری الزاماً در مقیاس واقعی نیستند.</div>
@@ -460,8 +357,6 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
 <script>
 (function(){
  "use strict";
- const $=id=>document.getElementById(id);
- const fmt=(value,digits=0)=>Number(value).toLocaleString("fa-IR",{maximumFractionDigits:digits,minimumFractionDigits:digits});
  const themeButtons=[...document.querySelectorAll("[data-theme-choice]")];
  function applyTheme(theme){
   const allowed=["light","dark","green","cream"];
@@ -473,223 +368,20 @@ footer{padding:0 0 26px;text-align:center;color:var(--muted);font-size:10px}
  }
  themeButtons.forEach(button=>button.addEventListener("click",()=>applyTheme(button.dataset.themeChoice)));
  try{applyTheme(localStorage.getItem("danafaraz-theme")||"light")}catch(error){applyTheme("light")}
-
- const tabs=[...document.querySelectorAll("[data-lab-tab]")];
- function activateTab(name,focus){
-  tabs.forEach(tab=>{
-   const selected=tab.dataset.labTab===name;
-   tab.setAttribute("aria-selected",String(selected));
-   tab.tabIndex=selected?0:-1;
-   const panel=$("panel-"+tab.dataset.labTab);
-   panel.classList.toggle("active",selected);
-   panel.hidden=!selected;
-  });
-  try{localStorage.setItem("danafaraz-visual-lab-tab-v1",name)}catch(error){}
-  if(focus){const active=tabs.find(tab=>tab.dataset.labTab===name);if(active)active.focus();}
+ const filters=[...document.querySelectorAll("[data-experiment-filter]")];
+ const cards=[...document.querySelectorAll("[data-experiment-card]")];
+ function filterExperiments(category){
+  let visible=0;
+  cards.forEach(card=>{const show=category==="all"||card.dataset.experimentCard===category;card.hidden=!show;if(show)visible++});
+  filters.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.experimentFilter===category)));
+  const empty=document.getElementById("library-empty");if(empty)empty.hidden=visible>0;
  }
- tabs.forEach((tab,index)=>{
-  tab.addEventListener("click",()=>activateTab(tab.dataset.labTab,false));
-  tab.addEventListener("keydown",event=>{
-   if(!["ArrowLeft","ArrowRight","Home","End"].includes(event.key))return;
-   event.preventDefault();
-   let next=index;
-   if(event.key==="ArrowLeft")next=(index+1)%tabs.length;
-   if(event.key==="ArrowRight")next=(index+tabs.length-1)%tabs.length;
-   if(event.key==="Home")next=0;
-   if(event.key==="End")next=tabs.length-1;
-   activateTab(tabs[next].dataset.labTab,true);
-  });
- });
- try{
-  const saved=localStorage.getItem("danafaraz-visual-lab-tab-v1");
-  if(saved&&tabs.some(tab=>tab.dataset.labTab===saved))activateTab(saved,false);
-  else activateTab("physics",false);
- }catch(error){activateTab("physics",false)}
-
- // Physics: constant-speed motion and v-t graph.
- const speed=$("speed"),duration=$("duration"),car=$("motion-car");
- const startMotion=$("start-motion"),resetMotion=$("reset-motion");
- let motionFrame=0,motionStart=0,motionRunning=false;
- function stopMotion(){
-  if(motionFrame)cancelAnimationFrame(motionFrame);
-  motionFrame=0;motionRunning=false;
-  startMotion.disabled=false;startMotion.textContent="شروع شبیه‌سازی";
- }
- function updateMotion(){
-  const v=Number(speed.value),t=Number(duration.value),d=v*t;
-  $("speed-value").textContent=fmt(v)+" m/s";
-  $("duration-value").textContent=fmt(t,1)+" ثانیه";
-  $("distance-value").textContent=fmt(d,1);
-  $("speed-metric").textContent=fmt(v);
-  $("time-metric").textContent=fmt(t,1);
-  $("motion-formula").textContent="d = v × t = "+v+" × "+t+" = "+fmt(d,1)+" m";
-  const y=151-(v/20)*102;
-  const endX=42+(t/10)*303;
-  $("graph-line").setAttribute("d","M42 "+y.toFixed(1)+"H"+endX.toFixed(1));
-  $("graph-area").setAttribute("d","M42 151L42 "+y.toFixed(1)+"L"+endX.toFixed(1)+" "+y.toFixed(1)+"L"+endX.toFixed(1)+" 151Z");
-  $("graph-dot").setAttribute("cx",endX.toFixed(1));
-  $("graph-dot").setAttribute("cy",y.toFixed(1));
-  $("motion-status").textContent="مسافت نظری: "+fmt(d,1)+" متر. برای دیدن حرکت نمایشی، دکمهٔ شروع را بزن.";
-  if(!motionRunning)car.setAttribute("transform","translate(48 0)");
- }
- speed.addEventListener("input",()=>{stopMotion();updateMotion()});
- duration.addEventListener("input",()=>{stopMotion();updateMotion()});
- function animateMotion(now){
-  if(!motionRunning)return;
-  if(!motionStart)motionStart=now;
-  const total=Number(duration.value)*1000;
-  const progress=Math.min(1,(now-motionStart)/total);
-  const totalDistance=Number(speed.value)*Number(duration.value);
-  const currentDistance=totalDistance*progress;
-  const x=48+(currentDistance/200)*610;
-  car.setAttribute("transform","translate("+x.toFixed(1)+" 0)");
-  $("motion-status").textContent="در حال حرکت… "+fmt(progress*100,0)+"٪ از زمان شبیه‌سازی سپری شده است.";
-  if(progress<1)motionFrame=requestAnimationFrame(animateMotion);
-  else{
-   stopMotion();
-   $("motion-status").textContent="پایان حرکت نمایشی؛ مسافت محاسبه‌شده "+fmt(Number(speed.value)*Number(duration.value),1)+" متر است.";
-  }
- }
- startMotion.addEventListener("click",()=>{
-  stopMotion();motionStart=0;
-  if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-   const reducedDistance=Number(speed.value)*Number(duration.value);
-   const reducedX=48+(reducedDistance/200)*610;
-   car.setAttribute("transform","translate("+reducedX.toFixed(1)+" 0)");
-   $("motion-status").textContent="به‌دلیل تنظیم کاهش حرکت، موقعیت نهایی جسم به‌صورت ثابت نمایش داده شد؛ مسافت محاسبه‌شده همان "+fmt(Number(speed.value)*Number(duration.value),1)+" متر است.";
-   return;
-  }
-  motionRunning=true;
-  startMotion.disabled=true;startMotion.textContent="در حال اجرا…";
-  $("motion-status").textContent="شبیه‌سازی آغاز شد.";
-  motionFrame=requestAnimationFrame(animateMotion);
- });
- resetMotion.addEventListener("click",()=>{
-  stopMotion();motionStart=0;car.setAttribute("transform","translate(48 0)");updateMotion();
- });
- updateMotion();
-
- // Biology: simplified propagation along an axon.
- const myelinToggle=$("myelin-toggle"),sheaths=$("myelin-sheaths"),axonPath=$("axonPath");
- const impulseDot=$("impulse-dot"),nodeEls=[...document.querySelectorAll("#ranvier-nodes .node")];
- const startImpulse=$("start-impulse"),resetImpulse=$("reset-impulse");
- let impulseFrame=0,impulseStart=0,impulseRunning=false;
- function setNodeGlow(index){
-  nodeEls.forEach((node,i)=>node.classList.toggle("active",i===index));
- }
- function updateMyelinMode(){
-  const enabled=myelinToggle.checked;
-  sheaths.style.opacity=enabled?"1":"0";
-  $("impulse-mode").textContent=enabled?"میلین‌دار":"بدون میلین";
-  $("impulse-gaps").textContent=enabled?"۵":"۰";
-  $("impulse-status").textContent=enabled
-   ?"غلاف میلین روشن است؛ پیام در این مدل بین گره‌های رانویه جهش می‌کند."
-   :"غلاف میلین خاموش است؛ حرکت پیام در طول آکسون به‌صورت پیوسته نشان داده می‌شود.";
-  if(!impulseRunning){const point=axonPath.getPointAtLength(0);impulseDot.setAttribute("cx",point.x);impulseDot.setAttribute("cy",point.y);setNodeGlow(-1);}
- }
- function stopImpulse(){
-  if(impulseFrame)cancelAnimationFrame(impulseFrame);
-  impulseFrame=0;impulseRunning=false;
-  startImpulse.disabled=false;startImpulse.textContent="ارسال پیام عصبی";
- }
- function animateImpulse(now){
-  if(!impulseRunning)return;
-  if(!impulseStart)impulseStart=now;
-  const enabled=myelinToggle.checked;
-  const total=enabled?2600:4700;
-  const progress=Math.min(1,(now-impulseStart)/total);
-  let fraction;
-  if(enabled){
-   const stops=[.04,.27,.50,.73,.96];
-   const step=Math.min(stops.length-1,Math.floor(progress*stops.length));
-   fraction=stops[step];
-   setNodeGlow(Math.max(0,Math.min(nodeEls.length-1,step)));
-  }else{
-   fraction=.04+.92*progress;
-   setNodeGlow(-1);
-  }
-  const point=axonPath.getPointAtLength(axonPath.getTotalLength()*fraction);
-  impulseDot.setAttribute("cx",point.x);impulseDot.setAttribute("cy",point.y);
-  $("impulse-state").textContent="در حال حرکت";
-  $("impulse-status").textContent=enabled
-   ?"پیام در حال عبور جهشی از گره‌های رانویه است."
-   :"پیام در حال انتشار پیوسته در طول آکسون است.";
-  if(progress<1)impulseFrame=requestAnimationFrame(animateImpulse);
-  else{
-   stopImpulse();setNodeGlow(-1);
-   $("impulse-state").textContent="رسیده";
-   $("impulse-status").textContent="پیام به پایانهٔ آکسونی رسید. این نمایش، تفاوت الگوی هدایت را به‌صورت مفهومی نشان می‌دهد.";
-  }
- }
- myelinToggle.addEventListener("change",()=>{
-  stopImpulse();impulseStart=0;updateMyelinMode();
- });
- startImpulse.addEventListener("click",()=>{
-  stopImpulse();impulseStart=0;
-  if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-   const endPoint=axonPath.getPointAtLength(axonPath.getTotalLength()*.96);
-   impulseDot.setAttribute("cx",endPoint.x);impulseDot.setAttribute("cy",endPoint.y);
-   setNodeGlow(myelinToggle.checked?nodeEls.length-1:-1);
-   $("impulse-state").textContent="رسیده";
-   $("impulse-status").textContent="به‌دلیل تنظیم کاهش حرکت، نقطهٔ پایانی پیام مستقیم نمایش داده شد؛ مسیر و اجزای نورون ثابت باقی ماندند.";
-   return;
-  }
-  impulseRunning=true;
-  startImpulse.disabled=true;startImpulse.textContent="در حال ارسال…";
-  $("impulse-state").textContent="آماده‌سازی";
-  impulseFrame=requestAnimationFrame(animateImpulse);
- });
- resetImpulse.addEventListener("click",()=>{
-  stopImpulse();impulseStart=0;updateMyelinMode();
-  $("impulse-state").textContent="آماده";
- });
- updateMyelinMode();
-
- // Chemistry: qualitative universal-indicator colour model.
- const phInput=$("ph-value"),phMarker=$("ph-marker"),drop=$("solution-drop");
- const stops=[
-  {v:0,c:[220,38,38]},{v:2,c:[239,68,68]},{v:4,c:[249,115,22]},
-  {v:6,c:[234,179,8]},{v:7,c:[34,197,94]},{v:9,c:[20,184,166]},
-  {v:11,c:[37,99,235]},{v:14,c:[124,58,237]}
- ];
- function colourForPH(value){
-  let left=stops[0],right=stops[stops.length-1];
-  for(let i=0;i<stops.length-1;i++){if(value>=stops[i].v&&value<=stops[i+1].v){left=stops[i];right=stops[i+1];break;}}
-  const t=(value-left.v)/(right.v-left.v);
-  const rgb=left.c.map((c,i)=>Math.round(c+(right.c[i]-c)*t));
-  return "rgb("+rgb.join(",")+")";
- }
- function updatePH(){
-  const value=Number(phInput.value),colour=colourForPH(value);
-  $("ph-output").textContent=fmt(value,1);
-  phMarker.style.left=(value/14*100)+"%";
-  drop.style.background=colour;
-  let title,description;
-  if(value<7){
-   title="محلول اسیدی";
-   description="مقدار pH کمتر از ۷ است؛ فعالیت یون هیدروژن نسبت به حالت خنثی بیشتر است.";
-  }else if(value>7){
-   title="محلول بازی";
-   description="مقدار pH بیشتر از ۷ است؛ محلول در این بازه خاصیت بازی دارد.";
-  }else{
-   title="محلول خنثی";
-   description="در دمای ۲۵ درجهٔ سلسیوس، آب خالص pH برابر ۷ دارد؛ بنابراین این مقدار خنثی است.";
-  }
-  $("ph-category").textContent=title;
-  $("ph-description").textContent=description+" رنگ نشان‌داده‌شده تقریبی است.";
- }
- phInput.addEventListener("input",updatePH);
- document.querySelectorAll("[data-ph]").forEach(button=>{
-  button.addEventListener("click",()=>{phInput.value=button.dataset.ph;updatePH();});
- });
- updatePH();
-
- // Honour reduced-motion settings by avoiding autoplay; animations start only on request.
+ filters.forEach(button=>button.addEventListener("click",()=>filterExperiments(button.dataset.experimentFilter)));
+ filterExperiments("all");
 })();
 </script>
 <script src="../assets/js/app-config.js?v=20261222-danafaraz-lab-1"></script>
 <script src="../assets/js/auth-activity.js?v=20261224-auth-flow-fix-1" defer></script>
-<script type="module" src="../assets/js/visual-lab-3d.js?v=20261228-3d-1"></script>
 </body>
 </html>
 

@@ -76,8 +76,8 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 .lesson-check{margin-top:13px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
 .lesson-check summary{list-style:none;padding:12px 15px;cursor:pointer;color:var(--ink);font-weight:800;font-size:12px}
 .lesson-check summary::-webkit-details-marker{display:none}
-.lesson-check summary:before{content:"＋";display:inline-block;margin-left:8px;color:var(--purple);font-weight:900}
-.lesson-check[open] summary:before{content:"−"}
+.lesson-check summary:before{content:"ï¼‹";display:inline-block;margin-left:8px;color:var(--purple);font-weight:900}
+.lesson-check[open] summary:before{content:"âˆ’"}
 .lesson-check .answer{padding:0 15px 14px;border-top:1px solid var(--line)}
 .lesson-check .answer strong{margin-top:12px}
 .lesson-visual{margin:16px 0 21px;padding:13px;border-radius:18px;background:var(--soft);border:1px solid var(--line)}
@@ -96,7 +96,7 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 @media(max-width:760px){.grade-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.wrap{width:calc(100% - 22px)}.topbar{padding-top:11px}.nav{border-radius:17px;padding:10px 12px}.nav-tag{font-size:10px}.grade-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.grade-btn{min-height:65px;font-size:12px}.book-grid,.branch-grid,.chapter-list{grid-template-columns:1fr}.panel{border-radius:21px;padding:18px 14px}main{padding-top:26px}}
 
-/* درس‌نامهٔ تفصیلی ده‌صفحه‌ای */
+/* Ø¯Ø±Ø³â€ŒÙ†Ø§Ù…Ù‡Ù” ØªÙØµÛŒÙ„ÛŒ Ø¯Ù‡â€ŒØµÙØ­Ù‡â€ŒØ§ÛŒ */
 .deep-pages{margin:24px 0 30px}
 .deep-pages-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:15px 0;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--soft)}
 .deep-pages-toolbar strong{font-size:14px;color:var(--ink)}
@@ -152,33 +152,33 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <link rel="icon" type="image/jpeg" href="../assets/images/danafaraz-logo.jpg?v=20261224-logo-jpg-6">
 <link rel="stylesheet" href="../assets/css/brand-system.css?v=20261224-version-system-5">
 <link rel="stylesheet" href="../assets/css/study-space.css?v=20261221-study-space-6">
-<script src="../assets/js/site-version.js?v=20261224-version-0.1.2-1" defer></script>
+<script src="../assets/js/site-version.js?v=20261228-version-0.3.0-1" defer></script>
 </head>
-<title>دانافراز | محیط اختصاصی کتاب</title>
+<title>Ø¯Ø§Ù†Ø§ÙØ±Ø§Ø² | Ù…Ø­ÛŒØ· Ø§Ø®ØªØµØ§ØµÛŒ Ú©ØªØ§Ø¨</title>
 <body>
 <div class="study-reading-progress"><span id="studyReadProgressFill"></span></div>
-<header class="topbar wrap"><nav class="nav"><div class="brand"><div class="brand-mark" role="img" aria-label="لوگوی دانافراز"></div></div><div class="nav-actions"><a class="back-link" id="backGrade" href="../grades/">بازگشت به پایه</a><a class="back-link" href="../visual-lab/">آزمایشگاه دیداری</a><span class="nav-tag">درس‌نامه و فصل‌ها</span></div></nav></header>
+<header class="topbar wrap"><nav class="nav"><div class="brand"><div class="brand-mark" role="img" aria-label="Ù„ÙˆÚ¯ÙˆÛŒ Ø¯Ø§Ù†Ø§ÙØ±Ø§Ø²"></div></div><div class="nav-actions"><a class="back-link" id="backGrade" href="../grades/">Ø¨Ø§Ø²Ú¯Ø´Øª Ø¨Ù‡ Ù¾Ø§ÛŒÙ‡</a><a class="back-link" href="../visual-lab/">Ø¢Ø²Ù…Ø§ÛŒØ´Ú¯Ø§Ù‡ Ø¯ÛŒØ¯Ø§Ø±ÛŒ</a><span class="nav-tag">Ø¯Ø±Ø³â€ŒÙ†Ø§Ù…Ù‡ Ùˆ ÙØµÙ„â€ŒÙ‡Ø§</span></div></nav></header>
 <main class="wrap">
 <section class="hero study-hero">
-<div class="study-hero-copy"><div class="eyebrow"><span></span> محیط اختصاصی کتاب</div><h1 id="bookTitle">کتاب درسی</h1><p id="bookIntro">فصل‌ها، آموزش مفهومی و نکات تکمیلی این کتاب</p></div>
-<div class="study-hero-visual" aria-hidden="true"><div class="study-orbit-ring ring-one"></div><div class="study-orbit-ring ring-two"></div><div class="study-orbit-core"><div class="study-hero-book"><span class="study-hero-book-spine"></span><span class="study-hero-book-cover"><b>دانافراز</b><small>دفتر یادگیری</small><i>✦</i></span><span class="study-hero-book-pages"></span></div></div><span class="study-orbit-chip chip-one">فهم عمیق</span><span class="study-orbit-chip chip-two">✦</span></div>
-<section class="theme-picker" aria-label="تنظیم ظاهر مطالعه"><div class="theme-picker-title">ظاهر مطالعه</div><div class="theme-options">
-<button class="theme-option" data-theme-choice="light" aria-pressed="false"><i class="theme-dot" style="background:#fff"></i> سفید</button>
-<button class="theme-option" data-theme-choice="dark" aria-pressed="false"><i class="theme-dot" style="background:#242238"></i> مشکی</button>
-<button class="theme-option" data-theme-choice="blue" aria-pressed="false"><i class="theme-dot" style="background:#8fc5f3"></i> آبی</button>
-<button class="theme-option" data-theme-choice="red" aria-pressed="false"><i class="theme-dot" style="background:#e99aa2"></i> قرمز</button>
-<button class="theme-option" data-theme-choice="green" aria-pressed="false"><i class="theme-dot" style="background:#8ac6a9"></i> سبز</button>
-<button class="theme-option" data-theme-choice="cream" aria-pressed="false"><i class="theme-dot" style="background:#e9d8a8"></i> کرم</button>
+<div class="study-hero-copy"><div class="eyebrow"><span></span> Ù…Ø­ÛŒØ· Ø§Ø®ØªØµØ§ØµÛŒ Ú©ØªØ§Ø¨</div><h1 id="bookTitle">Ú©ØªØ§Ø¨ Ø¯Ø±Ø³ÛŒ</h1><p id="bookIntro">ÙØµÙ„â€ŒÙ‡Ø§ØŒ Ø¢Ù…ÙˆØ²Ø´ Ù…ÙÙ‡ÙˆÙ…ÛŒ Ùˆ Ù†Ú©Ø§Øª ØªÚ©Ù…ÛŒÙ„ÛŒ Ø§ÛŒÙ† Ú©ØªØ§Ø¨</p></div>
+<div class="study-hero-visual" aria-hidden="true"><div class="study-orbit-ring ring-one"></div><div class="study-orbit-ring ring-two"></div><div class="study-orbit-core"><div class="study-hero-book"><span class="study-hero-book-spine"></span><span class="study-hero-book-cover"><b>Ø¯Ø§Ù†Ø§ÙØ±Ø§Ø²</b><small>Ø¯ÙØªØ± ÛŒØ§Ø¯Ú¯ÛŒØ±ÛŒ</small><i>âœ¦</i></span><span class="study-hero-book-pages"></span></div></div><span class="study-orbit-chip chip-one">ÙÙ‡Ù… Ø¹Ù…ÛŒÙ‚</span><span class="study-orbit-chip chip-two">âœ¦</span></div>
+<section class="theme-picker" aria-label="ØªÙ†Ø¸ÛŒÙ… Ø¸Ø§Ù‡Ø± Ù…Ø·Ø§Ù„Ø¹Ù‡"><div class="theme-picker-title">Ø¸Ø§Ù‡Ø± Ù…Ø·Ø§Ù„Ø¹Ù‡</div><div class="theme-options">
+<button class="theme-option" data-theme-choice="light" aria-pressed="false"><i class="theme-dot" style="background:#fff"></i> Ø³ÙÛŒØ¯</button>
+<button class="theme-option" data-theme-choice="dark" aria-pressed="false"><i class="theme-dot" style="background:#242238"></i> Ù…Ø´Ú©ÛŒ</button>
+<button class="theme-option" data-theme-choice="blue" aria-pressed="false"><i class="theme-dot" style="background:#8fc5f3"></i> Ø¢Ø¨ÛŒ</button>
+<button class="theme-option" data-theme-choice="red" aria-pressed="false"><i class="theme-dot" style="background:#e99aa2"></i> Ù‚Ø±Ù…Ø²</button>
+<button class="theme-option" data-theme-choice="green" aria-pressed="false"><i class="theme-dot" style="background:#8ac6a9"></i> Ø³Ø¨Ø²</button>
+<button class="theme-option" data-theme-choice="cream" aria-pressed="false"><i class="theme-dot" style="background:#e9d8a8"></i> Ú©Ø±Ù…</button>
 </div></section></section>
-<section class="panel study-panel"><div class="course-breadcrumb"><a id="crumbGrade" href="../grades/">پایه</a><span>←</span><span id="crumbBook">کتاب</span></div>
-<div class="study-status"><div class="study-status-icon">✦</div><div class="study-status-copy"><small>مسیر یادگیری</small><strong id="studyStatusTitle">آماده‌سازی محیط مطالعه</strong></div><div class="study-status-progress"><span id="studyStatusCount">۰ از ۰ فصل تکمیل شده</span><div class="study-progress-track"><i id="studyProgressFill"></i></div></div></div>
-<div class="study-layout"><aside class="study-sidebar" id="studySidebar" aria-label="ناوبری مطالعه"></aside><div class="study-main">
-<div class="section-heading"><div class="step">۱</div><div><h2>فصل‌های کتاب</h2><p>برای باز کردن درس‌نامه، فصل موردنظرت را انتخاب کن.</p></div></div>
+<section class="panel study-panel"><div class="course-breadcrumb"><a id="crumbGrade" href="../grades/">Ù¾Ø§ÛŒÙ‡</a><span>â†</span><span id="crumbBook">Ú©ØªØ§Ø¨</span></div>
+<div class="study-status"><div class="study-status-icon">âœ¦</div><div class="study-status-copy"><small>Ù…Ø³ÛŒØ± ÛŒØ§Ø¯Ú¯ÛŒØ±ÛŒ</small><strong id="studyStatusTitle">Ø¢Ù…Ø§Ø¯Ù‡â€ŒØ³Ø§Ø²ÛŒ Ù…Ø­ÛŒØ· Ù…Ø·Ø§Ù„Ø¹Ù‡</strong></div><div class="study-status-progress"><span id="studyStatusCount">Û° Ø§Ø² Û° ÙØµÙ„ ØªÚ©Ù…ÛŒÙ„ Ø´Ø¯Ù‡</span><div class="study-progress-track"><i id="studyProgressFill"></i></div></div></div>
+<div class="study-layout"><aside class="study-sidebar" id="studySidebar" aria-label="Ù†Ø§ÙˆØ¨Ø±ÛŒ Ù…Ø·Ø§Ù„Ø¹Ù‡"></aside><div class="study-main">
+<div class="section-heading"><div class="step">Û±</div><div><h2>ÙØµÙ„â€ŒÙ‡Ø§ÛŒ Ú©ØªØ§Ø¨</h2><p>Ø¨Ø±Ø§ÛŒ Ø¨Ø§Ø² Ú©Ø±Ø¯Ù† Ø¯Ø±Ø³â€ŒÙ†Ø§Ù…Ù‡ØŒ ÙØµÙ„ Ù…ÙˆØ±Ø¯Ù†Ø¸Ø±Øª Ø±Ø§ Ø§Ù†ØªØ®Ø§Ø¨ Ú©Ù†.</p></div></div>
 <div class="chapter-list" id="chapterList"></div>
 <article class="chapter-detail hidden" id="chapterDetail" aria-live="polite"></article>
-<div class="note" id="sourceNote">درس‌نامه‌ها بر اساس منابع آموزشی و PDF رسمی کتاب تکمیل می‌شوند. متن توضیحات با بیان آموزشی مستقل نوشته خواهد شد.</div>
+<div class="note" id="sourceNote">Ø¯Ø±Ø³â€ŒÙ†Ø§Ù…Ù‡â€ŒÙ‡Ø§ Ø¨Ø± Ø§Ø³Ø§Ø³ Ù…Ù†Ø§Ø¨Ø¹ Ø¢Ù…ÙˆØ²Ø´ÛŒ Ùˆ PDF Ø±Ø³Ù…ÛŒ Ú©ØªØ§Ø¨ ØªÚ©Ù…ÛŒÙ„ Ù…ÛŒâ€ŒØ´ÙˆÙ†Ø¯. Ù…ØªÙ† ØªÙˆØ¶ÛŒØ­Ø§Øª Ø¨Ø§ Ø¨ÛŒØ§Ù† Ø¢Ù…ÙˆØ²Ø´ÛŒ Ù…Ø³ØªÙ‚Ù„ Ù†ÙˆØ´ØªÙ‡ Ø®ÙˆØ§Ù‡Ø¯ Ø´Ø¯.</div>
 </div></div></section>
-</main><button type="button" class="study-focus-exit" id="studyFocusExit">خروج از حالت تمرکز</button><footer class="wrap">دانافراز <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
+</main><button type="button" class="study-focus-exit" id="studyFocusExit">Ø®Ø±ÙˆØ¬ Ø§Ø² Ø­Ø§Ù„Øª ØªÙ…Ø±Ú©Ø²</button><footer class="wrap">Ø¯Ø§Ù†Ø§ÙØ±Ø§Ø² <b>âœ¦</b> ÛŒØ§Ø¯Ú¯ÛŒØ±ÛŒ Ø¹Ù…ÛŒÙ‚ØŒ Ù‚Ø¯Ù…â€ŒØ¨Ù‡â€ŒÙ‚Ø¯Ù…</footer>
 <script src="../data/course-content.js?v=20261220-social-images-safety-filter-2"></script>
 <script src="../data/lesson-enhancements.js?v=20261220-social-images-safety-filter-2"></script>
 <script src="../data/grade10-content.js?v=20261219-df1"></script>
@@ -224,17 +224,17 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <script src="../data/middle-school-humanities-official-alignment.js?v=20261222-humanities-official-alignment-1"></script>
 <script>
 (function(){
-const qs=new URLSearchParams(location.search),grade=Number(qs.get("g")),slug=qs.get("b")||"",title=qs.get("t")||"کتاب درسی",branch=qs.get("branch")||"";
-const names={1:"اول",2:"دوم",3:"سوم",4:"چهارم",5:"پنجم",6:"ششم",7:"هفتم",8:"هشتم",9:"نهم",10:"دهم",11:"یازدهم",12:"دوازدهم"};
-document.title="دانافراز | "+title;
+const qs=new URLSearchParams(location.search),grade=Number(qs.get("g")),slug=qs.get("b")||"",title=qs.get("t")||"Ú©ØªØ§Ø¨ Ø¯Ø±Ø³ÛŒ",branch=qs.get("branch")||"";
+const names={1:"Ø§ÙˆÙ„",2:"Ø¯ÙˆÙ…",3:"Ø³ÙˆÙ…",4:"Ú†Ù‡Ø§Ø±Ù…",5:"Ù¾Ù†Ø¬Ù…",6:"Ø´Ø´Ù…",7:"Ù‡ÙØªÙ…",8:"Ù‡Ø´ØªÙ…",9:"Ù†Ù‡Ù…",10:"Ø¯Ù‡Ù…",11:"ÛŒØ§Ø²Ø¯Ù‡Ù…",12:"Ø¯ÙˆØ§Ø²Ø¯Ù‡Ù…"};
+document.title="Ø¯Ø§Ù†Ø§ÙØ±Ø§Ø² | "+title;
 document.getElementById("bookTitle").textContent=title;
 document.getElementById("crumbBook").textContent=title;
-document.getElementById("crumbGrade").textContent="پایهٔ "+(names[grade]||"نامشخص");
+document.getElementById("crumbGrade").textContent="Ù¾Ø§ÛŒÙ‡Ù” "+(names[grade]||"Ù†Ø§Ù…Ø´Ø®Øµ");
 document.getElementById("crumbGrade").href="../grades/?g="+grade+(branch?"&branch="+encodeURIComponent(branch):"");
 document.getElementById("backGrade").href="../grades/?g="+grade+(branch?"&branch="+encodeURIComponent(branch):"");
 const key=grade+"-"+slug;
 const officialCode=qs.get("code")||"";
-const officialBranchNames={experimental:"علوم تجربی",math:"ریاضی‌فیزیک",humanities:"علوم انسانی",maaref:"علوم و معارف اسلامی"};
+const officialBranchNames={experimental:"Ø¹Ù„ÙˆÙ… ØªØ¬Ø±Ø¨ÛŒ",math:"Ø±ÛŒØ§Ø¶ÛŒâ€ŒÙÛŒØ²ÛŒÚ©",humanities:"Ø¹Ù„ÙˆÙ… Ø§Ù†Ø³Ø§Ù†ÛŒ",maaref:"Ø¹Ù„ÙˆÙ… Ùˆ Ù…Ø¹Ø§Ø±Ù Ø§Ø³Ù„Ø§Ù…ÛŒ"};
 const officialCodeCourse=officialCode?window.DanaFarazOfficialCodeCourses?.[officialCode]:null;
 const officialCatalogCourse=officialCode?Object.values(window.DanaFarazOfficialCatalog?.streams||{}).flatMap(stream=>Object.values(stream.grades||{}).flat()).find(item=>String(item.code||"")===String(officialCode)):null;
 const courseIsExcluded=Boolean(
@@ -254,7 +254,7 @@ if(!courseIsExcluded && (!course || course.outlineOnly) && officialUpperOutline)
 }
 if(officialCode && !courseIsExcluded){
  const sourceMeta=document.createElement("div");sourceMeta.className="note";
- sourceMeta.textContent="کد رسمی کتاب: "+officialCode+" · رشته: "+(officialBranchNames[branch]||"شاخهٔ نظری")+" · منبع: پایگاه رسمی کتاب‌های درسی آموزش‌وپرورش";
+ sourceMeta.textContent="Ú©Ø¯ Ø±Ø³Ù…ÛŒ Ú©ØªØ§Ø¨: "+officialCode+" Â· Ø±Ø´ØªÙ‡: "+(officialBranchNames[branch]||"Ø´Ø§Ø®Ù‡Ù” Ù†Ø¸Ø±ÛŒ")+" Â· Ù…Ù†Ø¨Ø¹: Ù¾Ø§ÛŒÚ¯Ø§Ù‡ Ø±Ø³Ù…ÛŒ Ú©ØªØ§Ø¨â€ŒÙ‡Ø§ÛŒ Ø¯Ø±Ø³ÛŒ Ø¢Ù…ÙˆØ²Ø´â€ŒÙˆÙ¾Ø±ÙˆØ±Ø´";
  document.querySelector(".course-breadcrumb")?.after(sourceMeta);
 }
 const chapterList=document.getElementById("chapterList");
@@ -275,31 +275,31 @@ function buildStudyChrome(activeIndex){
  const completed=readCompletedUnits(),doneCount=completed.size;
  const percent=chapters.length?Math.round(doneCount/chapters.length*100):0;
  const active=activeIndex>=0&&activeIndex<chapters.length;
- if(studyStatusTitle)studyStatusTitle.textContent=active?getUnitHeading(chapters[activeIndex],activeIndex)+" · "+stripUnitPrefix(chapters[activeIndex].title):"مسیر یادگیری · "+(course.name||title);
- if(studyStatusCount)studyStatusCount.textContent=toPersianNumber(doneCount)+" از "+toPersianNumber(chapters.length)+" فصل تکمیل شده";
+ if(studyStatusTitle)studyStatusTitle.textContent=active?getUnitHeading(chapters[activeIndex],activeIndex)+" Â· "+stripUnitPrefix(chapters[activeIndex].title):"Ù…Ø³ÛŒØ± ÛŒØ§Ø¯Ú¯ÛŒØ±ÛŒ Â· "+(course.name||title);
+ if(studyStatusCount)studyStatusCount.textContent=toPersianNumber(doneCount)+" Ø§Ø² "+toPersianNumber(chapters.length)+" ÙØµÙ„ ØªÚ©Ù…ÛŒÙ„ Ø´Ø¯Ù‡";
  if(studyProgressFill)studyProgressFill.style.width=percent+"%";
  studySidebar.innerHTML="";
  const card=document.createElement("section");card.className="study-side-card";
  const brand=document.createElement("div");brand.className="study-side-brand";
- const orb=document.createElement("span");orb.className="study-side-orb";orb.textContent="✦";
+ const orb=document.createElement("span");orb.className="study-side-orb";orb.textContent="âœ¦";
  const copy=document.createElement("span"),brandTitle=document.createElement("strong"),brandSub=document.createElement("small");
- brandTitle.textContent=active?"راهنمای مطالعه":"نقشهٔ مسیر یادگیری";brandSub.textContent=course.name||title;copy.append(brandTitle,brandSub);brand.append(orb,copy);card.appendChild(brand);
+ brandTitle.textContent=active?"Ø±Ø§Ù‡Ù†Ù…Ø§ÛŒ Ù…Ø·Ø§Ù„Ø¹Ù‡":"Ù†Ù‚Ø´Ù‡Ù” Ù…Ø³ÛŒØ± ÛŒØ§Ø¯Ú¯ÛŒØ±ÛŒ";brandSub.textContent=course.name||title;copy.append(brandTitle,brandSub);brand.append(orb,copy);card.appendChild(brand);
  const label=document.createElement("div");label.className="study-side-progress";
  const labelText=document.createElement("span"),labelValue=document.createElement("b");
- labelText.textContent="پیشرفت این کتاب";labelValue.textContent=toPersianNumber(percent)+"٪";label.append(labelText,labelValue);card.appendChild(label);
+ labelText.textContent="Ù¾ÛŒØ´Ø±ÙØª Ø§ÛŒÙ† Ú©ØªØ§Ø¨";labelValue.textContent=toPersianNumber(percent)+"Ùª";label.append(labelText,labelValue);card.appendChild(label);
  const track=document.createElement("div");track.className="study-progress-track";const bar=document.createElement("i");bar.style.width=percent+"%";track.appendChild(bar);card.appendChild(track);
  if(active){
   const done=completed.has(activeIndex),mark=document.createElement("button");mark.type="button";mark.className="study-side-complete";
-  mark.setAttribute("aria-pressed",String(done));mark.textContent=done?"✓ این درس تکمیل شده":"علامت‌گذاری به‌عنوان درس تکمیل‌شده";
+  mark.setAttribute("aria-pressed",String(done));mark.textContent=done?"âœ“ Ø§ÛŒÙ† Ø¯Ø±Ø³ ØªÚ©Ù…ÛŒÙ„ Ø´Ø¯Ù‡":"Ø¹Ù„Ø§Ù…Øªâ€ŒÚ¯Ø°Ø§Ø±ÛŒ Ø¨Ù‡â€ŒØ¹Ù†ÙˆØ§Ù† Ø¯Ø±Ø³ ØªÚ©Ù…ÛŒÙ„â€ŒØ´Ø¯Ù‡";
   mark.addEventListener("click",()=>{const set=readCompletedUnits();if(set.has(activeIndex))set.delete(activeIndex);else set.add(activeIndex);writeCompletedUnits(set);buildStudyChrome(activeIndex);});
   card.appendChild(mark);
-  const titleEl=document.createElement("div");titleEl.className="study-side-nav-title";titleEl.textContent="فصل‌ها و درس‌های کتاب";card.appendChild(titleEl);
-  const nav=document.createElement("nav");nav.className="study-side-units";nav.setAttribute("aria-label","فهرست فصل‌های کتاب");
+  const titleEl=document.createElement("div");titleEl.className="study-side-nav-title";titleEl.textContent="ÙØµÙ„â€ŒÙ‡Ø§ Ùˆ Ø¯Ø±Ø³â€ŒÙ‡Ø§ÛŒ Ú©ØªØ§Ø¨";card.appendChild(titleEl);
+  const nav=document.createElement("nav");nav.className="study-side-units";nav.setAttribute("aria-label","ÙÙ‡Ø±Ø³Øª ÙØµÙ„â€ŒÙ‡Ø§ÛŒ Ú©ØªØ§Ø¨");
   chapters.forEach((chapter,index)=>{
    const q=new URLSearchParams(location.search);q.set("unit",String(index+1));
    const link=document.createElement("a");link.className="study-side-unit";if(index===activeIndex)link.classList.add("active");if(completed.has(index))link.classList.add("done");
    link.href=location.pathname+"?"+q.toString();link.setAttribute("aria-current",index===activeIndex?"page":"false");
-   const number=document.createElement("span");number.className="study-side-unit-index";number.textContent=completed.has(index)?"✓":toPersianNumber(index+1);
+   const number=document.createElement("span");number.className="study-side-unit-index";number.textContent=completed.has(index)?"âœ“":toPersianNumber(index+1);
    const nameBox=document.createElement("span");nameBox.className="study-side-unit-copy";
    const name=document.createElement("b");name.textContent=getUnitHeading(chapter,index);
    const small=document.createElement("small");small.textContent=stripUnitPrefix(chapter.title);nameBox.append(name,small);link.append(number,nameBox);
@@ -307,18 +307,18 @@ function buildStudyChrome(activeIndex){
   });
   card.appendChild(nav);
   const divider=document.createElement("div");divider.className="study-side-divider";card.appendChild(divider);
-  const tocTitle=document.createElement("div");tocTitle.className="study-side-toc-title";tocTitle.textContent="فهرست این درس";card.appendChild(tocTitle);
+  const tocTitle=document.createElement("div");tocTitle.className="study-side-toc-title";tocTitle.textContent="ÙÙ‡Ø±Ø³Øª Ø§ÛŒÙ† Ø¯Ø±Ø³";card.appendChild(tocTitle);
   const slot=document.createElement("div");slot.className="study-side-toc-slot";slot.id="studySideTocSlot";card.appendChild(slot);
  }else{
   const stats=document.createElement("div");stats.className="study-side-stats";
-  [[chapters.length,"فصل / درس"],[doneCount,"تکمیل‌شده"]].forEach(item=>{const box=document.createElement("div");box.className="study-side-stat";const value=document.createElement("strong"),caption=document.createElement("small");value.textContent=toPersianNumber(item[0]);caption.textContent=item[1];box.append(value,caption);stats.appendChild(box);});
+  [[chapters.length,"ÙØµÙ„ / Ø¯Ø±Ø³"],[doneCount,"ØªÚ©Ù…ÛŒÙ„â€ŒØ´Ø¯Ù‡"]].forEach(item=>{const box=document.createElement("div");box.className="study-side-stat";const value=document.createElement("strong"),caption=document.createElement("small");value.textContent=toPersianNumber(item[0]);caption.textContent=item[1];box.append(value,caption);stats.appendChild(box);});
   card.appendChild(stats);
-  const hint=document.createElement("p");hint.className="study-side-hint";hint.textContent="برای شروع، یکی از فصل‌ها را از فهرست روبه‌رو انتخاب کن. بعد از مطالعه می‌توانی آن را تکمیل‌شده علامت بزنی.";card.appendChild(hint);
+  const hint=document.createElement("p");hint.className="study-side-hint";hint.textContent="Ø¨Ø±Ø§ÛŒ Ø´Ø±ÙˆØ¹ØŒ ÛŒÚ©ÛŒ Ø§Ø² ÙØµÙ„â€ŒÙ‡Ø§ Ø±Ø§ Ø§Ø² ÙÙ‡Ø±Ø³Øª Ø±ÙˆØ¨Ù‡â€ŒØ±Ùˆ Ø§Ù†ØªØ®Ø§Ø¨ Ú©Ù†. Ø¨Ø¹Ø¯ Ø§Ø² Ù…Ø·Ø§Ù„Ø¹Ù‡ Ù…ÛŒâ€ŒØªÙˆØ§Ù†ÛŒ Ø¢Ù† Ø±Ø§ ØªÚ©Ù…ÛŒÙ„â€ŒØ´Ø¯Ù‡ Ø¹Ù„Ø§Ù…Øª Ø¨Ø²Ù†ÛŒ.";card.appendChild(hint);
  }
  const actions=document.createElement("div");actions.className="study-side-actions";
- const focus=document.createElement("button");focus.type="button";focus.className="study-side-action";focus.textContent="◉ حالت تمرکز";focus.addEventListener("click",()=>document.body.classList.add("study-focus"));
- const notes=document.createElement("button");notes.type="button";notes.className="study-side-action";notes.textContent="✎ یادداشت‌ها";
- notes.addEventListener("click",()=>{const target=document.querySelector(".rd-notes");if(target){target.scrollIntoView({behavior:"smooth",block:"center"});const area=target.querySelector("textarea");if(area)area.focus({preventScroll:true});}else{const hint=document.createElement("p");hint.className="study-side-hint";hint.textContent="یادداشت‌ها در پایین محتوای درس قرار دارند.";card.appendChild(hint);}});
+ const focus=document.createElement("button");focus.type="button";focus.className="study-side-action";focus.textContent="â—‰ Ø­Ø§Ù„Øª ØªÙ…Ø±Ú©Ø²";focus.addEventListener("click",()=>document.body.classList.add("study-focus"));
+ const notes=document.createElement("button");notes.type="button";notes.className="study-side-action";notes.textContent="âœŽ ÛŒØ§Ø¯Ø¯Ø§Ø´Øªâ€ŒÙ‡Ø§";
+ notes.addEventListener("click",()=>{const target=document.querySelector(".rd-notes");if(target){target.scrollIntoView({behavior:"smooth",block:"center"});const area=target.querySelector("textarea");if(area)area.focus({preventScroll:true});}else{const hint=document.createElement("p");hint.className="study-side-hint";hint.textContent="ÛŒØ§Ø¯Ø¯Ø§Ø´Øªâ€ŒÙ‡Ø§ Ø¯Ø± Ù¾Ø§ÛŒÛŒÙ† Ù…Ø­ØªÙˆØ§ÛŒ Ø¯Ø±Ø³ Ù‚Ø±Ø§Ø± Ø¯Ø§Ø±Ù†Ø¯.";card.appendChild(hint);}});
  actions.append(focus,notes);card.appendChild(actions);studySidebar.appendChild(card);updateStudyReadProgress();
 }
 document.getElementById("studyFocusExit")?.addEventListener("click",()=>document.body.classList.remove("study-focus"));
@@ -338,8 +338,8 @@ return node;
 function makeDiagram(diagram){
 if(!diagram)return null;
 const fig=document.createElement("figure");fig.className="lesson-visual";
-const cap=document.createElement("figcaption");cap.textContent=diagram.title||"شکل آموزشی فصل";fig.appendChild(cap);
-const svg=svgEl("svg",{viewBox:"0 0 760 250",role:"img","aria-label":diagram.title||"نمودار آموزشی"},null);
+const cap=document.createElement("figcaption");cap.textContent=diagram.title||"Ø´Ú©Ù„ Ø¢Ù…ÙˆØ²Ø´ÛŒ ÙØµÙ„";fig.appendChild(cap);
+const svg=svgEl("svg",{viewBox:"0 0 760 250",role:"img","aria-label":diagram.title||"Ù†Ù…ÙˆØ¯Ø§Ø± Ø¢Ù…ÙˆØ²Ø´ÛŒ"},null);
 const bg=svgEl("rect",{x:5,y:5,width:750,height:240,rx:22,fill:"rgba(126,110,220,.07)",stroke:"rgba(126,110,220,.15)"},svg);
 const purple="#7765df",blue="#5b9fd2",pink="#d77eaa",green="#5aab8a",ink="#3e3a61";
 function rect(x,y,w,h,fill,label,sub){
@@ -367,54 +367,54 @@ switch(diagram.type){
 case "numberline":{
 svgEl("line",{x1:80,y1:135,x2:680,y2:135,stroke:ink,"stroke-width":3},svg);
 for(let i=-4;i<=4;i++){const x=380+i*67;svgEl("line",{x1:x,y1:124,x2:x,y2:146,stroke:ink,"stroke-width":2},svg);svgText(svg,x,169,String(i));}
-nodeCircle(246,135,10,pink,"−۲","نمونه");
-svgText(svg,380,58,"محور اعداد");
+nodeCircle(246,135,10,pink,"âˆ’Û²","Ù†Ù…ÙˆÙ†Ù‡");
+svgText(svg,380,58,"Ù…Ø­ÙˆØ± Ø§Ø¹Ø¯Ø§Ø¯");
 break;}
 case "prime":{
-rect(290,20,180,52,purple,"۸۴","عدد مرکب");
+rect(290,20,180,52,purple,"Û¸Û´","Ø¹Ø¯Ø¯ Ù…Ø±Ú©Ø¨");
 arrow(340,73,230,115);arrow(420,73,530,115);
-rect(135,118,180,52,blue,"۲","عامل اول");rect(445,118,180,52,green,"۴۲","ادامهٔ تجزیه");
+rect(135,118,180,52,blue,"Û²","Ø¹Ø§Ù…Ù„ Ø§ÙˆÙ„");rect(445,118,180,52,green,"Û´Û²","Ø§Ø¯Ø§Ù…Ù‡Ù” ØªØ¬Ø²ÛŒÙ‡");
 arrow(535,171,465,202);arrow(555,171,650,202);
-svgText(svg,465,220,"۲×۳×۷");svgText(svg,650,220,"باقی عامل‌ها");
+svgText(svg,465,220,"Û²Ã—Û³Ã—Û·");svgText(svg,650,220,"Ø¨Ø§Ù‚ÛŒ Ø¹Ø§Ù…Ù„â€ŒÙ‡Ø§");
 break;}
 case "polygon":{
 svgEl("polygon",{points:"380,38 510,95 480,196 280,196 250,95",fill:"rgba(119,101,223,.12)",stroke:purple,"stroke-width":4},svg);
 svgEl("line",{x1:380,y1:38,x2:380,y2:196,stroke:pink,"stroke-width":3,"stroke-dasharray":"7 6"},svg);
-svgText(svg,380,220,"نمونهٔ چندضلعی و محور تقارن");
+svgText(svg,380,220,"Ù†Ù…ÙˆÙ†Ù‡Ù” Ú†Ù†Ø¯Ø¶Ù„Ø¹ÛŒ Ùˆ Ù…Ø­ÙˆØ± ØªÙ‚Ø§Ø±Ù†");
 break;}
 case "algebra":{
 svgEl("line",{x1:380,y1:45,x2:380,y2:165,stroke:ink,"stroke-width":4},svg);
 svgEl("line",{x1:220,y1:88,x2:540,y2:88,stroke:ink,"stroke-width":5},svg);
 svgEl("line",{x1:220,y1:88,x2:185,y2:165,stroke:ink,"stroke-width":3},svg);
 svgEl("line",{x1:540,y1:88,x2:575,y2:165,stroke:ink,"stroke-width":3},svg);
-rect(135,164,120,42,blue,"۲x","");rect(270,164,90,42,pink,"۳","");
-rect(500,164,120,42,green,"۱۱","");
-svgText(svg,380,220,"دو طرف تساوی باید برابر بمانند");
+rect(135,164,120,42,blue,"Û²x","");rect(270,164,90,42,pink,"Û³","");
+rect(500,164,120,42,green,"Û±Û±","");
+svgText(svg,380,220,"Ø¯Ùˆ Ø·Ø±Ù ØªØ³Ø§ÙˆÛŒ Ø¨Ø§ÛŒØ¯ Ø¨Ø±Ø§Ø¨Ø± Ø¨Ù…Ø§Ù†Ù†Ø¯");
 break;}
 case "vector":{
 svgEl("line",{x1:115,y1:190,x2:660,y2:190,stroke:ink,"stroke-width":2},svg);
 svgEl("line",{x1:160,y1:215,x2:160,y2:34,stroke:ink,"stroke-width":2},svg);
 for(let x=215;x<660;x+=65)svgEl("line",{x1:x,y1:186,x2:x,y2:194,stroke:ink,"stroke-width":1},svg);
 for(let y=150;y>30;y-=35)svgEl("line",{x1:156,y1:y,x2:164,y2:y,stroke:ink,"stroke-width":1},svg);
-arrow(160,190,420,75,purple);svgText(svg,295,110,"بردار");svgText(svg,675,195,"x");svgText(svg,155,25,"y");
+arrow(160,190,420,75,purple);svgText(svg,295,110,"Ø¨Ø±Ø¯Ø§Ø±");svgText(svg,675,195,"x");svgText(svg,155,25,"y");
 break;}
 case "triangle":{
 svgEl("polygon",{points:"200,200 200,60 550,200",fill:"rgba(91,159,210,.13)",stroke:blue,"stroke-width":4},svg);
 svgEl("rect",{x:200,y:180,width:20,height:20,fill:"none",stroke:ink,"stroke-width":2},svg);
-svgText(svg,185,130,"۳");svgText(svg,375,218,"۴");svgText(svg,400,100,"۵");
-svgText(svg,380,35,"a² = b² + c²");
+svgText(svg,185,130,"Û³");svgText(svg,375,218,"Û´");svgText(svg,400,100,"Ûµ");
+svgText(svg,380,35,"aÂ² = bÂ² + cÂ²");
 break;}
 case "powers":{
-rect(75,90,155,85,purple,"۲ × ۲ × ۲","ضرب تکراری");
+rect(75,90,155,85,purple,"Û² Ã— Û² Ã— Û²","Ø¶Ø±Ø¨ ØªÚ©Ø±Ø§Ø±ÛŒ");
 arrow(240,130,320,130);
-rect(325,90,140,85,blue,"۲³","توان");
+rect(325,90,140,85,blue,"Û²Â³","ØªÙˆØ§Ù†");
 arrow(475,130,550,130);
-rect(555,90,130,85,green,"۸","حاصل");
+rect(555,90,130,85,green,"Û¸","Ø­Ø§ØµÙ„");
 break;}
 case "statistics":{
 svgEl("line",{x1:110,y1:205,x2:670,y2:205,stroke:ink,"stroke-width":3},svg);
-[60,115,80,155,100].forEach((v,i)=>{const x=150+i*95;svgEl("rect",{x,y:205-v,width:48,height:v,rx:8,fill:[purple,blue,green,pink,purple][i]},svg);svgText(svg,x+24,222,["۱","۲","۳","۴","۵"][i],"small-label");});
-svgText(svg,380,34,"نمای سادهٔ فراوانی داده‌ها");
+[60,115,80,155,100].forEach((v,i)=>{const x=150+i*95;svgEl("rect",{x,y:205-v,width:48,height:v,rx:8,fill:[purple,blue,green,pink,purple][i]},svg);svgText(svg,x+24,222,["Û±","Û²","Û³","Û´","Ûµ"][i],"small-label");});
+svgText(svg,380,34,"Ù†Ù…Ø§ÛŒ Ø³Ø§Ø¯Ù‡Ù” ÙØ±Ø§ÙˆØ§Ù†ÛŒ Ø¯Ø§Ø¯Ù‡â€ŒÙ‡Ø§");
 break;}
 case "circle":{
 svgEl("circle",{cx:380,cy:125,r:82,fill:"none",stroke:purple,"stroke-width":4},svg);
@@ -422,31 +422,31 @@ svgEl("line",{x1:380,y1:125,x2:462,y2:125,stroke:blue,"stroke-width":4},svg);
 svgEl("line",{x1:380,y1:125,x2:420,y2:54,stroke:pink,"stroke-width":4},svg);
 svgEl("path",{d:"M462 125 A82 82 0 0 0 420 54",fill:"none",stroke:green,"stroke-width":5},svg);
 nodeCircle(380,125,5,ink,"O","");
-svgText(svg,420,145,"شعاع");svgText(svg,440,40,"کمان");
+svgText(svg,420,145,"Ø´Ø¹Ø§Ø¹");svgText(svg,440,40,"Ú©Ù…Ø§Ù†");
 break;}
-case "mixture":flow(["مخلوط","تشخیص ویژگی‌ها","انتخاب روش","اجزای جداشده"]);break;
-case "reaction":flow(["واکنش‌دهنده‌ها","تغییر آرایش اتم‌ها","فرآورده‌ها"]);break;
+case "mixture":flow(["Ù…Ø®Ù„ÙˆØ·","ØªØ´Ø®ÛŒØµ ÙˆÛŒÚ˜Ú¯ÛŒâ€ŒÙ‡Ø§","Ø§Ù†ØªØ®Ø§Ø¨ Ø±ÙˆØ´","Ø§Ø¬Ø²Ø§ÛŒ Ø¬Ø¯Ø§Ø´Ø¯Ù‡"]);break;
+case "reaction":flow(["ÙˆØ§Ú©Ù†Ø´â€ŒØ¯Ù‡Ù†Ø¯Ù‡â€ŒÙ‡Ø§","ØªØºÛŒÛŒØ± Ø¢Ø±Ø§ÛŒØ´ Ø§ØªÙ…â€ŒÙ‡Ø§","ÙØ±Ø¢ÙˆØ±Ø¯Ù‡â€ŒÙ‡Ø§"]);break;
 case "atom":{
-nodeCircle(380,125,38,pink,"هسته","پروتون و نوترون");
-[0,60,120,180,240,300].forEach(a=>{const r=95,rad=a*Math.PI/180,x=380+r*Math.cos(rad),y=125+r*.72*Math.sin(rad);svgEl("ellipse",{cx:380,cy:125,rx:95,ry:68,fill:"none",stroke:blue,"stroke-width":2,"stroke-dasharray":"5 5",transform:"rotate("+a+" 380 125)"},svg);nodeCircle(x,y,7,green,"e⁻","");});
+nodeCircle(380,125,38,pink,"Ù‡Ø³ØªÙ‡","Ù¾Ø±ÙˆØªÙˆÙ† Ùˆ Ù†ÙˆØªØ±ÙˆÙ†");
+[0,60,120,180,240,300].forEach(a=>{const r=95,rad=a*Math.PI/180,x=380+r*Math.cos(rad),y=125+r*.72*Math.sin(rad);svgEl("ellipse",{cx:380,cy:125,rx:95,ry:68,fill:"none",stroke:blue,"stroke-width":2,"stroke-dasharray":"5 5",transform:"rotate("+a+" 380 125)"},svg);nodeCircle(x,y,7,green,"eâ»","");});
 break;}
 case "neuron":{
 svgEl("circle",{cx:155,cy:125,r:38,fill:"rgba(215,126,170,.2)",stroke:pink,"stroke-width":4},svg);
 for(let i=0;i<5;i++)arrow(120,100+i*11,65,62+i*29,pink);
 arrow(195,125,635,125,blue);
 for(let i=0;i<3;i++)arrow(635,125,690,82+i*42,green);
-svgText(svg,155,185,"جسم یاخته");svgText(svg,415,97,"آکسون");svgText(svg,675,55,"پایانه‌ها");
+svgText(svg,155,185,"Ø¬Ø³Ù… ÛŒØ§Ø®ØªÙ‡");svgText(svg,415,97,"Ø¢Ú©Ø³ÙˆÙ†");svgText(svg,675,55,"Ù¾Ø§ÛŒØ§Ù†Ù‡â€ŒÙ‡Ø§");
 break;}
-case "senses":flow(["محرک","گیرندهٔ حسی","پیام عصبی","مغز","پاسخ"]);break;
-case "hormone":flow(["غدهٔ درون‌ریز","هورمون در خون","سلول هدف"]);break;
-case "biotech":flow(["جاندار یا سلول","فرایند زیستی","محصول یا خدمت"]);break;
-case "reproduction":rect(290,18,180,48,purple,"تولیدمثل","");arrow(360,70,230,118);arrow(400,70,530,118);rect(95,124,260,65,blue,"غیرجنسی","یک والد، شباهت بیشتر");rect(405,124,260,65,pink,"جنسی","ترکیب مادهٔ وراثتی");break;
+case "senses":flow(["Ù…Ø­Ø±Ú©","Ú¯ÛŒØ±Ù†Ø¯Ù‡Ù” Ø­Ø³ÛŒ","Ù¾ÛŒØ§Ù… Ø¹ØµØ¨ÛŒ","Ù…ØºØ²","Ù¾Ø§Ø³Ø®"]);break;
+case "hormone":flow(["ØºØ¯Ù‡Ù” Ø¯Ø±ÙˆÙ†â€ŒØ±ÛŒØ²","Ù‡ÙˆØ±Ù…ÙˆÙ† Ø¯Ø± Ø®ÙˆÙ†","Ø³Ù„ÙˆÙ„ Ù‡Ø¯Ù"]);break;
+case "biotech":flow(["Ø¬Ø§Ù†Ø¯Ø§Ø± ÛŒØ§ Ø³Ù„ÙˆÙ„","ÙØ±Ø§ÛŒÙ†Ø¯ Ø²ÛŒØ³ØªÛŒ","Ù…Ø­ØµÙˆÙ„ ÛŒØ§ Ø®Ø¯Ù…Øª"]);break;
+case "reproduction":rect(290,18,180,48,purple,"ØªÙˆÙ„ÛŒØ¯Ù…Ø«Ù„","");arrow(360,70,230,118);arrow(400,70,530,118);rect(95,124,260,65,blue,"ØºÛŒØ±Ø¬Ù†Ø³ÛŒ","ÛŒÚ© ÙˆØ§Ù„Ø¯ØŒ Ø´Ø¨Ø§Ù‡Øª Ø¨ÛŒØ´ØªØ±");rect(405,124,260,65,pink,"Ø¬Ù†Ø³ÛŒ","ØªØ±Ú©ÛŒØ¨ Ù…Ø§Ø¯Ù‡Ù” ÙˆØ±Ø§Ø«ØªÛŒ");break;
 case "circuit":{
 svgEl("path",{d:"M180 65 H580 V190 H180 Z",fill:"none",stroke:blue,"stroke-width":5},svg);
 svgEl("line",{x1:180,y1:110,x2:180,y2:150,stroke:pink,"stroke-width":8},svg);
 svgEl("line",{x1:155,y1:120,x2:155,y2:140,stroke:pink,"stroke-width":3},svg);
-nodeCircle(580,128,30,green,"لامپ","");
-svgText(svg,180,37,"منبع انرژی");svgText(svg,360,218,"مدار بسته");
+nodeCircle(580,128,30,green,"Ù„Ø§Ù…Ù¾","");
+svgText(svg,180,37,"Ù…Ù†Ø¨Ø¹ Ø§Ù†Ø±Ú˜ÛŒ");svgText(svg,360,218,"Ù…Ø¯Ø§Ø± Ø¨Ø³ØªÙ‡");
 break;}
 case "magnet":{
 svgEl("rect",{x:245,y:95,width:135,height:58,rx:8,fill:"#d9789c"},svg);
@@ -454,179 +454,179 @@ svgEl("rect",{x:380,y:95,width:135,height:58,rx:8,fill:"#659fd4"},svg);
 svgText(svg,312,124,"N");svgText(svg,447,124,"S");
 [0,1,2].forEach(i=>svgEl("path",{d:"M245 "+(100+i*8)+" C80 "+(10+i*20)+", 80 "+(225-i*20)+", 245 "+(150-i*8),fill:"none",stroke:green,"stroke-width":2},svg));
 [0,1,2].forEach(i=>svgEl("path",{d:"M515 "+(100+i*8)+" C680 "+(10+i*20)+", 680 "+(225-i*20)+", 515 "+(150-i*8),fill:"none",stroke:green,"stroke-width":2},svg));
-svgText(svg,380,45,"خطوط میدان مغناطیسی");
+svgText(svg,380,45,"Ø®Ø·ÙˆØ· Ù…ÛŒØ¯Ø§Ù† Ù…ØºÙ†Ø§Ø·ÛŒØ³ÛŒ");
 break;}
-case "mineral":flow(["نمونهٔ کانی","سختی و رنگ خاکه","جلا و رخ","شناسایی"]);break;
+case "mineral":flow(["Ù†Ù…ÙˆÙ†Ù‡Ù” Ú©Ø§Ù†ÛŒ","Ø³Ø®ØªÛŒ Ùˆ Ø±Ù†Ú¯ Ø®Ø§Ú©Ù‡","Ø¬Ù„Ø§ Ùˆ Ø±Ø®","Ø´Ù†Ø§Ø³Ø§ÛŒÛŒ"]);break;
 case "rockcycle":{
 const pts=[[380,45],[595,165],[165,165]];
-pts.forEach((p,i)=>nodeCircle(p[0],p[1],50,[pink,blue,green][i],["آذرین","رسوبی","دگرگونی"][i],"سنگ"));
+pts.forEach((p,i)=>nodeCircle(p[0],p[1],50,[pink,blue,green][i],["Ø¢Ø°Ø±ÛŒÙ†","Ø±Ø³ÙˆØ¨ÛŒ","Ø¯Ú¯Ø±Ú¯ÙˆÙ†ÛŒ"][i],"Ø³Ù†Ú¯"));
 arrow(425,65,545,135);arrow(535,182,225,182);arrow(210,130,335,65);
 break;}
-case "weathering":flow(["سنگ سالم","هوازدگی","ذرات","حمل و رسوب"]);break;
+case "weathering":flow(["Ø³Ù†Ú¯ Ø³Ø§Ù„Ù…","Ù‡ÙˆØ§Ø²Ø¯Ú¯ÛŒ","Ø°Ø±Ø§Øª","Ø­Ù…Ù„ Ùˆ Ø±Ø³ÙˆØ¨"]);break;
 case "reflection":{
 svgEl("line",{x1:380,y1:35,x2:380,y2:213,stroke:ink,"stroke-width":5},svg);
 svgEl("line",{x1:115,y1:190,x2:380,y2:125,stroke:blue,"stroke-width":4},svg);
 svgEl("line",{x1:380,y1:125,x2:645,y2:190,stroke:pink,"stroke-width":4},svg);
 svgEl("line",{x1:380,y1:40,x2:380,y2:215,stroke:green,"stroke-width":2,"stroke-dasharray":"6 6"},svg);
-svgText(svg,225,175,"تابش");svgText(svg,545,175,"بازتاب");svgText(svg,380,25,"سطح بازتابنده");
+svgText(svg,225,175,"ØªØ§Ø¨Ø´");svgText(svg,545,175,"Ø¨Ø§Ø²ØªØ§Ø¨");svgText(svg,380,25,"Ø³Ø·Ø­ Ø¨Ø§Ø²ØªØ§Ø¨Ù†Ø¯Ù‡");
 break;}
 case "refraction":{
 svgEl("line",{x1:65,y1:125,x2:695,y2:125,stroke:ink,"stroke-width":3},svg);
 svgEl("line",{x1:380,y1:25,x2:380,y2:225,stroke:green,"stroke-width":2,"stroke-dasharray":"6 6"},svg);
 arrow(180,35,380,125,blue);arrow(380,125,510,210,pink);
-svgText(svg,170,22,"محیط اول");svgText(svg,585,225,"محیط دوم");svgText(svg,395,28,"خط عمود");
+svgText(svg,170,22,"Ù…Ø­ÛŒØ· Ø§ÙˆÙ„");svgText(svg,585,225,"Ù…Ø­ÛŒØ· Ø¯ÙˆÙ…");svgText(svg,395,28,"Ø®Ø· Ø¹Ù…ÙˆØ¯");
 break;}
-case "science":flow(["پرسش","پیش‌بینی","آزمایش","داده‌ها","نتیجه"]);break;
+case "science":flow(["Ù¾Ø±Ø³Ø´","Ù¾ÛŒØ´â€ŒØ¨ÛŒÙ†ÛŒ","Ø¢Ø²Ù…Ø§ÛŒØ´","Ø¯Ø§Ø¯Ù‡â€ŒÙ‡Ø§","Ù†ØªÛŒØ¬Ù‡"]);break;
 case "measurement":{
 svgEl("line",{x1:100,y1:145,x2:660,y2:145,stroke:ink,"stroke-width":5},svg);
 for(let i=0;i<=10;i++){const x=100+i*56;svgEl("line",{x1:x,y1:130,x2:x,y2:i%2===0?105:118,stroke:blue,"stroke-width":2},svg);if(i%2===0)svgText(svg,x,82,String(i));}
-svgText(svg,380,190,"نمونهٔ مقیاس اندازه‌گیری");rect(505,202,130,30,green,"یکا: سانتی‌متر","");
+svgText(svg,380,190,"Ù†Ù…ÙˆÙ†Ù‡Ù” Ù…Ù‚ÛŒØ§Ø³ Ø§Ù†Ø¯Ø§Ø²Ù‡â€ŒÚ¯ÛŒØ±ÛŒ");rect(505,202,130,30,green,"ÛŒÚ©Ø§: Ø³Ø§Ù†ØªÛŒâ€ŒÙ…ØªØ±","");
 break;}
 case "particles":{
-const groups=[{x:55,label:"جامد",pts:[[0,0],[1,0],[2,0],[0,1],[1,1],[2,1],[0,2],[1,2],[2,2]]},{x:295,label:"مایع",pts:[[0,0],[1,0],[2,1],[0,1],[1,2],[2,0],[0,2],[2,2]]},{x:535,label:"گاز",pts:[[0,0],[2,0],[1,1],[0,2],[2,2]]}];
+const groups=[{x:55,label:"Ø¬Ø§Ù…Ø¯",pts:[[0,0],[1,0],[2,0],[0,1],[1,1],[2,1],[0,2],[1,2],[2,2]]},{x:295,label:"Ù…Ø§ÛŒØ¹",pts:[[0,0],[1,0],[2,1],[0,1],[1,2],[2,0],[0,2],[2,2]]},{x:535,label:"Ú¯Ø§Ø²",pts:[[0,0],[2,0],[1,1],[0,2],[2,2]]}];
 groups.forEach(g=>{rect(g.x,55,170,145,blue,g.label,"");g.pts.forEach(p=>nodeCircle(g.x+40+p[0]*43,92+p[1]*36,7,pink,"",""));});
 break;}
-case "materials":flow(["ویژگی ماده","سختی و استحکام","رسانایی","انتخاب برای کاربرد"]);break;
-case "mine":flow(["منبع معدنی","استخراج","فرآوری","محصول"]);break;
+case "materials":flow(["ÙˆÛŒÚ˜Ú¯ÛŒ Ù…Ø§Ø¯Ù‡","Ø³Ø®ØªÛŒ Ùˆ Ø§Ø³ØªØ­Ú©Ø§Ù…","Ø±Ø³Ø§Ù†Ø§ÛŒÛŒ","Ø§Ù†ØªØ®Ø§Ø¨ Ø¨Ø±Ø§ÛŒ Ú©Ø§Ø±Ø¨Ø±Ø¯"]);break;
+case "mine":flow(["Ù…Ù†Ø¨Ø¹ Ù…Ø¹Ø¯Ù†ÛŒ","Ø§Ø³ØªØ®Ø±Ø§Ø¬","ÙØ±Ø¢ÙˆØ±ÛŒ","Ù…Ø­ØµÙˆÙ„"]);break;
 case "watercycle":{
 svgEl("rect",{x:45,y:175,width:670,height:45,rx:14,fill:"rgba(91,159,210,.25)",stroke:blue,"stroke-width":2},svg);
-svgText(svg,380,200,"دریا و آب‌های سطحی");
-nodeCircle(170,70,37,blue,"تبخیر","");
-nodeCircle(380,55,43,pink,"میعان","");
-nodeCircle(590,75,38,green,"بارش","");
+svgText(svg,380,200,"Ø¯Ø±ÛŒØ§ Ùˆ Ø¢Ø¨â€ŒÙ‡Ø§ÛŒ Ø³Ø·Ø­ÛŒ");
+nodeCircle(170,70,37,blue,"ØªØ¨Ø®ÛŒØ±","");
+nodeCircle(380,55,43,pink,"Ù…ÛŒØ¹Ø§Ù†","");
+nodeCircle(590,75,38,green,"Ø¨Ø§Ø±Ø´","");
 arrow(210,85,330,62,blue);arrow(425,63,550,78,green);arrow(590,118,530,172,pink);arrow(210,172,170,110,blue);
-svgText(svg,380,232,"چرخهٔ پیوستهٔ آب");
+svgText(svg,380,232,"Ú†Ø±Ø®Ù‡Ù” Ù¾ÛŒÙˆØ³ØªÙ‡Ù” Ø¢Ø¨");
 break;}
 case "groundwater":{
 svgEl("rect",{x:55,y:45,width:650,height:55,fill:"#d5b68b",opacity:.55,stroke:"#a88a60"},svg);
 svgEl("rect",{x:55,y:100,width:650,height:70,fill:"#c3a47e",opacity:.48,stroke:"#a88a60"},svg);
 svgEl("rect",{x:55,y:170,width:650,height:48,fill:"#65a9d8",opacity:.35,stroke:blue},svg);
 svgEl("line",{x1:55,y1:170,x2:705,y2:170,stroke:blue,"stroke-width":4,"stroke-dasharray":"7 5"},svg);
-svgText(svg,380,30,"سطح زمین");svgText(svg,380,147,"لایهٔ نفوذپذیر و آبخوان");svgText(svg,380,198,"ناحیهٔ اشباع از آب");
+svgText(svg,380,30,"Ø³Ø·Ø­ Ø²Ù…ÛŒÙ†");svgText(svg,380,147,"Ù„Ø§ÛŒÙ‡Ù” Ù†ÙÙˆØ°Ù¾Ø°ÛŒØ± Ùˆ Ø¢Ø¨Ø®ÙˆØ§Ù†");svgText(svg,380,198,"Ù†Ø§Ø­ÛŒÙ‡Ù” Ø§Ø´Ø¨Ø§Ø¹ Ø§Ø² Ø¢Ø¨");
 svgEl("line",{x1:575,y1:45,x2:575,y2:190,stroke:ink,"stroke-width":5},svg);
-svgText(svg,620,120,"چاه","small-label");
+svgText(svg,620,120,"Ú†Ø§Ù‡","small-label");
 break;}
 case "energy":{
-rect(65,90,170,75,purple,"انرژی ورودی","الکتریکی");
+rect(65,90,170,75,purple,"Ø§Ù†Ø±Ú˜ÛŒ ÙˆØ±ÙˆØ¯ÛŒ","Ø§Ù„Ú©ØªØ±ÛŒÚ©ÛŒ");
 arrow(240,128,315,128);
-rect(320,90,150,75,blue,"وسیله","تبدیل انرژی");
+rect(320,90,150,75,blue,"ÙˆØ³ÛŒÙ„Ù‡","ØªØ¨Ø¯ÛŒÙ„ Ø§Ù†Ø±Ú˜ÛŒ");
 arrow(475,128,545,80,green);arrow(475,128,545,178,pink);
-rect(550,45,145,65,green,"خروجی مفید","نور/حرکت");rect(550,148,145,65,pink,"اتلاف","گرما/صدا");
+rect(550,45,145,65,green,"Ø®Ø±ÙˆØ¬ÛŒ Ù…ÙÛŒØ¯","Ù†ÙˆØ±/Ø­Ø±Ú©Øª");rect(550,148,145,65,pink,"Ø§ØªÙ„Ø§Ù","Ú¯Ø±Ù…Ø§/ØµØ¯Ø§");
 break;}
 case "heat-transfer":{
-rect(38,70,210,120,pink,"رسانش","تماس مستقیم");
-rect(275,70,210,120,blue,"همرفت","حرکت سیال");
-rect(512,70,210,120,green,"تابش","موج، بدون واسطه");
-svgText(svg,380,35,"سه راه انتقال گرما");
+rect(38,70,210,120,pink,"Ø±Ø³Ø§Ù†Ø´","ØªÙ…Ø§Ø³ Ù…Ø³ØªÙ‚ÛŒÙ…");
+rect(275,70,210,120,blue,"Ù‡Ù…Ø±ÙØª","Ø­Ø±Ú©Øª Ø³ÛŒØ§Ù„");
+rect(512,70,210,120,green,"ØªØ§Ø¨Ø´","Ù…ÙˆØ¬ØŒ Ø¨Ø¯ÙˆÙ† ÙˆØ§Ø³Ø·Ù‡");
+svgText(svg,380,35,"Ø³Ù‡ Ø±Ø§Ù‡ Ø§Ù†ØªÙ‚Ø§Ù„ Ú¯Ø±Ù…Ø§");
 break;}
 case "cell":{
 svgEl("ellipse",{cx:380,cy:125,rx:190,ry:95,fill:"rgba(91,159,210,.12)",stroke:blue,"stroke-width":5},svg);
-nodeCircle(380,125,43,pink,"هسته","");
+nodeCircle(380,125,43,pink,"Ù‡Ø³ØªÙ‡","");
 nodeCircle(250,95,13,green,"","");nodeCircle(485,85,12,green,"","");nodeCircle(285,165,10,green,"","");
-svgText(svg,380,235,"غشا، سیتوپلاسم و هسته");
+svgText(svg,380,235,"ØºØ´Ø§ØŒ Ø³ÛŒØªÙˆÙ¾Ù„Ø§Ø³Ù… Ùˆ Ù‡Ø³ØªÙ‡");
 break;}
 case "nutrition":{
-rect(45,76,200,112,purple,"انرژی","کربوهیدرات و چربی");
-rect(280,76,200,112,blue,"ساخت و ترمیم","پروتئین");
-rect(515,76,200,112,green,"تنظیم","ویتامین، مواد معدنی و آب");
+rect(45,76,200,112,purple,"Ø§Ù†Ø±Ú˜ÛŒ","Ú©Ø±Ø¨ÙˆÙ‡ÛŒØ¯Ø±Ø§Øª Ùˆ Ú†Ø±Ø¨ÛŒ");
+rect(280,76,200,112,blue,"Ø³Ø§Ø®Øª Ùˆ ØªØ±Ù…ÛŒÙ…","Ù¾Ø±ÙˆØªØ¦ÛŒÙ†");
+rect(515,76,200,112,green,"ØªÙ†Ø¸ÛŒÙ…","ÙˆÛŒØªØ§Ù…ÛŒÙ†ØŒ Ù…ÙˆØ§Ø¯ Ù…Ø¹Ø¯Ù†ÛŒ Ùˆ Ø¢Ø¨");
 break;}
-case "digestion":flow(["دهان","مری و معده","رودهٔ باریک","رودهٔ بزرگ"]);break;
+case "digestion":flow(["Ø¯Ù‡Ø§Ù†","Ù…Ø±ÛŒ Ùˆ Ù…Ø¹Ø¯Ù‡","Ø±ÙˆØ¯Ù‡Ù” Ø¨Ø§Ø±ÛŒÚ©","Ø±ÙˆØ¯Ù‡Ù” Ø¨Ø²Ø±Ú¯"]);break;
 case "circulation":{
-nodeCircle(380,125,48,pink,"قلب","");
+nodeCircle(380,125,48,pink,"Ù‚Ù„Ø¨","");
 arrow(330,105,155,60,blue);arrow(155,60,155,190,blue);arrow(155,190,330,145,blue);
 arrow(430,105,605,60,green);arrow(605,60,605,190,green);arrow(605,190,430,145,green);
-svgText(svg,150,30,"خون به بافت‌ها");svgText(svg,610,30,"بازگشت خون");
+svgText(svg,150,30,"Ø®ÙˆÙ† Ø¨Ù‡ Ø¨Ø§ÙØªâ€ŒÙ‡Ø§");svgText(svg,610,30,"Ø¨Ø§Ø²Ú¯Ø´Øª Ø®ÙˆÙ†");
 break;}
 case "respiration":{
-rect(50,85,145,75,blue,"راه هوا","بینی و نای");
+rect(50,85,145,75,blue,"Ø±Ø§Ù‡ Ù‡ÙˆØ§","Ø¨ÛŒÙ†ÛŒ Ùˆ Ù†Ø§ÛŒ");
 arrow(200,122,275,122);
-nodeCircle(365,122,67,pink,"شش‌ها","");
+nodeCircle(365,122,67,pink,"Ø´Ø´â€ŒÙ‡Ø§","");
 arrow(435,122,505,122);
-rect(510,85,190,75,green,"تبادل گازها","اکسیژن ↔ خون");
-svgText(svg,380,220,"ورود اکسیژن و خروج کربن‌دی‌اکسید");
+rect(510,85,190,75,green,"ØªØ¨Ø§Ø¯Ù„ Ú¯Ø§Ø²Ù‡Ø§","Ø§Ú©Ø³ÛŒÚ˜Ù† â†” Ø®ÙˆÙ†");
+svgText(svg,380,220,"ÙˆØ±ÙˆØ¯ Ø§Ú©Ø³ÛŒÚ˜Ù† Ùˆ Ø®Ø±ÙˆØ¬ Ú©Ø±Ø¨Ù†â€ŒØ¯ÛŒâ€ŒØ§Ú©Ø³ÛŒØ¯");
 break;}
 case "alphabet":{
-["ب","ت","ث","ج","ح","خ"].forEach((letter,i)=>{const x=65+i*108;rect(x,72,88,92,[purple,blue,green,pink][i%4],letter,"حرف عربی");});
-svgText(svg,380,35,"شکل حرف و جای نقطه‌ها را تشخیص بده");
+["Ø¨","Øª","Ø«","Ø¬","Ø­","Ø®"].forEach((letter,i)=>{const x=65+i*108;rect(x,72,88,92,[purple,blue,green,pink][i%4],letter,"Ø­Ø±Ù Ø¹Ø±Ø¨ÛŒ");});
+svgText(svg,380,35,"Ø´Ú©Ù„ Ø­Ø±Ù Ùˆ Ø¬Ø§ÛŒ Ù†Ù‚Ø·Ù‡â€ŒÙ‡Ø§ Ø±Ø§ ØªØ´Ø®ÛŒØµ Ø¨Ø¯Ù‡");
 break;}
 case "classroom":{
-rect(65,62,235,120,blue,"المُعَلِّم","معلم");rect(460,62,235,120,pink,"الطّالِب","دانش‌آموز");
-arrow(305,122,450,122,green);svgText(svg,380,45,"گفت‌وگو در کلاس");svgText(svg,380,215,"سلام و خوشامدگویی");
+rect(65,62,235,120,blue,"Ø§Ù„Ù…ÙØ¹ÙŽÙ„ÙÙ‘Ù…","Ù…Ø¹Ù„Ù…");rect(460,62,235,120,pink,"Ø§Ù„Ø·Ù‘Ø§Ù„ÙØ¨","Ø¯Ø§Ù†Ø´â€ŒØ¢Ù…ÙˆØ²");
+arrow(305,122,450,122,green);svgText(svg,380,45,"Ú¯ÙØªâ€ŒÙˆÚ¯Ùˆ Ø¯Ø± Ú©Ù„Ø§Ø³");svgText(svg,380,215,"Ø³Ù„Ø§Ù… Ùˆ Ø®ÙˆØ´Ø§Ù…Ø¯Ú¯ÙˆÛŒÛŒ");
 break;}
 case "language":{
-rect(65,78,180,90,purple,"اللُّغَة","زبان");arrow(250,123,340,123);rect(345,78,180,90,blue,"الفَهْم","فهمیدن");arrow(530,123,610,123);rect(615,78,100,90,green,"الكَلام","سخن");
+rect(65,78,180,90,purple,"Ø§Ù„Ù„ÙÙ‘ØºÙŽØ©","Ø²Ø¨Ø§Ù†");arrow(250,123,340,123);rect(345,78,180,90,blue,"Ø§Ù„ÙÙŽÙ‡Ù’Ù…","ÙÙ‡Ù…ÛŒØ¯Ù†");arrow(530,123,610,123);rect(615,78,100,90,green,"Ø§Ù„ÙƒÙŽÙ„Ø§Ù…","Ø³Ø®Ù†");
 break;}
 case "gender":{
-rect(105,70,230,110,blue,"طالِبٌ","مذکّر");rect(425,70,230,110,pink,"طالِبَةٌ","مؤنّث");
-svgText(svg,380,35,"جنس دستوری اسم را تشخیص بده");
+rect(105,70,230,110,blue,"Ø·Ø§Ù„ÙØ¨ÙŒ","Ù…Ø°Ú©Ù‘Ø±");rect(425,70,230,110,pink,"Ø·Ø§Ù„ÙØ¨ÙŽØ©ÙŒ","Ù…Ø¤Ù†Ù‘Ø«");
+svgText(svg,380,35,"Ø¬Ù†Ø³ Ø¯Ø³ØªÙˆØ±ÛŒ Ø§Ø³Ù… Ø±Ø§ ØªØ´Ø®ÛŒØµ Ø¨Ø¯Ù‡");
 break;}
 case "dual":{
-rect(70,80,170,90,blue,"هذانِ","دو مذکّر");rect(295,80,170,90,pink,"هاتانِ","دو مؤنّث");rect(520,80,170,90,green,"اِثنانِ","دو مورد");
-svgText(svg,380,210,"مثنّی یعنی دقیقاً دو مورد");
+rect(70,80,170,90,blue,"Ù‡Ø°Ø§Ù†Ù","Ø¯Ùˆ Ù…Ø°Ú©Ù‘Ø±");rect(295,80,170,90,pink,"Ù‡Ø§ØªØ§Ù†Ù","Ø¯Ùˆ Ù…Ø¤Ù†Ù‘Ø«");rect(520,80,170,90,green,"Ø§ÙØ«Ù†Ø§Ù†Ù","Ø¯Ùˆ Ù…ÙˆØ±Ø¯");
+svgText(svg,380,210,"Ù…Ø«Ù†Ù‘ÛŒ ÛŒØ¹Ù†ÛŒ Ø¯Ù‚ÛŒÙ‚Ø§Ù‹ Ø¯Ùˆ Ù…ÙˆØ±Ø¯");
 break;}
 case "plural":{
-nodeCircle(200,100,28,blue,"هذا","مفرد");nodeCircle(380,100,28,pink,"هذان","مثنّی");nodeCircle(570,100,38,green,"هؤلاء","جمع");
-svgText(svg,380,195,"مفرد ← مثنّی ← جمع");
+nodeCircle(200,100,28,blue,"Ù‡Ø°Ø§","Ù…ÙØ±Ø¯");nodeCircle(380,100,28,pink,"Ù‡Ø°Ø§Ù†","Ù…Ø«Ù†Ù‘ÛŒ");nodeCircle(570,100,38,green,"Ù‡Ø¤Ù„Ø§Ø¡","Ø¬Ù…Ø¹");
+svgText(svg,380,195,"Ù…ÙØ±Ø¯ â† Ù…Ø«Ù†Ù‘ÛŒ â† Ø¬Ù…Ø¹");
 break;}
 case "yesno":{
-rect(250,45,260,65,purple,"هل أنتَ طالِب؟","پرسش بله / خیر");arrow(380,115,210,165,green);arrow(380,115,550,165,pink);
-rect(105,165,210,55,green,"نَعَم","بله");rect(445,165,210,55,pink,"لا","خیر");
+rect(250,45,260,65,purple,"Ù‡Ù„ Ø£Ù†ØªÙŽ Ø·Ø§Ù„ÙØ¨ØŸ","Ù¾Ø±Ø³Ø´ Ø¨Ù„Ù‡ / Ø®ÛŒØ±");arrow(380,115,210,165,green);arrow(380,115,550,165,pink);
+rect(105,165,210,55,green,"Ù†ÙŽØ¹ÙŽÙ…","Ø¨Ù„Ù‡");rect(445,165,210,55,pink,"Ù„Ø§","Ø®ÛŒØ±");
 break;}
 case "person":{
-rect(245,55,270,70,purple,"مَن هذا؟","این کیست؟");arrow(380,127,380,158);rect(250,162,260,58,blue,"مُعَلِّمٌ","یک معلم");
+rect(245,55,270,70,purple,"Ù…ÙŽÙ† Ù‡Ø°Ø§ØŸ","Ø§ÛŒÙ† Ú©ÛŒØ³ØªØŸ");arrow(380,127,380,158);rect(250,162,260,58,blue,"Ù…ÙØ¹ÙŽÙ„ÙÙ‘Ù…ÙŒ","ÛŒÚ© Ù…Ø¹Ù„Ù…");
 break;}
 case "object":{
-rect(245,55,270,70,blue,"ما هذا؟","این چیست؟");arrow(380,127,380,158);rect(250,162,260,58,green,"كِتابٌ","یک کتاب");
+rect(245,55,270,70,blue,"Ù…Ø§ Ù‡Ø°Ø§ØŸ","Ø§ÛŒÙ† Ú†ÛŒØ³ØªØŸ");arrow(380,127,380,158);rect(250,162,260,58,green,"ÙƒÙØªØ§Ø¨ÙŒ","ÛŒÚ© Ú©ØªØ§Ø¨");
 break;}
 case "place":{
-rect(235,45,290,70,purple,"أينَ الكِتاب؟","کتاب کجاست؟");arrow(380,118,380,155);nodeCircle(380,185,30,green,"في","در");svgText(svg,380,235,"پاسخ باید مکان را مشخص کند");
+rect(235,45,290,70,purple,"Ø£ÙŠÙ†ÙŽ Ø§Ù„ÙƒÙØªØ§Ø¨ØŸ","Ú©ØªØ§Ø¨ Ú©Ø¬Ø§Ø³ØªØŸ");arrow(380,118,380,155);nodeCircle(380,185,30,green,"ÙÙŠ","Ø¯Ø±");svgText(svg,380,235,"Ù¾Ø§Ø³Ø® Ø¨Ø§ÛŒØ¯ Ù…Ú©Ø§Ù† Ø±Ø§ Ù…Ø´Ø®Øµ Ú©Ù†Ø¯");
 break;}
 case "quantity":{
-rect(230,40,300,65,purple,"كم كِتاباً؟","چند کتاب؟");arrow(380,110,380,145);rect(285,150,190,70,blue,"ثَلاثَةٌ","سه");
+rect(230,40,300,65,purple,"ÙƒÙ… ÙƒÙØªØ§Ø¨Ø§Ù‹ØŸ","Ú†Ù†Ø¯ Ú©ØªØ§Ø¨ØŸ");arrow(380,110,380,145);rect(285,150,190,70,blue,"Ø«ÙŽÙ„Ø§Ø«ÙŽØ©ÙŒ","Ø³Ù‡");
 break;}
 case "dialogue":{
-rect(40,80,190,65,blue,"السَّلامُ","سلام");rect(285,80,190,65,pink,"كَيْفَ حالُكَ؟","حالت چطور است؟");rect(530,80,190,65,green,"بِخَيْرٍ","خوبم");
-arrow(235,112,280,112);arrow(480,112,525,112);svgText(svg,380,190,"پرسش و پاسخ در مکالمه");
+rect(40,80,190,65,blue,"Ø§Ù„Ø³ÙŽÙ‘Ù„Ø§Ù…Ù","Ø³Ù„Ø§Ù…");rect(285,80,190,65,pink,"ÙƒÙŽÙŠÙ’ÙÙŽ Ø­Ø§Ù„ÙÙƒÙŽØŸ","Ø­Ø§Ù„Øª Ú†Ø·ÙˆØ± Ø§Ø³ØªØŸ");rect(530,80,190,65,green,"Ø¨ÙØ®ÙŽÙŠÙ’Ø±Ù","Ø®ÙˆØ¨Ù…");
+arrow(235,112,280,112);arrow(480,112,525,112);svgText(svg,380,190,"Ù¾Ø±Ø³Ø´ Ùˆ Ù¾Ø§Ø³Ø® Ø¯Ø± Ù…Ú©Ø§Ù„Ù…Ù‡");
 break;}
 case "past12":{
-rect(85,65,250,90,blue,"ذَهَبْتُ","من رفتم");rect(425,65,250,90,pink,"ذَهَبْتَ","تو رفتی");
-svgText(svg,210,190,"أنا");svgText(svg,550,190,"أنتَ");
+rect(85,65,250,90,blue,"Ø°ÙŽÙ‡ÙŽØ¨Ù’ØªÙ","Ù…Ù† Ø±ÙØªÙ…");rect(425,65,250,90,pink,"Ø°ÙŽÙ‡ÙŽØ¨Ù’ØªÙŽ","ØªÙˆ Ø±ÙØªÛŒ");
+svgText(svg,210,190,"Ø£Ù†Ø§");svgText(svg,550,190,"Ø£Ù†ØªÙŽ");
 break;}
 case "past3singular":{
-rect(85,65,250,90,blue,"ذَهَبَ","او رفت");rect(425,65,250,90,pink,"ذَهَبَتْ","او رفت");
-svgText(svg,210,190,"هُوَ · مذکّر");svgText(svg,550,190,"هِيَ · مؤنّث");
+rect(85,65,250,90,blue,"Ø°ÙŽÙ‡ÙŽØ¨ÙŽ","Ø§Ùˆ Ø±ÙØª");rect(425,65,250,90,pink,"Ø°ÙŽÙ‡ÙŽØ¨ÙŽØªÙ’","Ø§Ùˆ Ø±ÙØª");
+svgText(svg,210,190,"Ù‡ÙÙˆÙŽ Â· Ù…Ø°Ú©Ù‘Ø±");svgText(svg,550,190,"Ù‡ÙÙŠÙŽ Â· Ù…Ø¤Ù†Ù‘Ø«");
 break;}
 case "past1plural":{
-rect(210,50,340,65,blue,"ذَهَبْنا","ما رفتیم");arrow(380,118,380,150,pink);rect(210,155,340,65,pink,"ما ذَهَبْنا","ما نرفتیم");
+rect(210,50,340,65,blue,"Ø°ÙŽÙ‡ÙŽØ¨Ù’Ù†Ø§","Ù…Ø§ Ø±ÙØªÛŒÙ…");arrow(380,118,380,150,pink);rect(210,155,340,65,pink,"Ù…Ø§ Ø°ÙŽÙ‡ÙŽØ¨Ù’Ù†Ø§","Ù…Ø§ Ù†Ø±ÙØªÛŒÙ…");
 break;}
 case "past2plural":{
-rect(220,55,320,75,blue,"ذَهَبْتُم","شما رفتید");svgText(svg,380,180,"أَنْتُم · دوم‌شخص جمع");
+rect(220,55,320,75,blue,"Ø°ÙŽÙ‡ÙŽØ¨Ù’ØªÙÙ…","Ø´Ù…Ø§ Ø±ÙØªÛŒØ¯");svgText(svg,380,180,"Ø£ÙŽÙ†Ù’ØªÙÙ… Â· Ø¯ÙˆÙ…â€ŒØ´Ø®Øµ Ø¬Ù…Ø¹");
 break;}
 case "past3plural":{
-rect(220,55,320,75,green,"ذَهَبوا","آن‌ها رفتند");svgText(svg,380,180,"هُمْ · سوم‌شخص جمع");
+rect(220,55,320,75,green,"Ø°ÙŽÙ‡ÙŽØ¨ÙˆØ§","Ø¢Ù†â€ŒÙ‡Ø§ Ø±ÙØªÙ†Ø¯");svgText(svg,380,180,"Ù‡ÙÙ…Ù’ Â· Ø³ÙˆÙ…â€ŒØ´Ø®Øµ Ø¬Ù…Ø¹");
 break;}
 case "arabicreview":{
-flow(["ضمیر","فعل ماضی","قرینهٔ جمله","ترجمهٔ روان"]);break;}
+flow(["Ø¶Ù…ÛŒØ±","ÙØ¹Ù„ Ù…Ø§Ø¶ÛŒ","Ù‚Ø±ÛŒÙ†Ù‡Ù” Ø¬Ù…Ù„Ù‡","ØªØ±Ø¬Ù…Ù‡Ù” Ø±ÙˆØ§Ù†"]);break;}
 case "arabic":
-rect(40,85,100,75,purple,"هل","بله/خیر");
-rect(160,85,100,75,blue,"مَن","شخص");
-rect(280,85,100,75,green,"ما","چیز");
-rect(400,85,100,75,pink,"أين","مکان");
-rect(520,85,100,75,purple,"كم","تعداد");
-rect(640,85,90,75,blue,"ماضی","گذشته");
-svgText(svg,380,36,"کلمهٔ پرسشی یا ساختار را در متن تشخیص بده");
+rect(40,85,100,75,purple,"Ù‡Ù„","Ø¨Ù„Ù‡/Ø®ÛŒØ±");
+rect(160,85,100,75,blue,"Ù…ÙŽÙ†","Ø´Ø®Øµ");
+rect(280,85,100,75,green,"Ù…Ø§","Ú†ÛŒØ²");
+rect(400,85,100,75,pink,"Ø£ÙŠÙ†","Ù…Ú©Ø§Ù†");
+rect(520,85,100,75,purple,"ÙƒÙ…","ØªØ¹Ø¯Ø§Ø¯");
+rect(640,85,90,75,blue,"Ù…Ø§Ø¶ÛŒ","Ú¯Ø°Ø´ØªÙ‡");
+svgText(svg,380,36,"Ú©Ù„Ù…Ù‡Ù” Ù¾Ø±Ø³Ø´ÛŒ ÛŒØ§ Ø³Ø§Ø®ØªØ§Ø± Ø±Ø§ Ø¯Ø± Ù…ØªÙ† ØªØ´Ø®ÛŒØµ Ø¨Ø¯Ù‡");
 break;
 
 case "coordinate-graph":{
-  // دو نقطه و خط گذرنده از آن‌ها؛ شیب از نسبت تغییرات خوانده می‌شود.
+  // Ø¯Ùˆ Ù†Ù‚Ø·Ù‡ Ùˆ Ø®Ø· Ú¯Ø°Ø±Ù†Ø¯Ù‡ Ø§Ø² Ø¢Ù†â€ŒÙ‡Ø§Ø› Ø´ÛŒØ¨ Ø§Ø² Ù†Ø³Ø¨Øª ØªØºÛŒÛŒØ±Ø§Øª Ø®ÙˆØ§Ù†Ø¯Ù‡ Ù…ÛŒâ€ŒØ´ÙˆØ¯.
   for(let i=0;i<7;i++){const x=210+i*55;svgEl("line",{x1:x,y1:36,x2:x,y2:215,stroke:"rgba(80,80,120,.13)","stroke-width":1},svg);}
   for(let i=0;i<5;i++){const y=55+i*38;svgEl("line",{x1:95,y1:y,x2:655,y2:y,stroke:"rgba(80,80,120,.13)","stroke-width":1},svg);}
   svgEl("line",{x1:95,y1:190,x2:675,y2:190,stroke:ink,"stroke-width":3},svg);
   svgEl("line",{x1:150,y1:225,x2:150,y2:25,stroke:ink,"stroke-width":3},svg);
   arrow(150,190,620,55,blue);
-  nodeCircle(250,161,7,pink,"A","(۱،۲)");
-  nodeCircle(440,107,7,green,"B","(۳،۶)");
-  svgText(svg,675,207,"x");svgText(svg,132,22,"y");svgText(svg,380,235,"شیب = تغییر عمودی ÷ تغییر افقی");
+  nodeCircle(250,161,7,pink,"A","(Û±ØŒÛ²)");
+  nodeCircle(440,107,7,green,"B","(Û³ØŒÛ¶)");
+  svgText(svg,675,207,"x");svgText(svg,132,22,"y");svgText(svg,380,235,"Ø´ÛŒØ¨ = ØªØºÛŒÛŒØ± Ø¹Ù…ÙˆØ¯ÛŒ Ã· ØªØºÛŒÛŒØ± Ø§ÙÙ‚ÛŒ");
   break;
 }
 case "quadratic-parabola":{
@@ -634,56 +634,56 @@ case "quadratic-parabola":{
   svgEl("line",{x1:380,y1:25,x2:380,y2:225,stroke:ink,"stroke-width":2},svg);
   svgEl("path",{d:"M180 35 Q380 345 580 35",fill:"none",stroke:purple,"stroke-width":5},svg);
   svgEl("line",{x1:380,y1:120,x2:380,y2:225,stroke:pink,"stroke-width":2,"stroke-dasharray":"6 5"},svg);
-  nodeCircle(380,180,7,green,"رأس","نمونه");
-  svgText(svg,600,205,"محور x");svgText(svg,397,28,"y");svgText(svg,380,238,"محور تقارن");
+  nodeCircle(380,180,7,green,"Ø±Ø£Ø³","Ù†Ù…ÙˆÙ†Ù‡");
+  svgText(svg,600,205,"Ù…Ø­ÙˆØ± x");svgText(svg,397,28,"y");svgText(svg,380,238,"Ù…Ø­ÙˆØ± ØªÙ‚Ø§Ø±Ù†");
   break;
 }
 case "mineral-extraction":{
-  flow(["سنگ معدن","جداسازی کانی","واکنش شیمیایی","فلز و بازیابی"]);
+  flow(["Ø³Ù†Ú¯ Ù…Ø¹Ø¯Ù†","Ø¬Ø¯Ø§Ø³Ø§Ø²ÛŒ Ú©Ø§Ù†ÛŒ","ÙˆØ§Ú©Ù†Ø´ Ø´ÛŒÙ…ÛŒØ§ÛŒÛŒ","ÙÙ„Ø² Ùˆ Ø¨Ø§Ø²ÛŒØ§Ø¨ÛŒ"]);
   break;
 }
 case "electron-transfer":{
-  nodeCircle(175,120,54,pink,"Mg","۰");
-  nodeCircle(585,120,54,blue,"Cu²⁺","+۲");
+  nodeCircle(175,120,54,pink,"Mg","Û°");
+  nodeCircle(585,120,54,blue,"CuÂ²âº","+Û²");
   arrow(245,105,505,105,green);
-  svgText(svg,375,75,"انتقال ۲ الکترون");
-  nodeCircle(175,205,36,green,"Mg²⁺","+۲");
-  nodeCircle(585,205,36,pink,"Cu","۰");
-  svgText(svg,375,225,"اکسایش Mg  ←  کاهش Cu²⁺");
+  svgText(svg,375,75,"Ø§Ù†ØªÙ‚Ø§Ù„ Û² Ø§Ù„Ú©ØªØ±ÙˆÙ†");
+  nodeCircle(175,205,36,green,"MgÂ²âº","+Û²");
+  nodeCircle(585,205,36,pink,"Cu","Û°");
+  svgText(svg,375,225,"Ø§Ú©Ø³Ø§ÛŒØ´ Mg  â†  Ú©Ø§Ù‡Ø´ CuÂ²âº");
   break;
 }
 case "electric-field":{
-  nodeCircle(190,126,29,pink,"+Q","بار مثبت");
-  nodeCircle(570,126,29,blue,"−Q","بار منفی");
+  nodeCircle(190,126,29,pink,"+Q","Ø¨Ø§Ø± Ù…Ø«Ø¨Øª");
+  nodeCircle(570,126,29,blue,"âˆ’Q","Ø¨Ø§Ø± Ù…Ù†ÙÛŒ");
   [0,1,2,3,4].forEach(i=>{
     const yy=55+i*35;
     svgEl("path",{d:"M220 126 C300 "+(yy-35)+", 450 "+(yy-35)+", 540 126",fill:"none",stroke:green,"stroke-width":2.5},svg);
     arrow(500,yy+2,530,121,green);
   });
-  svgText(svg,380,28,"جهت میدان از مثبت به منفی");
+  svgText(svg,380,28,"Ø¬Ù‡Øª Ù…ÛŒØ¯Ø§Ù† Ø§Ø² Ù…Ø«Ø¨Øª Ø¨Ù‡ Ù…Ù†ÙÛŒ");
   break;
 }
 case "conductor-surface":{
   svgEl("path",{d:"M180 125 C190 55 255 40 380 78 C505 40 570 55 580 125 C570 195 505 210 380 172 C255 210 190 195 180 125 Z",fill:"rgba(91,159,210,.08)",stroke:blue,"stroke-width":4},svg);
   [[205,105],[215,145],[250,67],[280,57],[480,57],[515,67],[545,105],[555,145],[515,185],[250,185]].forEach(p=>nodeCircle(p[0],p[1],5,pink,"",""));
-  svgText(svg,380,125,"رسانا");svgText(svg,380,25,"بار اضافی روی سطح قرار می‌گیرد");
-  arrow(580,125,665,125,green);svgText(svg,670,105,"میدان");
+  svgText(svg,380,125,"Ø±Ø³Ø§Ù†Ø§");svgText(svg,380,25,"Ø¨Ø§Ø± Ø§Ø¶Ø§ÙÛŒ Ø±ÙˆÛŒ Ø³Ø·Ø­ Ù‚Ø±Ø§Ø± Ù…ÛŒâ€ŒÚ¯ÛŒØ±Ø¯");
+  arrow(580,125,665,125,green);svgText(svg,670,105,"Ù…ÛŒØ¯Ø§Ù†");
   break;
 }
 case "capacitor":{
   svgEl("line",{x1:300,y1:45,x2:300,y2:205,stroke:pink,"stroke-width":10},svg);
   svgEl("line",{x1:460,y1:45,x2:460,y2:205,stroke:blue,"stroke-width":10},svg);
   [70,105,140,175].forEach(y=>arrow(315,y,445,y,green));
-  svgText(svg,300,25,"+Q");svgText(svg,460,25,"−Q");
-  svgText(svg,380,230,"میدان تقریباً یکنواخت میان صفحات");
+  svgText(svg,300,25,"+Q");svgText(svg,460,25,"âˆ’Q");
+  svgText(svg,380,230,"Ù…ÛŒØ¯Ø§Ù† ØªÙ‚Ø±ÛŒØ¨Ø§Ù‹ ÛŒÚ©Ù†ÙˆØ§Ø®Øª Ù…ÛŒØ§Ù† ØµÙØ­Ø§Øª");
   break;
 }
 case "function-mapping":{
-  svgText(svg,165,32,"دامنه");svgText(svg,590,32,"برد");
-  [65,125,185].forEach((y,i)=>nodeCircle(165,y,19,blue,["۱","۲","۳"][i],""));
-  [75,145,205].forEach((y,i)=>nodeCircle(590,y,19,pink,["۲","۴","۶"][i],""));
+  svgText(svg,165,32,"Ø¯Ø§Ù…Ù†Ù‡");svgText(svg,590,32,"Ø¨Ø±Ø¯");
+  [65,125,185].forEach((y,i)=>nodeCircle(165,y,19,blue,["Û±","Û²","Û³"][i],""));
+  [75,145,205].forEach((y,i)=>nodeCircle(590,y,19,pink,["Û²","Û´","Û¶"][i],""));
   arrow(190,65,565,75,green);arrow(190,125,565,145,green);arrow(190,185,565,205,green);
-  svgText(svg,380,235,"هر ورودی دقیقاً یک خروجی دارد");
+  svgText(svg,380,235,"Ù‡Ø± ÙˆØ±ÙˆØ¯ÛŒ Ø¯Ù‚ÛŒÙ‚Ø§Ù‹ ÛŒÚ© Ø®Ø±ÙˆØ¬ÛŒ Ø¯Ø§Ø±Ø¯");
   break;
 }
 case "function-inverse":{
@@ -692,39 +692,39 @@ case "function-inverse":{
   svgEl("line",{x1:180,y1:215,x2:580,y2:35,stroke:green,"stroke-width":3,"stroke-dasharray":"7 6"},svg);
   svgEl("line",{x1:180,y1:195,x2:550,y2:55,stroke:purple,"stroke-width":5},svg);
   svgEl("line",{x1:210,y1:205,x2:510,y2:55,stroke:blue,"stroke-width":4},svg);
-  svgText(svg,560,35,"y=x");svgText(svg,575,78,"f");svgText(svg,505,145,"وارون");
+  svgText(svg,560,35,"y=x");svgText(svg,575,78,"f");svgText(svg,505,145,"ÙˆØ§Ø±ÙˆÙ†");
   break;
 }
 case "soap-micelle":{
-  nodeCircle(380,125,43,"#b58a54","چربی","ناقطبی");
+  nodeCircle(380,125,43,"#b58a54","Ú†Ø±Ø¨ÛŒ","Ù†Ø§Ù‚Ø·Ø¨ÛŒ");
   for(let i=0;i<12;i++){
     const a=i*Math.PI/6, cx=380+112*Math.cos(a), cy=125+88*Math.sin(a);
     const tx=380+55*Math.cos(a), ty=125+43*Math.sin(a);
     svgEl("line",{x1:tx,y1:ty,x2:cx-10*Math.cos(a),y2:cy-8*Math.sin(a),stroke:"#b58a54","stroke-width":5,"stroke-linecap":"round"},svg);
-    nodeCircle(cx,cy,12,blue,"−","سر");
+    nodeCircle(cx,cy,12,blue,"âˆ’","Ø³Ø±");
   }
-  svgText(svg,380,22,"سرهای آب‌دوست رو به آب");
-  svgText(svg,380,235,"دم‌های آب‌گریز رو به بخش چرب");
+  svgText(svg,380,22,"Ø³Ø±Ù‡Ø§ÛŒ Ø¢Ø¨â€ŒØ¯ÙˆØ³Øª Ø±Ùˆ Ø¨Ù‡ Ø¢Ø¨");
+  svgText(svg,380,235,"Ø¯Ù…â€ŒÙ‡Ø§ÛŒ Ø¢Ø¨â€ŒÚ¯Ø±ÛŒØ² Ø±Ùˆ Ø¨Ù‡ Ø¨Ø®Ø´ Ú†Ø±Ø¨");
   break;
 }
 case "micelle-cross-section":{
-  nodeCircle(380,125,42,"#c18a4d","روغن","چربی");
+  nodeCircle(380,125,42,"#c18a4d","Ø±ÙˆØºÙ†","Ú†Ø±Ø¨ÛŒ");
   for(let i=0;i<16;i++){
     const a=i*Math.PI/8, cx=380+118*Math.cos(a), cy=125+87*Math.sin(a);
     const tx=380+57*Math.cos(a), ty=125+42*Math.sin(a);
     svgEl("line",{x1:tx,y1:ty,x2:cx-12*Math.cos(a),y2:cy-9*Math.sin(a),stroke:"#b58a54","stroke-width":5,"stroke-linecap":"round"},svg);
-    nodeCircle(cx,cy,10,blue,"●","");
+    nodeCircle(cx,cy,10,blue,"â—","");
   }
-  svgText(svg,380,25,"محیط آبی");
-  svgText(svg,380,230,"ناحیهٔ درونی آب‌گریز");
+  svgText(svg,380,25,"Ù…Ø­ÛŒØ· Ø¢Ø¨ÛŒ");
+  svgText(svg,380,230,"Ù†Ø§Ø­ÛŒÙ‡Ù” Ø¯Ø±ÙˆÙ†ÛŒ Ø¢Ø¨â€ŒÚ¯Ø±ÛŒØ²");
   break;
 }
 case "hard-water":{
-  nodeCircle(145,105,34,blue,"Ca²⁺","آب سخت");
-  nodeCircle(615,105,34,blue,"Mg²⁺","آب سخت");
+  nodeCircle(145,105,34,blue,"CaÂ²âº","Ø¢Ø¨ Ø³Ø®Øª");
+  nodeCircle(615,105,34,blue,"MgÂ²âº","Ø¢Ø¨ Ø³Ø®Øª");
   arrow(190,105,295,105,green);arrow(570,105,465,105,green);
-  rect(295,72,170,75,pink,"یون صابون","رسوب کم‌محلول");
-  svgText(svg,380,205,"کاهش شویندهٔ آزاد در محلول");
+  rect(295,72,170,75,pink,"ÛŒÙˆÙ† ØµØ§Ø¨ÙˆÙ†","Ø±Ø³ÙˆØ¨ Ú©Ù…â€ŒÙ…Ø­Ù„ÙˆÙ„");
+  svgText(svg,380,205,"Ú©Ø§Ù‡Ø´ Ø´ÙˆÛŒÙ†Ø¯Ù‡Ù” Ø¢Ø²Ø§Ø¯ Ø¯Ø± Ù…Ø­Ù„ÙˆÙ„");
   break;
 }
 case "colloid-comparison":{
@@ -734,15 +734,15 @@ case "colloid-comparison":{
     const x=70+(i*37)%620,y=85+(i*29)%90;
     nodeCircle(x,y,i%3===0?5:2,[pink,green,blue][i%3],"","");
   }
-  svgText(svg,130,215,"محلول");svgText(svg,380,215,"کلوئید");svgText(svg,630,215,"سوسپانسیون");
+  svgText(svg,130,215,"Ù…Ø­Ù„ÙˆÙ„");svgText(svg,380,215,"Ú©Ù„ÙˆØ¦ÛŒØ¯");svgText(svg,630,215,"Ø³ÙˆØ³Ù¾Ø§Ù†Ø³ÛŒÙˆÙ†");
   break;
 }
 case "motion-line":{
   svgEl("line",{x1:85,y1:130,x2:675,y2:130,stroke:ink,"stroke-width":3},svg);
   for(let i=0;i<=6;i++){const x=100+i*90;svgEl("line",{x1:x,y1:119,x2:x,y2:141,stroke:ink,"stroke-width":2},svg);svgText(svg,x,160,String(i-2));}
-  nodeCircle(190,130,10,pink,"A","x₀");
-  nodeCircle(550,130,10,green,"B","x₁");
-  arrow(220,95,520,95,blue);svgText(svg,380,48,"جهت مثبت محور");
+  nodeCircle(190,130,10,pink,"A","xâ‚€");
+  nodeCircle(550,130,10,green,"B","xâ‚");
+  arrow(220,95,520,95,blue);svgText(svg,380,48,"Ø¬Ù‡Øª Ù…Ø«Ø¨Øª Ù…Ø­ÙˆØ±");
   break;
 }
 case "motion-graphs":{
@@ -750,20 +750,20 @@ case "motion-graphs":{
   svgEl("line",{x1:70,y1:105,x2:350,y2:105,stroke:ink,"stroke-width":2},svg);
   svgEl("line",{x1:100,y1:210,x2:100,y2:28,stroke:ink,"stroke-width":2},svg);
   svgEl("path",{d:"M105 195 Q190 150 330 45",fill:"none",stroke:purple,"stroke-width":4},svg);
-  svgText(svg,210,22,"مکان ـ زمان");
+  svgText(svg,210,22,"Ù…Ú©Ø§Ù† Ù€ Ø²Ù…Ø§Ù†");
   svgEl("line",{x1:420,y1:105,x2:700,y2:105,stroke:ink,"stroke-width":2},svg);
   svgEl("line",{x1:450,y1:210,x2:450,y2:28,stroke:ink,"stroke-width":2},svg);
   svgEl("line",{x1:455,y1:185,x2:680,y2:45,stroke:green,"stroke-width":4},svg);
-  svgText(svg,565,22,"سرعت ـ زمان");
-  svgText(svg,210,230,"شیب: سرعت");svgText(svg,565,230,"شیب: شتاب");
+  svgText(svg,565,22,"Ø³Ø±Ø¹Øª Ù€ Ø²Ù…Ø§Ù†");
+  svgText(svg,210,230,"Ø´ÛŒØ¨: Ø³Ø±Ø¹Øª");svgText(svg,565,230,"Ø´ÛŒØ¨: Ø´ØªØ§Ø¨");
   break;
 }
 case "position-time":{
   svgEl("line",{x1:90,y1:195,x2:670,y2:195,stroke:ink,"stroke-width":2},svg);
   svgEl("line",{x1:120,y1:220,x2:120,y2:30,stroke:ink,"stroke-width":2},svg);
   svgEl("line",{x1:130,y1:180,x2:610,y2:65,stroke:purple,"stroke-width":5},svg);
-  svgText(svg,670,215,"زمان");svgText(svg,120,20,"مکان");
-  svgText(svg,390,235,"شیب خط = سرعت");
+  svgText(svg,670,215,"Ø²Ù…Ø§Ù†");svgText(svg,120,20,"Ù…Ú©Ø§Ù†");
+  svgText(svg,390,235,"Ø´ÛŒØ¨ Ø®Ø· = Ø³Ø±Ø¹Øª");
   break;
 }
 case "velocity-time":{
@@ -771,13 +771,13 @@ case "velocity-time":{
   svgEl("line",{x1:120,y1:220,x2:120,y2:28,stroke:ink,"stroke-width":2},svg);
   svgEl("line",{x1:130,y1:195,x2:610,y2:55,stroke:green,"stroke-width":5},svg);
   svgEl("path",{d:"M130 195 L610 55 L610 170 L130 170 Z",fill:"rgba(90,171,138,.16)",stroke:"none"},svg);
-  svgText(svg,670,190,"زمان");svgText(svg,120,20,"سرعت");
-  svgText(svg,390,235,"شیب = شتاب  ·  مساحت = جابه‌جایی");
+  svgText(svg,670,190,"Ø²Ù…Ø§Ù†");svgText(svg,120,20,"Ø³Ø±Ø¹Øª");
+  svgText(svg,390,235,"Ø´ÛŒØ¨ = Ø´ØªØ§Ø¨  Â·  Ù…Ø³Ø§Ø­Øª = Ø¬Ø§Ø¨Ù‡â€ŒØ¬Ø§ÛŒÛŒ");
   break;
 }
 
-case "custom-flow":flow(diagram.steps||["موضوع","توضیح","مثال","خودآزمایی"]);break;
-default:flow(["موضوع","توضیح مفهومی","مثال","خودآزمایی"]);
+case "custom-flow":flow(diagram.steps||["Ù…ÙˆØ¶ÙˆØ¹","ØªÙˆØ¶ÛŒØ­","Ù…Ø«Ø§Ù„","Ø®ÙˆØ¯Ø¢Ø²Ù…Ø§ÛŒÛŒ"]);break;
+default:flow(["Ù…ÙˆØ¶ÙˆØ¹","ØªÙˆØ¶ÛŒØ­ Ù…ÙÙ‡ÙˆÙ…ÛŒ","Ù…Ø«Ø§Ù„","Ø®ÙˆØ¯Ø¢Ø²Ù…Ø§ÛŒÛŒ"]);
 }
 fig.appendChild(svg);
 return fig;
@@ -788,14 +788,14 @@ const params=new URLSearchParams(location.search);
 params.set("unit",String(index+1));
 location.href=location.pathname+"?"+params.toString();
 }
-function toPersianNumber(value){return String(value).replace(/[0-9]/g,d=>"۰۱۲۳۴۵۶۷۸۹"[Number(d)]);}
+function toPersianNumber(value){return String(value).replace(/[0-9]/g,d=>"Û°Û±Û²Û³Û´ÛµÛ¶Û·Û¸Û¹"[Number(d)]);}
 function stripUnitPrefix(title){
-return String(title||"").replace(/^\s*(?:فصل|درس)\s*(?:اول|دوم|سوم|چهارم|پنجم|ششم|هفتم|هشتم|نهم|دهم|یازدهم|دوازدهم|سیزدهم|چهاردهم|پانزدهم|شانزدهم|هفدهم|هجدهم|نوزدهم|بیستم|[0-9۰-۹]+)\s*[:：\-–]\s*/,"");
+return String(title||"").replace(/^\s*(?:ÙØµÙ„|Ø¯Ø±Ø³)\s*(?:Ø§ÙˆÙ„|Ø¯ÙˆÙ…|Ø³ÙˆÙ…|Ú†Ù‡Ø§Ø±Ù…|Ù¾Ù†Ø¬Ù…|Ø´Ø´Ù…|Ù‡ÙØªÙ…|Ù‡Ø´ØªÙ…|Ù†Ù‡Ù…|Ø¯Ù‡Ù…|ÛŒØ§Ø²Ø¯Ù‡Ù…|Ø¯ÙˆØ§Ø²Ø¯Ù‡Ù…|Ø³ÛŒØ²Ø¯Ù‡Ù…|Ú†Ù‡Ø§Ø±Ø¯Ù‡Ù…|Ù¾Ø§Ù†Ø²Ø¯Ù‡Ù…|Ø´Ø§Ù†Ø²Ø¯Ù‡Ù…|Ù‡ÙØ¯Ù‡Ù…|Ù‡Ø¬Ø¯Ù‡Ù…|Ù†ÙˆØ²Ø¯Ù‡Ù…|Ø¨ÛŒØ³ØªÙ…|[0-9Û°-Û¹]+)\s*[:ï¼š\-â€“]\s*/,"");
 }
 function getUnitHeading(chapter,index){
-if(chapter?.isSupplementary)return "مطالعه و مرور";
-const isLesson=course?.unitLabel==="درس" || /^\s*درس\s/.test(chapter?.title||"");
-return (isLesson?"درس ":"فصل ")+toPersianNumber(index+1);
+if(chapter?.isSupplementary)return "Ù…Ø·Ø§Ù„Ø¹Ù‡ Ùˆ Ù…Ø±ÙˆØ±";
+const isLesson=course?.unitLabel==="Ø¯Ø±Ø³" || /^\s*Ø¯Ø±Ø³\s/.test(chapter?.title||"");
+return (isLesson?"Ø¯Ø±Ø³ ":"ÙØµÙ„ ")+toPersianNumber(index+1);
 }
 function renderBookCatalog(){
 buildStudyChrome(-1);
@@ -806,9 +806,9 @@ detail.classList.add("hidden");
 course.chapters.forEach((chapter,index)=>{
 const button=document.createElement("button");button.type="button";button.className="chapter-btn";
 const sectionCount=chapter.sections?chapter.sections.length:0;
-const pageHint=chapter.page?"صفحهٔ کتاب: "+chapter.page+" · ":"";
-const statusText=pageHint+(sectionCount?sectionCount+" زیرعنوان توضیح‌دار · مثال و خودآزمایی":(course.outlineOnly?"فهرست رسمی فصل ثبت شده؛ درس‌نامه در حال تکمیل":"محتوای تفصیلی این فصل در حال آماده‌سازی"));
-button.innerHTML="<span>"+getUnitHeading(chapter,index)+(chapter.isSupplementary?"":" · ")+stripUnitPrefix(chapter.title)+"</span><small>"+statusText+"</small>";
+const pageHint=chapter.page?"ØµÙØ­Ù‡Ù” Ú©ØªØ§Ø¨: "+chapter.page+" Â· ":"";
+const statusText=pageHint+(sectionCount?sectionCount+" Ø²ÛŒØ±Ø¹Ù†ÙˆØ§Ù† ØªÙˆØ¶ÛŒØ­â€ŒØ¯Ø§Ø± Â· Ù…Ø«Ø§Ù„ Ùˆ Ø®ÙˆØ¯Ø¢Ø²Ù…Ø§ÛŒÛŒ":(course.outlineOnly?"ÙÙ‡Ø±Ø³Øª Ø±Ø³Ù…ÛŒ ÙØµÙ„ Ø«Ø¨Øª Ø´Ø¯Ù‡Ø› Ø¯Ø±Ø³â€ŒÙ†Ø§Ù…Ù‡ Ø¯Ø± Ø­Ø§Ù„ ØªÚ©Ù…ÛŒÙ„":"Ù…Ø­ØªÙˆØ§ÛŒ ØªÙØµÛŒÙ„ÛŒ Ø§ÛŒÙ† ÙØµÙ„ Ø¯Ø± Ø­Ø§Ù„ Ø¢Ù…Ø§Ø¯Ù‡â€ŒØ³Ø§Ø²ÛŒ"));
+button.innerHTML="<span>"+getUnitHeading(chapter,index)+(chapter.isSupplementary?"":" Â· ")+stripUnitPrefix(chapter.title)+"</span><small>"+statusText+"</small>";
 button.addEventListener("click",()=>openUnitPage(index));
 chapterList.appendChild(button);
 });
@@ -819,7 +819,7 @@ buildStudyChrome(-1);
 document.querySelector(".section-heading").classList.add("hidden");
 chapterList.classList.add("hidden");
 detail.classList.remove("hidden");
-detail.innerHTML='<div class="empty-state">این فصل یا درس پیدا نشد. از فهرست کتاب یکی را انتخاب کن.</div>';
+detail.innerHTML='<div class="empty-state">Ø§ÛŒÙ† ÙØµÙ„ ÛŒØ§ Ø¯Ø±Ø³ Ù¾ÛŒØ¯Ø§ Ù†Ø´Ø¯. Ø§Ø² ÙÙ‡Ø±Ø³Øª Ú©ØªØ§Ø¨ ÛŒÚ©ÛŒ Ø±Ø§ Ø§Ù†ØªØ®Ø§Ø¨ Ú©Ù†.</div>';
 return;
 }
 document.querySelector(".section-heading").classList.add("hidden");
@@ -827,13 +827,13 @@ chapterList.classList.add("hidden");
 document.getElementById("sourceNote").classList.add("hidden");
 const params=new URLSearchParams(location.search);
 params.delete("unit");
-const back=document.createElement("a");back.className="back-link";back.href=location.pathname+"?"+params.toString();back.textContent="← بازگشت به فهرست کتاب";
-document.querySelector(".course-breadcrumb").append(document.createTextNode("  ←  "),back);
+const back=document.createElement("a");back.className="back-link";back.href=location.pathname+"?"+params.toString();back.textContent="â† Ø¨Ø§Ø²Ú¯Ø´Øª Ø¨Ù‡ ÙÙ‡Ø±Ø³Øª Ú©ØªØ§Ø¨";
+document.querySelector(".course-breadcrumb").append(document.createTextNode("  â†  "),back);
 const chapter=course.chapters[index];
 const unitLabel=getUnitHeading(chapter,index);
 const cleanTitle=stripUnitPrefix(chapter.title);
-document.getElementById("bookIntro").textContent=unitLabel+(chapter.isSupplementary?"":" · "+cleanTitle)+(chapter.page?" · صفحهٔ "+chapter.page:"")+(course.outlineOnly?" · سرفصل رسمی؛ درس‌نامه در حال تکمیل":" · توضیحات چندبخشی، مثال و خودآزمایی");
-document.title="دانافراز | "+course.name+" | "+unitLabel;
+document.getElementById("bookIntro").textContent=unitLabel+(chapter.isSupplementary?"":" Â· "+cleanTitle)+(chapter.page?" Â· ØµÙØ­Ù‡Ù” "+chapter.page:"")+(course.outlineOnly?" Â· Ø³Ø±ÙØµÙ„ Ø±Ø³Ù…ÛŒØ› Ø¯Ø±Ø³â€ŒÙ†Ø§Ù…Ù‡ Ø¯Ø± Ø­Ø§Ù„ ØªÚ©Ù…ÛŒÙ„":" Â· ØªÙˆØ¶ÛŒØ­Ø§Øª Ú†Ù†Ø¯Ø¨Ø®Ø´ÛŒØŒ Ù…Ø«Ø§Ù„ Ùˆ Ø®ÙˆØ¯Ø¢Ø²Ù…Ø§ÛŒÛŒ");
+document.title="Ø¯Ø§Ù†Ø§ÙØ±Ø§Ø² | "+course.name+" | "+unitLabel;
 buildStudyChrome(index);
 renderDetail(chapter,index);
 }
@@ -858,30 +858,30 @@ const fig=document.createElement("figure");fig.className="chapter-image";
 const columns=Number.isInteger(image.columns)&&image.columns>0?image.columns:3;
 const rows=Number.isInteger(image.rows)&&image.rows>0?image.rows:2;
 if(Number.isInteger(image.panel)&&image.panel>=0&&image.panel<columns*rows){
-const panel=document.createElement("div");panel.className="chapter-image-panel";panel.setAttribute("role","img");panel.setAttribute("aria-label",image.alt||"تصویر آموزشی");
+const panel=document.createElement("div");panel.className="chapter-image-panel";panel.setAttribute("role","img");panel.setAttribute("aria-label",image.alt||"ØªØµÙˆÛŒØ± Ø¢Ù…ÙˆØ²Ø´ÛŒ");
 const col=image.panel%columns,row=Math.floor(image.panel/columns);
 panel.style.backgroundImage='url("'+image.src.replace(/["']/g,"")+'")';
 panel.style.backgroundSize=(columns*100)+"% "+(rows*100)+"%";
 panel.style.backgroundPosition=(columns===1?0:col*100/(columns-1))+"% "+(rows===1?0:row*100/(rows-1))+"%";
 fig.appendChild(panel);
 }else{
-const img=document.createElement("img");img.src=image.src;img.alt=image.alt||"تصویر آموزشی";img.loading="lazy";img.decoding="async";fig.appendChild(img);
+const img=document.createElement("img");img.src=image.src;img.alt=image.alt||"ØªØµÙˆÛŒØ± Ø¢Ù…ÙˆØ²Ø´ÛŒ";img.loading="lazy";img.decoding="async";fig.appendChild(img);
 }
 const cap=document.createElement("figcaption");
-const desc=document.createElement("div");desc.className="image-caption";desc.textContent=image.caption||image.alt||"تصویر آموزشی";cap.appendChild(desc);
-const credit=document.createElement("small");credit.className="image-credit";credit.textContent="پدیدآورنده: "+(image.credit||"دانافراز");cap.appendChild(credit);
-if(image.sourceTitle){const sourceTitle=document.createElement("small");sourceTitle.className="image-credit";sourceTitle.textContent="عنوان اصلی در منبع: "+image.sourceTitle;cap.appendChild(sourceTitle);}
+const desc=document.createElement("div");desc.className="image-caption";desc.textContent=image.caption||image.alt||"ØªØµÙˆÛŒØ± Ø¢Ù…ÙˆØ²Ø´ÛŒ";cap.appendChild(desc);
+const credit=document.createElement("small");credit.className="image-credit";credit.textContent="Ù¾Ø¯ÛŒØ¯Ø¢ÙˆØ±Ù†Ø¯Ù‡: "+(image.credit||"Ø¯Ø§Ù†Ø§ÙØ±Ø§Ø²");cap.appendChild(credit);
+if(image.sourceTitle){const sourceTitle=document.createElement("small");sourceTitle.className="image-credit";sourceTitle.textContent="Ø¹Ù†ÙˆØ§Ù† Ø§ØµÙ„ÛŒ Ø¯Ø± Ù…Ù†Ø¨Ø¹: "+image.sourceTitle;cap.appendChild(sourceTitle);}
 const license=document.createElement("small");license.className="image-credit";
-license.appendChild(document.createTextNode("مجوز: "));
-if(image.licenseUrl){const licenseLink=document.createElement("a");licenseLink.href=image.licenseUrl;licenseLink.target="_blank";licenseLink.rel="noopener noreferrer";licenseLink.textContent=image.license||"مشاهدهٔ مجوز";license.appendChild(licenseLink);}
-else{license.appendChild(document.createTextNode(image.license||"اطلاعات مجوز موجود نیست"));}
+license.appendChild(document.createTextNode("Ù…Ø¬ÙˆØ²: "));
+if(image.licenseUrl){const licenseLink=document.createElement("a");licenseLink.href=image.licenseUrl;licenseLink.target="_blank";licenseLink.rel="noopener noreferrer";licenseLink.textContent=image.license||"Ù…Ø´Ø§Ù‡Ø¯Ù‡Ù” Ù…Ø¬ÙˆØ²";license.appendChild(licenseLink);}
+else{license.appendChild(document.createTextNode(image.license||"Ø§Ø·Ù„Ø§Ø¹Ø§Øª Ù…Ø¬ÙˆØ² Ù…ÙˆØ¬ÙˆØ¯ Ù†ÛŒØ³Øª"));}
 cap.appendChild(license);
-if(image.source){const link=document.createElement("a");link.href=image.source;link.target="_blank";link.rel="noopener noreferrer";link.textContent="مشاهدهٔ صفحهٔ اصلی تصویر";cap.appendChild(link);}
+if(image.source){const link=document.createElement("a");link.href=image.source;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Ù…Ø´Ø§Ù‡Ø¯Ù‡Ù” ØµÙØ­Ù‡Ù” Ø§ØµÙ„ÛŒ ØªØµÙˆÛŒØ±";cap.appendChild(link);}
 if(showLabels&&Array.isArray(image.labelsFa)&&image.labelsFa.length){
  const legend=document.createElement("div");legend.className="image-label-translations";
- const legendTitle=document.createElement("strong");legendTitle.textContent="واژه‌ها و عنوان تصویر: انگلیسی و معادل فارسی";legend.appendChild(legendTitle);
+ const legendTitle=document.createElement("strong");legendTitle.textContent="ÙˆØ§Ú˜Ù‡â€ŒÙ‡Ø§ Ùˆ Ø¹Ù†ÙˆØ§Ù† ØªØµÙˆÛŒØ±: Ø§Ù†Ú¯Ù„ÛŒØ³ÛŒ Ùˆ Ù…Ø¹Ø§Ø¯Ù„ ÙØ§Ø±Ø³ÛŒ";legend.appendChild(legendTitle);
  const list=document.createElement("ul");
- image.labelsFa.forEach(item=>{const li=document.createElement("li");li.textContent=(item.en||"")+(item.en?" ← ":"")+item.fa;list.appendChild(li);});
+ image.labelsFa.forEach(item=>{const li=document.createElement("li");li.textContent=(item.en||"")+(item.en?" â† ":"")+item.fa;list.appendChild(li);});
  legend.appendChild(list);cap.appendChild(legend);
 }
 fig.appendChild(cap);return fig;
@@ -910,7 +910,7 @@ if(Array.isArray(section.paragraphs)&&section.paragraphs.length){
  return;
 }
 if(!visuals.length){const p=document.createElement("p");p.className="section-body";p.textContent=bodyText;container.appendChild(p);return;}
-const pieces=bodyText.split(/(?<=[.!؟?])\\s+/).filter(Boolean);
+const pieces=bodyText.split(/(?<=[.!ØŸ?])\\s+/).filter(Boolean);
 if(!pieces.length){visuals.forEach((visual,index)=>{const figure=makeChapterImage(visual,index===0);if(figure){figure.classList.add("lesson-inline-visual");container.appendChild(figure);}});return;}
 const placements=new Map();
 visuals.forEach((visual,index)=>{
@@ -946,24 +946,24 @@ if(!Array.isArray(extra.pages)||extra.pages.length!==10)return null;
 const wrap=document.createElement("section");wrap.className="deep-pages";
 const toolbar=document.createElement("div");toolbar.className="deep-pages-toolbar";
 const titleBox=document.createElement("div");
-const title=document.createElement("strong");title.textContent=extra.documentTitle||"درس‌نامهٔ تفصیلی ۱۰ صفحه‌ای";
-const sub=document.createElement("small");sub.textContent="هر صفحه یک بخش مستقل دارد؛ برای چاپ، فقط همین ده صفحه آماده می‌شود.";
+const title=document.createElement("strong");title.textContent=extra.documentTitle||"Ø¯Ø±Ø³â€ŒÙ†Ø§Ù…Ù‡Ù” ØªÙØµÛŒÙ„ÛŒ Û±Û° ØµÙØ­Ù‡â€ŒØ§ÛŒ";
+const sub=document.createElement("small");sub.textContent="Ù‡Ø± ØµÙØ­Ù‡ ÛŒÚ© Ø¨Ø®Ø´ Ù…Ø³ØªÙ‚Ù„ Ø¯Ø§Ø±Ø¯Ø› Ø¨Ø±Ø§ÛŒ Ú†Ø§Ù¾ØŒ ÙÙ‚Ø· Ù‡Ù…ÛŒÙ† Ø¯Ù‡ ØµÙØ­Ù‡ Ø¢Ù…Ø§Ø¯Ù‡ Ù…ÛŒâ€ŒØ´ÙˆØ¯.";
 titleBox.append(title,sub);
-const print=document.createElement("button");print.type="button";print.className="deep-print-button";print.textContent="چاپ / ذخیره به PDF";
+const print=document.createElement("button");print.type="button";print.className="deep-print-button";print.textContent="Ú†Ø§Ù¾ / Ø°Ø®ÛŒØ±Ù‡ Ø¨Ù‡ PDF";
 print.addEventListener("click",()=>{
  const reset=()=>document.body.classList.remove("print-deep-pages");
  document.body.classList.add("print-deep-pages");
  window.addEventListener("afterprint",reset,{once:true});
  window.print();
 });
-const source=document.createElement("a");source.className="deep-source-link";source.href=extra.sourceUrl||"#";source.target="_blank";source.rel="noopener noreferrer";source.textContent=extra.sourceUrl?"منبع رسمیِ تطبیق سرفصل‌ها":"مطالب تألیفی دانافراز";toolbar.append(titleBox,source,print);wrap.appendChild(toolbar);
+const source=document.createElement("a");source.className="deep-source-link";source.href=extra.sourceUrl||"#";source.target="_blank";source.rel="noopener noreferrer";source.textContent=extra.sourceUrl?"Ù…Ù†Ø¨Ø¹ Ø±Ø³Ù…ÛŒÙ ØªØ·Ø¨ÛŒÙ‚ Ø³Ø±ÙØµÙ„â€ŒÙ‡Ø§":"Ù…Ø·Ø§Ù„Ø¨ ØªØ£Ù„ÛŒÙÛŒ Ø¯Ø§Ù†Ø§ÙØ±Ø§Ø²";toolbar.append(titleBox,source,print);wrap.appendChild(toolbar);
 extra.pages.forEach((page,index)=>{
  const article=document.createElement("article");article.className="deep-print-page";
  const top=document.createElement("div");top.className="deep-page-top";
  const number=document.createElement("span");number.className="deep-page-number";number.textContent=String(index+1);
- const label=document.createElement("span");label.className="deep-page-label";label.textContent="دانافراز · "+(extra.documentLabel||(key.includes("gifted")?"دفتر استعداد درخشان":"درس‌نامهٔ تکمیلی"));
+ const label=document.createElement("span");label.className="deep-page-label";label.textContent="Ø¯Ø§Ù†Ø§ÙØ±Ø§Ø² Â· "+(extra.documentLabel||(key.includes("gifted")?"Ø¯ÙØªØ± Ø§Ø³ØªØ¹Ø¯Ø§Ø¯ Ø¯Ø±Ø®Ø´Ø§Ù†":"Ø¯Ø±Ø³â€ŒÙ†Ø§Ù…Ù‡Ù” ØªÚ©Ù…ÛŒÙ„ÛŒ"));
  top.append(number,label);article.appendChild(top);
- const h=document.createElement("h4");h.textContent=page.title||("بخش "+(index+1));article.appendChild(h);
+ const h=document.createElement("h4");h.textContent=page.title||("Ø¨Ø®Ø´ "+(index+1));article.appendChild(h);
  (page.paragraphs||[]).forEach(text=>{
   const p=document.createElement("p");p.textContent=text;article.appendChild(p);
  });
@@ -976,244 +976,25 @@ extra.pages.forEach((page,index)=>{
  }
  if(page.example){
   const ex=document.createElement("section");ex.className="deep-page-example";
-  const eh=document.createElement("h5");eh.textContent=page.example.title||"مثال حل‌شده";
+  const eh=document.createElement("h5");eh.textContent=page.example.title||"Ù…Ø«Ø§Ù„ Ø­Ù„â€ŒØ´Ø¯Ù‡";
   const prompt=document.createElement("p");prompt.textContent=page.example.prompt||"";
   ex.append(eh,prompt);
   if(Array.isArray(page.example.steps)&&page.example.steps.length){
    const ol=document.createElement("ol");page.example.steps.forEach(step=>{const li=document.createElement("li");li.textContent=step;ol.appendChild(li);});ex.appendChild(ol);
   }
-  if(page.example.result){const result=document.createElement("div");result.className="deep-page-result";result.textContent="نتیجه: "+page.example.result;ex.appendChild(result);}
+  if(page.example.result){const result=document.createElement("div");result.className="deep-page-result";result.textContent="Ù†ØªÛŒØ¬Ù‡: "+page.example.result;ex.appendChild(result);}
   article.appendChild(ex);
  }
  if(Array.isArray(page.questions)&&page.questions.length){
   const qs=document.createElement("section");qs.className="deep-page-questions";
   page.questions.forEach((q,i)=>{
    const d=document.createElement("details");d.className="deep-page-question";
-   const sum=document.createElement("summary");sum.textContent=(q.level?"["+q.level+"] ":"")+"پرسش "+(i+1)+" ـ "+q.prompt;
+   const sum=document.createElement("summary");sum.textContent=(q.level?"["+q.level+"] ":"")+"Ù¾Ø±Ø³Ø´ "+(i+1)+" Ù€ "+q.prompt;
    const ans=document.createElement("div");ans.className="deep-answer";
-   const a=document.createElement("p");a.textContent="پاسخ: "+(q.answer||"");
-   const why=document.createElement("p");why.textContent="استدلال: "+(q.solution||"");
+   const a=document.createElement("p");a.textContent="Ù¾Ø§Ø³Ø®: "+(q.answer||"");
+   const why=document.createElement("p");why.textContent="Ø§Ø³ØªØ¯Ù„Ø§Ù„: "+(q.solution||"");
    ans.append(a,why);d.append(sum,ans);qs.appendChild(d);
   });
   article.appendChild(qs);
  }
  if(page.note){const note=document.createElement("div");note.className="deep-page-note";note.textContent=page.note;article.appendChild(note);}
- const footer=document.createElement("div");footer.className="deep-page-footer";
- const ft1=document.createElement("span");ft1.textContent=extra.documentLabel||"درس‌نامهٔ تکمیلی و تألیفی";
- const ft2=document.createElement("span");ft2.textContent="صفحهٔ "+(index+1)+" از ۱۰";
- footer.append(ft1,ft2);article.appendChild(footer);
- wrap.appendChild(article);
-});
-return wrap;
-}
-
-function renderDetail(chapter,index){
-detail.innerHTML="";
-const codeEnhancement=officialCode?(window.DanaFarazOfficialCodeEnhancements||{})[officialCode]?.[index]:null;
-const regularEnhancement=(window.DanaFarazEnhancements||{})[key]?.[index]||{};
-const mergedSectionCount=Math.max(
- Array.isArray(regularEnhancement.sections)?regularEnhancement.sections.length:0,
- Array.isArray(codeEnhancement?.sections)?codeEnhancement.sections.length:0
-);
-const mergedSections=mergedSectionCount?Array.from({length:mergedSectionCount},(_,sectionIndex)=>({
- ...(regularEnhancement.sections?.[sectionIndex]||{}),
- ...(codeEnhancement?.sections?.[sectionIndex]||{})
-})):undefined;
-const extra=codeEnhancement?{
- ...regularEnhancement,
- ...codeEnhancement,
- ...(mergedSections?{sections:mergedSections}:{})
-}:regularEnhancement;
-const kind=document.createElement("div");kind.className="unit-kind";
-kind.textContent=getUnitHeading(chapter,index);
-const h=document.createElement("h3");h.textContent=stripUnitPrefix(chapter.title);
-detail.append(kind,h);
-const intro=document.createElement("section");intro.className="chapter-intro";
-const introHead=document.createElement("h4");introHead.textContent="نگاه کلی به "+(course.unitLabel==="درس"?"درس":"فصل");
-const expl=document.createElement("p");expl.textContent=chapter.explanation||"در این بخش، مفاهیم اصلی را گام‌به‌گام بررسی می‌کنیم.";
-intro.append(introHead,expl);detail.append(intro);
-if(extra.sourceEdition){const edition=document.createElement("div");edition.className="note geography-edition-note";edition.textContent="مبنای تطبیق سرفصل‌ها: "+extra.sourceEdition+". متن آموزشی، مثال‌ها و پرسش‌های تکمیلی این بخش تألیف مستقل دانافراز هستند؛ تصاویر نیز منبع و مجوز جداگانه دارند.";detail.append(edition);}
-const objectives=makeLearningPanel("هدف‌های یادگیری",extra.objectives,"objectives");if(objectives)detail.append(objectives);
-const prereq=makeLearningPanel("پیش‌نیازهای این فصل",extra.prerequisites,"");
-if(prereq)detail.append(prereq);
-if(chapter.diagram){const visual=makeDiagram(chapter.diagram);if(visual)detail.append(visual);}
-const isBlockedImageFallback=image=>!!image&&/atlas[^/]*\.svg(?:[?#].*)?$/i.test(String(image.src||""));
-const imageItems=[];if(extra.image&&!isBlockedImageFallback(extra.image))imageItems.push(extra.image);if(Array.isArray(extra.images))imageItems.push(...extra.images.filter(image=>image&&!isBlockedImageFallback(image)));
-const imageAssignments=new Map();
-const sectionList=Array.isArray(chapter.sections)?chapter.sections:[];
-const imageWords=value=>String(value||"").toLowerCase().replace(/[^\u0600-\u06FFa-z0-9]+/gi," ").split(/\s+/).filter(word=>word.length>2);
-const imageStopwords=new Set(["برای","های","است","این","آن","یک","از","در","به","با","که","را","و","یا","روی","تا","می","شود","the","and","for","with","from","into","this","that","its","are"]);
-const sectionTerms=sectionList.map(section=>new Set(imageWords((section.title||"")+" "+(section.body||"").slice(0,700)).filter(word=>!imageStopwords.has(word))));
-imageItems.forEach(image=>{
- let target=Number.isInteger(image.sectionIndex)?image.sectionIndex:-1;
- if(target<0&&image.sectionTitle){
-  target=sectionList.findIndex(section=>String(section.title||"").trim()===String(image.sectionTitle).trim());
- }
- // Never distribute an unassigned chapter image to an arbitrary section.
- // For legacy packs without explicit routing, require at least two meaningful
- // matching words with one unique best destination.
- if(target<0&&sectionList.length){
-  const imageTermList=imageWords([image.alt,image.caption,image.sourceTitle,...(image.labelsFa||[]).flatMap(item=>[item.en,item.fa])].filter(Boolean).join(" "));
-  let bestScore=0,secondScore=0,bestIndex=-1;
-  sectionTerms.forEach((terms,index)=>{
-   const score=imageTermList.reduce((sum,word)=>sum+(terms.has(word)?1:0),0);
-   if(score>bestScore){secondScore=bestScore;bestScore=score;bestIndex=index;}
-   else if(score>secondScore){secondScore=score;}
-  });
-  if(bestScore>=2&&bestScore>secondScore)target=bestIndex;
- }
- if(target>=0&&target<sectionList.length){
-  if(!imageAssignments.has(target))imageAssignments.set(target,[]);
-  imageAssignments.get(target).push(image);
- }
-});
-const keyPoints=makeLearningPanel("نکات کلیدی",extra.keyPoints,"key-points");if(keyPoints)detail.append(keyPoints);
-const deep=makeLearningParagraphs("شرح تکمیلی و پیوند مفاهیم",extra.deepDive,"");if(deep)detail.append(deep);
-const deepPages=renderDeepLessonPages(extra);if(deepPages)detail.append(deepPages);
-if(Array.isArray(chapter.sections)&&chapter.sections.length){
-const toc=document.createElement("nav");toc.className="lesson-toc";toc.setAttribute("aria-label","فهرست زیرعنوان‌های درس");
-chapter.sections.forEach((section,i)=>{
-const b=document.createElement("button");b.type="button";b.textContent=(i+1)+" ـ "+section.title;
-b.addEventListener("click",()=>{const target=document.getElementById("lesson-section-"+i);if(target)target.scrollIntoView({behavior:"smooth",block:"start"});});
-toc.appendChild(b);
-});
-const tocSlot=document.getElementById("studySideTocSlot");
-if(tocSlot){toc.classList.add("study-side-toc");tocSlot.appendChild(toc);}else{detail.append(toc);}
-chapter.sections.forEach((section,i)=>{
-const box=document.createElement("section");box.className="lesson-section";box.id="lesson-section-"+i;
-const head=document.createElement("div");head.className="lesson-section-head";
-const no=document.createElement("span");no.className="lesson-section-no";no.textContent=String(i+1);
-const sh=document.createElement("h4");sh.textContent=section.title;
-head.append(no,sh);
-box.appendChild(head);
-const sectionExtra=extra.sections?.[i];
-const sectionExtraVisuals=[];
-if(sectionExtra?.image&&!isBlockedImageFallback(sectionExtra.image))sectionExtraVisuals.push(sectionExtra.image);
-if(Array.isArray(sectionExtra?.images))sectionExtraVisuals.push(...sectionExtra.images.filter(image=>image&&!isBlockedImageFallback(image)));
-if(Array.isArray(sectionExtra?.visuals))sectionExtraVisuals.push(...sectionExtra.visuals.filter(image=>image&&!isBlockedImageFallback(image)));
-const routedVisuals=[...(Array.isArray(section.visuals)?section.visuals.filter(image=>image&&!isBlockedImageFallback(image)):[]),...(imageAssignments.get(i)||[]),...sectionExtraVisuals.filter(image=>!isBlockedImageFallback(image))];
-const sectionWithVisuals=routedVisuals.length?{...section,visuals:routedVisuals}:section;
-appendSectionBodyWithVisuals(box,sectionWithVisuals);
-if(sectionExtra){
-const expansion=document.createElement("div");expansion.className="lesson-expansion";
-const expHead=document.createElement("strong");expHead.textContent="توضیح چندلایه و تحلیل دقیق‌تر";expansion.appendChild(expHead);
-(sectionExtra.deepNotes||[]).forEach(note=>{const p=document.createElement("p");p.textContent=note;expansion.appendChild(p);});
-box.appendChild(expansion);
-if(sectionExtra.keyTakeaway){const take=document.createElement("div");take.className="lesson-takeaway";take.textContent=sectionExtra.keyTakeaway;box.appendChild(take);}
-if(sectionExtra.transferPrompt){const transfer=document.createElement("div");transfer.className="lesson-transfer";transfer.textContent="تمرین انتقال یادگیری: "+sectionExtra.transferPrompt;box.appendChild(transfer);}
-}
-if(section.example){
-const ex=document.createElement("div");ex.className="lesson-example";
-const exHead=document.createElement("strong");exHead.textContent="مثال آموزشی";
-const exText=document.createElement("p");exText.textContent=section.example;
-ex.append(exHead,exText);box.appendChild(ex);
-}
-if(Array.isArray(section.solutionSteps)&&section.solutionSteps.length){
-const solved=document.createElement("div");solved.className="lesson-solution";
-const solvedHead=document.createElement("strong");solvedHead.textContent=section.solutionTitle||"حل مرحله‌به‌مرحله";solved.appendChild(solvedHead);
-const steps=document.createElement("ol");
-section.solutionSteps.forEach(step=>{const li=document.createElement("li");li.textContent=step;steps.appendChild(li)});
-solved.appendChild(steps);box.appendChild(solved);
-}
-if(section.question){
-const check=document.createElement("details");check.className="lesson-check";
-const summary=document.createElement("summary");summary.textContent="خودت را بسنج: "+section.question;
-const ans=document.createElement("div");ans.className="answer";
-const ansHead=document.createElement("strong");ansHead.textContent="پاسخ و دلیل";
-const ansText=document.createElement("p");ansText.textContent=section.answer||"پاسخ را با توجه به توضیح همین بخش بررسی کن.";
-ans.append(ansHead,ansText);if(section.answerExplanation){const why=document.createElement("p");why.className="answer-reasoning";why.textContent="قاعده و دلیل مرتبط: "+section.answerExplanation;ans.appendChild(why);}check.append(summary,ans);box.appendChild(check);
-}
-detail.appendChild(box);
-});
-}else{
-const noContent=document.createElement("div");noContent.className="empty-state";noContent.textContent=course.outlineOnly?"فهرست این فصل ثبت شده است؛ درس‌نامهٔ مفهومی، مثال‌ها و خودآزمایی در مرحلهٔ تکمیل قرار دارند.":"برای این فصل هنوز زیرعنوان‌های تفصیلی ثبت نشده‌اند.";detail.appendChild(noContent);
-}
-if(Array.isArray(extra.practiceQuestions)&&extra.practiceQuestions.length){
- const practice=document.createElement("section");practice.className="learn-panel practice-questions";
- const practiceHead=document.createElement("h4");practiceHead.textContent="بانک سؤال تکمیلی و چالشی";practice.appendChild(practiceHead);
- const practiceIntro=document.createElement("p");practiceIntro.textContent="ابتدا خودت مسئله را حل کن؛ سپس پاسخ تشریحی و دلیل را باز کن.";practice.appendChild(practiceIntro);
- extra.practiceQuestions.forEach((item,i)=>{
-  const details=document.createElement("details");details.className="practice-question-item";
-  const summary=document.createElement("summary");const questionText=item.question||item.prompt||"پرسش تکمیلی";const difficulty=item.difficulty||item.level||"";summary.textContent=(i+1)+" ـ "+questionText+(difficulty?" ["+difficulty+"]":"");details.appendChild(summary);
-  const answer=document.createElement("div");answer.className="answer";
-  const label=document.createElement("strong");label.textContent="پاسخ تشریحی";answer.appendChild(label);
-  const p=document.createElement("p");p.textContent=item.answer||"";answer.appendChild(p);
-  const reasoning=item.explanation||item.solution;if(reasoning){const why=document.createElement("p");why.className="answer-reasoning";why.textContent="دلیل و مسیر پاسخ: "+reasoning;answer.appendChild(why);}
-  details.appendChild(answer);practice.appendChild(details);
- });
- detail.appendChild(practice);
-}
-const secondary=makeLearningPanel("نکات تکمیلی و فرعی",extra.secondaryPoints,"secondary-points");if(secondary)detail.append(secondary);
-const study=makeLearningPanel("مسیر پیشنهادی مطالعه",extra.studyPath,"");if(study)detail.append(study);
-const errors=makeLearningPanel("خطاهای رایج و راه پیشگیری",extra.commonErrors,"common-errors");if(errors)detail.append(errors);
-if(extra.chapterReview){const review=makeLearningParagraphs("بازبینی و تثبیت یادگیری",[extra.chapterReview],"");if(review)detail.append(review);}
-if(chapter.review){
-const summary=document.createElement("section");summary.className="lesson-summary";
-const label=document.createElement("strong");label.textContent="جمع‌بندی درس‌نامه";
-const p=document.createElement("p");p.textContent=chapter.review;summary.append(label,p);detail.append(summary);
-}
-if(chapter.advanced){
-const tipbox=document.createElement("div");tipbox.className="advanced-note";
-const tiphead=document.createElement("strong");tiphead.textContent=course.examLabel||"نکتهٔ تحلیلی";
-const tip=document.createElement("p");tip.textContent=chapter.advanced;tipbox.append(tiphead,tip);detail.append(tipbox);
-}
-if(chapter.pitfall){
-const pbox=document.createElement("div");pbox.className="advanced-note";
-const ph=document.createElement("strong");ph.textContent="دام رایج";
-const pt=document.createElement("p");pt.textContent=chapter.pitfall;pbox.append(ph,pt);detail.append(pbox);
-}
-if(chapter.sourcePages){
-const source=document.createElement("p");source.style.cssText="margin-top:13px;font-size:10px;color:var(--muted)";
-source.textContent="صفحات کتاب درسی: "+chapter.sourcePages;detail.append(source);
-}
-const nav=document.createElement("div");nav.className="lesson-navigation";
-const unitWord=course.unitLabel==="درس"?"درس":"فصل";
-const prev=document.createElement("button");prev.type="button";prev.textContent="← "+unitWord+" قبلی";
-prev.disabled=index===0;prev.addEventListener("click",()=>openUnitPage(index-1));
-const next=document.createElement("button");next.type="button";next.textContent=unitWord+" بعدی →";
-next.disabled=index===course.chapters.length-1;next.addEventListener("click",()=>openUnitPage(index+1));
-nav.append(prev,next);detail.append(nav);
-detail.classList.remove("hidden");
-if(window.IntersectionObserver&&document.getElementById("studySideTocSlot")){
- const tocButtons=[...document.querySelectorAll(".study-side-toc button")];
- const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){const i=Number(entry.target.id.replace("lesson-section-",""));tocButtons.forEach((button,j)=>button.classList.toggle("active",j===i));}}),{rootMargin:"-18% 0px -68% 0px",threshold:0});
- document.querySelectorAll(".lesson-section[id^=lesson-section-]").forEach(section=>observer.observe(section));
-}
-updateStudyReadProgress();
-}
-
-if(course){
-document.getElementById("bookTitle").textContent=course.name;
-document.getElementById("crumbBook").textContent=course.name;
-document.title="دانافراز | "+course.name;
-document.getElementById("bookIntro").textContent=(course.unitLabel==="درس"?"فهرست درس‌ها و درس‌نامه‌های مستقل ":"فهرست فصل‌ها و درس‌نامه‌های مستقل ")+course.name;
-if(course.edition){const meta=document.createElement("div");meta.className="note";meta.textContent=course.edition+" · "+course.sourcePageNote;document.querySelector(".course-breadcrumb").after(meta);}
-const requestedUnit=Number(qs.get("unit"));
-if(qs.has("unit") && Number.isInteger(requestedUnit) && requestedUnit>=1){
-renderUnitPage(requestedUnit-1);
-}else{
-renderBookCatalog();
-}
-}else if(courseIsExcluded){
-document.title="دانافراز | درس در دسترس نیست";
-document.getElementById("bookTitle").textContent="این درس در نسخهٔ فعلی ارائه نمی‌شود";
-document.getElementById("crumbBook").textContent="درس خارج از برنامه";
-document.getElementById("bookIntro").textContent="در نسخهٔ فعلی سایت، تمرکز بر درس‌های اصلی و تخصصی است.";
-chapterList.innerHTML="";
-const msg=document.createElement("div");msg.className="empty-state";
-msg.textContent="این عنوان فعلاً از فهرست درس‌های سایت حذف شده است. برای ادامه، به فهرست کتاب‌های پایه برگرد.";
-chapterList.appendChild(msg);
-}else{
-document.getElementById("bookIntro").textContent="این صفحه، محیط اختصاصی "+title+" است.";
-const msg=document.createElement("div");msg.className="empty-state";
-msg.textContent="کتاب رسمی این رشته شناسایی شده است؛ فهرست دقیق فصل‌ها و درس‌نامهٔ مستقل آن در حال آماده‌سازی بر پایهٔ نسخهٔ رسمی کتاب است.";
-chapterList.appendChild(msg);
-}
-const buttons=[...document.querySelectorAll("[data-theme-choice]")];const allowed=["light","dark","blue","red","green","cream"];
-function apply(theme){if(!allowed.includes(theme))theme="light";document.documentElement.dataset.theme=theme;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.themeChoice===theme)));try{localStorage.setItem("danafaraz-theme",theme)}catch(e){}}
-buttons.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.themeChoice)));
-try{apply(localStorage.getItem("danafaraz-theme")||"light")}catch(e){apply("light")}
-})();
-</script><script src="../assets/js/app-config.js?v=20261219-df2"></script>
-<script src="../assets/js/auth-activity.js?v=20261224-auth-flow-fix-1" defer></script>
-</body></html>

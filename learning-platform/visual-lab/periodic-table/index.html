@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071827">
+<meta name="description" content="کاوشگر سه‌بعدی جدول تناوبی دانافراز؛ مشاهدهٔ ۱۱۸ عنصر، آرایش الکترونی و مدل تعاملی اتم‌ها.">
+<title>کاوشگر سه‌بعدی جدول تناوبی | دانافراز</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./periodic-table.css?v=20261228-pt-03">
+<link rel="icon" type="image/jpeg" href="../../assets/images/danafaraz-logo.jpg">
+<script type="importmap">
+{
+  "imports": {
+    "three": "../../assets/vendor/three/three.module.js",
+    "three/addons/": "../../assets/vendor/three/addons/"
+  }
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <nav class="nav wrap">
+    <a class="brand" href="../../" aria-label="بازگشت به دانافراز">
+      <span class="brand-orb" aria-hidden="true">Df</span>
+      <span><strong>دانا فراز</strong><small>آزمایشگاه دیداری</small></span>
+    </a>
+    <div class="nav-actions">
+      <a class="nav-link" href="../">بازگشت به آزمایشگاه</a>
+      <a class="nav-link muted-link" href="../../">صفحهٔ اصلی</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="live-dot"></span> کاوش علمی · شیمی</div>
+      <h1>جدول تناوبی، <span>از نزدیک</span></h1>
+      <p>یک عنصر را انتخاب کن، ساختار اتمیِ شماتیک آن را در فضای سه‌بعدی بچرخان و اطلاعات پایه و آرایش الکترونی‌اش را بررسی کن.</p>
+      <div class="hero-meta"><span>۱۱۸ عنصر</span><span>مدل سه‌بعدی تعاملی</span><span>جست‌وجو و دسته‌بندی</span></div>
+    </div>
+    <div class="hero-orbit" aria-hidden="true">
+      <div class="hero-ring ring-a"></div><div class="hero-ring ring-b"></div>
+      <div class="hero-core"></div><i class="hero-electron e-a"></i><i class="hero-electron e-b"></i><i class="hero-electron e-c"></i>
+    </div>
+  </section>
+
+  <section class="workspace" aria-label="نمایش سه‌بعدی و اطلاعات عنصر">
+    <article class="panel atom-panel">
+      <div class="section-head">
+        <div><span class="section-kicker">نمای سه‌بعدی</span><h2>مدل اتمی</h2></div>
+        <span class="stage-pill"><i></i> زنده</span>
+      </div>
+      <div class="atom-stage">
+        <canvas id="atom-canvas" aria-label="مدل سه‌بعدی ساده‌شدهٔ اتم"></canvas>
+        <div class="stage-top">
+          <span class="stage-chip">ATOMIC VIEW <b>3D</b><em id="atom-isotope-badge">¹²C</em></span>
+          <span class="stage-hint">بکش تا بچرخد · اسکرول برای بزرگ‌نمایی</span>
+        </div>
+        <div class="stage-bottom">
+          <button class="stage-btn" id="toggle-electrons" type="button" aria-pressed="true">توقف حرکت الکترون‌ها</button>
+          <button class="stage-btn" id="reset-camera" type="button">مرکزدهی دوربین</button>
+        </div>
+        <div class="loading-state" id="render-status">در حال آماده‌سازی فضای سه‌بعدی…</div>
+      </div>
+      <div class="atom-legend">
+        <span><i class="proton-dot"></i> پروتون</span>
+        <span><i class="neutron-dot"></i> نوترون</span>
+        <span><i class="electron-dot"></i> الکترون</span>
+        <span><i class="orbit-dot"></i> پوستهٔ الکترونی</span>
+      </div>
+      <div class="science-warning"><strong>نکتهٔ علمی:</strong> این تصویر، مدل پوسته‌ایِ ساده‌شده برای آموزش است. الکترون‌ها در واقع مانند سیاره‌ها روی مسیرهای دایره‌ای مشخص حرکت نمی‌کنند؛ در مدل کوانتومی با اوربیتال‌ها و توزیع احتمال توصیف می‌شوند. اندازه‌ها نیز در مقیاس واقعی نیستند.</div>
+    </article>
+
+    <aside class="panel detail-panel" aria-live="polite">
+      <div class="element-identity">
+        <div class="element-symbol-wrap"><span id="detail-number">۶</span><strong id="detail-symbol">C</strong></div>
+        <div class="element-title">
+          <span class="section-kicker" id="detail-category">نافلز چنداتمی</span>
+          <h2 id="detail-name">کربن</h2>
+          <p id="detail-en">Carbon</p>
+        </div>
+      </div>
+      <p class="element-summary" id="detail-summary">کربن یکی از عناصر بنیادی شیمی آلی و سازندهٔ بخش بزرگی از مولکول‌های زیستی است.</p>
+      <div class="facts-grid">
+        <div class="fact"><span>عدد اتمی</span><strong id="fact-number">۶</strong></div>
+        <div class="fact"><span>جرم اتمی استاندارد</span><strong id="fact-mass">۱۲٫۰۱۱</strong></div>
+        <div class="fact"><span>گروه</span><strong id="fact-group">۱۴</strong></div>
+        <div class="fact"><span>دوره</span><strong id="fact-period">۲</strong></div>
+        <div class="fact"><span>حالت در دمای اتاق</span><strong id="fact-phase">جامد</strong></div>
+        <div class="fact count-fact proton-fact"><span>پروتون‌ها</span><strong id="fact-protons">۶</strong></div>
+        <div class="fact count-fact neutron-fact"><span>نوترون‌ها</span><strong id="fact-neutrons">۶</strong></div>
+        <div class="fact count-fact electron-fact"><span>الکترون‌ها (اتم خنثی)</span><strong id="fact-electrons">۶</strong></div>
+        <div class="fact isotope-mass-fact"><span>عدد جرمی ایزوتوپ</span><strong id="fact-mass-number">۱۲</strong></div>
+      </div>
+      <div class="detail-block">
+        <div class="detail-block-head"><h3>آرایش الکترونی</h3><span class="sub-label">حالت پایه</span></div>
+        <div class="electron-config" id="electron-config" dir="ltr">1s² 2s² 2p²</div>
+      </div>
+      <div class="detail-block">
+        <div class="detail-block-head"><h3>توزیع الکترون در پوسته‌ها</h3><span class="sub-label">از درونی به بیرونی</span></div>
+        <div class="shell-list" id="shell-list"></div>
+      </div>
+      <div class="detail-block isotope-block">
+        <div class="detail-block-head"><h3>ایزوتوپ‌های این عنصر</h3><span class="sub-label">برای تغییر هسته انتخاب کن</span></div>
+        <div class="isotope-list" id="isotope-list" role="group" aria-label="انتخاب ایزوتوپ"></div>
+        <p class="isotope-selection-note" id="isotope-selection-note">با انتخاب ایزوتوپ، تعداد نوترون‌ها و مدل هسته تغییر می‌کند.</p>
+      </div>
+      <div class="nucleus-note" id="nucleus-note">در این مدل آموزشی، هر کرهٔ قرمز یک پروتون و هر کرهٔ آبی یک نوترون است. تعداد الکترون‌های اتم خنثی برابر عدد اتمی است.</div>
+    </aside>
+  </section>
+
+  <section class="table-section panel">
+    <div class="table-heading">
+      <div><span class="section-kicker">کاوشگر عناصر</span><h2>جدول تناوبی تعاملی</h2><p>روی هر خانه بزن تا مدل اتمی و اطلاعات همان عنصر نمایش داده شود.</p></div>
+      <div class="element-count"><strong>۱۱۸</strong><span>عنصر شناخته‌شده</span></div>
+    </div>
+    <div class="table-tools">
+      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="element-search" type="search" placeholder="نام، نماد یا عدد اتمی را جست‌وجو کن…" autocomplete="off"></label>
+      <select id="category-filter" aria-label="فیلتر خانوادهٔ عناصر">
+        <option value="all">همهٔ خانواده‌ها</option>
+      </select>
+      <button class="clear-btn" id="clear-search" type="button">پاک‌کردن</button>
+    </div>
+    <div class="family-legend" id="family-legend"></div>
+    <div class="table-scroll" tabindex="0" aria-label="جدول تناوبی؛ برای دیدن همهٔ ستون‌ها در موبایل افقی پیمایش کن">
+      <div class="periodic-grid" id="periodic-grid"></div>
+      <div class="fblock-wrap">
+        <div class="fblock-label">لانتانیدها</div><div class="fblock-grid" id="lanthanide-grid"></div>
+        <div class="fblock-label">اکتینیدها</div><div class="fblock-grid" id="actinide-grid"></div>
+      </div>
+    </div>
+    <p class="table-hint" id="table-hint">در موبایل، جدول را به چپ و راست بکش. برای پیدا کردن سریع عنصر از جست‌وجو استفاده کن.</p>
+  </section>
+
+  <section class="next-lab panel">
+    <div class="next-icon">🧬</div>
+    <div><span class="section-kicker">ماژول بعدی</span><h2>کالبدشناسی سه‌بعدی</h2><p>در مرحلهٔ بعد، اندام‌ها و بافت‌ها را به‌صورت لایه‌به‌لایه باز می‌کنیم؛ با انتخاب هر بخش، مدل برجسته و توضیح آموزشی آن نمایش داده می‌شود.</p></div>
+    <span class="coming-soon">در حال طراحی</span>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <p>دانا فراز · یادگیری با مشاهده، پرسش و کشف</p>
+  <small>داده‌های پایهٔ عناصر: StaticData.dev و Periodic-Table-JSON · فراوانی ایزوتوپی: <a href="https://www.ciaaw.org/isotopic-abundances.htm" target="_blank" rel="noopener">CIAAW 2024</a> · اطلاعات تکمیلی: <a href="https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses" target="_blank" rel="noopener">NIST</a></small>
+</footer>
+<script type="module" src="../../assets/js/periodic-table.js?v=20261228-pt-03"></script>
+</body>
+</html>
