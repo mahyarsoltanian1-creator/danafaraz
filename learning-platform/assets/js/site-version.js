@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const VERSION = "0.3.1";
+  const VERSION = "0.3.2";
   const versionLabel = `نسخه ${VERSION}`;
 
   document.documentElement.dataset.siteVersion = VERSION;
@@ -33,3 +33,5 @@
   }
   versionMeta.content = VERSION;
 })();
+
+[executed on device: ms (9749a580-70e6-4e32-a6f5-3c5f5eb1a288)]
