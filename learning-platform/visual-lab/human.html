@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#38bdf8">
+<meta name="description" content="کاوشگر سه‌بعدی کالبدشناسی انسان در دانا فراز؛ بررسی تعاملی دستگاه‌های بدن و توضیح فارسی ساختارها.">
+<meta name="application-version" content="0.5.0">
+<title>کالبدشناسی مجازی انسان | دانا فراز</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="../assets/images/danafaraz-logo.jpg?v=20261224-logo-jpg-6">
+<link rel="stylesheet" href="../assets/css/brand-system.css?v=20261224-version-system-5">
+<link rel="stylesheet" href="../assets/css/anatomy-lab.css?v=20261228-anatomy-2">
+<link rel="stylesheet" href="../assets/css/human-anatomy.css?v=20261228-human-1">
+<script src="../assets/js/site-version.js?v=20261228-version-0.5.0-1" defer></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/three.module.js",
+    "three/addons/": "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/addons/"
+  }
+}
+</script>
+</head>
+<body class="anatomy-page human-page">
+<header class="topbar an-topbar">
+ <div class="an-wrap">
+  <nav class="an-nav" aria-label="ناوبری اصلی">
+   <a class="an-brand" href="../" aria-label="بازگشت به صفحهٔ اصلی دانا فراز"></a>
+   <div class="an-nav-actions">
+    <a class="an-nav-link" href="../">صفحهٔ اصلی</a>
+    <a class="an-nav-link" href="./">کتابخانهٔ آزمایشگاه</a>
+    <a class="an-nav-link primary" href="./anatomy.html">کالبدشناسی قورباغه</a>
+   </div>
+  </nav>
+ </div>
+</header>
+
+<main class="an-wrap an-main">
+ <section class="hu-hero">
+  <div class="hu-hero-copy">
+   <span class="an-eyebrow"><i></i> آزمایشگاه کالبدشناسی مجازی</span>
+   <h1>بدن انسان را <span class="an-gradient">لایه‌به‌لایه</span> بشناس!</h1>
+   <p>مدل سه‌بعدی را بچرخان، بین دو مدل جابه‌جا شو، دستگاه‌های بدن را جداگانه ببین و هر ساختار را انتخاب کن تا نام، جایگاه و وظیفهٔ آن را به زبان فارسی بخوانی.</p>
+   <div class="an-badges">
+    <span>دو مدل سه‌بعدی</span>
+    <span>۱۴۷ ساختار نام‌گذاری‌شده</span>
+    <span>انتخاب مستقیم روی مدل</span>
+    <span>توضیحات علمی فارسی</span>
+   </div>
+  </div>
+  <div class="hu-hero-mark" aria-hidden="true">🧬</div>
+ </section>
+
+ <section class="hu-workspace" aria-label="کاوشگر کالبدشناسی انسان">
+  <div class="hu-panel">
+   <div class="hu-panel-heading">
+    <div>
+     <h2>مدل سه‌بعدی بدن انسان</h2>
+     <p>برای چرخاندن مدل آن را بکش؛ برای بزرگ‌نمایی از چرخ ماوس یا حرکت دو انگشت استفاده کن.</p>
+    </div>
+    <span class="hu-live"><i></i> مدل تعاملی</span>
+   </div>
+
+   <div class="hu-stage" id="human-stage">
+    <canvas id="human-canvas" class="hu-canvas" role="img" aria-label="مدل سه‌بعدی بدن انسان با ساختارهای قابل انتخاب"></canvas>
+    <div class="hu-stage-top">
+     <span class="hu-stage-chip">بدن انسان · نمای آموزشی</span>
+     <span class="hu-stage-hint">برای انتخاب، روی ساختار بزن</span>
+    </div>
+    <div class="hu-stage-controls">
+     <button class="hu-control" type="button" data-human-reset>مرکزدهی</button>
+     <button class="hu-control" type="button" data-human-auto-rotate aria-pressed="false">چرخش خودکار</button>
+    </div>
+    <div class="hu-status" id="human-status" data-state="loading">در حال آماده‌سازی مدل سه‌بعدی…</div>
+   </div>
+
+   <div class="hu-layer-tools" aria-label="کنترل لایه‌های بدن">
+    <button class="hu-layer-btn" type="button" data-layer-toggle="skin" aria-pressed="false">پوست</button>
+    <button class="hu-layer-btn" type="button" data-layer-toggle="skeleton" aria-pressed="true">اسکلت</button>
+    <button class="hu-layer-btn" type="button" data-layer-toggle="muscles" aria-pressed="false">ماهیچه‌ها</button>
+    <button class="hu-layer-btn" type="button" data-layer-toggle="organs" aria-pressed="true">اندام‌های داخلی</button>
+    <button class="hu-layer-btn" type="button" data-layer-toggle="vessels" aria-pressed="false">رگ‌ها</button>
+    <button class="hu-layer-btn" type="button" data-layer-toggle="nerves" aria-pressed="false">اعصاب</button>
+   </div>
+   <div class="hu-tip">
+    <span class="an-tip-icon">ⓘ</span>
+    <span><strong>راهنمای مدل:</strong> هر لایه مستقل است. می‌توانی چند دستگاه را هم‌زمان روشن کنی یا فقط یک دستگاه را برای بررسی دقیق‌تر نگه داری.</span>
+   </div>
+  </div>
+
+  <aside class="hu-panel" aria-label="فهرست و توضیحات ساختارهای بدن">
+   <div class="hu-panel-heading">
+    <div>
+     <h2>فهرست ساختارهای بدن</h2>
+     <p>نمای موردنظر را انتخاب کن و از فهرست یا خود مدل، یک بخش را باز کن.</p>
+    </div>
+    <span class="hu-live">۱۴۷ ساختار</span>
+   </div>
+
+   <div class="hu-sex-toggle" role="group" aria-label="انتخاب مدل بدن">
+    <button class="hu-sex-btn" type="button" data-sex-choice="male" aria-pressed="true">نمای مردانه</button>
+    <button class="hu-sex-btn" type="button" data-sex-choice="female" aria-pressed="false">نمای زنانه</button>
+   </div>
+
+   <div class="hu-search-wrap">
+    <input class="hu-search" id="human-search" type="search" placeholder="جست‌وجوی نام فارسی یا انگلیسی…" autocomplete="off" aria-label="جست‌وجوی ساختارهای بدن">
+   </div>
+
+   <div class="hu-system-filters" role="group" aria-label="فیلتر دستگاه‌های بدن">
+    <button class="hu-system-btn" type="button" data-system-filter="organs" aria-pressed="true">🫀 اندام‌ها</button>
+    <button class="hu-system-btn" type="button" data-system-filter="skeleton" aria-pressed="false">🦴 اسکلت</button>
+    <button class="hu-system-btn" type="button" data-system-filter="muscles" aria-pressed="false">💪 ماهیچه‌ها</button>
+    <button class="hu-system-btn" type="button" data-system-filter="vessels" aria-pressed="false">🩸 رگ‌ها</button>
+    <button class="hu-system-btn" type="button" data-system-filter="nerves" aria-pressed="false">🧠 اعصاب</button>
+    <button class="hu-system-btn" type="button" data-system-filter="joints" aria-pressed="false">🦿 مفصل‌ها</button>
+    <button class="hu-system-btn" type="button" data-system-filter="skin" aria-pressed="false">🧍 پوست</button>
+   </div>
+
+   <div class="hu-structure-list" id="human-structure-list" aria-label="ساختارهای قابل انتخاب"></div>
+   <span class="hu-result-count" id="human-result-count">در حال دریافت فهرست…</span>
+
+   <section class="hu-detail" aria-live="polite" aria-atomic="true">
+    <div class="hu-detail-top">
+     <span class="hu-detail-icon" id="human-detail-icon">🫀</span>
+     <div>
+      <span class="hu-detail-kicker" id="human-detail-system">اندام‌های داخلی</span>
+      <h3 id="human-detail-name">قلب</h3>
+      <p class="hu-detail-english" id="human-detail-english">Heart</p>
+     </div>
+    </div>
+    <p class="hu-detail-desc" id="human-detail-description">قلب یک اندام ماهیچه‌ای توخالی است که با انقباض‌های منظم، خون را در رگ‌ها به جریان می‌اندازد.</p>
+    <div class="hu-detail-role">
+     <strong>وظیفهٔ اصلی</strong>
+     <p id="human-detail-role">پمپ‌کردن خون و کمک به رساندن اکسیژن و مواد غذایی به سلول‌ها.</p>
+    </div>
+    <p class="hu-detail-note" id="human-detail-note">قلب انسان چهار حفره دارد: دو دهلیز و دو بطن.</p>
+   </section>
+  </aside>
+ </section>
+
+ <section class="hu-attribution">
+  <strong>اعتبار مدل سه‌بعدی:</strong>
+  Anatomy: BodyParts3D © The Database Center for Life Science (CC BY 4.0);
+  female organs: Human Reference Atlas 3D Reference Organs, HuBMAP (CC BY 4.0);
+  female body: MakeHuman (CC0). Modified by
+  <a href="https://github.com/MervinR07/open-anatomy-3d" target="_blank" rel="noopener noreferrer">Open Anatomy 3D</a>
+  (CC BY 4.0). <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">متن مجوز CC BY 4.0</a>.
+ </section>
+
+ <section class="hu-safety-note">
+  <strong>دقت علمی:</strong> این مدل یک اطلس آموزشی و ساده‌سازی‌شده برای شناخت جایگاه و ارتباط ساختارهای بدن است؛ ابزار تشخیص پزشکی یا جایگزین اطلس تخصصی و منابع آموزشی معتبر نیست. نمایش برخی ساختارها و جزئیات ممکن است در مدل با واقعیت تفاوت مقیاس داشته باشد.
+ </section>
+</main>
+
+<footer class="an-wrap an-footer hu-footer">دانا فراز ✦ یادگیری با مشاهده، پرسش و کشف</footer>
+<script src="../assets/js/app-config.js?v=20261222-danafaraz-lab-1"></script>
+<script src="../assets/js/auth-activity.js?v=20261224-auth-flow-fix-1" defer></script>
+<script type="module" src="../assets/js/human-anatomy.js?v=20261228-human-1"></script>
+</body>
+</html>
