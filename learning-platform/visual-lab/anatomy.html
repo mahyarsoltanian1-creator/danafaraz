@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#38bdf8">
+<meta name="description" content="کاوشگر کالبدشناسی مجازی دانا فراز؛ مدل سه‌بعدی قورباغه و بررسی تعاملی اندام‌ها و وظایف آن‌ها.">
+<meta name="application-version" content="0.4.0">
+<title>کالبدشناسی مجازی قورباغه | دانا فراز</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="../assets/images/danafaraz-logo.jpg?v=20261224-logo-jpg-6">
+<link rel="stylesheet" href="../assets/css/brand-system.css?v=20261224-version-system-5">
+<link rel="stylesheet" href="../assets/css/anatomy-lab.css?v=20261228-anatomy-1">
+<script src="../assets/js/site-version.js?v=20261228-version-0.4.0-1" defer></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/three.module.js",
+    "three/addons/": "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/addons/"
+  }
+}
+</script>
+</head>
+<body class="anatomy-page">
+<header class="topbar an-topbar">
+ <div class="an-wrap">
+  <nav class="an-nav" aria-label="ناوبری اصلی">
+   <a class="an-brand" href="../" aria-label="بازگشت به صفحهٔ اصلی دانا فراز"></a>
+   <div class="an-nav-actions">
+    <a class="an-nav-link" href="../">صفحهٔ اصلی</a>
+    <a class="an-nav-link" href="./">کتابخانهٔ آزمایشگاه</a>
+    <a class="an-nav-link primary" href="./biology.html">آزمایش زیست‌شناسی</a>
+   </div>
+  </nav>
+ </div>
+</header>
+
+<main class="an-wrap an-main">
+ <section class="an-hero">
+  <div class="an-hero-copy">
+   <span class="an-eyebrow"><i></i> آزمایشگاه کالبدشناسی مجازی</span>
+   <h1>بدن را از نزدیک <span class="an-gradient">بشناس!</span></h1>
+   <p>قورباغهٔ سه‌بعدی را بچرخان، لایه‌های بدن را روشن و خاموش کن و روی هر اندام بزن تا نام، وظیفه و نکته‌های علمی آن را ببینی.</p>
+   <div class="an-badges">
+    <span>مدل سه‌بعدی تعاملی</span>
+    <span>انتخاب اندام با کلیک</span>
+    <span>توضیح علمی فارسی</span>
+    <span>مناسب یادگیری مدرسه</span>
+   </div>
+  </div>
+  <div class="an-hero-art" aria-hidden="true">
+   <svg viewBox="0 0 260 180" role="presentation">
+    <defs>
+     <radialGradient id="anGlow"><stop offset="0" stop-color="#7dd3fc" stop-opacity=".42"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/></radialGradient>
+     <linearGradient id="anBody" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9f4d0"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
+    </defs>
+    <ellipse cx="130" cy="93" rx="116" ry="78" fill="url(#anGlow)"/>
+    <ellipse cx="130" cy="95" rx="68" ry="53" fill="url(#anBody)" opacity=".72" stroke="#0f766e" stroke-width="2"/>
+    <ellipse cx="130" cy="48" rx="52" ry="29" fill="url(#anBody)" stroke="#0f766e" stroke-width="2"/>
+    <circle cx="98" cy="37" r="13" fill="#e0f2fe" stroke="#0f766e" stroke-width="3"/><circle cx="162" cy="37" r="13" fill="#e0f2fe" stroke="#0f766e" stroke-width="3"/>
+    <circle cx="100" cy="37" r="5" fill="#17384b"/><circle cx="160" cy="37" r="5" fill="#17384b"/>
+    <path d="M92 76Q62 87 50 125M168 76Q198 87 210 125M89 118Q56 142 44 156M171 118Q204 142 216 156" fill="none" stroke="#198b69" stroke-width="13" stroke-linecap="round"/>
+    <path d="M130 58L130 126" stroke="#e66a77" stroke-width="8" stroke-linecap="round"/>
+    <path d="M103 101Q130 75 157 101Q172 119 130 134Q88 119 103 101Z" fill="#e5b34d" opacity=".92"/>
+    <path d="M114 100q16-10 30 0q-12 17-28 15q-12-5-2-15Z" fill="#e66a77"/>
+    <g fill="#8c7bd1"><circle cx="91" cy="92" r="7"/><circle cx="169" cy="92" r="7"/></g>
+    <g fill="none" stroke="#0284c7" stroke-width="1.5" opacity=".45"><ellipse cx="130" cy="95" rx="93" ry="70" transform="rotate(-24 130 95)"/><ellipse cx="130" cy="95" rx="93" ry="70" transform="rotate(24 130 95)"/></g>
+   </svg>
+  </div>
+ </section>
+
+ <section class="an-layout" aria-label="کاوشگر اندام‌های قورباغه">
+  <div class="an-panel">
+   <div class="an-panel-head">
+    <div>
+     <h2>مدل سه‌بعدی قورباغه</h2>
+     <p>برای چرخاندن مدل، آن را بکش؛ برای نزدیک‌شدن، از چرخ ماوس یا حرکت دو انگشت استفاده کن.</p>
+    </div>
+    <span class="an-live"><i></i> مدل تعاملی</span>
+   </div>
+
+   <div class="an-stage" id="anatomy-stage">
+    <canvas id="anatomy-canvas" class="an-canvas" role="img" aria-label="مدل سه‌بعدی قورباغه با اندام‌های داخلی قابل انتخاب"></canvas>
+    <div class="an-stage-top">
+     <span class="an-stage-chip">قورباغه · نمای آموزشی</span>
+     <span class="an-stage-hint">برای انتخاب، روی اندام بزن</span>
+    </div>
+    <div class="an-stage-controls">
+     <button class="an-control" type="button" data-reset-view>مرکزدهی</button>
+     <button class="an-control" type="button" data-auto-rotate aria-pressed="false">چرخش خودکار</button>
+    </div>
+    <div class="an-stage-status" id="anatomy-status" data-state="loading">در حال آماده‌سازی مدل سه‌بعدی…</div>
+   </div>
+
+   <div class="an-layer-tools" aria-label="کنترل لایه‌های مدل">
+    <button class="an-layer-btn" type="button" data-layer-toggle="skin" aria-pressed="true"><i></i> نمایش پوست و نمای بیرونی</button>
+    <button class="an-layer-btn" type="button" data-layer-toggle="organs" aria-pressed="true"><i></i> نمایش اندام‌های داخلی</button>
+   </div>
+   <div class="an-tip">
+    <span class="an-tip-icon">ⓘ</span>
+    <span><strong>راهنمای مدل:</strong> می‌توانی پوست و اندام‌ها را مستقل خاموش کنی. انتخاب از فهرست هم انجام می‌شود؛ لازم نیست حتماً روی مدل کلیک کنی.</span>
+   </div>
+  </div>
+
+  <aside class="an-panel" aria-label="فهرست و توضیحات اندام‌ها">
+   <div class="an-panel-head">
+    <div>
+     <h2>اجزای بدن</h2>
+     <p>یک بخش را انتخاب کن تا توضیح آن نمایش داده شود.</p>
+    </div>
+    <span class="an-live">۱۰ بخش</span>
+   </div>
+
+   <div class="an-organ-grid" role="group" aria-label="انتخاب اندام">
+    <button class="an-organ-btn" type="button" data-organ-id="brain" aria-pressed="false"><span class="an-organ-icon">🧠</span><span class="an-organ-copy">مغز<small>دستگاه عصبی</small></span></button>
+    <button class="an-organ-btn" type="button" data-organ-id="heart" aria-pressed="true"><span class="an-organ-icon">❤️</span><span class="an-organ-copy">قلب<small>گردش خون</small></span></button>
+    <button class="an-organ-btn" type="button" data-organ-id="lungs" aria-pressed="false"><span class="an-organ-icon">🫁</span><span class="an-organ-copy">شش‌ها<small>تنفس</small></span></button>
+    <button class="an-organ-btn" type="button" data-organ-id="liver" aria-pressed="false"><span class="an-organ-icon">🟤</span><span class="an-organ-copy">کبد<small>سوخت‌وساز</small></span></button>
+    <button class="an-organ-btn" type="button" data-organ-id="esophagus" aria-pressed="false"><span class="an-organ-icon">〰️</span><span class="an-organ-copy">مری<small>گوارش</small></span></button>
+    <button class="an-organ-btn" type="button" data-organ-id="stomach" aria-pressed="false"><span class="an-organ-icon">🟠</span><span class="an-organ-copy">معده<small>گوارش</small></span></button>
+    <button class="an-organ-btn" type="button" data-organ-id="kidneys" aria-pressed="false"><span class="an-organ-icon">🫘</span><span class="an-organ-copy">کلیه‌ها<small>دفع</small></span></button>
+    <button class="an-organ-btn" type="button" data-organ-id="intestines" aria-pressed="false"><span class="an-organ-icon">➰</span><span class="an-organ-copy">روده‌ها<small>گوارش و جذب</small></span></button>
+    <button class="an-organ-btn" type="button" data-organ-id="cloaca" aria-pressed="false"><span class="an-organ-icon">🔹</span><span class="an-organ-copy">کلوآک<small>دفع و تولیدمثل</small></span></button>
+    <button class="an-organ-btn" type="button" data-organ-id="skin" aria-pressed="false"><span class="an-organ-icon">🟢</span><span class="an-organ-copy">پوست<small>پوشش بدن</small></span></button>
+   </div>
+
+   <section class="an-detail" aria-live="polite" aria-atomic="true">
+    <div class="an-detail-top">
+     <span class="an-detail-icon" id="organ-icon">❤️</span>
+     <div>
+      <span class="an-detail-kicker" id="organ-system">دستگاه گردش خون</span>
+      <h3 id="organ-name">قلب</h3>
+     </div>
+    </div>
+    <p class="an-detail-desc" id="organ-description">قلب قورباغهٔ بالغ سه حفره دارد: دو دهلیز و یک بطن. خون از راه رگ‌ها به قلب بازمی‌گردد و سپس برای گردش در بدن و اندام‌های تنفسی پمپ می‌شود.</p>
+    <div class="an-detail-function">
+     <strong>وظیفهٔ اصلی</strong>
+     <p id="organ-function">ایجاد فشار برای به‌حرکت‌درآوردن خون و رساندن اکسیژن و مواد موردنیاز به بافت‌ها.</p>
+    </div>
+    <p class="an-detail-note" id="organ-note">مدل، شکل و جایگاه قلب را به‌صورت شماتیک نشان می‌دهد؛ مسیر واقعی گردش خون پیچیده‌تر است.</p>
+   </section>
+
+   <div class="an-legend" aria-label="راهنمای رنگ‌های مدل">
+    <span><i></i> گردش خون و بافت قلبی</span>
+    <span><i></i> گوارش</span>
+    <span><i></i> دستگاه عصبی</span>
+    <span><i></i> دفع و تنفس</span>
+   </div>
+  </aside>
+ </section>
+
+ <section class="an-safety-note">
+  <strong>دقت علمی:</strong> این یک شبیه‌سازی آموزشی و غیرگرافیکی است، نه راهنمای کالبدشکافی واقعی. شکل، اندازه و جایگاه اندام‌ها برای روشن‌شدن مفاهیم ساده‌سازی شده‌اند و ممکن است میان گونه‌های مختلف قورباغه تفاوت وجود داشته باشد.
+ </section>
+</main>
+
+<footer class="an-wrap an-footer">دانا فراز ✦ یادگیری با مشاهده، پرسش و کشف</footer>
+
+<script src="../assets/js/app-config.js?v=20261222-danafaraz-lab-1"></script>
+<script src="../assets/js/auth-activity.js?v=20261224-auth-flow-fix-1" defer></script>
+<script type="module" src="../assets/js/anatomy-lab.js?v=20261228-anatomy-1"></script>
+</body>
+</html>
