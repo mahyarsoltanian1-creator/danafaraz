@@ -159,6 +159,34 @@
 <footer class="an-wrap an-footer hu-footer">دانا فراز ✦ یادگیری با مشاهده، پرسش و کشف</footer>
 <script src="../assets/js/app-config.js?v=20261222-danafaraz-lab-1"></script>
 <script src="../assets/js/auth-activity.js?v=20261224-auth-flow-fix-1" defer></script>
-<script type="module" src="../assets/js/human-anatomy.js?v=20261228-human-1"></script>
+<script type="module">
+(() => {
+  const stage = document.getElementById("human-stage");
+  let started = false;
+  const startViewer = () => {
+    if (started) return;
+    started = true;
+    import("../assets/js/human-anatomy.js?v=20261229-performance-1").catch(error => {
+      console.error("Human anatomy viewer failed to start:", error);
+      const status = document.getElementById("human-status");
+      if (status) {
+        status.textContent = "راه‌اندازی مدل سه‌بعدی انجام نشد؛ صفحه را دوباره بارگذاری کن.";
+        status.dataset.state = "error";
+      }
+    });
+  };
+  if ("IntersectionObserver" in window && stage) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        observer.disconnect();
+        startViewer();
+      }
+    }, { rootMargin: "80px 0px", threshold: 0.01 });
+    observer.observe(stage);
+  } else {
+    startViewer();
+  }
+})();
+</script>
 </body>
 </html>
