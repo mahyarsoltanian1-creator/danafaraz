@@ -1,7 +1,6 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
-import { MeshoptDecoder } from "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/libs/meshopt_decoder.module.js";
 
 (() => {
   "use strict";
@@ -287,6 +286,7 @@ import { MeshoptDecoder } from "https://cdn.jsdelivr.net/npm/three@0.188.0/examp
   let activeSystem = "organs";
   let selectedKey = "heart";
   let currentSex = "male";
+  let modelLoadToken = 0;
   let layerState = {
     skin:false, skeleton:true, muscles:false, organs:true, vessels:false, nerves:false, joints:true
   };
@@ -611,43 +611,63 @@ import { MeshoptDecoder } from "https://cdn.jsdelivr.net/npm/three@0.188.0/examp
     highlightedMaterials = [];
   }
 
-  function loadModel(sex) {
+  async function loadModel(sex) {
     currentSex = sex;
+    const loadToken = ++modelLoadToken;
     document.querySelectorAll("[data-sex-choice]").forEach(button => {
       button.setAttribute("aria-pressed", String(button.dataset.sexChoice === sex));
     });
     disposeModel();
-    setStatus("در حال بارگذاری مدل سه‌بعدی بدن انسان…", "loading");
-    const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-    const modelUrl = MODEL_BASE + "anatomy-" + sex + ".glb";
-    const versionedUrl = modelUrl + "?v=0.1.0-20261228";
-    loader.load(
-      versionedUrl,
-      gltf => {
-        modelRoot = gltf.scene;
-        prepareModel(modelRoot);
-        scene.add(modelRoot);
-        addJointMarkers();
-        applyLayers();
-        fitCamera();
-        const preferred = catalog.find(item => item.key === selectedKey && (!item.sex || item.sex === currentSex));
-        const firstOrgan = catalog.find(item => item.system === "organs" && (!item.sex || item.sex === currentSex));
-        selectStructure(preferred ? preferred.key : (firstOrgan ? firstOrgan.key : catalog[0].key));
-        setStatus("مدل آماده است؛ برای چرخاندن بکش، برای بزرگ‌نمایی اسکرول کن و روی یک ساختار بزن.", "ready");
-      },
-      event => {
-        if (event.total) {
-          const percent = Math.round((event.loaded / event.total) * 100);
-          setStatus("در حال دریافت مدل سه‌بعدی… " + percent + "٪", "loading");
+    setStatus("در حال آماده‌سازی بارگذاری مدل سه‌بعدی…", "loading");
+    try {
+      // Load the decoder only when a body model is actually requested.
+      const { MeshoptDecoder } = await import("https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/libs/meshopt_decoder.module.js");
+      if (loadToken !== modelLoadToken) return;
+      const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+      const modelUrl = MODEL_BASE + "anatomy-" + sex + ".glb";
+      const versionedUrl = modelUrl + "?v=0.1.0-20261228";
+      loader.load(
+        versionedUrl,
+        gltf => {
+          if (loadToken !== modelLoadToken) {
+            gltf.scene.traverse(object => {
+              if (object.geometry) object.geometry.dispose();
+              if (object.material) {
+                const materials = Array.isArray(object.material) ? object.material : [object.material];
+                materials.forEach(material => material.dispose());
+              }
+            });
+            return;
+          }
+          modelRoot = gltf.scene;
+          prepareModel(modelRoot);
+          scene.add(modelRoot);
+          addJointMarkers();
+          applyLayers();
+          fitCamera();
+          const preferred = catalog.find(item => item.key === selectedKey && (!item.sex || item.sex === currentSex));
+          const firstOrgan = catalog.find(item => item.system === "organs" && (!item.sex || item.sex === currentSex));
+          selectStructure(preferred ? preferred.key : (firstOrgan ? firstOrgan.key : catalog[0].key));
+          setStatus("مدل آماده است؛ برای چرخاندن بکش، برای بزرگ‌نمایی اسکرول کن و روی یک ساختار بزن.", "ready");
+        },
+        event => {
+          if (loadToken === modelLoadToken && event.total) {
+            const percent = Math.round((event.loaded / event.total) * 100);
+            setStatus("در حال دریافت مدل سه‌بعدی… " + percent + "٪", "loading");
+          }
+        },
+        error => {
+          if (loadToken !== modelLoadToken) return;
+          console.error("Human anatomy model load failed:", error);
+          setStatus("بارگذاری مدل انجام نشد. اتصال اینترنت را بررسی کن یا صفحه را دوباره بارگذاری کن؛ فهرست اجزا همچنان در دسترس است.", "error");
         }
-      },
-      error => {
-        console.error("Human anatomy model load failed:", error);
-        setStatus("بارگذاری مدل انجام نشد. اتصال اینترنت را بررسی کن یا صفحه را دوباره بارگذاری کن؛ فهرست اجزا همچنان در دسترس است.", "error");
-      }
-    );
+      );
+    } catch (error) {
+      if (loadToken !== modelLoadToken) return;
+      console.error("Human anatomy decoder failed:", error);
+      setStatus("آماده‌سازی نمایش سه‌بعدی انجام نشد؛ فهرست اجزا همچنان در دسترس است.", "error");
+    }
   }
-
   function resize() {
     if (!renderer || !camera) return;
     const rect = canvas.getBoundingClientRect();
