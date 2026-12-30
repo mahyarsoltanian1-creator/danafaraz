@@ -69,6 +69,9 @@ jobs:
             if (html.includes('mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three')) {
               throw new Error('Old cross-host Three.js import remains in ' + file);
             }
+            if (!html.includes('document.querySelector(".lab-panel.active .three-stage")')) {
+              throw new Error('Lazy loading does not target the active experiment panel in ' + file);
+            }
             if (!html.includes('import("../assets/js/visual-lab-3d.js')) {
               throw new Error('Lazy 3D bootstrap missing in ' + file);
             }
