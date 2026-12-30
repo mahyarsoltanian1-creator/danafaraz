@@ -1481,30 +1481,37 @@
       if (detail) noteObserver.observe(detail, { childList: true, subtree: true });
     }
 
-    // ابتدا نشست حساب را بازیابی می‌کنیم تا رویداد نخست به کاربر درست نسبت داده شود.
-    initSupabase().then(function () {
-      mountNotesPanel();
-      if (isLessonPage()) {
-        eventRecord("lesson_opened", { unit: new URLSearchParams(location.search).get("unit") });
-        saveProgress();
-        restoreLessonProgress();
-        var scrollTimer = null;
-        window.addEventListener("scroll", function () {
-          if (scrollTimer) clearTimeout(scrollTimer);
-          scrollTimer = setTimeout(function () { saveProgress(); }, 900);
-        }, { passive: true });
-        window.addEventListener("pagehide", function () { saveProgress(); });
-        document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") saveProgress(); });
-      } else {
-        eventRecord("page_opened", { page: location.pathname });
-      }
-      loadContinueCard();
-    }).catch(function () {
-      // حتی در صورت خطای بازیابی نشست، حالت مهمان باید قابل استفاده بماند.
-      mountNotesPanel();
-      eventRecord(isLessonPage() ? "lesson_opened" : "page_opened", { page: location.pathname });
-      loadContinueCard();
-    });
+    // خدمات ابری پس از نمایش محتوای اصلی و در زمان بیکاری مرورگر آغاز می‌شوند.
+    var startAccountServices = function () {
+      initSupabase().then(function () {
+        mountNotesPanel();
+        if (isLessonPage()) {
+          eventRecord("lesson_opened", { unit: new URLSearchParams(location.search).get("unit") });
+          saveProgress();
+          restoreLessonProgress();
+          var scrollTimer = null;
+          window.addEventListener("scroll", function () {
+            if (scrollTimer) clearTimeout(scrollTimer);
+            scrollTimer = setTimeout(function () { saveProgress(); }, 900);
+          }, { passive: true });
+          window.addEventListener("pagehide", function () { saveProgress(); });
+          document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") saveProgress(); });
+        } else {
+          eventRecord("page_opened", { page: location.pathname });
+        }
+        loadContinueCard();
+      }).catch(function () {
+        // حتی در صورت خطای بازیابی نشست، حالت مهمان باید قابل استفاده بماند.
+        mountNotesPanel();
+        eventRecord(isLessonPage() ? "lesson_opened" : "page_opened", { page: location.pathname });
+        loadContinueCard();
+      });
+    };
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(startAccountServices, { timeout: 1800 });
+    } else {
+      window.setTimeout(startAccountServices, 900);
+    }
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
