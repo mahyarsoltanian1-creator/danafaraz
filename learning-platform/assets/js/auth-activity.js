@@ -999,6 +999,7 @@
     updateAccountModal();
   }
   function openAccountModal() {
+    if (isCloudReady()) initSupabase();
     var modal = document.getElementById("rdAccountModal");
     if (!modal) return;
     updateAccountModal();
@@ -1087,6 +1088,7 @@
     if (guestName && !guestName.value) guestName.value = guestProfile().name === "کاربر مهمان" ? "" : guestProfile().name;
   }
   async function resendSignupConfirmation() {
+    await initSupabase();
     var status = document.getElementById("rdAuthMessage");
     var emailInput = document.getElementById("rdEmail");
     var email = emailInput ? emailInput.value.trim() : "";
@@ -1139,6 +1141,7 @@
   }
 
   async function startLimitedSession(displayNameOverride) {
+    await initSupabase();
     var status = document.getElementById("rdAuthMessage");
     var button = document.getElementById("rdContinueGuest");
     var oldGuest = guestProfile();
@@ -1182,6 +1185,7 @@
 
   async function submitUpgradeEmail(event) {
     event.preventDefault();
+    await initSupabase();
     var status = document.getElementById("rdUpgradeMessage");
     var emailInput = document.getElementById("rdUpgradeEmail");
     var email = emailInput.value.trim();
@@ -1222,6 +1226,7 @@
 
   async function submitUpgradePassword(event) {
     event.preventDefault();
+    await initSupabase();
     var status = document.getElementById("rdPasswordMessage");
     var password = document.getElementById("rdNewPassword").value;
     var confirm = document.getElementById("rdConfirmPassword").value;
@@ -1269,6 +1274,7 @@
 
   async function submitAuth(event) {
     event.preventDefault();
+    await initSupabase();
     var status = document.getElementById("rdAuthMessage");
     var email = document.getElementById("rdEmail").value.trim();
     var password = document.getElementById("rdPassword").value;
