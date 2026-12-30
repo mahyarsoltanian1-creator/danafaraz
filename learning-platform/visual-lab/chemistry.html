@@ -845,6 +845,7 @@ body.experiment-page .bottom-actions p{font-weight:800}
       document.querySelectorAll("[id$='-3d-status']").forEach(status => {
         status.textContent = "بارگذاری بخش سه‌بعدی انجام نشد؛ محتوای تعاملی دوبعدی همچنان در دسترس است.";
         status.dataset.state = "error";
+        status.dataset.moduleError = String(error && (error.message || error) || "unknown");
         status.classList.remove("is-hidden");
       });
     });
