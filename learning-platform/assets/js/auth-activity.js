@@ -1486,6 +1486,18 @@
       var detail = document.getElementById("chapterDetail");
       if (detail) noteObserver.observe(detail, { childList: true, subtree: true });
     }
+    // ثبت محلی پیشرفت از همان ابتدای صفحه فعال می‌ماند؛ منتظر SDK ابری نمی‌مانیم.
+    if (isLessonPage()) {
+      var scrollTimer = null;
+      window.addEventListener("scroll", function () {
+        if (scrollTimer) clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(function () { saveProgress(); }, 900);
+      }, { passive: true });
+      window.addEventListener("pagehide", function () { saveProgress(); });
+      document.addEventListener("visibilitychange", function () {
+        if (document.visibilityState === "hidden") saveProgress();
+      });
+    }
 
     // خدمات ابری پس از نمایش محتوای اصلی و در زمان بیکاری مرورگر آغاز می‌شوند.
     var startAccountServices = function () {
@@ -1495,13 +1507,6 @@
           eventRecord("lesson_opened", { unit: new URLSearchParams(location.search).get("unit") });
           saveProgress();
           restoreLessonProgress();
-          var scrollTimer = null;
-          window.addEventListener("scroll", function () {
-            if (scrollTimer) clearTimeout(scrollTimer);
-            scrollTimer = setTimeout(function () { saveProgress(); }, 900);
-          }, { passive: true });
-          window.addEventListener("pagehide", function () { saveProgress(); });
-          document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") saveProgress(); });
         } else {
           eventRecord("page_opened", { page: location.pathname });
         }
