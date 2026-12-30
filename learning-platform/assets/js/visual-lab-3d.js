@@ -5,7 +5,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 (() => {
   "use strict";
 
-  const modelBase = new URL("https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/models/visual-lab/");
+  const modelBase = new URL("../models/visual-lab/", import.meta.url);
   const configs = {
     physics: {
       canvas: "physics-3d-canvas",
@@ -250,7 +250,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       }
       const panel = canvas.closest(".lab-panel");
       if (panel && !panel.classList.contains("active")) {
-        viewer.pulseFrame = requestAnimationFrame(render);
+        viewer.pulseFrame = 0;
         return;
       }
       const rect = canvas.getBoundingClientRect();
@@ -261,6 +261,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       }
       viewer.pulseFrame = requestAnimationFrame(render);
     };
+    viewer.render = render;
     viewer.pulseFrame = requestAnimationFrame(render);
 
     return viewer;
@@ -467,8 +468,12 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       tab.addEventListener("click", () => {
         const key = tab.dataset.labTab;
         requestAnimationFrame(() => {
-          const viewer = viewers.get(key);
+          let viewer = viewers.get(key);
+          if (!viewer && configs[key]) viewer = createViewer(key, configs[key]);
           viewer?.resize?.();
+          if (viewer && !viewer.pulseFrame && !document.hidden) {
+            viewer.pulseFrame = requestAnimationFrame(viewer.render);
+          }
           if (viewer?.renderer && viewer?.ready) viewer.renderer.render(viewer.scene, viewer.camera);
         });
       });
@@ -490,27 +495,23 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
     }
 
     bindControls();
-    Object.entries(configs).forEach(([key, cfg]) => createViewer(key, cfg));
+    const selectedTab = document.querySelector("[data-lab-tab][aria-selected='true']");
+    const activePanel = document.querySelector(".lab-panel.active");
+    const initialKey = selectedTab?.dataset.labTab || activePanel?.dataset.labPanel || "physics";
+    if (configs[initialKey]) createViewer(initialKey, configs[initialKey]);
+
     document.addEventListener("visibilitychange", () => {
-      if (document.hidden) {
-        viewers.forEach(viewer => {
+      viewers.forEach(viewer => {
+        if (document.hidden) {
           if (viewer.pulseFrame) cancelAnimationFrame(viewer.pulseFrame);
           viewer.pulseFrame = 0;
-        });
-      } else {
-        viewers.forEach(viewer => {
-          if (!viewer.pulseFrame && !viewer.disposed) {
-            const render = () => {
-              if (viewer.disposed) return;
-              viewer.pulseFrame = requestAnimationFrame(render);
-              viewer.controls.update();
-              if (viewer.key === "biology" && viewer.pulse?.visible) animateImpulse(viewer, performance.now());
-              viewer.renderer.render(viewer.scene, viewer.camera);
-            };
-            viewer.pulseFrame = requestAnimationFrame(render);
-          }
-        });
-      }
+          return;
+        }
+        const panel = viewer.canvas.closest(".lab-panel");
+        if (panel?.classList.contains("active") && !viewer.pulseFrame && !viewer.disposed) {
+          viewer.pulseFrame = requestAnimationFrame(viewer.render);
+        }
+      });
     });
   }
 
