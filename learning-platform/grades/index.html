@@ -29,7 +29,7 @@ h1{margin:16px 0 9px;font-size:clamp(29px,5vw,48px);line-height:1.55;letter-spac
 </style>
 <link rel="icon" type="image/jpeg" href="../assets/images/danafaraz-logo.jpg?v=20261224-logo-jpg-6">
 <link rel="stylesheet" href="../assets/css/brand-system.css?v=20261224-version-system-5">
-<script src="../assets/js/site-version.js?v=20261229-version-0.5.1-1" defer></script>
+<script src="../assets/js/site-version.js?v=20261230-version-0.5.2-1" defer></script>
 </head>
 <title>دانافراز | فضای آموزشی پایه</title>
 <body>
@@ -85,8 +85,9 @@ $("gradeTitle").textContent="فضای آموزشی پایهٔ "+gradeNames[grade
 const brandSub=$("brandSub");if(brandSub)brandSub.textContent="میز کار پایهٔ "+gradeNames[grade];
 $("gradeIntro").textContent=grade>=10?"رشتهٔ تحصیلی‌ات را انتخاب کن تا کتاب‌های مربوط به آن را ببینی.":"یکی از کتاب‌های این پایه را انتخاب کن تا وارد محیط اختصاصی همان کتاب شوی.";
 }
-const readyCourses=new Set(["7-science","7-arabic","7-math","7-social","7-literature","7-writing","7-english","7-quran","7-religion","7-art","7-technology","8-math","8-science","8-social","8-arabic","8-literature","8-writing","8-english","8-quran","8-religion","8-art","8-technology","9-math","9-science","9-literature","9-arabic","9-writing","9-english","9-quran","9-religion","9-social","9-art","9-technology","7-gifted-math","7-gifted-science","7-gifted-literature","8-gifted-math","8-gifted-science","8-gifted-literature","9-gifted-math","9-gifted-science","9-gifted-literature","10-biology","10-chemistry","10-physics","10-math","10-lab","10-gifted-math","10-gifted-chemistry","10-gifted-physics","11-gifted-math","11-gifted-chemistry","11-gifted-physics","12-gifted-math","12-gifted-chemistry","12-gifted-physics","10-literature","10-writing","10-arabic","10-religion","10-english","10-english-workbook","10-geography","10-defense","10-media","10-entrepreneurship","10-art","11-literature","11-writing","11-arabic","11-religion","11-english","11-english-workbook","11-history","11-environment","11-lab","12-literature","12-writing","12-arabic","12-religion","12-english","12-english-workbook","12-identity","12-health","12-family","12-family-boys"]);
+const readyCourses=new Set(["7-science","7-arabic","7-math","7-social","7-literature","7-writing","7-english","7-quran","7-religion","7-art","7-technology","8-math","8-science","8-social","8-arabic","8-literature","8-writing","8-english","8-quran","8-religion","8-art","8-technology","9-math","9-science","9-literature","9-arabic","9-writing","9-english","9-quran","9-religion","9-social","9-art","9-technology","7-gifted-math","7-gifted-science","7-gifted-literature","8-gifted-math","8-gifted-science","8-gifted-literature","9-gifted-math","9-gifted-science","9-gifted-literature","10-biology","10-chemistry","10-physics","10-math","10-lab","10-gifted-math","10-gifted-chemistry","10-gifted-physics","11-gifted-math","11-gifted-chemistry","11-gifted-physics","12-gifted-math","12-gifted-chemistry","12-gifted-physics","10-literature","10-writing","10-arabic","10-religion","10-english","10-english-workbook","10-geography","10-defense","10-media","10-entrepreneurship","10-art","10-logic","11-literature","11-writing","11-arabic","11-religion","11-english","11-english-workbook","11-history","11-environment","11-lab","12-literature","12-writing","12-arabic","12-religion","12-english","12-english-workbook","12-identity","12-health","12-family","12-family-boys"]);
 const outlineCourses=new Set(["11-biology","11-chemistry","11-physics","11-math","11-geology","12-biology","12-chemistry","12-physics","12-math"]);
+const readyOfficialCodes=new Set(["110205","110207","110208","110209","110216","110227","110233","110235","111209","111210","111211","111213","111214","111215","111216","111237","111244","111268","112209","112210","112211","112213","112214","112215","112216","112244"]);
 function bookSlug(title,index){
  if(title.includes("آزمایشگاه"))return "lab";
  if(title.includes("علوم تجربی"))return "science";
@@ -123,8 +124,8 @@ function makeBookCard(grid,bookOrTitle,index){
  const book=typeof bookOrTitle==="string"?{title:bookOrTitle}:bookOrTitle;
  const title=book.title||"کتاب درسی";
  const slug=book.slug||bookSlug(title,index),key=grade+"-"+slug;
- const detailed=readyCourses.has(key)&&!outlineCourses.has(key);
- const outlined=outlineCourses.has(key);
+ const detailed=readyOfficialCodes.has(String(book.code||""))||(readyCourses.has(key)&&!outlineCourses.has(key));
+ const outlined=!detailed&&outlineCourses.has(key);
  const params=new URLSearchParams({g:String(grade),b:slug,t:title});
  if(book.code)params.set("code",book.code);
  if(branch)params.set("branch",branch);
