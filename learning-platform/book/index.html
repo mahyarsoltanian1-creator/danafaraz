@@ -307,6 +307,7 @@ if(officialCode && !courseIsExcluded){
  document.querySelector(".course-breadcrumb")?.after(sourceMeta);
 }
 const chapterList=document.getElementById("chapterList");
+if(chapterList) chapterList.innerHTML = "";
 const detail=document.getElementById("chapterDetail");
 const studySidebar=document.getElementById("studySidebar");
 const studyStatusTitle=document.getElementById("studyStatusTitle");
