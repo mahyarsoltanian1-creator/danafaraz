@@ -117,52 +117,7 @@ window.DanaFarazCourseContent =
             "question": "آیا شکل بازِ سه‌پاره‌خطی چندضلعی است؟",
             "answer": "خیر؛ چندضلعی باید بسته باشد.",
             "answerExplanation": "چندضلعی شکل بسته‌ای است که از پاره‌خط‌های مستقیم ساخته شده است.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s01_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s01_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «چندضلعی‌ها و تقارن» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "Academ چندضلعی‌های منتظم ۲۴-۷ و ۲۴-۱ با شمارش و محور تقارن؛ تصویر مرتبط با «چندضلعی‌ها و تقارن».",
-                "sourceTitle": "Academ Regular polygons 24-7 and 24-1 with enumeration and symmetry axis.svg",
-                "sourceDescription": "Twenty-four dashed segments are the sides of a convex polygon, which is regular. Twenty-four of its diagonals are drawn. Each of them divides up the boundary of the convex polygon into 7 and 17 sides. These diagonals are the sides of a regular star polygon denoted by {24;7} in Schläfli notation.",
-                "credit": "Baelde",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Academ_Regular_polygons_24-7_and_24-1_with_enumeration_and_symmetry_axis.svg",
-                "searchTitleEn": "Polygons, Polygons, and Symmetry",
-                "labelsFa": [
-                  {
-                    "en": "Academ Regular polygons 24-7 and 24-1 with enumeration and symmetry axis.svg",
-                    "fa": "Academ چندضلعی‌های منتظم ۲۴-۷ و ۲۴-۱ با شمارش و محور تقارن"
-                  }
-                ],
-                "sha1": "d20e9120c80495c07f681a8262dabbf47dbf3517",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s01_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s01_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «چندضلعی‌ها و تقارن» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "چندضلعی شکل ۳ گرونبام؛ تصویر مرتبط با «چندضلعی‌ها و تقارن».",
-                "sourceTitle": "Polygon fig3 gruenbaum.png",
-                "sourceDescription": "Fig. 3. Illustration of some of the polygons with high symmetry; shown is the case of hexagons. Isogonal polygons are shown in parts (a), (b), (c). Isotoxal polygons(in which all edges form one orbit under symmetries) are shown in parts (b), (c),(d). Representatives of the various shapes that isogonal or isotoxal hexagons can assume are illustrated. Regular polygons are indicated by their Schlafli symbol {n/d}.",
-                "credit": "Tomruen",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Polygon_fig3_gruenbaum.png",
-                "searchTitleEn": "Polygons, Polygons, and Symmetry",
-                "labelsFa": [
-                  {
-                    "en": "Polygon fig3 gruenbaum.png",
-                    "fa": "چندضلعی شکل ۳ گرونبام"
-                  }
-                ],
-                "sha1": "6aaa404a21a810cecd03f7506e5df7311d532b62",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           },
           {
             "title": "توازی و تعامد",
@@ -201,28 +156,6 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "89539dc03ac157345b8c65dcef867216b3987622",
                 "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s03_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s03_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «چهارضلعی‌ها» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "ثبت‌نام‌شده-یا-ثبت‌نام‌شده؛ تصویر مرتبط با «چهارضلعی‌ها».",
-                "sourceTitle": "Inscritto-o-inscritto.jpg",
-                "sourceDescription": "in the geometric rhythm we want to use only the inscribed quadrilaterals https://isawi.blogspot.com/",
-                "credit": "Hasanisawi",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Inscritto-o-inscritto.jpg",
-                "searchTitleEn": "Polygons, quadrilaterals",
-                "labelsFa": [
-                  {
-                    "en": "Inscritto-o-inscritto.jpg",
-                    "fa": "ثبت‌نام‌شده-یا-ثبت‌نام‌شده"
-                  }
-                ],
-                "sha1": "a38f6a68d7100dc3f5b3cf126aa7bf3076c14cf9",
-                "afterSentence": 2,
                 "imageTitleTranslated": true
               }
             ]
@@ -368,52 +301,7 @@ window.DanaFarazCourseContent =
             "question": "در معادله ‎۲x−۷=۹ ابتدا چه کاری انجام می‌دهیم؟",
             "answer": "۷ را به هر دو طرف اضافه می‌کنیم؛ سپس ‎x=۸.",
             "answerExplanation": "معادله تساوی‌ای است که در آن عدد یا عبارتی مجهول وجود دارد.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch04_s04_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch04_s04_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «معادله» از فصل «جبر و معادله» در کتاب «ریاضی هشتم»",
-                "caption": "مرجع جامع جبر و معادلات WDL2844؛ تصویر مرتبط با «معادله».",
-                "sourceTitle": "Comprehensive Reference on Algebra and Equations WDL2844.jpg",
-                "sourceDescription": "This manuscript is a didactic work on arithmetic and algebra, composed in versified form, as a qasīda of 59 verses. It was composed by Ibn al-Hā’im al-Fardī in 1402 (804 A.H.). The beginning of the work also names ‛Alī b. ‛Abd al-Samad al-Muqrī al-Mālikī (died Dhu al-Ḥijja 1381 [782 A.H.]), a scholar and teacher who had come to Egypt and taught at the ‛Amr b. ‛As madrasa for several years. The main part of the qasīda begins by introducing and defining key terms in arithmetic and algebra, including the square root ( jadhr ), square ( māl ), cube ( ka‛b , muka‛ab ), and others. The four basic operations of addition ( jam ), subtraction ( tarh ), multiplication ( darb ), and division ( taqsīm ) then are introduced. The work then lists six standard problems in algebra and arithmetic. The manuscript was copied in 1882 (1299 A.H.) by a scribe named ‛Abd al-Fattāh, from a copy made by his teach",
-                "credit": "Ibn al-Hā’im al-Fardī (753-815 AH / 1352-1412 AD)",
-                "license": "Public domain",
-                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-                "source": "https://commons.wikimedia.org/wiki/File:Comprehensive_Reference_on_Algebra_and_Equations_WDL2844.jpg",
-                "searchTitleEn": "Algebra and equations, equations",
-                "labelsFa": [
-                  {
-                    "en": "Comprehensive Reference on Algebra and Equations WDL2844.jpg",
-                    "fa": "مرجع جامع جبر و معادلات WDL2844"
-                  }
-                ],
-                "sha1": "e0365a98d4edc340dec74c5101b667c8402bef63",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch04_s04_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch04_s04_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «معادله» از فصل «جبر و معادله» در کتاب «ریاضی هشتم»",
-                "caption": "دو دستگاه ناسازگار متشکل از سه معادله خطی - انیمیشن صفحات عمود بر ردیف؛ تصویر مرتبط با «معادله».",
-                "sourceTitle": "Two inconsistent systems of three linear equations - row normal planes animation.gif",
-                "sourceDescription": "Animated geometric illustration of two inconsistent systems of three linear equations in three variables. Each equation is shown as a row normal plane in three-dimensional space. The animation shows two different ways a system can have no solution: in one case, two planes are parallel and distinct; in the other, the first two planes intersect in a line while the third plane is parallel to that line and does not contain it. Row operations change the planes while preserving the solution set, which remains empty. The animation was created to illustrate the consistency section of the English Wikipedia article System of linear equations.",
-                "credit": "Eteri byazrova",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Two_inconsistent_systems_of_three_linear_equations_-_row_normal_planes_animation.gif",
-                "searchTitleEn": "Algebra and equations, equations",
-                "labelsFa": [
-                  {
-                    "en": "Two inconsistent systems of three linear equations - row normal planes animation.gif",
-                    "fa": "دو دستگاه ناسازگار متشکل از سه معادله خطی - انیمیشن صفحات عمود بر ردیف"
-                  }
-                ],
-                "sha1": "994e3cb2a00dfaa1acc7b39921147365f7301130",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           }
         ],
         "example": "معادلهٔ ‎۳(x+۲)−۲x=۱۱‎ را حل می‌کنیم: ابتدا پرانتز را باز می‌کنیم، ‎۳x+۶−۲x=۱۱‎؛ سپس ‎x+۶=۱۱‎ و در نتیجه ‎x=۵‎. با جای‌گذاری ۵ در عبارت اولیه، دو طرف برابر می‌شوند.",
@@ -460,52 +348,7 @@ window.DanaFarazCourseContent =
             "question": "بردار ‎(۰،۴) در کدام راستا قرار دارد؟",
             "answer": "در راستای عمودی.",
             "answerExplanation": "در صفحهٔ مختصات، بردار واحد افقی و عمودی به‌ترتیب یک واحد جابه‌جایی در راستای محورهای x و y را نشان می‌دهند.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch05_s03_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch05_s03_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «بردارهای واحد مختصات» از فصل «بردار و مختصات» در کتاب «ریاضی هشتم»",
-                "caption": "میدان برداری و مسیرهای یک چرخه حدی ساده؛ تصویر مرتبط با «بردارهای واحد مختصات».",
-                "sourceTitle": "Vector field and trajectories of a simple limit cycle.svg",
-                "sourceDescription": "The vector field and some trajectories of the system: x ˙ = x − y − x ( x 2 + y 2 ) y ˙ = x + y − y ( x 2 + y 2 ) This system of differential equations can be converted to polar coordinates r and θ as follows: r ˙ = r ( 1 − r 2 ) θ ˙ = 1 The system has limit cycle of unit circle around the origin of x-y (or r-θ ) phase plane.",
-                "credit": "Yapparina",
-                "license": "CC0",
-                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-                "source": "https://commons.wikimedia.org/wiki/File:Vector_field_and_trajectories_of_a_simple_limit_cycle.svg",
-                "searchTitleEn": "Vector and coordinates, unit vectors of coordinates",
-                "labelsFa": [
-                  {
-                    "en": "Vector field and trajectories of a simple limit cycle.svg",
-                    "fa": "میدان برداری و مسیرهای یک چرخه حدی ساده"
-                  }
-                ],
-                "sha1": "f278332098fdcd22aa94a6ca5367a4d75baedceb",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch05_s03_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch05_s03_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «بردارهای واحد مختصات» از فصل «بردار و مختصات» در کتاب «ریاضی هشتم»",
-                "caption": "مولفه‌های دکارتی بردار؛ تصویر مرتبط با «بردارهای واحد مختصات».",
-                "sourceTitle": "Vector-cartesian-components.svg",
-                "sourceDescription": "Showing the conventions for using unit vectors on a 3D Cartesian coordinate system.",
-                "credit": "No machine-readable author provided. Uranther assumed (based on copyright claims).",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Vector-cartesian-components.svg",
-                "searchTitleEn": "Vector and coordinates, unit vectors of coordinates",
-                "labelsFa": [
-                  {
-                    "en": "Vector-cartesian-components.svg",
-                    "fa": "مولفه‌های دکارتی بردار"
-                  }
-                ],
-                "sha1": "41680ff9f068f971143589647bfece55724d9e39",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           }
         ],
         "example": "اگر برداری از نقطهٔ ‎(۱،۲)‎ به نقطهٔ ‎(۴،۶)‎ برود، مؤلفه‌های آن ‎(۳،۴)‎ است؛ سه واحد به راست و چهار واحد به بالا. اندازهٔ بردار از رابطهٔ فیثاغورس به دست می‌آید: ‎√(۳²+۴²)=۵‎.",
@@ -555,28 +398,6 @@ window.DanaFarazCourseContent =
             "answerExplanation": "دو شکل هم‌نهشت‌اند اگر بتوان آن‌ها را با جابه‌جایی، چرخش یا بازتاب بر هم منطبق کرد؛",
             "visuals": [
               {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch06_s03_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch06_s03_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «مثلث‌های هم‌نهشت» از فصل «مثلث» در کتاب «ریاضی هشتم»",
-                "caption": "قضیه مثلث سالو؛ تصویر مرتبط با «مثلث‌های هم‌نهشت».",
-                "sourceTitle": "Sallows triangle theorem.svg",
-                "sourceDescription": "Visual proof of Lee Sallows's triangle theorem by CMG Lee. 1. Lines from midpoints of edges of length a , b and c (circles) to the opposite vertex split the triangle into 6 regions. 2. Each region is rotated 90 degrees outwards about its hinge, yielding 3 congruent triangles with sides equal and perpendicular to the line segments between the original triangle's vertices and its centroid (2 x , 2 y and 2 z ). 3. The process can be repeated on each smaller triangle. 4. Each resulting triangle has sides a /3, b /3 and c /3, similar to but 1/9 the area of the original.",
-                "credit": "Cmglee",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Sallows_triangle_theorem.svg",
-                "searchTitleEn": "Triangle, congruent triangles",
-                "labelsFa": [
-                  {
-                    "en": "Sallows triangle theorem.svg",
-                    "fa": "قضیه مثلث سالو"
-                  }
-                ],
-                "sha1": "c0382dabaf1f43c6f38d457c46e4167822dacc6f",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch06_s03_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch06_s03_02.webp",
                 "alt": "تصویر آموزشی مرتبط با «مثلث‌های هم‌نهشت» از فصل «مثلث» در کتاب «ریاضی هشتم»",
@@ -603,10 +424,10 @@ window.DanaFarazCourseContent =
           {
             "title": "هم‌نهشتی مثلث‌های قائم‌الزاویه",
             "body": "برای اثبات هم‌نهشتی مثلث‌ها از معیارهایی استفاده می‌کنیم که برابری چند ضلع یا زاویهٔ متناظر را بررسی می‌کنند. در معیار ضلع–ضلع–ضلع، سه ضلع متناظر برابرند؛ در معیار ضلع–زاویه–ضلع، دو ضلع و زاویهٔ میان آن‌ها برابرند؛ و در معیار زاویه–ضلع–زاویه، دو زاویه و ضلع میان آن‌ها برابرند. پس از اثبات هم‌نهشتی، می‌توان برابری سایر ضلع‌ها و زاویه‌ها را نتیجه گرفت.",
-            "example": "اگر دو ضلع ۵ و ۷ و زاویهٔ بین آن‌ها در دو مثلث برابر باشد، معیار ضلع–زاویه–ضلع قابل استفاده است.",
-            "question": "چرا زاویهٔ داده‌شده در معیار ضلع–زاویه–ضلع باید بین دو ضلع باشد؟",
-            "answer": "چون معیار به زاویهٔ محصور میان همان دو ضلع اشاره دارد.",
-            "answerExplanation": "برای اثبات هم‌نهشتی مثلث‌ها از معیارهایی استفاده می‌کنیم که برابری چند ضلع یا زاویهٔ متناظر را بررسی می‌کنند.",
+            "example": "اگر دو مثلث قائم‌الزاویه، وترهای برابر و یکی از ضلع‌های قائم متناظر برابر داشته باشند، با معیار وتر و یک ضلع قائم هم‌نهشت‌اند.",
+            "question": "در دو مثلث قائم‌الزاویه، برابری وتر و یک ضلع قائم متناظر چه نتیجه‌ای دارد؟",
+            "answer": "دو مثلث هم‌نهشت‌اند.",
+            "answerExplanation": "در مثلث‌های قائم‌الزاویه، اگر وتر و یکی از ضلع‌های قائم متناظر برابر باشند، اندازه و شکل دو مثلث به‌طور کامل تعیین می‌شود؛ پس بر هم منطبق می‌شوند.",
             "visuals": []
           }
         ],
@@ -638,30 +459,7 @@ window.DanaFarazCourseContent =
             "question": "‎(−۲)³ چه مقداری دارد؟",
             "answer": "‎−۸.",
             "answerExplanation": "توان روشی کوتاه برای نمایش ضرب تکراری یک عدد در خودش است.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
-                "caption": "ماشین‌حساب HP-15C، روشن، نمایش جذر 88 (24623476512)؛ تصویر مرتبط با «توان».",
-                "sourceTitle": "HP-15C calculator, power on, showing square root of 88 (24623476512).jpg",
-                "sourceDescription": "A well-used HP-15C from 1988 that can still tackle daily calculating chores.",
-                "credit": "striegel",
-                "license": "CC BY 2.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-                "source": "https://commons.wikimedia.org/wiki/File:HP-15C_calculator,_power_on,_showing_square_root_of_88_(24623476512).jpg",
-                "searchTitleEn": "Power and root, power",
-                "labelsFa": [
-                  {
-                    "en": "HP-15C calculator, power on, showing square root of 88 (24623476512).jpg",
-                    "fa": "ماشین‌حساب HP-15C، روشن، نمایش جذر 88 (24623476512)"
-                  }
-                ],
-                "sha1": "f48069d486b5aa1591f5fe8253f2647fc5d37040",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           },
           {
             "title": "تقسیم عددهای توان‌دار",
@@ -713,9 +511,9 @@ window.DanaFarazCourseContent =
         "title": "آمار و احتمال",
         "topics": [
           "دسته‌بندی داده‌ها",
+          "جدول فراوانی و نمودارها",
           "میانگین داده‌ها",
-          "احتمال یا اندازه‌گیری شانس",
-          "بررسی حالت‌های ممکن"
+          "احتمال و فضای نمونه"
         ],
         "explanation": "آمار به گردآوری، سازمان‌دهی و تفسیر داده‌ها کمک می‌کند. میانگین از تقسیم مجموع داده‌ها بر تعداد آن‌ها به دست می‌آید. احتمال در حالت‌های هم‌شانس، نسبت تعداد حالت‌های مطلوب به تعداد کل حالت‌های ممکن است.",
         "advanced": "قبل از محاسبهٔ احتمال، فضای نمونه را کامل و بدون تکرار بنویس. اگر حالت‌ها هم‌شانس نیستند، نسبت سادهٔ شمارش حالت‌ها لزوماً احتمال درست را نمی‌دهد.",
@@ -726,20 +524,20 @@ window.DanaFarazCourseContent =
             "example": "اگر قدها از ۱۳۰ تا ۱۹۰ سانتی‌متر باشند، دامنهٔ تغییرات ‎۱۹۰−۱۳۰=۶۰ است.",
             "question": "اگر بزرگ‌ترین داده ۳۲ و کوچک‌ترین ۱۱ باشد، دامنه چقدر است؟",
             "answer": "۲۱.",
-            "answerExplanation": "آمار با گردآوری و سازمان‌دهی داده‌ها به ما کمک می‌کند دربارهٔ یک موضوع نتیجه بگیریم.",
+            "answerExplanation": "دامنهٔ تغییرات از تفاضل بزرگ‌ترین و کوچک‌ترین داده به دست می‌آید؛ بنابراین ۳۲ منهای ۱۱ برابر ۲۱ است.",
             "visuals": []
           },
           {
-            "title": "میانگین داده‌ها",
+            "title": "جدول فراوانی و نمودارها",
             "body": "فراوانی تعداد داده‌هایی است که در یک دسته یا مقدار مشخص قرار می‌گیرند. با استفاده از چوب‌خط می‌توان شمارش را منظم کرد و سپس جدول فراوانی ساخت. نمودار میله‌ای برای مقایسهٔ تعداد گروه‌ها، نمودار خط شکسته برای نشان دادن تغییرات در طول زمان و نمودار دایره‌ای برای نمایش سهم هر بخش از کل مناسب است. نمودار تصویری نیز داده‌ها را با نمادهای تکرارشونده نشان می‌دهد؛ باید مقیاس هر نماد را از راهنمای نمودار بخوانیم.",
             "example": "اگر در کلاس ۱۲ نفر فوتبال و ۸ نفر بسکتبال را انتخاب کنند، نمودار میله‌ای می‌تواند تعداد دو گروه را مقایسه کند.",
             "question": "برای نمایش تغییر دمای یک هفته در طول روزها، کدام نمودار مناسب‌تر است؟",
             "answer": "نمودار خط شکسته.",
-            "answerExplanation": "فراوانی تعداد داده‌هایی است که در یک دسته یا مقدار مشخص قرار می‌گیرند.",
+            "answerExplanation": "برای نشان دادن تغییر یک مقدار در چند روز پیاپی، نمودار خط شکسته مناسب است؛ محور افقی روزها و محور عمودی دما را نشان می‌دهد.",
             "visuals": []
           },
           {
-            "title": "احتمال یا اندازه‌گیری شانس",
+            "title": "میانگین داده‌ها",
             "body": "میانگین حسابی از تقسیم مجموع داده‌ها بر تعداد آن‌ها به دست می‌آید. این مقدار نمایندهٔ مرکزی داده‌هاست، اما همیشه همهٔ ویژگی‌های مجموعه را نشان نمی‌دهد؛ یک دادهٔ بسیار بزرگ یا کوچک می‌تواند میانگین را تغییر دهد. برای تحلیل بهتر، باید به پراکندگی داده‌ها و نحوهٔ انتخاب آن‌ها هم توجه کنیم. میانگین تنها زمانی به‌درستی محاسبه می‌شود که همهٔ داده‌های موردنظر در جمع و تعداد وارد شده باشند.",
             "example": "برای داده‌های ۲، ۴، ۴ و ۶، مجموع ۱۶ و تعداد ۴ است؛ میانگین ۴ می‌شود.",
             "question": "میانگین ۵، ۷ و ۹ چقدر است؟",
@@ -748,12 +546,12 @@ window.DanaFarazCourseContent =
             "visuals": []
           },
           {
-            "title": "بررسی حالت‌های ممکن",
+            "title": "احتمال و فضای نمونه",
             "body": "در یک آزمایش تصادفی، مجموعهٔ همهٔ نتیجه‌های ممکن را فضای نمونه می‌نامیم. پیشامد مجموعه‌ای از نتیجه‌هاست که شرط خاصی را برآورده می‌کند. اگر همهٔ حالت‌ها هم‌شانس باشند، احتمال پیشامد برابر تعداد حالت‌های مطلوب تقسیم بر تعداد کل حالت‌های ممکن است. احتمال بین صفر و یک قرار می‌گیرد؛ صفر برای پیشامد ناممکن و یک برای پیشامد قطعی است. پیش از محاسبه، همهٔ حالت‌ها را منظم فهرست کن تا چیزی جا نماند.",
             "example": "در پرتاب یک تاس سالم، سه نتیجهٔ زوج از شش حالت ممکن وجود دارد؛ پس احتمال زوج آمدن ‎۳/۶=۱/۲ است.",
             "question": "در کیسه‌ای با ۲ مهرهٔ قرمز و ۳ مهرهٔ آبی، احتمال مهرهٔ قرمز چقدر است؟",
             "answer": "۲/۵.",
-            "answerExplanation": "در یک آزمایش تصادفی، مجموعهٔ همهٔ نتیجه‌های ممکن را فضای نمونه می‌نامیم.",
+            "answerExplanation": "در کیسه ۵ مهره وجود دارد و ۲ مهره قرمز است؛ چون انتخاب هر مهره هم‌شانس است، احتمال قرمز برابر ۲ از ۵ است.",
             "visuals": []
           }
         ],
@@ -802,28 +600,6 @@ window.DanaFarazCourseContent =
             "answer": "۶۰ درجه.",
             "answerExplanation": "زاویهٔ محاطی رأسش روی محیط دایره قرار دارد و دو ضلع آن وترند.",
             "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s03_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s03_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «زاویه‌های محاطی» از فصل «دایره» در کتاب «ریاضی هشتم»",
-                "caption": "دایره محاطی در مثلث؛ تصویر مرتبط با «زاویه‌های محاطی».",
-                "sourceTitle": "Inscribed circle in a triangle.png",
-                "sourceDescription": "Inscribed circle in a triangle ABC with angles alpha, beta and gamma.",
-                "credit": "Colifom",
-                "license": "CC0",
-                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-                "source": "https://commons.wikimedia.org/wiki/File:Inscribed_circle_in_a_triangle.png",
-                "searchTitleEn": "Circle, inscribed angles",
-                "labelsFa": [
-                  {
-                    "en": "Inscribed circle in a triangle.png",
-                    "fa": "دایره محاطی در مثلث"
-                  }
-                ],
-                "imageTitleTranslated": true,
-                "sha1": "e4a48e217782a2c55a67f5d3e73fb20080fa70f1",
-                "afterSentence": 0
-              },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s03_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s03_02.webp",
@@ -1056,7 +832,8 @@ window.DanaFarazCourseContent =
                 "sha1": "f22d20c9bf58dcd851835da0e211703ec6c756e1",
                 "afterSentence": 2
               }
-            ]
+            ],
+            "answerExplanation": "آب و روغن در شرایط معمول در هم حل نمی‌شوند؛ بنابراین ترکیب یکنواختی نمی‌سازند و به علت تفاوت ویژگی‌هایشان به دو لایه جدا می‌شوند."
           },
           {
             "title": "محلول و حلالیت",
@@ -1276,70 +1053,6 @@ window.DanaFarazCourseContent =
             "answerExplanation": "در تغییر فیزیکی، شکل، اندازه یا حالت ماده عوض می‌شود، اما نوع مادهٔ سازنده تغییر اساسی نمی‌کند.",
             "visuals": [
               {
-                "src": "../assets/images/lesson-library/8-science/ch02-s01-01.png",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s01-01.png",
-                "alt": "تغییر فیزیکی و شیمیایی — Chemical and physical change after reclamation.png",
-                "caption": "نمای تصویری مرتبط با «تغییر فیزیکی و شیمیایی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Chemical and physical change after reclamation.png",
-                "sourceDescription": "Annotated diagrams show how reclamation affects the groundwater. Modified from Jiao and Post (2019)",
-                "credit": "Gabriel HY Lam",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Chemical_and_physical_change_after_reclamation.png",
-                "labelsFa": [
-                  {
-                    "en": "Physical change",
-                    "fa": "تغییر فیزیکی"
-                  },
-                  {
-                    "en": "Chemical change",
-                    "fa": "تغییر شیمیایی"
-                  },
-                  {
-                    "en": "Melting",
-                    "fa": "ذوب"
-                  },
-                  {
-                    "en": "Rusting",
-                    "fa": "زنگ‌زدگی"
-                  }
-                ],
-                "sha1": "63078521f167cf7f53b3494d9471135045799398",
-                "afterSentence": 0
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch02-s01-02.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s01-02.jpg",
-                "alt": "تغییر فیزیکی و شیمیایی — Microbial influence and physical-chemical destruction of stone.JPG",
-                "caption": "نمای تصویری مرتبط با «تغییر فیزیکی و شیمیایی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Microbial influence and physical-chemical destruction of stone.JPG",
-                "sourceDescription": "Microbial influence and physical-chemical destruction of naturalstone with loss of substance (surface spalling)",
-                "credit": "Lysippos",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Microbial_influence_and_physical-chemical_destruction_of_stone.JPG",
-                "labelsFa": [
-                  {
-                    "en": "Physical change",
-                    "fa": "تغییر فیزیکی"
-                  },
-                  {
-                    "en": "Chemical change",
-                    "fa": "تغییر شیمیایی"
-                  },
-                  {
-                    "en": "Melting",
-                    "fa": "ذوب"
-                  },
-                  {
-                    "en": "Rusting",
-                    "fa": "زنگ‌زدگی"
-                  }
-                ],
-                "sha1": "66412f79a75c187604784073fa95493e79c90ef9",
-                "afterSentence": 2
-              },
-              {
                 "src": "../assets/images/lesson-library/8-science/ch02-s01-03.jpg",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s01-03.jpg",
                 "alt": "تغییر فیزیکی و شیمیایی — Physical, chemical and biological weathering of a rock - geograph.org.uk - 4979954.jpg",
@@ -1444,7 +1157,8 @@ window.DanaFarazCourseContent =
                 "sha1": "2628e7bd79e6748007be26b559a36bc5334e9e31",
                 "afterSentence": 2
               }
-            ]
+            ],
+            "answerExplanation": "حباب ممکن است هنگام جوشیدن و بدون تشکیل مادهٔ تازه نیز پدید آید؛ پس باید شواهد دیگری مانند تغییر پایدار رنگ، تشکیل رسوب یا تغییر انرژی را هم بررسی کرد."
           },
           {
             "title": "واکنش‌دهنده و فرآورده",
@@ -1485,38 +1199,6 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "f6958fa8ee05b530b133b7595877500d70b315be",
                 "afterSentence": 0
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch02-s03-02.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s03-02.jpg",
-                "alt": "واکنش‌دهنده و فرآورده — EntropyFirstGraph.jpg",
-                "caption": "نمای تصویری مرتبط با «واکنش‌دهنده و فرآورده»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "EntropyFirstGraph.jpg",
-                "sourceDescription": "An entropy-first (statistical) thermodynamics [ 1 ] introductory schematic, starting simply with number of state-choices W for a complex system based on available information. This is used to define uncertainty S (AKA entropy) in either information units and/or in the historical units of joules/kelvin using the equation on Ludwig Boltzmann's tomb. Predictions here are driven by the uncertainty slopes, i.e. the intensive variables (like reciprocal temperature or coldness -∞ ≤ 1/T ≤ +∞) which are defined by taking deriviatives of S with respect to extensive state variables like energy E, volume V, or number of particles N. The bottom row shows elementary applications of each uncertainty slope,",
-                "credit": "P. Fraundorf",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:EntropyFirstGraph.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Reactants",
-                    "fa": "واکنش‌دهنده‌ها"
-                  },
-                  {
-                    "en": "Products",
-                    "fa": "فرآورده‌ها"
-                  },
-                  {
-                    "en": "Chemical equation",
-                    "fa": "معادلهٔ شیمیایی"
-                  },
-                  {
-                    "en": "Conservation of mass",
-                    "fa": "پایستگی جرم"
-                  }
-                ],
-                "sha1": "95d4d25a8cd1f4f011c902994557461ea97a38a1",
-                "afterSentence": 2
               },
               {
                 "src": "../assets/images/lesson-library/8-science/ch02-s03-03.jpg",
@@ -1623,7 +1305,8 @@ window.DanaFarazCourseContent =
                 "sha1": "182f401f3233c97feed441e4371b5a20fe514d18",
                 "afterSentence": 2
               }
-            ]
+            ],
+            "answerExplanation": "تغییر شیمیایی با تشکیل مواد تازه همراه است، اما تازه‌بودن ماده به معنی زیان‌آور بودن آن نیست؛ پخت غذا و تولید برخی مواد مفید نمونه‌های سودمندند."
           }
         ],
         "example": "ترکیب سرکه و جوش‌شیرین با تولید گاز همراه است و مواد تازه‌ای ایجاد می‌کند؛ بنابراین نمونه‌ای از تغییر شیمیایی است. در مقابل، خرد شدن قند فقط اندازهٔ قطعه‌ها را تغییر می‌دهد و تغییر فیزیکی است.",
@@ -1749,7 +1432,8 @@ window.DanaFarazCourseContent =
                 "sha1": "a85d36e745aa0be8c0fc77c5d63532bcc6249de8",
                 "afterSentence": 3
               }
-            ]
+            ],
+            "answerExplanation": "اتم اکسیژن یک ذره از یک عنصر است، درحالی‌که مولکول آب از دو اتم هیدروژن و یک اتم اکسیژن ساخته می‌شود؛ پس این دو هم‌نوع و هم‌اندازه نیستند."
           },
           {
             "title": "پروتون، نوترون و الکترون",
@@ -1822,7 +1506,8 @@ window.DanaFarazCourseContent =
                 "sha1": "ee939cf02f5d018aff43fe0a89f15ee7e4dfe45f",
                 "afterSentence": 2
               }
-            ]
+            ],
+            "answerExplanation": "پروتون و نوترون در هسته قرار دارند؛ پروتون بار مثبت و نوترون بار خنثی دارد. الکترون بار منفی دارد و در ناحیهٔ پیرامون هسته قرار می‌گیرد."
           },
           {
             "title": "عدد اتمی و عدد جرمی",
@@ -3204,7 +2889,8 @@ window.DanaFarazCourseContent =
                 "sha1": "23930e07dbec7610dd8a7210507f2ab230a56eb5",
                 "afterSentence": 2
               }
-            ]
+            ],
+            "answerExplanation": "پیام عصبی در امتداد نورون‌ها و از راه ارتباط میان یاخته‌های عصبی منتقل می‌شود؛ هورمون پیام‌رسان شیمیایی است که معمولاً با جریان خون به سلول هدف می‌رسد."
           }
         ],
         "example": "پس از خوردن غذا، مقدار گلوکز خون تغییر می‌کند و هورمون‌هایی مانند انسولین در تنظیم آن نقش دارند. هورمون از راه خون منتقل می‌شود، اما فقط سلول‌های دارای گیرندهٔ مناسب به آن پاسخ می‌دهند.",
@@ -3330,7 +3016,8 @@ window.DanaFarazCourseContent =
                 "sha1": "4452d7963fd4438ca3724e3bd469e89a041bacdb",
                 "afterSentence": 3
               }
-            ]
+            ],
+            "answerExplanation": "زیست‌فناوری فقط مهندسی ژنتیک نیست؛ استفاده از مخمر در نان‌پزی یا باکتری‌ها در تولید برخی خوراکی‌ها نیز بهره‌گیری از جانداران و فرآورده‌های زیستی است."
           },
           {
             "title": "استفاده از جانداران و سلول‌ها",
@@ -3403,7 +3090,8 @@ window.DanaFarazCourseContent =
                 "sha1": "0a15d29efd6bb383031a25a67a537b4738958931",
                 "afterSentence": 2
               }
-            ]
+            ],
+            "answerExplanation": "فعالیت سلول‌ها و جانداران به عواملی مانند دما، آب و مواد غذایی وابسته است؛ کنترل این شرایط کمک می‌کند فرایند زیستی قابل پیش‌بینی و محصول مناسب‌تر باشد."
           },
           {
             "title": "کاربردهای پزشکی و کشاورزی",
@@ -3476,7 +3164,8 @@ window.DanaFarazCourseContent =
                 "sha1": "7a07e6b1f5580916a4f621bf6b7bae9eeca17abe",
                 "afterSentence": 2
               }
-            ]
+            ],
+            "answerExplanation": "زیست‌فناوری می‌تواند با کمک روش‌های زیستی یا ژنتیکی، ویژگی‌هایی مانند مقاومت گیاه در برابر بعضی آفت‌ها یا تنش‌های محیطی را بهبود دهد؛ هر کاربرد باید از نظر ایمنی نیز بررسی شود."
           },
           {
             "title": "پیامدها و ملاحظات اخلاقی",
@@ -3868,7 +3557,8 @@ window.DanaFarazCourseContent =
                 "sha1": "050aa68177736c3a6829c969407faf6c3f4cf63b",
                 "afterSentence": 3
               }
-            ]
+            ],
+            "answerExplanation": "گرده‌افشانی جابه‌جایی دانهٔ گرده به بخش پذیرندهٔ گل است؛ لقاح مرحلهٔ جداگانه‌ای است که در آن سلول‌های تولیدمثلی با هم ترکیب می‌شوند."
           },
           {
             "title": "لقاح و رشد",
@@ -4956,7 +4646,8 @@ window.DanaFarazCourseContent =
                 "sha1": "77048ee27dfab261dce5cbcc9196338596733405",
                 "afterSentence": 2
               }
-            ]
+            ],
+            "answerExplanation": "رنگ ظاهری ممکن است بر اثر ناخالصی تغییر کند؛ بررسی هم‌زمان سختی، رنگ خاکه، جلا و ویژگی‌های دیگر شناسایی را مطمئن‌تر می‌کند."
           },
           {
             "title": "سختی و رنگ خاکه",
@@ -5151,21 +4842,29 @@ window.DanaFarazCourseContent =
       {
         "title": "سنگ‌ها",
         "topics": [
-          "سنگ آذرین",
-          "سنگ رسوبی",
-          "سنگ دگرگونی",
-          "چرخهٔ سنگ"
+          "گروه‌های اصلی سنگ‌ها",
+          "سنگ‌های آذرین",
+          "سنگ‌های رسوبی",
+          "سنگ‌های دگرگونی و چرخهٔ سنگ"
         ],
         "explanation": "سنگ‌ها از یک یا چند کانی تشکیل می‌شوند و بر اساس چگونگی تشکیل به گروه‌های آذرین، رسوبی و دگرگونی تقسیم می‌شوند. مواد زمین در چرخه‌ای طولانی می‌توانند از یک نوع سنگ به نوع دیگر تبدیل شوند.",
         "advanced": "نوع سنگ را از فرایند تشکیل آن تشخیص بده، نه فقط از ظاهر. سرد شدن مواد مذاب، فشرده و سیمانی شدن رسوبات، یا گرما و فشار می‌توانند مسیرهای متفاوتی بسازند.",
         "sections": [
           {
-            "title": "سنگ آذرین",
+            "title": "گروه‌های اصلی سنگ‌ها",
             "body": "سنگ‌ها از یک یا چند کانی تشکیل می‌شوند و بر اساس فرایند تشکیل به سه گروه اصلی تقسیم می‌شوند. سنگ‌های آذرین از سرد شدن مواد مذاب پدید می‌آیند؛ سنگ‌های رسوبی از انباشته شدن و به‌هم‌پیوستن رسوبات تشکیل می‌شوند؛ سنگ‌های دگرگونی بر اثر گرما، فشار یا سیالات درون زمین تغییر می‌کنند. برای تشخیص نوع سنگ باید به چگونگی تشکیل و بافت آن توجه کنیم، نه فقط رنگ یا شکل ظاهری.",
             "example": "گرانیت نمونه‌ای از سنگ آذرین است؛ ماسه‌سنگ رسوبی و مرمر نمونه‌ای از سنگ دگرگونی است.",
-            "question": "سنگ آذرین چگونه تشکیل می‌شود؟",
-            "answer": "از سرد شدن و جامد شدن مواد مذاب.",
-            "answerExplanation": "سنگ‌ها از یک یا چند کانی تشکیل می‌شوند و بر اساس فرایند تشکیل به سه گروه اصلی تقسیم می‌شوند.",
+            "question": "سنگ‌ها بر اساس چگونگی تشکیل به چند گروه اصلی تقسیم می‌شوند؟",
+            "answer": "سه گروه: آذرین، رسوبی و دگرگونی.",
+            "answerExplanation": "سنگ‌ها بر پایهٔ فرایند تشکیل در سه گروه اصلی آذرین، رسوبی و دگرگونی قرار می‌گیرند.",
+            "visuals": []
+          },
+          {
+            "title": "سنگ‌های آذرین",
+            "body": "سنگ آذرین درونی هنگامی تشکیل می‌شود که مواد مذاب درون زمین آهسته سرد شوند؛ در این حالت بلورها فرصت رشد بیشتری دارند. سنگ آذرین بیرونی از سرد شدن سریع مواد مذاب در سطح یا نزدیکی سطح زمین شکل می‌گیرد و معمولاً بلورهای ریزتری دارد. اندازه و بافت بلورها سرنخی دربارهٔ سرعت سرد شدن است. این تفاوت نشان می‌دهد شرایط تشکیل چگونه ظاهر سنگ را تغییر می‌دهد.",
+            "example": "گرانیت معمولاً بلورهای قابل مشاهده دارد، درحالی‌که بازالت اغلب دانه‌های ریزتری دارد.",
+            "question": "چرا سنگ آذرین درونی معمولاً بلورهای درشت‌تری دارد؟",
+            "answer": "زیرا مواد مذاب آهسته‌تر سرد می‌شوند و بلورها زمان بیشتری برای رشد دارند.",
             "visuals": [
               {
                 "src": "../assets/images/lesson-library/8-science/ch12-s01-01.jpg",
@@ -5275,14 +4974,16 @@ window.DanaFarazCourseContent =
                 "sha1": "209aaaa2fd09de10b68f1104fe3a05671b1d14e0",
                 "afterSentence": 3
               }
-            ]
+            ],
+            "answerExplanation": "در سنگ آذرین درونی، مواد مذاب آهسته‌تر سرد می‌شوند و بلورها فرصت بیشتری برای رشد دارند؛ سرد شدن سریع در سطح زمین معمولاً بلورهای ریزتری ایجاد می‌کند."
           },
           {
-            "title": "سنگ رسوبی",
-            "body": "سنگ آذرین درونی هنگامی تشکیل می‌شود که مواد مذاب درون زمین آهسته سرد شوند؛ در این حالت بلورها فرصت رشد بیشتری دارند. سنگ آذرین بیرونی از سرد شدن سریع مواد مذاب در سطح یا نزدیکی سطح زمین شکل می‌گیرد و معمولاً بلورهای ریزتری دارد. اندازه و بافت بلورها سرنخی دربارهٔ سرعت سرد شدن است. این تفاوت نشان می‌دهد شرایط تشکیل چگونه ظاهر سنگ را تغییر می‌دهد.",
-            "example": "گرانیت معمولاً بلورهای قابل مشاهده دارد، درحالی‌که بازالت اغلب دانه‌های ریزتری دارد.",
-            "question": "چرا سنگ آذرین درونی معمولاً بلورهای درشت‌تری دارد؟",
-            "answer": "زیرا مواد مذاب آهسته‌تر سرد می‌شوند و بلورها زمان بیشتری برای رشد دارند.",
+            "title": "سنگ‌های رسوبی",
+            "body": "سنگ‌های رسوبی از انباشته شدن رسوبات در لایه‌ها و سپس فشرده شدن و به‌هم‌پیوستن آن‌ها به وجود می‌آیند. رسوبات ممکن است از ذرات سنگ‌های قدیمی، بقایای جانداران یا مواد محلول پدید آمده باشند. لایه‌بندی و گاهی وجود فسیل از ویژگی‌های برخی سنگ‌های رسوبی است. محیط‌های آبی در تشکیل بسیاری از این سنگ‌ها نقش دارند، زیرا ذرات در بستر آب ته‌نشین می‌شوند.",
+            "example": "ماسه‌سنگ از دانه‌های ماسه‌ای تشکیل می‌شود که در طول زمان به هم پیوند می‌خورند.",
+            "question": "وجود لایه‌ها در بعضی سنگ‌ها می‌تواند نشانهٔ کدام گروه باشد؟",
+            "answer": "سنگ‌های رسوبی.",
+            "answerExplanation": "سنگ‌های رسوبی از انباشته شدن رسوبات در لایه‌ها و سپس فشرده شدن و به‌هم‌پیوستن آن‌ها به وجود می‌آیند.",
             "visuals": [
               {
                 "src": "../assets/images/lesson-library/8-science/ch12-s02-01.jpg",
@@ -5359,12 +5060,12 @@ window.DanaFarazCourseContent =
             ]
           },
           {
-            "title": "سنگ دگرگونی",
-            "body": "سنگ‌های رسوبی از انباشته شدن رسوبات در لایه‌ها و سپس فشرده شدن و به‌هم‌پیوستن آن‌ها به وجود می‌آیند. رسوبات ممکن است از ذرات سنگ‌های قدیمی، بقایای جانداران یا مواد محلول پدید آمده باشند. لایه‌بندی و گاهی وجود فسیل از ویژگی‌های برخی سنگ‌های رسوبی است. محیط‌های آبی در تشکیل بسیاری از این سنگ‌ها نقش دارند، زیرا ذرات در بستر آب ته‌نشین می‌شوند.",
-            "example": "ماسه‌سنگ از دانه‌های ماسه‌ای تشکیل می‌شود که در طول زمان به هم پیوند می‌خورند.",
-            "question": "وجود لایه‌ها در بعضی سنگ‌ها می‌تواند نشانهٔ کدام گروه باشد؟",
-            "answer": "سنگ‌های رسوبی.",
-            "answerExplanation": "سنگ‌های رسوبی از انباشته شدن رسوبات در لایه‌ها و سپس فشرده شدن و به‌هم‌پیوستن آن‌ها به وجود می‌آیند.",
+            "title": "سنگ‌های دگرگونی و چرخهٔ سنگ",
+            "body": "سنگ دگرگونی زمانی ایجاد می‌شود که سنگ‌های قبلی در اثر گرما، فشار یا سیالات فعال درون زمین تغییر کنند، بدون آنکه به طور کامل ذوب شوند. در این فرایند، کانی‌ها و بافت سنگ ممکن است دوباره آرایش پیدا کنند. چرخهٔ سنگ نشان می‌دهد سنگ‌ها ثابت نیستند؛ هوازدگی، رسوب‌گذاری، گرما، فشار، ذوب و سرد شدن می‌توانند آن‌ها را در طول زمان به گروه‌های دیگر تبدیل کنند.",
+            "example": "سنگ آهک می‌تواند در اثر گرما و فشار به مرمر تبدیل شود.",
+            "question": "آیا تبدیل یک سنگ به گروه دیگر فقط یک مسیر ثابت دارد؟",
+            "answer": "خیر؛ مسیرهای گوناگونی در چرخهٔ سنگ وجود دارد.",
+            "answerExplanation": "سنگ دگرگونی زمانی ایجاد می‌شود که سنگ‌های قبلی در اثر گرما، فشار یا سیالات فعال درون زمین تغییر کنند، بدون آنکه به طور کامل ذوب شوند.",
             "visuals": [
               {
                 "src": "../assets/images/lesson-library/8-science/ch12-s03-01.jpg",
@@ -5473,17 +5174,7 @@ window.DanaFarazCourseContent =
                 ],
                 "sha1": "81e4d5a58039fbf2b515c439f985dcbda3e72f97",
                 "afterSentence": 3
-              }
-            ]
-          },
-          {
-            "title": "چرخهٔ سنگ",
-            "body": "سنگ دگرگونی زمانی ایجاد می‌شود که سنگ‌های قبلی در اثر گرما، فشار یا سیالات فعال درون زمین تغییر کنند، بدون آنکه به طور کامل ذوب شوند. در این فرایند، کانی‌ها و بافت سنگ ممکن است دوباره آرایش پیدا کنند. چرخهٔ سنگ نشان می‌دهد سنگ‌ها ثابت نیستند؛ هوازدگی، رسوب‌گذاری، گرما، فشار، ذوب و سرد شدن می‌توانند آن‌ها را در طول زمان به گروه‌های دیگر تبدیل کنند.",
-            "example": "سنگ آهک می‌تواند در اثر گرما و فشار به مرمر تبدیل شود.",
-            "question": "آیا تبدیل یک سنگ به گروه دیگر فقط یک مسیر ثابت دارد؟",
-            "answer": "خیر؛ مسیرهای گوناگونی در چرخهٔ سنگ وجود دارد.",
-            "answerExplanation": "سنگ دگرگونی زمانی ایجاد می‌شود که سنگ‌های قبلی در اثر گرما، فشار یا سیالات فعال درون زمین تغییر کنند، بدون آنکه به طور کامل ذوب شوند.",
-            "visuals": [
+              },
               {
                 "src": "../assets/images/lesson-library/8-science/ch12-s04-01.png",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch12-s04-01.png",
@@ -5756,7 +5447,8 @@ window.DanaFarazCourseContent =
                 "sha1": "49012475b8676d0abd82d79bb5978926e22bd2ce",
                 "afterSentence": 2
               }
-            ]
+            ],
+            "answerExplanation": "در هوازدگی شیمیایی، واکنش با آب یا مواد دیگر ترکیب کانی را تغییر می‌دهد؛ در هوازدگی فیزیکی سنگ خرد می‌شود، اما ترکیب شیمیایی آن عموماً تغییر اساسی نمی‌کند."
           },
           {
             "title": "هوازدگی زیستی",
@@ -11931,7 +11623,8 @@ window.DanaFarazCourseContent =
             "body": "در روایت، فعل‌های گذشته و واژه‌های زمانی نشان می‌دهند چه چیزی ابتدا یا بعد رخ داده است. جمله‌ها را جداگانه ترجمه نکن؛ رابطهٔ آن‌ها را نیز در نظر بگیر تا داستان پیوسته فهمیده شود.",
             "example": "اگر متن ابتدا ورود به مکان و سپس آغاز فعالیت را بیان کند، این ترتیب باید در ترجمه حفظ شود.",
             "question": "چرا ترتیب رویدادها در ترجمهٔ متن روایی مهم است؟",
-            "answer": "زیرا با جابه‌جایی آن‌ها ممکن است رابطهٔ علت و نتیجه یا ترتیب داستان تغییر کند."
+            "answer": "زیرا با جابه‌جایی آن‌ها ممکن است رابطهٔ علت و نتیجه یا ترتیب داستان تغییر کند.",
+            "answerExplanation": "قیدهای زمان و ترتیب جمله‌ها نشان می‌دهند هر رخداد چه زمانی اتفاق افتاده و چه رابطه‌ای با رخدادهای دیگر دارد؛ جابه‌جایی آن‌ها ممکن است معنی روایت را عوض کند."
           },
           {
             "title": "نتیجه‌گیری از متن",
@@ -12126,7 +11819,8 @@ window.DanaFarazCourseContent =
             "body": "متن را از نظر رفتار شخصیت و نتیجهٔ آن بررسی کن. خوداتکایی به معنی نادیده گرفتن همکاری دیگران نیست؛ بلکه شناخت مسئولیت و استفادهٔ سنجیده از توانایی‌هاست. پیام درس را با شاهدی از متن توضیح بده.",
             "example": "برنامه‌ریزی برای انجام وظیفهٔ شخصی نمونه‌ای از مسئولیت‌پذیری است.",
             "question": "چرا خوداتکایی با همکاری اجتماعی تضاد ضروری ندارد؟",
-            "answer": "زیرا فرد می‌تواند مسئولیت خود را بپذیرد و در عین حال با دیگران همکاری کند."
+            "answer": "زیرا فرد می‌تواند مسئولیت خود را بپذیرد و در عین حال با دیگران همکاری کند.",
+            "answerExplanation": "خوداتکایی یعنی مسئولیت کارهای خود را پذیرفتن و از توانایی‌ها استفاده کردن؛ این ویژگی مانع همکاری نیست و می‌تواند در کنار کمک و مشارکت دیگران باشد."
           }
         ],
         "sourcePages": "صفحهٔ آغاز درس: ۹۷",
@@ -12259,7 +11953,8 @@ window.DanaFarazCourseContent =
             "body": "تعاون یعنی همکاری آگاهانهٔ افراد برای رسیدن به هدفی مشترک. وقتی افراد توانایی‌ها و منابع خود را کنار هم قرار می‌دهند، انجام بسیاری از کارها آسان‌تر و نتیجه بهتر می‌شود. تعاون می‌تواند در خانواده، مدرسه، محله و اقتصاد دیده شود و به اعتماد و مسئولیت‌پذیری نیاز دارد.",
             "example": "تقسیم کار میان اعضای گروه برای آماده کردن یک ارائه، نمونه‌ای از تعاون است.",
             "question": "تعاون چه زمانی نتیجهٔ بهتری می‌دهد؟",
-            "answer": "وقتی هدف مشترک روشن باشد و افراد با مسئولیت‌پذیری و هماهنگی همکاری کنند."
+            "answer": "وقتی هدف مشترک روشن باشد و افراد با مسئولیت‌پذیری و هماهنگی همکاری کنند.",
+            "answerExplanation": "وقتی هدف مشترک و نقش هر فرد روشن باشد، توانایی‌ها مکمل یکدیگر می‌شوند؛ هماهنگی و مسئولیت‌پذیری مانع دوباره‌کاری و بی‌نظمی می‌شود."
           },
           {
             "title": "درس ۲: تعاون (۲)",
@@ -12296,14 +11991,16 @@ window.DanaFarazCourseContent =
             "body": "دولت برای ادارهٔ امور عمومی کشور ساختار و نهادهای مشخصی دارد. هر نهاد وظایف و مسئولیت‌هایی دارد و همکاری آن‌ها برای اجرای قانون و ارائهٔ خدمات ضروری است. شناخت ساختار دولت کمک می‌کند بدانیم تصمیم‌های عمومی چگونه گرفته و اجرا می‌شوند.",
             "example": "وزارتخانه‌ها در حوزه‌هایی مانند آموزش، بهداشت و راه‌سازی بخشی از وظایف اجرایی دولت را انجام می‌دهند.",
             "question": "چرا ادارهٔ کشور به تقسیم وظایف میان نهادها نیاز دارد؟",
-            "answer": "زیرا امور کشور گسترده است و هر نهاد باید مسئولیت مشخص و پاسخ‌گویی داشته باشد."
+            "answer": "زیرا امور کشور گسترده است و هر نهاد باید مسئولیت مشخص و پاسخ‌گویی داشته باشد.",
+            "answerExplanation": "تقسیم وظایف، کارهای گستردهٔ کشور را میان نهادهای تخصصی توزیع می‌کند؛ در نتیجه مسئولیت‌ها روشن‌تر و امکان پیگیری عملکرد هر نهاد بیشتر می‌شود."
           },
           {
             "title": "درس ۴: وظایف دولت",
             "body": "دولت مسئول ارائهٔ خدمات عمومی، اجرای قوانین، حفظ امنیت و فراهم کردن زمینهٔ رفاه و توسعه است. آموزش، بهداشت، زیرساخت و حمایت اجتماعی از حوزه‌های مهم فعالیت دولت‌اند. برای ارزیابی عملکرد دولت باید نیازهای مردم، منابع موجود و نتایج سیاست‌ها را با هم بررسی کنیم.",
             "example": "ساخت مدرسه یا نگهداری راه‌های عمومی از نمونه‌های خدمات عمومی است.",
             "question": "چرا دولت در ارائهٔ خدمات عمومی نقش دارد؟",
-            "answer": "زیرا برخی خدمات به منابع و هماهنگی گسترده نیاز دارند و بر زندگی همهٔ جامعه اثر می‌گذارند."
+            "answer": "زیرا برخی خدمات به منابع و هماهنگی گسترده نیاز دارند و بر زندگی همهٔ جامعه اثر می‌گذارند.",
+            "answerExplanation": "بسیاری از خدمات عمومی به برنامه‌ریزی، منابع و هماهنگی در مقیاس وسیع نیاز دارند و بر زندگی گروه بزرگی از مردم اثر می‌گذارند؛ به همین دلیل دولت در آن‌ها نقش دارد."
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: ۱۳",
@@ -12332,14 +12029,16 @@ window.DanaFarazCourseContent =
             "body": "آسیب اجتماعی مشکلی است که می‌تواند سلامت، امنیت یا روابط افراد و جامعه را تحت تأثیر قرار دهد. عوامل خانوادگی، اقتصادی، آموزشی و محیطی ممکن است در شکل‌گیری آن نقش داشته باشند. پیشگیری با آگاهی، حمایت، مهارت‌آموزی و دسترسی به خدمات مناسب مؤثرتر می‌شود.",
             "example": "برنامه‌های آموزشی مهارت گفت‌وگو و حل تعارض می‌توانند به کاهش برخی مشکلات اجتماعی کمک کنند.",
             "question": "چرا پیشگیری اجتماعی باید چندجانبه باشد؟",
-            "answer": "زیرا آسیب‌ها معمولاً علت‌های گوناگون دارند و یک راهکار به‌تنهایی کافی نیست."
+            "answer": "زیرا آسیب‌ها معمولاً علت‌های گوناگون دارند و یک راهکار به‌تنهایی کافی نیست.",
+            "answerExplanation": "چون آسیب اجتماعی می‌تواند از چند عامل خانوادگی، اقتصادی، آموزشی و محیطی اثر بگیرد، پیشگیری مؤثر نیز باید آگاهی، حمایت و مهارت‌آموزی را در کنار هم به کار گیرد."
           },
           {
             "title": "درس ۶: قوهٔ قضائیه",
             "body": "قوهٔ قضائیه مسئول رسیدگی به اختلاف‌ها و تخلف‌ها در چارچوب قانون و حمایت از حقوق افراد است. استقلال و بی‌طرفی در رسیدگی اهمیت دارد و رعایت تشریفات قانونی از حقوق طرفین محافظت می‌کند. آشنایی با نقش دادگاه‌ها به شناخت راه‌های قانونی حل اختلاف کمک می‌کند.",
             "example": "در اختلاف قراردادی، طرفین می‌توانند از مسیر قانونی و با ارائهٔ مدارک موضوع را پیگیری کنند.",
             "question": "چرا بی‌طرفی در رسیدگی قضایی ضروری است؟",
-            "answer": "تا حقوق همهٔ طرف‌ها منصفانه بررسی شود و تصمیم بر پایهٔ قانون و شواهد باشد."
+            "answer": "تا حقوق همهٔ طرف‌ها منصفانه بررسی شود و تصمیم بر پایهٔ قانون و شواهد باشد.",
+            "answerExplanation": "بی‌طرفی باعث می‌شود ادعاها و مدارک همهٔ طرف‌ها بدون جانبداری بررسی شوند؛ این کار از حقوق افراد محافظت می‌کند و تصمیم را به قانون و شواهد پیوند می‌دهد."
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: ۲۳",
@@ -12368,7 +12067,8 @@ window.DanaFarazCourseContent =
             "body": "ارتباط فرایندی است که در آن پیام میان فرستنده و گیرنده منتقل می‌شود. رسانه ابزار یا کانالی برای رساندن پیام به افراد یا گروه‌های بزرگ‌تر است. انتخاب زبان، تصویر، صدا و زمان انتشار بر چگونگی دریافت پیام اثر می‌گذارد.",
             "example": "گفت‌وگوی رو‌در‌رو، نامه، روزنامه و شبکهٔ رادیویی شکل‌های متفاوت ارتباط‌اند.",
             "question": "در فرایند ارتباط، فرستنده و گیرنده چه نقشی دارند؟",
-            "answer": "فرستنده پیام را می‌سازد و می‌فرستد؛ گیرنده آن را دریافت و تفسیر می‌کند."
+            "answer": "فرستنده پیام را می‌سازد و می‌فرستد؛ گیرنده آن را دریافت و تفسیر می‌کند.",
+            "answerExplanation": "فرستنده پیام را شکل می‌دهد و ارسال می‌کند؛ گیرنده آن را دریافت و تفسیر می‌کند. فهم ارتباط به توجه به هر دو نقش و زمینهٔ پیام نیاز دارد."
           },
           {
             "title": "درس ۸: رسانه‌ها در زندگی ما",
@@ -12443,7 +12143,8 @@ window.DanaFarazCourseContent =
             "body": "ورود اسلام به ایران فرایندی تاریخی بود که در دوره‌ای طولانی با رویدادهای سیاسی، اجتماعی و فرهنگی همراه شد. بررسی این دوره نیازمند توجه به تفاوت مناطق، منابع تاریخی و پیامدهای تدریجی تغییرهاست. نباید یک رویداد را به‌تنهایی توضیح کامل یک دگرگونی گسترده دانست.",
             "example": "برای مطالعهٔ تغییرهای فرهنگی، می‌توان شواهد زبان، معماری، دانش و نهادهای اجتماعی را در دوره‌های مختلف مقایسه کرد.",
             "question": "چرا ورود یک دین یا فرهنگ را باید فرایندی تاریخی دانست؟",
-            "answer": "زیرا گسترش و اثرگذاری آن در زمان و مناطق مختلف به شکل‌های گوناگون رخ می‌دهد."
+            "answer": "زیرا گسترش و اثرگذاری آن در زمان و مناطق مختلف به شکل‌های گوناگون رخ می‌دهد.",
+            "answerExplanation": "گسترش یک دین یا فرهنگ در سرزمین پهناور معمولاً در یک لحظه و به یک شکل رخ نمی‌دهد؛ مناطق و گروه‌های مختلف در زمان‌های متفاوت با آن روبه‌رو می‌شوند و آن را می‌پذیرند یا بازتفسیر می‌کنند."
           },
           {
             "title": "درس ۱۲: عصر طلایی فرهنگ و تمدن ایرانی ـ اسلامی",
@@ -12488,7 +12189,8 @@ window.DanaFarazCourseContent =
             "body": "میراث فرهنگی شامل معماری، هنر، دانش، صنایع دستی و آثار مکتوب یک دوره است. مطالعهٔ آثار سلجوقی به ما کمک می‌کند شیوه‌های ساخت، نقش نهادها و ارتباط میان هنر و زندگی اجتماعی را بشناسیم. حفظ آثار تاریخی به مستندسازی و مراقبت نیاز دارد.",
             "example": "بررسی نقشه، مصالح و تزئینات یک بنای تاریخی می‌تواند اطلاعاتی دربارهٔ فنون معماری آن دوره بدهد.",
             "question": "چرا یک بنای تاریخی را فقط به‌عنوان یک ساختمان قدیمی بررسی نمی‌کنیم؟",
-            "answer": "زیرا آن بنا می‌تواند شواهدی دربارهٔ هنر، فناوری، اقتصاد و فرهنگ دورهٔ خود باشد."
+            "answer": "زیرا آن بنا می‌تواند شواهدی دربارهٔ هنر، فناوری، اقتصاد و فرهنگ دورهٔ خود باشد.",
+            "answerExplanation": "یک بنای تاریخی فقط سازه‌ای قدیمی نیست؛ مصالح، شیوهٔ ساخت، نقوش و کارکرد آن می‌توانند اطلاعاتی دربارهٔ دانش فنی، هنر، اقتصاد و باورهای دوره بدهند."
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: ۷۹",
@@ -12525,7 +12227,8 @@ window.DanaFarazCourseContent =
             "body": "این عنوان به نقش تداوم فرهنگی و دانش در دوره‌های دگرگونی سیاسی اشاره دارد. فرهنگ می‌تواند از راه زبان، ادبیات، هنر، آموزش و نهادهای اجتماعی استمرار پیدا کند. برای تحلیل عنوان، باید آن را با نمونه‌ها و شواهد تاریخی درس پیوند بدهیم.",
             "example": "ماندگاری زبان و آثار ادبی در دوره‌های تغییر حکومت‌ها نمونه‌ای از تداوم فرهنگی است.",
             "question": "آیا تغییر حکومت الزاماً همهٔ عناصر فرهنگی جامعه را از میان می‌برد؟",
-            "answer": "خیر؛ بسیاری از زبان‌ها، هنرها و سنت‌ها در کنار تغییرهای سیاسی ادامه می‌یابند."
+            "answer": "خیر؛ بسیاری از زبان‌ها، هنرها و سنت‌ها در کنار تغییرهای سیاسی ادامه می‌یابند.",
+            "answerExplanation": "تغییر حکومت لزوماً زبان، هنر، دانش و سنت‌های مردم را از بین نمی‌برد؛ عناصر فرهنگی می‌توانند با تغییر شرایط ادامه یابند و حتی بر فرهنگ حاکمان اثر بگذارند."
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: ۹۳",
@@ -12554,7 +12257,8 @@ window.DanaFarazCourseContent =
             "body": "آسیا پهناورترین قاره است و از نظر ناهمواری، آب‌وهوا، رودها و منابع طبیعی تنوع زیادی دارد. نقشه‌های طبیعی برای شناسایی رشته‌کوه‌ها، بیابان‌ها، فلات‌ها و دریاها به کار می‌روند. گستردگی قاره سبب می‌شود شرایط طبیعی مناطق آن بسیار متفاوت باشد.",
             "example": "رشته‌کوه هیمالیا و بیابان‌های آسیای مرکزی نمونه‌هایی از تنوع ناهمواری و اقلیم‌اند.",
             "question": "چرا نمی‌توان یک نوع آب‌وهوا را به تمام آسیا نسبت داد؟",
-            "answer": "زیرا وسعت قاره، ارتفاع، عرض جغرافیایی و فاصله از دریا در مناطق مختلف متفاوت است."
+            "answer": "زیرا وسعت قاره، ارتفاع، عرض جغرافیایی و فاصله از دریا در مناطق مختلف متفاوت است.",
+            "answerExplanation": "آسیا از نظر عرض جغرافیایی، ارتفاع، فاصله از دریا و ناهمواری بسیار گسترده است؛ این تفاوت‌ها سبب تنوع آب‌وهوا و محیط طبیعی در بخش‌های مختلف قاره می‌شوند."
           },
           {
             "title": "درس ۱۸: ویژگی‌های انسانی و اقتصادی آسیا",
@@ -12591,14 +12295,16 @@ window.DanaFarazCourseContent =
             "body": "منطقهٔ جنوب غربی آسیا از نظر موقعیت راهبردی، منابع انرژی، آب‌وهوا و مسیرهای ارتباطی اهمیت دارد. کشورهای این منطقه در شرایط طبیعی و اقتصادی یکسان نیستند. برای مقایسه، نقشهٔ سیاسی و طبیعی را هم‌زمان بررسی کن و از تعمیم یک ویژگی به همهٔ کشورها بپرهیز.",
             "example": "منابع نفت و گاز در برخی بخش‌های منطقه فراوان‌تر از بخش‌های دیگر است.",
             "question": "چرا کشورهای جنوب غربی آسیا از نظر اقتصادی یکسان نیستند؟",
-            "answer": "زیرا منابع، جمعیت، زیرساخت، موقعیت و سیاست‌های اقتصادی آن‌ها متفاوت است."
+            "answer": "زیرا منابع، جمعیت، زیرساخت، موقعیت و سیاست‌های اقتصادی آن‌ها متفاوت است.",
+            "answerExplanation": "کشورها از نظر منابع طبیعی، جمعیت، زیرساخت، موقعیت جغرافیایی و سیاست‌های اقتصادی تفاوت دارند؛ بنابراین نمی‌توان وضعیت اقتصادی یک کشور را به همهٔ منطقه تعمیم داد."
           },
           {
             "title": "درس ۲۰: ایران و منطقهٔ جنوب غربی آسیا",
             "body": "موقعیت جغرافیایی ایران، دسترسی به آبراه‌ها و همسایگان، بر روابط اقتصادی و فرهنگی آن اثر می‌گذارد. برای فهم جایگاه منطقه‌ای، باید مسیرهای ارتباطی، منابع و پیوندهای تاریخی را کنار هم بررسی کرد. نقشه ابزار مهمی برای دیدن فاصله و موقعیت نسبی کشورهاست.",
             "example": "قرار گرفتن ایران میان چند ناحیهٔ جغرافیایی می‌تواند بر مسیرهای ترانزیت و مبادله اثر بگذارد.",
             "question": "برای شناخت جایگاه منطقه‌ای ایران چه چیزهایی را روی نقشه بررسی می‌کنیم؟",
-            "answer": "همسایگان، مرزها، آبراه‌ها، مسیرهای ارتباطی و موقعیت نسبت به مناطق پیرامون."
+            "answer": "همسایگان، مرزها، آبراه‌ها، مسیرهای ارتباطی و موقعیت نسبت به مناطق پیرامون.",
+            "answerExplanation": "نقشهٔ منطقه نشان می‌دهد ایران با چه کشورهایی همسایه است و به کدام آبراه‌ها و مسیرهای ارتباطی دسترسی دارد؛ این موقعیت بر ارتباطات و مبادلات منطقه‌ای اثر می‌گذارد."
           }
         ],
         "sourcePages": "صفحهٔ آغاز فصل: ۱۲۳",
@@ -12615,7 +12321,7 @@ window.DanaFarazCourseContent =
         "review": "برای این فصل یک مفهوم اصلی، یک مثال از جامعه و یک مسئولیت یا تصمیم عملی را توضیح بده."
       },
       {
-        "title": "فصل 11: اروپا و افریقا",
+        "title": "فصل 11: اروپا و افریقا، دو چهرهٔ متفاوت",
         "explanation": "این فصل دو درس مرتبط را بررسی می‌کند. ابتدا مفاهیم و واژه‌های کلیدی را از متن استخراج کن، سپس با مثال، رابطهٔ میان افراد، محیط، رویدادها یا نهادهای اجتماعی را تحلیل کن. در پایان، نتیجه را با شواهد همان درس توضیح بده.",
         "topics": [
           "درس ۲۱: ویژگی‌های طبیعی و انسانی اروپا",
@@ -12653,7 +12359,7 @@ window.DanaFarazCourseContent =
         "review": "برای این فصل یک مفهوم اصلی، یک مثال از جامعه و یک مسئولیت یا تصمیم عملی را توضیح بده."
       },
       {
-        "title": "فصل 12: قارهٔ آمریکا و قارهٔ اقیانوسیه",
+        "title": "فصل 12: بر جدید",
         "explanation": "این فصل دو درس مرتبط را بررسی می‌کند. ابتدا مفاهیم و واژه‌های کلیدی را از متن استخراج کن، سپس با مثال، رابطهٔ میان افراد، محیط، رویدادها یا نهادهای اجتماعی را تحلیل کن. در پایان، نتیجه را با شواهد همان درس توضیح بده.",
         "topics": [
           "درس ۲۳: قارهٔ آمریکا",
@@ -14510,7 +14216,8 @@ window.DanaFarazCourseContent =
               "با قرار دادن ضریب ۲ جلوی آب، تعداد هر دو نوع اتم برابر می‌شود."
             ],
             "question": "چرا نمی‌توان برای موازنه، عدد کوچک داخل فرمول H₂O را تغییر داد؟",
-            "answer": "چون با تغییر فرمول، هویت ماده تغییر می‌کند؛ برای موازنه باید ضریب جلوی فرمول را تغییر دهیم."
+            "answer": "چون با تغییر فرمول، هویت ماده تغییر می‌کند؛ برای موازنه باید ضریب جلوی فرمول را تغییر دهیم.",
+            "answerExplanation": "در واکنش شیمیایی تعداد اتم‌های هر عنصر حفظ می‌شود؛ تغییر ضریب تعداد ذره‌ها را عوض می‌کند، اما تغییر زیرنویس فرمول، نوع ماده را تغییر می‌دهد."
           }
         ],
         "review": "پدیده را با یک مدل یا شکل توضیح بده؛ سپس پاسخ نمونه را با داده‌های سؤال کنترل کن."
@@ -15507,7 +15214,8 @@ window.DanaFarazCourseContent =
               "ادعا را با هر سه شاهد پشتیبانی می‌کنیم."
             ],
             "question": "کدام شاهد برای نتیجه‌گیری «شخصیت همکاری‌جوست» مناسب‌تر است؟",
-            "answer": "رفتاری که نشان دهد او نظر دیگران را شنیده و برای رسیدن به راه‌حل مشترک مشارکت کرده است."
+            "answer": "رفتاری که نشان دهد او نظر دیگران را شنیده و برای رسیدن به راه‌حل مشترک مشارکت کرده است.",
+            "answerExplanation": "برای استنباط مسئولیت‌پذیری، یک رفتار منفرد کافی نیست؛ چند رفتار مرتبط را کنار هم می‌گذاریم و نشان می‌دهیم چگونه همگی از برداشت ما پشتیبانی می‌کنند."
           },
           {
             "title": "تشخیص حدس از استنباط",
@@ -15562,7 +15270,8 @@ window.DanaFarazCourseContent =
               "با دلیل یا شرط مشخص به آن پاسخ می‌دهیم."
             ],
             "question": "چرا بیان منصفانهٔ دیدگاه مخالف به اعتبار نوشته کمک می‌کند؟",
-            "answer": "چون نشان می‌دهد نویسنده موضوع را از چند زاویه بررسی کرده و فقط شعار نمی‌دهد."
+            "answer": "چون نشان می‌دهد نویسنده موضوع را از چند زاویه بررسی کرده و فقط شعار نمی‌دهد.",
+            "answerExplanation": "پاسخ سنجیده، ابتدا دیدگاه مخالف را درست و منصفانه بیان می‌کند و سپس با دلیل یا شاهد به آن می‌پردازد؛ این کار استدلال را از شعار و ردّ سطحی جدا می‌کند."
           }
         ],
         "review": "متن یا پاسخ خودت را یک‌بار از دید خواننده بازخوانی کن؛ آیا منظور روشن است و برای ادعاها شاهد آورده‌ای؟"
@@ -15604,7 +15313,8 @@ window.DanaFarazCourseContent =
               "تغییر از پرسش به امید را توضیح می‌دهیم."
             ],
             "question": "در جملهٔ نمونه، کدام واژه بر لحن امیدوارانه تأکید می‌کند؟",
-            "answer": "«قطعاً» و عبارت «اگر از خطاها بیاموزیم» به امکان پیشرفت اشاره می‌کنند."
+            "answer": "«قطعاً» و عبارت «اگر از خطاها بیاموزیم» به امکان پیشرفت اشاره می‌کنند.",
+            "answerExplanation": "واژهٔ «قطعاً» لحن مطمئن و قاطع می‌سازد؛ عبارت شرطی «اگر از خطاها بیاموزیم» بر امکان پیشرفت در صورت انجام یک کار تأکید می‌کند."
           }
         ],
         "review": "متن یا پاسخ خودت را یک‌بار از دید خواننده بازخوانی کن؛ آیا منظور روشن است و برای ادعاها شاهد آورده‌ای؟"
@@ -15633,7 +15343,8 @@ window.DanaFarazCourseContent =
               "پیامد کوتاه‌مدت و بلندمدت را جدا بررسی می‌کنیم."
             ],
             "question": "چرا پیامد تصمیم شخصیت برای پیشرفت داستان مهم است؟",
-            "answer": "چون پیامدها موقعیت تازه می‌سازند و رخدادهای بعدی را به انتخاب‌های شخصیت پیوند می‌دهند."
+            "answer": "چون پیامدها موقعیت تازه می‌سازند و رخدادهای بعدی را به انتخاب‌های شخصیت پیوند می‌دهند.",
+            "answerExplanation": "انگیزه دلیل انتخاب شخصیت است و پیامد نتیجهٔ آن؛ پیوند دادن این دو نشان می‌دهد رخدادهای بعدی چگونه از تصمیم شخصیت شکل می‌گیرند."
           },
           {
             "title": "تعلیق و ترتیب اطلاعات",
@@ -15645,7 +15356,8 @@ window.DanaFarazCourseContent =
               "نشانه‌های پیشین را پیدا می‌کنیم که پاسخ را منصفانه آماده کرده‌اند."
             ],
             "question": "چه تفاوتی میان تعلیق و پنهان‌کاری بی‌دلیل وجود دارد؟",
-            "answer": "تعلیق بر نشانه‌های معنادار بنا می‌شود؛ پنهان‌کاری بی‌دلیل اطلاعات لازم را بدون زمینه دریغ می‌کند."
+            "answer": "تعلیق بر نشانه‌های معنادار بنا می‌شود؛ پنهان‌کاری بی‌دلیل اطلاعات لازم را بدون زمینه دریغ می‌کند.",
+            "answerExplanation": "تعلیق زمانی مؤثر است که نشانه‌های کافی برای کنجکاوی وجود داشته باشد؛ پنهان کردن اطلاعات ضروری بدون زمینه، به‌جای ایجاد انتظار، روایت را مبهم می‌کند."
           }
         ],
         "review": "متن یا پاسخ خودت را یک‌بار از دید خواننده بازخوانی کن؛ آیا منظور روشن است و برای ادعاها شاهد آورده‌ای؟"
@@ -15687,7 +15399,8 @@ window.DanaFarazCourseContent =
               "ساخت جمله را طوری تغییر می‌دهیم که فقط برداشت موردنظر باقی بماند."
             ],
             "question": "چرا بازنویسی جملهٔ مبهم بهتر از افزودن چند واژهٔ نامرتبط است؟",
-            "answer": "چون رابطهٔ اجزای جمله را روشن می‌کند و از طولانی‌شدن بی‌دلیل متن جلوگیری می‌کند."
+            "answer": "چون رابطهٔ اجزای جمله را روشن می‌کند و از طولانی‌شدن بی‌دلیل متن جلوگیری می‌کند.",
+            "answerExplanation": "با جایگزین کردن ضمیر مبهم با نام یا عبارت دقیق، مشخص می‌شود هر عمل به چه کسی یا چه چیزی مربوط است؛ بنابراین خواننده مجبور به حدس زدن مرجع نمی‌شود."
           }
         ],
         "review": "متن یا پاسخ خودت را یک‌بار از دید خواننده بازخوانی کن؛ آیا منظور روشن است و برای ادعاها شاهد آورده‌ای؟"
@@ -16296,7 +16009,8 @@ window.DanaFarazCourseContent =
               "برداشت را با دو شاهد توضیح می‌دهیم."
             ],
             "question": "برای نتیجه‌گیری دربارهٔ مسئولیت‌پذیری، چه نوع شاهدی مناسب است؟",
-            "answer": "رفتاری که نشان دهد شخصیت وظیفهٔ خود را پیگیری کرده و پیامد تصمیمش را پذیرفته است."
+            "answer": "رفتاری که نشان دهد شخصیت وظیفهٔ خود را پیگیری کرده و پیامد تصمیمش را پذیرفته است.",
+            "answerExplanation": "برای نسبت دادن مسئولیت‌پذیری باید به رفتارهای قابل مشاهده‌ای استناد کنیم که نشان دهند شخصیت وظیفه را پیگیری کرده و پیامد انتخاب خود را پذیرفته است."
           },
           {
             "title": "تشخیص پیام اصلی",
@@ -16351,7 +16065,8 @@ window.DanaFarazCourseContent =
               "فقط واژه‌های دارای پیوند ساختی و معنایی را کنار هم قرار می‌دهیم."
             ],
             "question": "با واژهٔ «آموزش» جمله‌ای بساز که معنی آن روشن باشد.",
-            "answer": "نمونه: «آموزش منظم به دانش‌آموز کمک می‌کند مهارت تازه‌ای را مرحله‌به‌مرحله یاد بگیرد.»"
+            "answer": "نمونه: «آموزش منظم به دانش‌آموز کمک می‌کند مهارت تازه‌ای را مرحله‌به‌مرحله یاد بگیرد.»",
+            "answerExplanation": "واژه‌های هم‌خانواده از یک بن یا ریشهٔ مشترک ساخته می‌شوند و معمولاً پیوند معنایی دارند؛ شباهت ظاهری به‌تنهایی برای هم‌خانواده دانستن دو واژه کافی نیست."
           }
         ],
         "review": "یک نمونهٔ تازه بنویس و آن را با معیارهای همین درس بازبینی کن."
@@ -16466,7 +16181,8 @@ window.DanaFarazCourseContent =
               "جزئیات را از کلی به جزئی مرتب می‌کنیم."
             ],
             "question": "برای توصیف یک روز بارانی، یک جزئیات شنیداری و یک جزئیات بویایی بنویس.",
-            "answer": "نمونه: «صدای قطره‌ها روی شیشه می‌پیچید و بوی خاک نم‌خورده در هوا بود.»"
+            "answer": "نمونه: «صدای قطره‌ها روی شیشه می‌پیچید و بوی خاک نم‌خورده در هوا بود.»",
+            "answerExplanation": "جزئیات حسی مانند صدا و بو، تصویر ذهنی خواننده را دقیق‌تر می‌کنند؛ بهتر است جزئیاتی انتخاب شوند که فضای اصلی صحنه را تقویت کنند."
           },
           {
             "title": "ساخت روایت با مانع",
@@ -17596,7 +17312,8 @@ window.DanaFarazCourseContent =
               "یک دلیل و یک نمونهٔ مرتبط اضافه می‌کنیم."
             ],
             "question": "جملهٔ موضوعی بند دربارهٔ کتابخانه چه ویژگی‌ای دارد؟",
-            "answer": "باید ایدهٔ اصلی بند را روشن کند؛ برای نمونه «کتابخانه محیطی برای یادگیری مستقل فراهم می‌کند.»"
+            "answer": "باید ایدهٔ اصلی بند را روشن کند؛ برای نمونه «کتابخانه محیطی برای یادگیری مستقل فراهم می‌کند.»",
+            "answerExplanation": "جملهٔ موضوعی ایدهٔ مرکزی بند را معرفی می‌کند و جمله‌های بعدی باید آن را توضیح دهند یا با مثال پشتیبانی کنند؛ این کار بند را منسجم نگه می‌دارد."
           }
         ],
         "review": "پس از یادگیری، نمونه‌ای تازه طراحی کن و پاسخ خود را با توضیح درس بررسی کن."
@@ -17668,7 +17385,8 @@ window.DanaFarazCourseContent =
               "یک جزئیات بویایی اضافه می‌کنیم تا تصویر کامل‌تر شود."
             ],
             "question": "برای توصیف یک بازار شلوغ، یک جزئیات شنیداری و یک جزئیات دیداری بنویس.",
-            "answer": "نمونه: «صدای فروشندگان در هم می‌پیچید و پارچه‌های رنگارنگ از ورودی مغازه‌ها آویزان بود.»"
+            "answer": "نمونه: «صدای فروشندگان در هم می‌پیچید و پارچه‌های رنگارنگ از ورودی مغازه‌ها آویزان بود.»",
+            "answerExplanation": "جزئیات دیداری و شنیداری به خواننده کمک می‌کنند صحنه را تصور کند؛ انتخاب جزئیات مرتبط از فهرست کردن ویژگی‌های پراکنده مؤثرتر است."
           },
           {
             "title": "زاویه و ترتیب توصیف",
@@ -17809,7 +17527,8 @@ window.DanaFarazCourseContent =
               "املا و نشانه‌گذاری را در پایان بررسی می‌کنیم."
             ],
             "question": "چرا عنوان باید با محتوای نهایی هماهنگ باشد؟",
-            "answer": "چون عنوان انتظار خواننده را می‌سازد و باید موضوع واقعی نوشته را معرفی کند."
+            "answer": "چون عنوان انتظار خواننده را می‌سازد و باید موضوع واقعی نوشته را معرفی کند.",
+            "answerExplanation": "پس از بازنویسی ممکن است تأکید یا موضوع متن تغییر کند؛ بنابراین باید عنوان را با نسخهٔ نهایی سنجید تا وعدهٔ عنوان با محتوای واقعی هماهنگ باشد."
           }
         ],
         "review": "پس از یادگیری، نمونه‌ای تازه طراحی کن و پاسخ خود را با توضیح درس بررسی کن."
@@ -18020,7 +17739,8 @@ window.DanaFarazCourseContent =
               "واژه را آرام و سپس روان می‌خوانیم."
             ],
             "question": "چرا تشخیص دقیق حروف و حرکت‌ها پیش از روان‌خوانی اهمیت دارد؟",
-            "answer": "چون روان‌خوانی بدون درستی تلفظ می‌تواند خطای قرائت را تثبیت کند."
+            "answer": "چون روان‌خوانی بدون درستی تلفظ می‌تواند خطای قرائت را تثبیت کند.",
+            "answerExplanation": "تفاوت حرف یا حرکت می‌تواند تلفظ و گاهی معنی واژه را تغییر دهد؛ ابتدا باید قرائت درست تثبیت شود و سپس سرعت خواندن افزایش یابد."
           },
           {
             "title": "تمرین پیوسته و خوداصلاحی",
@@ -18032,7 +17752,8 @@ window.DanaFarazCourseContent =
               "عبارت را می‌خوانیم و خطا را مشخص می‌کنیم."
             ],
             "question": "بهتر است در آغاز تمرین، سرعت را بیشتر کنیم یا دقت را؟",
-            "answer": "دقت را؛ روانی باید بر پایهٔ خواندن درست شکل بگیرد."
+            "answer": "دقت را؛ روانی باید بر پایهٔ خواندن درست شکل بگیرد.",
+            "answerExplanation": "تمرین آهسته همراه با گوش دادن و اصلاح خطا، الگوی درست را تثبیت می‌کند؛ افزایش سرعت پیش از دقت ممکن است همان خطا را تکرارپذیر کند."
           }
         ],
         "review": "پس از یادگیری، نمونه‌ای تازه طراحی کن و پاسخ خود را با توضیح درس بررسی کن."
@@ -18061,7 +17782,8 @@ window.DanaFarazCourseContent =
               "معنایی را انتخاب می‌کنیم که با پیام عبارت سازگار است."
             ],
             "question": "چرا معنی واژه را نباید بدون دیدن جمله انتخاب کرد؟",
-            "answer": "چون بافت، معنی موردنظر را مشخص می‌کند."
+            "answer": "چون بافت، معنی موردنظر را مشخص می‌کند.",
+            "answerExplanation": "یک واژه ممکن است چند معنی داشته باشد؛ جمله، موضوع آیه و نقش دستوری کمک می‌کنند معنی متناسب با همان کاربرد انتخاب شود."
           },
           {
             "title": "ساخت ترجمهٔ روان",
@@ -18073,7 +17795,8 @@ window.DanaFarazCourseContent =
               "معنی جمله را در فارسی روان می‌نویسیم."
             ],
             "question": "در یک ترجمهٔ درست، چه چیزی باید حفظ شود؟",
-            "answer": "معنی اصلی جمله، از جمله فاعل، فعل، زمان و نفی."
+            "answer": "معنی اصلی جمله، از جمله فاعل، فعل، زمان و نفی.",
+            "answerExplanation": "ترجمهٔ روان باید پیام اصلی را نگه دارد و رابطهٔ فاعل، فعل، زمان و نفی را درست منتقل کند؛ روانی نباید باعث حذف یا تغییر معنی شود."
           }
         ],
         "review": "پس از یادگیری، نمونه‌ای تازه طراحی کن و پاسخ خود را با توضیح درس بررسی کن."
@@ -18102,7 +17825,8 @@ window.DanaFarazCourseContent =
               "یک نمونهٔ روزمره مرتبط می‌آوریم."
             ],
             "question": "چرا هنگام تدبر باید معنی عبارت را پیش از نتیجه‌گیری بدانیم؟",
-            "answer": "تا برداشت ما با متن هماهنگ باشد و صرفاً نظر شخصی نباشد."
+            "answer": "تا برداشت ما با متن هماهنگ باشد و صرفاً نظر شخصی نباشد.",
+            "answerExplanation": "پیام باید از معنی و موضوع متن به دست آید؛ جدا کردن یک عبارت از بافت آن یا افزودن نظر شخصی ممکن است برداشت را نادرست کند."
           },
           {
             "title": "تبدیل پیام به رفتار",
@@ -18114,7 +17838,8 @@ window.DanaFarazCourseContent =
               "رفتاری مشخص و قابل مشاهده پیشنهاد می‌دهیم."
             ],
             "question": "چرا مثال رفتاری برای فهم پیام اخلاقی مفید است؟",
-            "answer": "چون نشان می‌دهد پیام چگونه در زندگی واقعی به عمل تبدیل می‌شود."
+            "answer": "چون نشان می‌دهد پیام چگونه در زندگی واقعی به عمل تبدیل می‌شود.",
+            "answerExplanation": "وقتی پیام به رفتاری روشن و قابل مشاهده تبدیل شود، می‌توان فهمید در زندگی روزمره چگونه اجرا می‌شود و دربارهٔ آن نمونه آورد."
           }
         ],
         "review": "پس از یادگیری، نمونه‌ای تازه طراحی کن و پاسخ خود را با توضیح درس بررسی کن."
@@ -18143,7 +17868,8 @@ window.DanaFarazCourseContent =
               "یک نکتهٔ دشوار را برای مرور بعد ثبت می‌کنیم."
             ],
             "question": "چرا مرور منظم بهتر از حفظ پراکنده است؟",
-            "answer": "چون یادگیری را پیوسته می‌کند و فرصت اصلاح خطا و تثبیت معنی را می‌دهد."
+            "answer": "چون یادگیری را پیوسته می‌کند و فرصت اصلاح خطا و تثبیت معنی را می‌دهد.",
+            "answerExplanation": "مرور منظم با فاصله، فرصت بازیابی اطلاعات و اصلاح خطا را فراهم می‌کند؛ تمرین کوتاه و پیوسته معمولاً از مرور پراکنده مؤثرتر است."
           },
           {
             "title": "بازگویی پیام با زبان خود",
@@ -18155,7 +17881,8 @@ window.DanaFarazCourseContent =
               "یک رفتار متناسب برای نمونه می‌آوریم."
             ],
             "question": "بازگویی پیام با زبان خود چه فایده‌ای دارد؟",
-            "answer": "نشان می‌دهد معنی را فهمیده‌ایم و فقط واژه‌ها را تکرار نمی‌کنیم."
+            "answer": "نشان می‌دهد معنی را فهمیده‌ایم و فقط واژه‌ها را تکرار نمی‌کنیم.",
+            "answerExplanation": "اگر بتوانیم پیام را با واژه‌های خود و بدون تغییر معنای اصلی بیان کنیم، نشانه‌ای از فهم محتواست؛ تکرار لفظی به‌تنهایی این فهم را ثابت نمی‌کند."
           }
         ],
         "review": "پس از یادگیری، نمونه‌ای تازه طراحی کن و پاسخ خود را با توضیح درس بررسی کن."
@@ -18588,7 +18315,8 @@ window.DanaFarazCourseContent =
               "هدف کوچک و قابل سنجش می‌گذاریم."
             ],
             "question": "چرا یک نتیجهٔ درسی به‌تنهایی همهٔ توانایی‌های فرد را نشان نمی‌دهد؟",
-            "answer": "چون توانایی‌ها متنوع‌اند و نتیجهٔ یک فعالیت فقط بخشی از آن‌ها را می‌سنجد."
+            "answer": "چون توانایی‌ها متنوع‌اند و نتیجهٔ یک فعالیت فقط بخشی از آن‌ها را می‌سنجد.",
+            "answerExplanation": "یک نمره یا نتیجه فقط عملکرد فرد را در یک موقعیت و یک مهارت نشان می‌دهد؛ شناخت توانایی‌ها به مشاهدهٔ تجربه‌های متنوع و بازخوردهای گوناگون نیاز دارد."
           },
           {
             "title": "استفاده از فرصت",
