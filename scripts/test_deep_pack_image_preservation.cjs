@@ -17,12 +17,85 @@ const BOOK_DIR = path.join(ROOT, "learning-platform", "book");
 const BOOK_HTML = path.join(BOOK_DIR, "index.html");
 const html = fs.readFileSync(BOOK_HTML, "utf8");
 
-const scriptSources = [...html.matchAll(/<script\s+src=["']([^"']+)["'][^>]*>/g)]
-  .map((match) => match[1])
-  .filter((src) => src.startsWith("../data/") && /\.js(?:[?#]|$)/i.test(src));
+// The production page now selects data files at runtime, so the regression
+// test loads the complete upper-secondary content manifest explicitly.
+const dataFiles = [
+  "grade10-content.js",
+  "gifted-grade10-content.js",
+  "gifted-grades11-12-content.js",
+  "general-grade10-content.js",
+  "upper-secondary-outlines.js",
+  "general-grades11-12-content.js",
+  "gifted-deep-pages-11-12.js",
+  "gifted-deep-pages-grade10.js",
+  "grade10-regular-deep-pages.js",
+  "grade10-deep-examples.js",
+  "official-grade10-outlines.js",
+  "official-upper-secondary-outlines.js",
+  "official-upper-secondary-catalog.js",
+  "course-catalog-policy.js",
+  "official-code-courses.js",
+  "official-additional-humanities.js",
+  "official-additional-grade11-humanities.js",
+  "official-additional-islamic-11.js",
+  "official-additional-grade12-humanities.js",
+  "official-additional-grade12-humanities-2.js",
+  "official-additional-grade12-maaref.js",
+  "official-additional-grade12-special.js",
+  "official-additional-grade11-lab.js",
+  "official-section-example-quality.js",
+  "official-lesson-refinement.js",
+  "official-grade10-minority-provisional.js",
+  "official-pack-coverage.js",
+  "official-generated-illustrations.js",
+  "study-illustrations.js",
+  "official-answer-quality.js",
+];
+const scriptSources = dataFiles.map((name) => "../data/" + name);
+if (!html.includes("window.__DF_BOOK_DATA_READY__") ||
+    !html.includes("middle-school-grade-"+7+".js") ||
+    !html.includes("middle-school-grade-"+8+".js") ||
+    !html.includes("middle-school-grade-"+9+".js")) {
+  throw new Error("The book page is missing the grade-specific data loader.");
+}
 
-if (!scriptSources.length) {
-  throw new Error("No curriculum data scripts were found in book/index.html.");
+
+// Verify each generated middle-school chunk exactly matches the source data.
+function makeSandbox() {
+  const localWindow = {};
+  const localSandbox = {
+    window: localWindow, console, URL, URLSearchParams, Intl, Date, Math, JSON,
+    Map, Set, Array, Object, String, Number, Boolean, RegExp, Error, TypeError,
+    parseInt, parseFloat, isNaN, isFinite, structuredClone,
+  };
+  vm.createContext(localSandbox);
+  return { window: localWindow, sandbox: localSandbox };
+}
+const sourceData = makeSandbox();
+for (const name of ["course-content.js", "lesson-enhancements.js"]) {
+  const file = path.join(ROOT, "learning-platform", "data", name);
+  vm.runInContext(fs.readFileSync(file, "utf8"), sourceData.sandbox, {
+    filename: file, timeout: 30000, displayErrors: true,
+  });
+}
+for (const grade of [7, 8, 9]) {
+  const chunkPath = path.join(ROOT, "learning-platform", "data", "middle-school-grade-" + grade + ".js");
+  if (!fs.existsSync(chunkPath)) throw new Error("Missing middle-school grade chunk: " + chunkPath);
+  const chunk = makeSandbox();
+  vm.runInContext(fs.readFileSync(chunkPath, "utf8"), chunk.sandbox, {
+    filename: chunkPath, timeout: 30000, displayErrors: true,
+  });
+  for (const [globalName, sourceName] of [
+    ["DanaFarazCourseContent", "DanaFarazCourseContent"],
+    ["DanaFarazEnhancements", "DanaFarazEnhancements"],
+  ]) {
+    const expected = Object.fromEntries(Object.entries(sourceData.window[sourceName] || {})
+      .filter(([key]) => key.startsWith(grade + "-")));
+    const actual = chunk.window[globalName] || {};
+    if (JSON.stringify(actual) !== JSON.stringify(expected)) {
+      throw new Error("Grade " + grade + " chunk differs from the original " + globalName + " data.");
+    }
+  }
 }
 
 const window = {};
