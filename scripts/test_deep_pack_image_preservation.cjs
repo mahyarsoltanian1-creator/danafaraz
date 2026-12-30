@@ -20,6 +20,8 @@ const html = fs.readFileSync(BOOK_HTML, "utf8");
 // The production page now selects data files at runtime, so the regression
 // test loads the complete upper-secondary content manifest explicitly.
 const dataFiles = [
+  "course-content.js",
+  "lesson-enhancements.js",
   "grade10-content.js",
   "gifted-grade10-content.js",
   "gifted-grades11-12-content.js",
