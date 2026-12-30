@@ -524,7 +524,7 @@
     hero.insertAdjacentElement("afterend", box);
   }
   async function loadContinueCard() {
-    if (isLessonPage() || !document.querySelector(".hero")) return;
+    if (isLessonPage() || document.getElementById("bookTitle") || document.querySelector(".course-breadcrumb") || !document.querySelector(".hero")) return;
     var user = currentUser();
     var progress = safeRead("last-progress:" + user.id, null);
     if (hasCloudSession(user)) {
