@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const VERSION = "0.5.1";
+  const VERSION = "0.5.2";
   const versionLabel = `نسخه ${VERSION}`;
 
   document.documentElement.dataset.siteVersion = VERSION;
