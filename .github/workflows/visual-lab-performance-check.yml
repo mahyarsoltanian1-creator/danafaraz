@@ -1,0 +1,64 @@
+name: Visual Lab performance checks
+
+on:
+  pull_request:
+    paths:
+      - "learning-platform/assets/js/visual-lab-3d.js"
+      - "learning-platform/assets/models/visual-lab/**"
+      - "learning-platform/visual-lab/*.html"
+      - ".github/workflows/visual-lab-performance-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check JavaScript syntax
+        run: node --check learning-platform/assets/js/visual-lab-3d.js
+      - name: Verify lazy loading and same-origin model paths
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const jsPath = 'learning-platform/assets/js/visual-lab-3d.js';
+          const js = fs.readFileSync(jsPath, 'utf8');
+          const expectedModels = ['car.glb', 'neuron.glb', 'flask.glb'];
+          const modelBase = path.normalize(path.join(path.dirname(jsPath), '../models/visual-lab'));
+          for (const model of expectedModels) {
+            if (!fs.existsSync(path.join(modelBase, model))) {
+              throw new Error('Missing 3D model: ' + path.join(modelBase, model));
+            }
+          }
+          if (!js.includes('new URL("../models/visual-lab/", import.meta.url)')) {
+            throw new Error('3D model base must resolve relative to the current site origin.');
+          }
+          if (js.includes('mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/models/visual-lab')) {
+            throw new Error('Old cross-host model URL remains in the 3D module.');
+          }
+          if (!js.includes('if (!viewer && configs[key]) viewer = createViewer(key, configs[key]);')) {
+            throw new Error('Additional 3D viewers are not created on tab selection.');
+          }
+          for (const file of [
+            'learning-platform/visual-lab/physics.html',
+            'learning-platform/visual-lab/biology.html',
+            'learning-platform/visual-lab/chemistry.html'
+          ]) {
+            const html = fs.readFileSync(file, 'utf8');
+            if (html.includes('mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three')) {
+              throw new Error('Old cross-host Three.js import remains in ' + file);
+            }
+            if (!html.includes('import("../assets/js/visual-lab-3d.js')) {
+              throw new Error('Lazy 3D bootstrap missing in ' + file);
+            }
+          }
+          console.log('Visual Lab static performance checks passed.');
+          NODE
