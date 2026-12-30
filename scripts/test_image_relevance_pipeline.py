@@ -191,6 +191,7 @@ print("Verified backup translation parsing and cache.")
 # Guard against known false matches and advanced/off-topic images in science.
 for bad in (
     "Chemical and physical change after reclamation.png",
+    "Microbial influence and physical-chemical destruction of stone.JPG",
     "EntropyFirstGraph.jpg",
     "Laron syndrome 01.jpg",
     "Reinterpreting Electric Current: tetrons",
