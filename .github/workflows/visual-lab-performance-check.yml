@@ -40,6 +40,14 @@ jobs:
               throw new Error('Missing 3D model: ' + path.join(modelBase, model));
             }
           }
+          for (const modulePath of [
+            'learning-platform/assets/vendor/three/three.module.js',
+            'learning-platform/assets/vendor/three/three.core.js',
+            'learning-platform/assets/vendor/three/addons/controls/OrbitControls.js',
+            'learning-platform/assets/vendor/three/addons/loaders/GLTFLoader.js'
+          ]) {
+            if (!fs.existsSync(modulePath)) throw new Error('Missing local Three.js dependency: ' + modulePath);
+          }
           if (!js.includes('new URL("../models/visual-lab/", import.meta.url)')) {
             throw new Error('3D model base must resolve relative to the current site origin.');
           }
