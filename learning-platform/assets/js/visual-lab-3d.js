@@ -196,10 +196,33 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
     viewer.resizeObserver.observe(canvas);
 
     setStatus(cfg.status, "در حال آماده‌سازی مدل سه‌بعدی…", "loading");
-    loader.load(
-      (() => { const url = new URL(cfg.model, modelBase); url.searchParams.set("v", "20261228-assets-origin-1"); return url.href; })(),
+    const modelUrl = (() => { const url = new URL(cfg.model, modelBase); url.searchParams.set("v", "20261228-assets-origin-1"); return url.href; })();
+    let loadAttempt = 0;
+    const showModelLoadError = text => {
+      setStatus(cfg.status, text, "error");
+      canvas.dataset.loadError = "true";
+      const statusElement = document.getElementById(cfg.status);
+      if (!statusElement) return;
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.className = "three-control";
+      retry.textContent = "تلاش دوباره";
+      retry.addEventListener("click", loadModel);
+      statusElement.appendChild(retry);
+    };
+    const loadModel = () => {
+      const attempt = ++loadAttempt;
+      canvas.dataset.loadError = "";
+      setStatus(cfg.status, "در حال آماده‌سازی مدل سه‌بعدی…", "loading");
+      const loadTimeout = window.setTimeout(() => {
+        if (attempt !== loadAttempt || viewer.ready || viewer.disposed) return;
+        showModelLoadError("بارگذاری مدل بیش از ۲۵ ثانیه طول کشید. اتصال را بررسی کن و دوباره تلاش کن.");
+      }, 25000);
+      loader.load(
+        modelUrl,
       gltf => {
-        if (viewer.disposed) return;
+        window.clearTimeout(loadTimeout);
+        if (attempt !== loadAttempt || viewer.disposed) return;
         viewer.root = gltf.scene;
         viewer.root.traverse(object => {
           if (!object.isMesh) return;
@@ -219,6 +242,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
         viewer.baseTarget = controls.target.clone();
         viewer.ready = true;
         canvas.dataset.loaded = "true";
+        canvas.dataset.loadError = "";
 
         if (key === "physics") {
           viewer.vehicle = viewer.root.getObjectByName("Vehicle");
@@ -238,10 +262,15 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       },
       undefined,
       error => {
+        window.clearTimeout(loadTimeout);
+        if (attempt !== loadAttempt || viewer.disposed) return;
         console.error("Visual Lab model failed to load:", key, error);
-        setStatus(cfg.status, "بارگذاری مدل ناموفق بود. اتصال فایل‌های مدل را بررسی کن.", "error");
+        showModelLoadError("بارگذاری مدل ناموفق بود. اتصال را بررسی کن و دوباره تلاش کن.");
       }
-    );
+      );
+    };
+    viewer.retryLoad = loadModel;
+    loadModel();
 
     const render = () => {
       if (viewer.disposed || document.hidden) {
