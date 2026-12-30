@@ -5,6 +5,7 @@
   var STORE = "danafaraz-v1:";
   var LEGACY_STORE = "rah-danesh-v1:";
   var supabaseClient = null;
+  var supabaseInitPromise = null;
   var activeSession = null;
   var authMode = "signin";
   var lastInteraction = "";
@@ -1362,8 +1363,14 @@
       loadContinueCard();
     }
   }
-  async function initSupabase() {
-    if (!isCloudReady()) return;
+  function initSupabase() {
+    if (!isCloudReady()) return Promise.resolve(false);
+    if (supabaseInitPromise) return supabaseInitPromise;
+    supabaseInitPromise = initializeSupabase();
+    return supabaseInitPromise;
+  }
+
+  async function initializeSupabase() {
     try {
       if (!window.supabase) {
         await new Promise(function (resolve, reject) {
@@ -1412,7 +1419,10 @@
       message(status, "اتصال به سرویس حساب کاربری برقرار نشد. یادداشت‌ها همچنان روی مرورگر حفظ می‌شوند.", true);
       updateAccountModal();
       loadDashboard();
+      supabaseInitPromise = null;
+      return false;
     }
+    return true;
   }
   function handleTrackedClick(event) {
     var target = event.target;
