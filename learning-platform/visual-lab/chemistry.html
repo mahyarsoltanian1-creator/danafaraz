@@ -851,6 +851,7 @@ body.experiment-page .bottom-actions p{font-weight:800}
   };
   document.querySelectorAll("[data-lab-tab]").forEach(tab => {
     tab.addEventListener("click", start3D, { once: true });
+    tab.addEventListener("focus", start3D, { once: true });
   });
   const stage = document.querySelector(".lab-panel.active .three-stage") || document.querySelector(".three-stage");
   if ("IntersectionObserver" in window && stage) {
