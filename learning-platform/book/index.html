@@ -179,50 +179,99 @@ line-height:1.8;margin:0 0 10px;color:var(--ink)
 <div class="note" id="sourceNote">درس‌نامه‌ها بر اساس منابع آموزشی و PDF رسمی کتاب تکمیل می‌شوند. متن توضیحات با بیان آموزشی مستقل نوشته خواهد شد.</div>
 </div></div></section>
 </main><button type="button" class="study-focus-exit" id="studyFocusExit">خروج از حالت تمرکز</button><footer class="wrap">دانافراز <b>✦</b> یادگیری عمیق، قدم‌به‌قدم</footer>
-<script src="../data/course-content.js?v=20261220-social-images-safety-filter-2"></script>
-<script src="../data/lesson-enhancements.js?v=20261220-social-images-safety-filter-2"></script>
-<script src="../data/grade10-content.js?v=20261219-df1"></script>
-<script src="../data/gifted-grade10-content.js?v=20261219-df1"></script>
-<script src="../data/gifted-grades11-12-content.js?v=20261219-df1"></script>
-<script src="../data/general-grade10-content.js?v=20261219-df1"></script>
-<script src="../data/upper-secondary-outlines.js?v=20261219-df1"></script>
-<script src="../data/general-grades11-12-content.js?v=20261219-df1"></script>
-<script src="../data/gifted-deep-pages-11-12.js?v=20261219-df1"></script>
-<script src="../data/gifted-deep-pages-grade10.js?v=20261219-df1"></script>
-<script src="../data/grade10-regular-deep-pages.js?v=20261219-df1"></script>
-<script src="../data/grade10-deep-examples.js?v=20261219-df1"></script>
-<script src="../data/official-grade10-outlines.js?v=20261219-1"></script>
-<script src="../data/official-upper-secondary-outlines.js?v=20261219-1"></script>
-<script src="../data/official-upper-secondary-catalog.js?v=20261219-1"></script>
-<script src="../data/course-catalog-policy.js?v=20261222-include-media-family-1"></script>
-<script src="../data/official-code-courses.js?v=20261219-4"></script>
-<script src="../data/official-additional-humanities.js?v=20261219-2"></script>
-<script src="../data/official-additional-grade11-humanities.js?v=20261219-2"></script>
-<script src="../data/official-additional-islamic-11.js?v=20261219-3"></script>
-<script src="../data/official-additional-grade12-humanities.js?v=20261219-1"></script>
-<script src="../data/official-additional-grade12-humanities-2.js?v=20261219-1"></script>
-<script src="../data/official-additional-grade12-maaref.js?v=20261219-3"></script>
-<script src="../data/official-additional-grade12-special.js?v=20261219-2"></script>
-<script src="../data/official-additional-grade11-lab.js?v=20261219-1"></script>
-<script src="../data/official-section-example-quality.js?v=20261219-2"></script>
-<script src="../data/official-lesson-refinement.js?v=20261219-4"></script>
-<script src="../data/official-grade10-minority-provisional.js?v=20261219-3"></script>
-<script src="../data/official-pack-coverage.js?v=20261219-3"></script>
-<script src="../data/official-generated-illustrations.js?v=20261222-preserve-deep-pages-1"></script>
-<script src="../data/study-illustrations.js?v=20261221-study-illustrations-2"></script>
-<script src="../data/official-answer-quality.js?v=20261219-8"></script>
-<script src="../data/middle-school-geography-premium.js?v=20261222-geography-premium-1"></script>
-<script src="../data/middle-school-geography-visuals.js?v=20261222-geography-visuals-1"></script>
-<script src="../data/middle-school-geography-assessment.js?v=20261222-geography-assessment-1"></script>
-<script src="../data/middle-school-geography-page-depth.js?v=20261222-geography-page-depth-1"></script>
-<script src="../data/middle-school-geography-official-alignment.js?v=20261222-geography-alignment-1"></script>
-<script src="../data/middle-school-humanities-premium.js?v=20261222-humanities-premium-1"></script>
-<script src="../data/middle-school-humanities-pages.js?v=20261222-humanities-pages-1"></script>
-<script src="../data/middle-school-humanities-page-depth.js?v=20261222-humanities-depth-1"></script>
-<script src="../data/middle-school-humanities-assessment.js?v=20261222-humanities-assessment-1"></script>
-<script src="../data/middle-school-humanities-visuals.js?v=20261222-humanities-visuals-1"></script>
-<script src="../data/middle-school-humanities-official-alignment.js?v=20261222-humanities-official-alignment-1"></script>
 <script>
+(function(){
+"use strict";
+const params=new URLSearchParams(location.search);
+const grade=Number(params.get("g"));
+const slug=params.get("b")||"";
+const branch=params.get("branch")||"";
+const code=params.get("code")||"";
+const files=[];
+const add=(name,version)=>files.push("../data/"+name+"?v="+version);
+if(grade>=7&&grade<=9){
+  add("middle-school-grade-"+grade+".js","20261230-grade-split-1");
+  if(grade===8&&slug==="social"){
+    [
+      ["middle-school-geography-premium.js","20261222-geography-premium-1"],
+      ["middle-school-geography-visuals.js","20261222-geography-visuals-1"],
+      ["middle-school-geography-assessment.js","20261222-geography-assessment-1"],
+      ["middle-school-geography-page-depth.js","20261222-geography-page-depth-1"],
+      ["middle-school-geography-official-alignment.js","20261222-geography-alignment-1"],
+      ["middle-school-humanities-premium.js","20261222-humanities-premium-1"],
+      ["middle-school-humanities-pages.js","20261222-humanities-pages-1"],
+      ["middle-school-humanities-page-depth.js","20261222-humanities-depth-1"],
+      ["middle-school-humanities-assessment.js","20261222-humanities-assessment-1"],
+      ["middle-school-humanities-visuals.js","20261222-humanities-visuals-1"],
+      ["middle-school-humanities-official-alignment.js","20261222-humanities-official-alignment-1"]
+    ].forEach(x=>add(x[0],x[1]));
+  }
+  add("course-catalog-policy.js","20261222-include-media-family-1");
+}else if(grade>=10&&grade<=12){
+  const gifted=slug.indexOf("gifted-")===0;
+  if(grade===10){
+    add("grade10-content.js","20261219-df1");
+    add("general-grade10-content.js","20261219-df1");
+    add("official-grade10-outlines.js","20261219-1");
+    add("grade10-regular-deep-pages.js","20261219-df1");
+    add("grade10-deep-examples.js","20261219-df1");
+    if(gifted){
+      add("gifted-grade10-content.js","20261219-df1");
+      add("gifted-deep-pages-grade10.js","20261219-df1");
+    }
+  }else{
+    add("upper-secondary-outlines.js","20261219-df1");
+    add("general-grades11-12-content.js","20261219-df1");
+    add("official-upper-secondary-outlines.js","20261219-1");
+    if(gifted){
+      add("gifted-grades11-12-content.js","20261219-df1");
+      add("gifted-deep-pages-11-12.js","20261219-df1");
+    }
+  }
+  add("official-upper-secondary-catalog.js","20261219-1");
+  add("course-catalog-policy.js","20261222-include-media-family-1");
+  add("official-code-courses.js","20261219-4");
+  if(branch==="humanities"||branch==="maaref"){
+    if(grade===10) add("official-additional-humanities.js","20261219-2");
+    if(grade===11){
+      add("official-additional-humanities.js","20261219-2");
+      add("official-additional-grade11-humanities.js","20261219-2");
+      if(branch==="maaref") add("official-additional-islamic-11.js","20261219-3");
+    }
+    if(grade===12){
+      add("official-additional-grade12-humanities.js","20261219-1");
+      if(branch==="humanities") add("official-additional-grade12-humanities-2.js","20261219-1");
+      if(branch==="maaref") add("official-additional-grade12-maaref.js","20261219-3");
+    }
+  }
+  if(grade===11&&slug==="lab") add("official-additional-grade11-lab.js","20261219-1");
+  if(code==="110228") add("official-grade10-minority-provisional.js","20261219-3");
+  if(grade===12&&(slug==="family-girls"||slug==="family-boys")) add("official-additional-grade12-special.js","20261219-2");
+  add("official-section-example-quality.js","20261219-2");
+  add("official-lesson-refinement.js","20261219-4");
+  add("official-pack-coverage.js","20261219-3");
+  add("official-generated-illustrations.js","20261222-preserve-deep-pages-1");
+  add("study-illustrations.js","20261221-study-illustrations-2");
+  add("official-answer-quality.js","20261219-8");
+}
+const list=document.getElementById("chapterList");
+if(list){const state=document.createElement("div");state.className="empty-state";state.textContent="در حال بارگیری محتوای همین کتاب…";list.appendChild(state);}
+const status=document.getElementById("studyStatusTitle");
+if(status) status.textContent="در حال آماده‌سازی درس‌نامهٔ کتاب";
+const tasks=files.map(src=>new Promise((resolve,reject)=>{
+  const script=document.createElement("script");
+  script.async=false;
+  script.src=src;
+  script.onload=()=>resolve(src);
+  script.onerror=()=>reject(new Error("بارگیری دادهٔ آموزشی ناموفق بود: "+src));
+  document.head.appendChild(script);
+}));
+window.__DF_BOOK_DATA_READY__=Promise.all(tasks);
+})();
+</script>
+<script>
+window.__DF_BOOK_DATA_READY__.then(function(){
+
 (function(){
 const qs=new URLSearchParams(location.search),grade=Number(qs.get("g")),slug=qs.get("b")||"",title=qs.get("t")||"کتاب درسی",branch=qs.get("branch")||"";
 const names={1:"اول",2:"دوم",3:"سوم",4:"چهارم",5:"پنجم",6:"ششم",7:"هفتم",8:"هشتم",9:"نهم",10:"دهم",11:"یازدهم",12:"دوازدهم"};
@@ -1214,6 +1263,20 @@ function apply(theme){if(!allowed.includes(theme))theme="light";document.documen
 buttons.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.themeChoice)));
 try{apply(localStorage.getItem("danafaraz-theme")||"light")}catch(e){apply("light")}
 })();
+
+}).catch(function(error){
+  const list=document.getElementById("chapterList");
+  if(list){
+    list.innerHTML="";
+    const state=document.createElement("div");
+    state.className="empty-state";
+    state.textContent="بارگیری محتوای کتاب کامل نشد. صفحه را تازه‌سازی کن و دوباره تلاش کن.";
+    list.appendChild(state);
+  }
+  const status=document.getElementById("studyStatusTitle");
+  if(status) status.textContent="بارگیری درس‌نامه ناموفق بود";
+  console.error("DanaFaraz book data loading failed",error);
+});
 </script><script src="../assets/js/app-config.js?v=20261219-df2"></script>
 <script src="../assets/js/auth-activity.js?v=20261230-resume-card-guard-1" defer></script>
 </body></html>
