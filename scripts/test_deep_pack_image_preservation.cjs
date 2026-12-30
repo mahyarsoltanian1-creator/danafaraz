@@ -53,9 +53,7 @@ const dataFiles = [
 ];
 const scriptSources = dataFiles.map((name) => "../data/" + name);
 if (!html.includes("window.__DF_BOOK_DATA_READY__") ||
-    !html.includes("middle-school-grade-"+7+".js") ||
-    !html.includes("middle-school-grade-"+8+".js") ||
-    !html.includes("middle-school-grade-"+9+".js")) {
+    !html.includes('add("middle-school-grade-"+grade+".js"')) {
   throw new Error("The book page is missing the grade-specific data loader.");
 }
 
