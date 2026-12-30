@@ -46,6 +46,9 @@ jobs:
           if (js.includes('mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/models/visual-lab')) {
             throw new Error('Old cross-host model URL remains in the 3D module.');
           }
+          if (!js.includes('}, 25000);') || !js.includes('retry.textContent = "تلاش دوباره";')) {
+            throw new Error('3D model loading timeout and retry control are missing.');
+          }
           if (!js.includes('if (!viewer && configs[key]) viewer = createViewer(key, configs[key]);')) {
             throw new Error('Additional 3D viewers are not created on tab selection.');
           }
