@@ -258,8 +258,8 @@ body.experiment-page .bottom-actions p{font-weight:800}
 <script type="importmap">
 {
  "imports": {
-  "three": "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/three.module.js",
-  "three/addons/": "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/addons/"
+  "three": "../assets/vendor/three/three.module.js",
+  "three/addons/": "../assets/vendor/three/addons/"
  }
 }
 </script>\n</head>
@@ -833,6 +833,35 @@ body.experiment-page .bottom-actions p{font-weight:800}
 </script>
 <script src="../assets/js/app-config.js?v=20261222-danafaraz-lab-1"></script>
 <script src="../assets/js/auth-activity.js?v=20261230-resume-card-guard-1" defer></script>
-<script type="module" src="../assets/js/visual-lab-3d.js?v=20261228-3d-2"></script>
+<script type="module">
+(() => {
+  let started = false;
+  const start3D = () => {
+    if (started) return;
+    started = true;
+    import("../assets/js/visual-lab-3d.js?v=20261230-lazy-3d-1").catch(error => {
+      console.error("Visual Lab 3D module could not start:", error);
+      document.querySelectorAll("[id$='-3d-status']").forEach(status => {
+        status.textContent = "بارگذاری بخش سه‌بعدی انجام نشد؛ محتوای تعاملی دوبعدی همچنان در دسترس است.";
+        status.dataset.state = "error";
+        status.classList.remove("is-hidden");
+      });
+    });
+  };
+  document.querySelectorAll("[data-lab-tab]").forEach(tab => {
+    tab.addEventListener("click", start3D, { once: true });
+  });
+  const stage = document.querySelector(".three-stage");
+  if ("IntersectionObserver" in window && stage) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        observer.disconnect();
+        start3D();
+      }
+    }, { rootMargin: "220px 0px" });
+    observer.observe(stage);
+  }
+})();
+</script>
 </body>
 </html>
