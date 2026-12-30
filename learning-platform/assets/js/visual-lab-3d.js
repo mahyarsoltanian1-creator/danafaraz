@@ -493,19 +493,21 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       sync();
     }
 
-    document.querySelectorAll("[data-lab-tab]").forEach(tab => {
-      tab.addEventListener("click", () => {
-        const key = tab.dataset.labTab;
-        requestAnimationFrame(() => {
-          let viewer = viewers.get(key);
-          if (!viewer && configs[key]) viewer = createViewer(key, configs[key]);
-          viewer?.resize?.();
-          if (viewer && !viewer.pulseFrame && !document.hidden) {
-            viewer.pulseFrame = requestAnimationFrame(viewer.render);
-          }
-          if (viewer?.renderer && viewer?.ready) viewer.renderer.render(viewer.scene, viewer.camera);
-        });
+    const activateViewer = key => {
+      requestAnimationFrame(() => {
+        let viewer = viewers.get(key);
+        if (!viewer && configs[key]) viewer = createViewer(key, configs[key]);
+        viewer?.resize?.();
+        if (viewer && !viewer.pulseFrame && !document.hidden) {
+          viewer.pulseFrame = requestAnimationFrame(viewer.render);
+        }
+        if (viewer?.renderer && viewer?.ready) viewer.renderer.render(viewer.scene, viewer.camera);
       });
+    };
+    document.querySelectorAll("[data-lab-tab]").forEach(tab => {
+      tab.addEventListener("click", () => activateViewer(tab.dataset.labTab));
+      // The page's accessible tab handler changes aria-selected before focus arrives.
+      tab.addEventListener("focus", () => activateViewer(tab.dataset.labTab));
     });
   }
 
