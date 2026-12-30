@@ -23,7 +23,9 @@ jobs:
         with:
           node-version: "22"
       - name: Check JavaScript syntax
-        run: node --check learning-platform/assets/js/visual-lab-3d.js
+        run: |
+          node --check learning-platform/assets/js/visual-lab-3d.js
+          node --check learning-platform/assets/js/auth-activity.js
       - name: Verify lazy loading and same-origin model paths
         run: |
           node <<'NODE'
@@ -60,5 +62,15 @@ jobs:
               throw new Error('Lazy 3D bootstrap missing in ' + file);
             }
           }
-          console.log('Visual Lab static performance checks passed.');
+          const auth = fs.readFileSync('learning-platform/assets/js/auth-activity.js', 'utf8');
+          if (!auth.includes('window.requestIdleCallback(startAccountServices, { timeout: 1800 })')) {
+            throw new Error('Supabase startup is not deferred until browser idle.');
+          }
+          if (!auth.includes('if (supabaseInitPromise) return supabaseInitPromise;')) {
+            throw new Error('Supabase initialization is not protected against duplicate starts.');
+          }
+          if (!auth.includes('await initSupabase();')) {
+            throw new Error('Account actions do not wait for Supabase initialization.');
+          }
+          console.log('Visual Lab and account-startup performance checks passed.');
           NODE
