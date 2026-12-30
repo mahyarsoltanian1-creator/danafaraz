@@ -72,6 +72,9 @@ jobs:
             if (!html.includes('document.querySelector(".lab-panel.active .three-stage")')) {
               throw new Error('Lazy loading does not target the active experiment panel in ' + file);
             }
+            if (!html.includes('tab.addEventListener("focus", start3D')) {
+              throw new Error('Keyboard focus does not start lazy 3D loading in ' + file);
+            }
             if (!html.includes('import("../assets/js/visual-lab-3d.js')) {
               throw new Error('Lazy 3D bootstrap missing in ' + file);
             }
