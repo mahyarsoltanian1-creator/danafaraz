@@ -86,5 +86,8 @@ jobs:
           if (!auth.includes('await initSupabase();')) {
             throw new Error('Account actions do not wait for Supabase initialization.');
           }
+          if (auth.indexOf('window.addEventListener("scroll"') > auth.indexOf('window.requestIdleCallback(startAccountServices')) {
+            throw new Error('Local lesson progress listeners must be installed before deferred cloud startup.');
+          }
           console.log('Visual Lab and account-startup performance checks passed.');
           NODE
