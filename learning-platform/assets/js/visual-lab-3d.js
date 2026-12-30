@@ -5,7 +5,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 (() => {
   "use strict";
 
-  const modelBase = new URL("https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/models/visual-lab/");
+  const modelBase = new URL("../models/visual-lab/", import.meta.url);
   const configs = {
     physics: {
       canvas: "physics-3d-canvas",
@@ -196,10 +196,33 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
     viewer.resizeObserver.observe(canvas);
 
     setStatus(cfg.status, "در حال آماده‌سازی مدل سه‌بعدی…", "loading");
-    loader.load(
-      (() => { const url = new URL(cfg.model, modelBase); url.searchParams.set("v", "20261228-assets-origin-1"); return url.href; })(),
+    const modelUrl = (() => { const url = new URL(cfg.model, modelBase); url.searchParams.set("v", "20261228-assets-origin-1"); return url.href; })();
+    let loadAttempt = 0;
+    const showModelLoadError = text => {
+      setStatus(cfg.status, text, "error");
+      canvas.dataset.loadError = "true";
+      const statusElement = document.getElementById(cfg.status);
+      if (!statusElement) return;
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.className = "three-control";
+      retry.textContent = "تلاش دوباره";
+      retry.addEventListener("click", loadModel);
+      statusElement.appendChild(retry);
+    };
+    const loadModel = () => {
+      const attempt = ++loadAttempt;
+      canvas.dataset.loadError = "";
+      setStatus(cfg.status, "در حال آماده‌سازی مدل سه‌بعدی…", "loading");
+      const loadTimeout = window.setTimeout(() => {
+        if (attempt !== loadAttempt || viewer.ready || viewer.disposed) return;
+        showModelLoadError("بارگذاری مدل بیش از ۲۵ ثانیه طول کشید. اتصال را بررسی کن و دوباره تلاش کن.");
+      }, 25000);
+      loader.load(
+        modelUrl,
       gltf => {
-        if (viewer.disposed) return;
+        window.clearTimeout(loadTimeout);
+        if (attempt !== loadAttempt || viewer.disposed) return;
         viewer.root = gltf.scene;
         viewer.root.traverse(object => {
           if (!object.isMesh) return;
@@ -219,6 +242,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
         viewer.baseTarget = controls.target.clone();
         viewer.ready = true;
         canvas.dataset.loaded = "true";
+        canvas.dataset.loadError = "";
 
         if (key === "physics") {
           viewer.vehicle = viewer.root.getObjectByName("Vehicle");
@@ -238,10 +262,15 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       },
       undefined,
       error => {
+        window.clearTimeout(loadTimeout);
+        if (attempt !== loadAttempt || viewer.disposed) return;
         console.error("Visual Lab model failed to load:", key, error);
-        setStatus(cfg.status, "بارگذاری مدل ناموفق بود. اتصال فایل‌های مدل را بررسی کن.", "error");
+        showModelLoadError("بارگذاری مدل ناموفق بود. اتصال را بررسی کن و دوباره تلاش کن.");
       }
-    );
+      );
+    };
+    viewer.retryLoad = loadModel;
+    loadModel();
 
     const render = () => {
       if (viewer.disposed || document.hidden) {
@@ -250,7 +279,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       }
       const panel = canvas.closest(".lab-panel");
       if (panel && !panel.classList.contains("active")) {
-        viewer.pulseFrame = requestAnimationFrame(render);
+        viewer.pulseFrame = 0;
         return;
       }
       const rect = canvas.getBoundingClientRect();
@@ -261,6 +290,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       }
       viewer.pulseFrame = requestAnimationFrame(render);
     };
+    viewer.render = render;
     viewer.pulseFrame = requestAnimationFrame(render);
 
     return viewer;
@@ -463,15 +493,21 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       sync();
     }
 
-    document.querySelectorAll("[data-lab-tab]").forEach(tab => {
-      tab.addEventListener("click", () => {
-        const key = tab.dataset.labTab;
-        requestAnimationFrame(() => {
-          const viewer = viewers.get(key);
-          viewer?.resize?.();
-          if (viewer?.renderer && viewer?.ready) viewer.renderer.render(viewer.scene, viewer.camera);
-        });
+    const activateViewer = key => {
+      requestAnimationFrame(() => {
+        let viewer = viewers.get(key);
+        if (!viewer && configs[key]) viewer = createViewer(key, configs[key]);
+        viewer?.resize?.();
+        if (viewer && !viewer.pulseFrame && !document.hidden) {
+          viewer.pulseFrame = requestAnimationFrame(viewer.render);
+        }
+        if (viewer?.renderer && viewer?.ready) viewer.renderer.render(viewer.scene, viewer.camera);
       });
+    };
+    document.querySelectorAll("[data-lab-tab]").forEach(tab => {
+      tab.addEventListener("click", () => activateViewer(tab.dataset.labTab));
+      // The page's accessible tab handler changes aria-selected before focus arrives.
+      tab.addEventListener("focus", () => activateViewer(tab.dataset.labTab));
     });
   }
 
@@ -490,27 +526,23 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
     }
 
     bindControls();
-    Object.entries(configs).forEach(([key, cfg]) => createViewer(key, cfg));
+    const selectedTab = document.querySelector("[data-lab-tab][aria-selected='true']");
+    const activePanel = document.querySelector(".lab-panel.active");
+    const initialKey = selectedTab?.dataset.labTab || activePanel?.dataset.labPanel || "physics";
+    if (configs[initialKey]) createViewer(initialKey, configs[initialKey]);
+
     document.addEventListener("visibilitychange", () => {
-      if (document.hidden) {
-        viewers.forEach(viewer => {
+      viewers.forEach(viewer => {
+        if (document.hidden) {
           if (viewer.pulseFrame) cancelAnimationFrame(viewer.pulseFrame);
           viewer.pulseFrame = 0;
-        });
-      } else {
-        viewers.forEach(viewer => {
-          if (!viewer.pulseFrame && !viewer.disposed) {
-            const render = () => {
-              if (viewer.disposed) return;
-              viewer.pulseFrame = requestAnimationFrame(render);
-              viewer.controls.update();
-              if (viewer.key === "biology" && viewer.pulse?.visible) animateImpulse(viewer, performance.now());
-              viewer.renderer.render(viewer.scene, viewer.camera);
-            };
-            viewer.pulseFrame = requestAnimationFrame(render);
-          }
-        });
-      }
+          return;
+        }
+        const panel = viewer.canvas.closest(".lab-panel");
+        if (panel?.classList.contains("active") && !viewer.pulseFrame && !viewer.disposed) {
+          viewer.pulseFrame = requestAnimationFrame(viewer.render);
+        }
+      });
     });
   }
 

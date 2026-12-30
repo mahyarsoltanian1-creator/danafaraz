@@ -1,0 +1,96 @@
+name: Visual Lab performance checks
+
+on:
+  pull_request:
+    paths:
+      - "learning-platform/assets/js/visual-lab-3d.js"
+      - "learning-platform/assets/models/visual-lab/**"
+      - "learning-platform/visual-lab/*.html"
+      - ".github/workflows/visual-lab-performance-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check JavaScript syntax
+        run: |
+          node --check learning-platform/assets/js/visual-lab-3d.js
+          node --check learning-platform/assets/js/auth-activity.js
+      - name: Verify lazy loading and same-origin model paths
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const jsPath = 'learning-platform/assets/js/visual-lab-3d.js';
+          const js = fs.readFileSync(jsPath, 'utf8');
+          const expectedModels = ['car.glb', 'neuron.glb', 'flask.glb'];
+          const modelBase = path.normalize(path.join(path.dirname(jsPath), '../models/visual-lab'));
+          for (const model of expectedModels) {
+            if (!fs.existsSync(path.join(modelBase, model))) {
+              throw new Error('Missing 3D model: ' + path.join(modelBase, model));
+            }
+          }
+          for (const modulePath of [
+            'learning-platform/assets/vendor/three/three.module.js',
+            'learning-platform/assets/vendor/three/three.core.js',
+            'learning-platform/assets/vendor/three/addons/controls/OrbitControls.js',
+            'learning-platform/assets/vendor/three/addons/loaders/GLTFLoader.js'
+          ]) {
+            if (!fs.existsSync(modulePath)) throw new Error('Missing local Three.js dependency: ' + modulePath);
+          }
+          if (!js.includes('new URL("../models/visual-lab/", import.meta.url)')) {
+            throw new Error('3D model base must resolve relative to the current site origin.');
+          }
+          if (js.includes('mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/models/visual-lab')) {
+            throw new Error('Old cross-host model URL remains in the 3D module.');
+          }
+          if (!js.includes('}, 25000);') || !js.includes('retry.textContent = "تلاش دوباره";')) {
+            throw new Error('3D model loading timeout and retry control are missing.');
+          }
+          if (!js.includes('if (!viewer && configs[key]) viewer = createViewer(key, configs[key]);')) {
+            throw new Error('Additional 3D viewers are not created on tab selection.');
+          }
+          for (const file of [
+            'learning-platform/visual-lab/physics.html',
+            'learning-platform/visual-lab/biology.html',
+            'learning-platform/visual-lab/chemistry.html'
+          ]) {
+            const html = fs.readFileSync(file, 'utf8');
+            if (html.includes('mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three')) {
+              throw new Error('Old cross-host Three.js import remains in ' + file);
+            }
+            if (!html.includes('document.querySelector(".lab-panel.active .three-stage")')) {
+              throw new Error('Lazy loading does not target the active experiment panel in ' + file);
+            }
+            if (!html.includes('tab.addEventListener("focus", start3D')) {
+              throw new Error('Keyboard focus does not start lazy 3D loading in ' + file);
+            }
+            if (!html.includes('import("../assets/js/visual-lab-3d.js')) {
+              throw new Error('Lazy 3D bootstrap missing in ' + file);
+            }
+          }
+          const auth = fs.readFileSync('learning-platform/assets/js/auth-activity.js', 'utf8');
+          if (!auth.includes('window.requestIdleCallback(startAccountServices, { timeout: 1800 })')) {
+            throw new Error('Supabase startup is not deferred until browser idle.');
+          }
+          if (!auth.includes('if (supabaseInitPromise) return supabaseInitPromise;')) {
+            throw new Error('Supabase initialization is not protected against duplicate starts.');
+          }
+          if (!auth.includes('await initSupabase();')) {
+            throw new Error('Account actions do not wait for Supabase initialization.');
+          }
+          if (auth.indexOf('window.addEventListener("scroll"') > auth.indexOf('window.requestIdleCallback(startAccountServices')) {
+            throw new Error('Local lesson progress listeners must be installed before deferred cloud startup.');
+          }
+          console.log('Visual Lab and account-startup performance checks passed.');
+          NODE

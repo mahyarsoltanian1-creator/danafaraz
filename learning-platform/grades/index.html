@@ -4,7 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#38bdf8">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{--ink:#252344;--muted:#77758f;--purple:#7765df;--paper:rgba(255,255,255,.86);--card:#fff;--line:#e9e6f4;--bg1:#faf9ff;--bg2:#f3f7ff;--soft:#f8f6ff;--glow1:rgba(231,140,185,.18);--glow2:rgba(90,158,232,.16);--shadow:0 18px 55px rgba(62,53,117,.09)}
 :root[data-theme="dark"]{--ink:#f3f0ff;--muted:#c0bbd4;--paper:rgba(35,32,55,.9);--card:#292640;--line:rgba(255,255,255,.13);--bg1:#171526;--bg2:#211d36;--soft:#302a49;--glow1:rgba(140,90,210,.17);--glow2:rgba(70,140,210,.15);--shadow:0 18px 55px rgba(0,0,0,.22)}
@@ -225,5 +226,5 @@ buttons.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.themeChoice)))
 try{apply(localStorage.getItem("danafaraz-theme")||"light")}catch(e){apply("light")}
 })();
 </script><script src="../assets/js/app-config.js?v=20261219-df2"></script>
-<script src="../assets/js/auth-activity.js?v=20261230-resume-card-guard-1" defer></script>
+<script src="../assets/js/auth-activity.js?v=20261230-idle-start-2" defer></script>
 </body></html>

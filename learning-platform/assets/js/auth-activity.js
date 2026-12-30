@@ -5,6 +5,7 @@
   var STORE = "danafaraz-v1:";
   var LEGACY_STORE = "rah-danesh-v1:";
   var supabaseClient = null;
+  var supabaseInitPromise = null;
   var activeSession = null;
   var authMode = "signin";
   var lastInteraction = "";
@@ -998,6 +999,7 @@
     updateAccountModal();
   }
   function openAccountModal() {
+    if (isCloudReady()) initSupabase();
     var modal = document.getElementById("rdAccountModal");
     if (!modal) return;
     updateAccountModal();
@@ -1086,6 +1088,7 @@
     if (guestName && !guestName.value) guestName.value = guestProfile().name === "کاربر مهمان" ? "" : guestProfile().name;
   }
   async function resendSignupConfirmation() {
+    await initSupabase();
     var status = document.getElementById("rdAuthMessage");
     var emailInput = document.getElementById("rdEmail");
     var email = emailInput ? emailInput.value.trim() : "";
@@ -1138,6 +1141,7 @@
   }
 
   async function startLimitedSession(displayNameOverride) {
+    await initSupabase();
     var status = document.getElementById("rdAuthMessage");
     var button = document.getElementById("rdContinueGuest");
     var oldGuest = guestProfile();
@@ -1181,6 +1185,7 @@
 
   async function submitUpgradeEmail(event) {
     event.preventDefault();
+    await initSupabase();
     var status = document.getElementById("rdUpgradeMessage");
     var emailInput = document.getElementById("rdUpgradeEmail");
     var email = emailInput.value.trim();
@@ -1221,6 +1226,7 @@
 
   async function submitUpgradePassword(event) {
     event.preventDefault();
+    await initSupabase();
     var status = document.getElementById("rdPasswordMessage");
     var password = document.getElementById("rdNewPassword").value;
     var confirm = document.getElementById("rdConfirmPassword").value;
@@ -1268,6 +1274,7 @@
 
   async function submitAuth(event) {
     event.preventDefault();
+    await initSupabase();
     var status = document.getElementById("rdAuthMessage");
     var email = document.getElementById("rdEmail").value.trim();
     var password = document.getElementById("rdPassword").value;
@@ -1362,8 +1369,14 @@
       loadContinueCard();
     }
   }
-  async function initSupabase() {
-    if (!isCloudReady()) return;
+  function initSupabase() {
+    if (!isCloudReady()) return Promise.resolve(false);
+    if (supabaseInitPromise) return supabaseInitPromise;
+    supabaseInitPromise = initializeSupabase();
+    return supabaseInitPromise;
+  }
+
+  async function initializeSupabase() {
     try {
       if (!window.supabase) {
         await new Promise(function (resolve, reject) {
@@ -1412,7 +1425,10 @@
       message(status, "اتصال به سرویس حساب کاربری برقرار نشد. یادداشت‌ها همچنان روی مرورگر حفظ می‌شوند.", true);
       updateAccountModal();
       loadDashboard();
+      supabaseInitPromise = null;
+      return false;
     }
+    return true;
   }
   function handleTrackedClick(event) {
     var target = event.target;
@@ -1470,31 +1486,43 @@
       var detail = document.getElementById("chapterDetail");
       if (detail) noteObserver.observe(detail, { childList: true, subtree: true });
     }
+    // ثبت محلی پیشرفت از همان ابتدای صفحه فعال می‌ماند؛ منتظر SDK ابری نمی‌مانیم.
+    if (isLessonPage()) {
+      var scrollTimer = null;
+      window.addEventListener("scroll", function () {
+        if (scrollTimer) clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(function () { saveProgress(); }, 900);
+      }, { passive: true });
+      window.addEventListener("pagehide", function () { saveProgress(); });
+      document.addEventListener("visibilitychange", function () {
+        if (document.visibilityState === "hidden") saveProgress();
+      });
+    }
 
-    // ابتدا نشست حساب را بازیابی می‌کنیم تا رویداد نخست به کاربر درست نسبت داده شود.
-    initSupabase().then(function () {
-      mountNotesPanel();
-      if (isLessonPage()) {
-        eventRecord("lesson_opened", { unit: new URLSearchParams(location.search).get("unit") });
-        saveProgress();
-        restoreLessonProgress();
-        var scrollTimer = null;
-        window.addEventListener("scroll", function () {
-          if (scrollTimer) clearTimeout(scrollTimer);
-          scrollTimer = setTimeout(function () { saveProgress(); }, 900);
-        }, { passive: true });
-        window.addEventListener("pagehide", function () { saveProgress(); });
-        document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") saveProgress(); });
-      } else {
-        eventRecord("page_opened", { page: location.pathname });
-      }
-      loadContinueCard();
-    }).catch(function () {
-      // حتی در صورت خطای بازیابی نشست، حالت مهمان باید قابل استفاده بماند.
-      mountNotesPanel();
-      eventRecord(isLessonPage() ? "lesson_opened" : "page_opened", { page: location.pathname });
-      loadContinueCard();
-    });
+    // خدمات ابری پس از نمایش محتوای اصلی و در زمان بیکاری مرورگر آغاز می‌شوند.
+    var startAccountServices = function () {
+      initSupabase().then(function () {
+        mountNotesPanel();
+        if (isLessonPage()) {
+          eventRecord("lesson_opened", { unit: new URLSearchParams(location.search).get("unit") });
+          saveProgress();
+          restoreLessonProgress();
+        } else {
+          eventRecord("page_opened", { page: location.pathname });
+        }
+        loadContinueCard();
+      }).catch(function () {
+        // حتی در صورت خطای بازیابی نشست، حالت مهمان باید قابل استفاده بماند.
+        mountNotesPanel();
+        eventRecord(isLessonPage() ? "lesson_opened" : "page_opened", { page: location.pathname });
+        loadContinueCard();
+      });
+    };
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(startAccountServices, { timeout: 1800 });
+    } else {
+      window.setTimeout(startAccountServices, 900);
+    }
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

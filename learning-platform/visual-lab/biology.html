@@ -8,7 +8,8 @@
 <title>آزمایش انتقال پیام عصبی | آزمایشگاه دیداری دانافراز</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
 <link rel="icon" type="image/jpeg" href="../assets/images/danafaraz-logo.jpg?v=20261224-logo-jpg-6">
 <link rel="stylesheet" href="../assets/css/brand-system.css?v=20261224-version-system-5">
 <style>
@@ -258,8 +259,8 @@ body.experiment-page .bottom-actions p{font-weight:800}
 <script type="importmap">
 {
  "imports": {
-  "three": "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/three.module.js",
-  "three/addons/": "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/addons/"
+  "three": "/learning-platform/assets/vendor/three/three.module.js",
+  "three/addons/": "/learning-platform/assets/vendor/three/addons/"
  }
 }
 </script>\n</head>
@@ -832,7 +833,38 @@ body.experiment-page .bottom-actions p{font-weight:800}
 })();
 </script>
 <script src="../assets/js/app-config.js?v=20261222-danafaraz-lab-1"></script>
-<script src="../assets/js/auth-activity.js?v=20261230-resume-card-guard-1" defer></script>
-<script type="module" src="../assets/js/visual-lab-3d.js?v=20261228-3d-2"></script>
+<script src="../assets/js/auth-activity.js?v=20261230-idle-start-2" defer></script>
+<script type="module">
+(() => {
+  let started = false;
+  const start3D = () => {
+    if (started) return;
+    started = true;
+    import("/learning-platform/assets/js/visual-lab-3d.js?v=20261230-lazy-3d-2").catch(error => {
+      console.error("Visual Lab 3D module could not start:", error);
+      document.querySelectorAll("[id$='-3d-status']").forEach(status => {
+        status.textContent = "بارگذاری بخش سه‌بعدی انجام نشد؛ محتوای تعاملی دوبعدی همچنان در دسترس است.";
+        status.dataset.state = "error";
+        status.dataset.moduleError = String(error && (error.message || error) || "unknown");
+        status.classList.remove("is-hidden");
+      });
+    });
+  };
+  document.querySelectorAll("[data-lab-tab]").forEach(tab => {
+    tab.addEventListener("click", start3D, { once: true });
+    tab.addEventListener("focus", start3D, { once: true });
+  });
+  const stage = document.querySelector(".lab-panel.active .three-stage") || document.querySelector(".three-stage");
+  if ("IntersectionObserver" in window && stage) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        observer.disconnect();
+        start3D();
+      }
+    }, { rootMargin: "220px 0px" });
+    observer.observe(stage);
+  }
+})();
+</script>
 </body>
 </html>
