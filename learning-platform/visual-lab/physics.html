@@ -259,8 +259,8 @@ body.experiment-page .bottom-actions p{font-weight:800}
 <script type="importmap">
 {
  "imports": {
-  "three": "../assets/vendor/three/three.module.js",
-  "three/addons/": "../assets/vendor/three/addons/"
+  "three": "/learning-platform/assets/vendor/three/three.module.js",
+  "three/addons/": "/learning-platform/assets/vendor/three/addons/"
  }
 }
 </script>\n</head>
@@ -840,7 +840,7 @@ body.experiment-page .bottom-actions p{font-weight:800}
   const start3D = () => {
     if (started) return;
     started = true;
-    import("../assets/js/visual-lab-3d.js?v=20261230-lazy-3d-1").catch(error => {
+    import("/learning-platform/assets/js/visual-lab-3d.js?v=20261230-lazy-3d-2").catch(error => {
       console.error("Visual Lab 3D module could not start:", error);
       document.querySelectorAll("[id$='-3d-status']").forEach(status => {
         status.textContent = "بارگذاری بخش سه‌بعدی انجام نشد؛ محتوای تعاملی دوبعدی همچنان در دسترس است.";
