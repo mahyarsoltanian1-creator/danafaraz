@@ -116,52 +116,7 @@ window.DanaFarazCourseContent = Object.assign(window.DanaFarazCourseContent || {
             "question": "آیا شکل بازِ سه‌پاره‌خطی چندضلعی است؟",
             "answer": "خیر؛ چندضلعی باید بسته باشد.",
             "answerExplanation": "چندضلعی شکل بسته‌ای است که از پاره‌خط‌های مستقیم ساخته شده است.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s01_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s01_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «چندضلعی‌ها و تقارن» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "Academ چندضلعی‌های منتظم ۲۴-۷ و ۲۴-۱ با شمارش و محور تقارن؛ تصویر مرتبط با «چندضلعی‌ها و تقارن».",
-                "sourceTitle": "Academ Regular polygons 24-7 and 24-1 with enumeration and symmetry axis.svg",
-                "sourceDescription": "Twenty-four dashed segments are the sides of a convex polygon, which is regular. Twenty-four of its diagonals are drawn. Each of them divides up the boundary of the convex polygon into 7 and 17 sides. These diagonals are the sides of a regular star polygon denoted by {24;7} in Schläfli notation.",
-                "credit": "Baelde",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Academ_Regular_polygons_24-7_and_24-1_with_enumeration_and_symmetry_axis.svg",
-                "searchTitleEn": "Polygons, Polygons, and Symmetry",
-                "labelsFa": [
-                  {
-                    "en": "Academ Regular polygons 24-7 and 24-1 with enumeration and symmetry axis.svg",
-                    "fa": "Academ چندضلعی‌های منتظم ۲۴-۷ و ۲۴-۱ با شمارش و محور تقارن"
-                  }
-                ],
-                "sha1": "d20e9120c80495c07f681a8262dabbf47dbf3517",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s01_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s01_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «چندضلعی‌ها و تقارن» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "چندضلعی شکل ۳ گرونبام؛ تصویر مرتبط با «چندضلعی‌ها و تقارن».",
-                "sourceTitle": "Polygon fig3 gruenbaum.png",
-                "sourceDescription": "Fig. 3. Illustration of some of the polygons with high symmetry; shown is the case of hexagons. Isogonal polygons are shown in parts (a), (b), (c). Isotoxal polygons(in which all edges form one orbit under symmetries) are shown in parts (b), (c),(d). Representatives of the various shapes that isogonal or isotoxal hexagons can assume are illustrated. Regular polygons are indicated by their Schlafli symbol {n/d}.",
-                "credit": "Tomruen",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Polygon_fig3_gruenbaum.png",
-                "searchTitleEn": "Polygons, Polygons, and Symmetry",
-                "labelsFa": [
-                  {
-                    "en": "Polygon fig3 gruenbaum.png",
-                    "fa": "چندضلعی شکل ۳ گرونبام"
-                  }
-                ],
-                "sha1": "6aaa404a21a810cecd03f7506e5df7311d532b62",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           },
           {
             "title": "توازی و تعامد",
@@ -200,28 +155,6 @@ window.DanaFarazCourseContent = Object.assign(window.DanaFarazCourseContent || {
                 ],
                 "sha1": "89539dc03ac157345b8c65dcef867216b3987622",
                 "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch03_s03_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch03_s03_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «چهارضلعی‌ها» از فصل «چندضلعی‌ها» در کتاب «ریاضی هشتم»",
-                "caption": "ثبت‌نام‌شده-یا-ثبت‌نام‌شده؛ تصویر مرتبط با «چهارضلعی‌ها».",
-                "sourceTitle": "Inscritto-o-inscritto.jpg",
-                "sourceDescription": "in the geometric rhythm we want to use only the inscribed quadrilaterals https://isawi.blogspot.com/",
-                "credit": "Hasanisawi",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Inscritto-o-inscritto.jpg",
-                "searchTitleEn": "Polygons, quadrilaterals",
-                "labelsFa": [
-                  {
-                    "en": "Inscritto-o-inscritto.jpg",
-                    "fa": "ثبت‌نام‌شده-یا-ثبت‌نام‌شده"
-                  }
-                ],
-                "sha1": "a38f6a68d7100dc3f5b3cf126aa7bf3076c14cf9",
-                "afterSentence": 2,
                 "imageTitleTranslated": true
               }
             ]
@@ -367,52 +300,7 @@ window.DanaFarazCourseContent = Object.assign(window.DanaFarazCourseContent || {
             "question": "در معادله ‎۲x−۷=۹ ابتدا چه کاری انجام می‌دهیم؟",
             "answer": "۷ را به هر دو طرف اضافه می‌کنیم؛ سپس ‎x=۸.",
             "answerExplanation": "معادله تساوی‌ای است که در آن عدد یا عبارتی مجهول وجود دارد.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch04_s04_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch04_s04_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «معادله» از فصل «جبر و معادله» در کتاب «ریاضی هشتم»",
-                "caption": "مرجع جامع جبر و معادلات WDL2844؛ تصویر مرتبط با «معادله».",
-                "sourceTitle": "Comprehensive Reference on Algebra and Equations WDL2844.jpg",
-                "sourceDescription": "This manuscript is a didactic work on arithmetic and algebra, composed in versified form, as a qasīda of 59 verses. It was composed by Ibn al-Hā’im al-Fardī in 1402 (804 A.H.). The beginning of the work also names ‛Alī b. ‛Abd al-Samad al-Muqrī al-Mālikī (died Dhu al-Ḥijja 1381 [782 A.H.]), a scholar and teacher who had come to Egypt and taught at the ‛Amr b. ‛As madrasa for several years. The main part of the qasīda begins by introducing and defining key terms in arithmetic and algebra, including the square root ( jadhr ), square ( māl ), cube ( ka‛b , muka‛ab ), and others. The four basic operations of addition ( jam ), subtraction ( tarh ), multiplication ( darb ), and division ( taqsīm ) then are introduced. The work then lists six standard problems in algebra and arithmetic. The manuscript was copied in 1882 (1299 A.H.) by a scribe named ‛Abd al-Fattāh, from a copy made by his teach",
-                "credit": "Ibn al-Hā’im al-Fardī (753-815 AH / 1352-1412 AD)",
-                "license": "Public domain",
-                "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-                "source": "https://commons.wikimedia.org/wiki/File:Comprehensive_Reference_on_Algebra_and_Equations_WDL2844.jpg",
-                "searchTitleEn": "Algebra and equations, equations",
-                "labelsFa": [
-                  {
-                    "en": "Comprehensive Reference on Algebra and Equations WDL2844.jpg",
-                    "fa": "مرجع جامع جبر و معادلات WDL2844"
-                  }
-                ],
-                "sha1": "e0365a98d4edc340dec74c5101b667c8402bef63",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch04_s04_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch04_s04_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «معادله» از فصل «جبر و معادله» در کتاب «ریاضی هشتم»",
-                "caption": "دو دستگاه ناسازگار متشکل از سه معادله خطی - انیمیشن صفحات عمود بر ردیف؛ تصویر مرتبط با «معادله».",
-                "sourceTitle": "Two inconsistent systems of three linear equations - row normal planes animation.gif",
-                "sourceDescription": "Animated geometric illustration of two inconsistent systems of three linear equations in three variables. Each equation is shown as a row normal plane in three-dimensional space. The animation shows two different ways a system can have no solution: in one case, two planes are parallel and distinct; in the other, the first two planes intersect in a line while the third plane is parallel to that line and does not contain it. Row operations change the planes while preserving the solution set, which remains empty. The animation was created to illustrate the consistency section of the English Wikipedia article System of linear equations.",
-                "credit": "Eteri byazrova",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Two_inconsistent_systems_of_three_linear_equations_-_row_normal_planes_animation.gif",
-                "searchTitleEn": "Algebra and equations, equations",
-                "labelsFa": [
-                  {
-                    "en": "Two inconsistent systems of three linear equations - row normal planes animation.gif",
-                    "fa": "دو دستگاه ناسازگار متشکل از سه معادله خطی - انیمیشن صفحات عمود بر ردیف"
-                  }
-                ],
-                "sha1": "994e3cb2a00dfaa1acc7b39921147365f7301130",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           }
         ],
         "example": "معادلهٔ ‎۳(x+۲)−۲x=۱۱‎ را حل می‌کنیم: ابتدا پرانتز را باز می‌کنیم، ‎۳x+۶−۲x=۱۱‎؛ سپس ‎x+۶=۱۱‎ و در نتیجه ‎x=۵‎. با جای‌گذاری ۵ در عبارت اولیه، دو طرف برابر می‌شوند.",
@@ -459,52 +347,7 @@ window.DanaFarazCourseContent = Object.assign(window.DanaFarazCourseContent || {
             "question": "بردار ‎(۰،۴) در کدام راستا قرار دارد؟",
             "answer": "در راستای عمودی.",
             "answerExplanation": "در صفحهٔ مختصات، بردار واحد افقی و عمودی به‌ترتیب یک واحد جابه‌جایی در راستای محورهای x و y را نشان می‌دهند.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch05_s03_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch05_s03_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «بردارهای واحد مختصات» از فصل «بردار و مختصات» در کتاب «ریاضی هشتم»",
-                "caption": "میدان برداری و مسیرهای یک چرخه حدی ساده؛ تصویر مرتبط با «بردارهای واحد مختصات».",
-                "sourceTitle": "Vector field and trajectories of a simple limit cycle.svg",
-                "sourceDescription": "The vector field and some trajectories of the system: x ˙ = x − y − x ( x 2 + y 2 ) y ˙ = x + y − y ( x 2 + y 2 ) This system of differential equations can be converted to polar coordinates r and θ as follows: r ˙ = r ( 1 − r 2 ) θ ˙ = 1 The system has limit cycle of unit circle around the origin of x-y (or r-θ ) phase plane.",
-                "credit": "Yapparina",
-                "license": "CC0",
-                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-                "source": "https://commons.wikimedia.org/wiki/File:Vector_field_and_trajectories_of_a_simple_limit_cycle.svg",
-                "searchTitleEn": "Vector and coordinates, unit vectors of coordinates",
-                "labelsFa": [
-                  {
-                    "en": "Vector field and trajectories of a simple limit cycle.svg",
-                    "fa": "میدان برداری و مسیرهای یک چرخه حدی ساده"
-                  }
-                ],
-                "sha1": "f278332098fdcd22aa94a6ca5367a4d75baedceb",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch05_s03_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch05_s03_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «بردارهای واحد مختصات» از فصل «بردار و مختصات» در کتاب «ریاضی هشتم»",
-                "caption": "مولفه‌های دکارتی بردار؛ تصویر مرتبط با «بردارهای واحد مختصات».",
-                "sourceTitle": "Vector-cartesian-components.svg",
-                "sourceDescription": "Showing the conventions for using unit vectors on a 3D Cartesian coordinate system.",
-                "credit": "No machine-readable author provided. Uranther assumed (based on copyright claims).",
-                "license": "CC BY-SA 3.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Vector-cartesian-components.svg",
-                "searchTitleEn": "Vector and coordinates, unit vectors of coordinates",
-                "labelsFa": [
-                  {
-                    "en": "Vector-cartesian-components.svg",
-                    "fa": "مولفه‌های دکارتی بردار"
-                  }
-                ],
-                "sha1": "41680ff9f068f971143589647bfece55724d9e39",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           }
         ],
         "example": "اگر برداری از نقطهٔ ‎(۱،۲)‎ به نقطهٔ ‎(۴،۶)‎ برود، مؤلفه‌های آن ‎(۳،۴)‎ است؛ سه واحد به راست و چهار واحد به بالا. اندازهٔ بردار از رابطهٔ فیثاغورس به دست می‌آید: ‎√(۳²+۴²)=۵‎.",
@@ -553,28 +396,6 @@ window.DanaFarazCourseContent = Object.assign(window.DanaFarazCourseContent || {
             "answer": "خیر؛ محیط برابر به‌تنهایی شکل را تعیین نمی‌کند.",
             "answerExplanation": "دو شکل هم‌نهشت‌اند اگر بتوان آن‌ها را با جابه‌جایی، چرخش یا بازتاب بر هم منطبق کرد؛",
             "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch06_s03_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch06_s03_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «مثلث‌های هم‌نهشت» از فصل «مثلث» در کتاب «ریاضی هشتم»",
-                "caption": "قضیه مثلث سالو؛ تصویر مرتبط با «مثلث‌های هم‌نهشت».",
-                "sourceTitle": "Sallows triangle theorem.svg",
-                "sourceDescription": "Visual proof of Lee Sallows's triangle theorem by CMG Lee. 1. Lines from midpoints of edges of length a , b and c (circles) to the opposite vertex split the triangle into 6 regions. 2. Each region is rotated 90 degrees outwards about its hinge, yielding 3 congruent triangles with sides equal and perpendicular to the line segments between the original triangle's vertices and its centroid (2 x , 2 y and 2 z ). 3. The process can be repeated on each smaller triangle. 4. Each resulting triangle has sides a /3, b /3 and c /3, similar to but 1/9 the area of the original.",
-                "credit": "Cmglee",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Sallows_triangle_theorem.svg",
-                "searchTitleEn": "Triangle, congruent triangles",
-                "labelsFa": [
-                  {
-                    "en": "Sallows triangle theorem.svg",
-                    "fa": "قضیه مثلث سالو"
-                  }
-                ],
-                "sha1": "c0382dabaf1f43c6f38d457c46e4167822dacc6f",
-                "afterSentence": 0,
-                "imageTitleTranslated": true
-              },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch06_s03_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch06_s03_02.webp",
@@ -637,30 +458,7 @@ window.DanaFarazCourseContent = Object.assign(window.DanaFarazCourseContent || {
             "question": "‎(−۲)³ چه مقداری دارد؟",
             "answer": "‎−۸.",
             "answerExplanation": "توان روشی کوتاه برای نمایش ضرب تکراری یک عدد در خودش است.",
-            "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch07_s01_02.webp",
-                "alt": "تصویر آموزشی مرتبط با «توان» از فصل «توان و جذر» در کتاب «ریاضی هشتم»",
-                "caption": "ماشین‌حساب HP-15C، روشن، نمایش جذر 88 (24623476512)؛ تصویر مرتبط با «توان».",
-                "sourceTitle": "HP-15C calculator, power on, showing square root of 88 (24623476512).jpg",
-                "sourceDescription": "A well-used HP-15C from 1988 that can still tackle daily calculating chores.",
-                "credit": "striegel",
-                "license": "CC BY 2.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-                "source": "https://commons.wikimedia.org/wiki/File:HP-15C_calculator,_power_on,_showing_square_root_of_88_(24623476512).jpg",
-                "searchTitleEn": "Power and root, power",
-                "labelsFa": [
-                  {
-                    "en": "HP-15C calculator, power on, showing square root of 88 (24623476512).jpg",
-                    "fa": "ماشین‌حساب HP-15C، روشن، نمایش جذر 88 (24623476512)"
-                  }
-                ],
-                "sha1": "f48069d486b5aa1591f5fe8253f2647fc5d37040",
-                "afterSentence": 2,
-                "imageTitleTranslated": true
-              }
-            ]
+            "visuals": []
           },
           {
             "title": "تقسیم عددهای توان‌دار",
@@ -801,28 +599,6 @@ window.DanaFarazCourseContent = Object.assign(window.DanaFarazCourseContent || {
             "answer": "۶۰ درجه.",
             "answerExplanation": "زاویهٔ محاطی رأسش روی محیط دایره قرار دارد و دو ضلع آن وترند.",
             "visuals": [
-              {
-                "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s03_01.webp",
-                "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s03_01.webp",
-                "alt": "تصویر آموزشی مرتبط با «زاویه‌های محاطی» از فصل «دایره» در کتاب «ریاضی هشتم»",
-                "caption": "دایره محاطی در مثلث؛ تصویر مرتبط با «زاویه‌های محاطی».",
-                "sourceTitle": "Inscribed circle in a triangle.png",
-                "sourceDescription": "Inscribed circle in a triangle ABC with angles alpha, beta and gamma.",
-                "credit": "Colifom",
-                "license": "CC0",
-                "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-                "source": "https://commons.wikimedia.org/wiki/File:Inscribed_circle_in_a_triangle.png",
-                "searchTitleEn": "Circle, inscribed angles",
-                "labelsFa": [
-                  {
-                    "en": "Inscribed circle in a triangle.png",
-                    "fa": "دایره محاطی در مثلث"
-                  }
-                ],
-                "imageTitleTranslated": true,
-                "sha1": "e4a48e217782a2c55a67f5d3e73fb20080fa70f1",
-                "afterSentence": 0
-              },
               {
                 "src": "../assets/images/lesson-library/middle-school/8_math_ch09_s03_02.webp",
                 "localPath": "learning-platform/assets/images/lesson-library/middle-school/8_math_ch09_s03_02.webp",
@@ -1276,70 +1052,6 @@ window.DanaFarazCourseContent = Object.assign(window.DanaFarazCourseContent || {
             "answerExplanation": "در تغییر فیزیکی، شکل، اندازه یا حالت ماده عوض می‌شود، اما نوع مادهٔ سازنده تغییر اساسی نمی‌کند.",
             "visuals": [
               {
-                "src": "../assets/images/lesson-library/8-science/ch02-s01-01.png",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s01-01.png",
-                "alt": "تغییر فیزیکی و شیمیایی — Chemical and physical change after reclamation.png",
-                "caption": "نمای تصویری مرتبط با «تغییر فیزیکی و شیمیایی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Chemical and physical change after reclamation.png",
-                "sourceDescription": "Annotated diagrams show how reclamation affects the groundwater. Modified from Jiao and Post (2019)",
-                "credit": "Gabriel HY Lam",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Chemical_and_physical_change_after_reclamation.png",
-                "labelsFa": [
-                  {
-                    "en": "Physical change",
-                    "fa": "تغییر فیزیکی"
-                  },
-                  {
-                    "en": "Chemical change",
-                    "fa": "تغییر شیمیایی"
-                  },
-                  {
-                    "en": "Melting",
-                    "fa": "ذوب"
-                  },
-                  {
-                    "en": "Rusting",
-                    "fa": "زنگ‌زدگی"
-                  }
-                ],
-                "sha1": "63078521f167cf7f53b3494d9471135045799398",
-                "afterSentence": 0
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch02-s01-02.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s01-02.jpg",
-                "alt": "تغییر فیزیکی و شیمیایی — Microbial influence and physical-chemical destruction of stone.JPG",
-                "caption": "نمای تصویری مرتبط با «تغییر فیزیکی و شیمیایی»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "Microbial influence and physical-chemical destruction of stone.JPG",
-                "sourceDescription": "Microbial influence and physical-chemical destruction of naturalstone with loss of substance (surface spalling)",
-                "credit": "Lysippos",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:Microbial_influence_and_physical-chemical_destruction_of_stone.JPG",
-                "labelsFa": [
-                  {
-                    "en": "Physical change",
-                    "fa": "تغییر فیزیکی"
-                  },
-                  {
-                    "en": "Chemical change",
-                    "fa": "تغییر شیمیایی"
-                  },
-                  {
-                    "en": "Melting",
-                    "fa": "ذوب"
-                  },
-                  {
-                    "en": "Rusting",
-                    "fa": "زنگ‌زدگی"
-                  }
-                ],
-                "sha1": "66412f79a75c187604784073fa95493e79c90ef9",
-                "afterSentence": 2
-              },
-              {
                 "src": "../assets/images/lesson-library/8-science/ch02-s01-03.jpg",
                 "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s01-03.jpg",
                 "alt": "تغییر فیزیکی و شیمیایی — Physical, chemical and biological weathering of a rock - geograph.org.uk - 4979954.jpg",
@@ -1486,38 +1198,6 @@ window.DanaFarazCourseContent = Object.assign(window.DanaFarazCourseContent || {
                 ],
                 "sha1": "f6958fa8ee05b530b133b7595877500d70b315be",
                 "afterSentence": 0
-              },
-              {
-                "src": "../assets/images/lesson-library/8-science/ch02-s03-02.jpg",
-                "localPath": "learning-platform/assets/images/lesson-library/8-science/ch02-s03-02.jpg",
-                "alt": "واکنش‌دهنده و فرآورده — EntropyFirstGraph.jpg",
-                "caption": "نمای تصویری مرتبط با «واکنش‌دهنده و فرآورده»؛ جزئیات آن را با توضیح همین بخش مقایسه کن.",
-                "sourceTitle": "EntropyFirstGraph.jpg",
-                "sourceDescription": "An entropy-first (statistical) thermodynamics [ 1 ] introductory schematic, starting simply with number of state-choices W for a complex system based on available information. This is used to define uncertainty S (AKA entropy) in either information units and/or in the historical units of joules/kelvin using the equation on Ludwig Boltzmann's tomb. Predictions here are driven by the uncertainty slopes, i.e. the intensive variables (like reciprocal temperature or coldness -∞ ≤ 1/T ≤ +∞) which are defined by taking deriviatives of S with respect to extensive state variables like energy E, volume V, or number of particles N. The bottom row shows elementary applications of each uncertainty slope,",
-                "credit": "P. Fraundorf",
-                "license": "CC BY-SA 4.0",
-                "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-                "source": "https://commons.wikimedia.org/wiki/File:EntropyFirstGraph.jpg",
-                "labelsFa": [
-                  {
-                    "en": "Reactants",
-                    "fa": "واکنش‌دهنده‌ها"
-                  },
-                  {
-                    "en": "Products",
-                    "fa": "فرآورده‌ها"
-                  },
-                  {
-                    "en": "Chemical equation",
-                    "fa": "معادلهٔ شیمیایی"
-                  },
-                  {
-                    "en": "Conservation of mass",
-                    "fa": "پایستگی جرم"
-                  }
-                ],
-                "sha1": "95d4d25a8cd1f4f011c902994557461ea97a38a1",
-                "afterSentence": 2
               },
               {
                 "src": "../assets/images/lesson-library/8-science/ch02-s03-03.jpg",
