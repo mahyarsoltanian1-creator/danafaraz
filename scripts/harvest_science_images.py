@@ -152,6 +152,7 @@ def is_blocked_topic(*values: str) -> bool:
         "prawn", "brabazon", "river is dying", "grazing incidence", "x-ray telescope",
         # Previously identified off-topic or misleading items in school lessons.
         "chemical and physical change after reclamation",
+        "microbial influence and physical-chemical destruction of stone",
         "entropyfirstgraph",
         "laron syndrome",
         "tetrons",
