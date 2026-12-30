@@ -17,7 +17,10 @@
 3. در Project Settings → API، مقدار Project URL و کلید عمومی `anon / publishable` را کپی کن.
 4. فایل `assets/js/app-config.js` را باز کن و مقدارها را در `supabaseUrl` و `supabaseAnonKey` قرار بده.
 5. در بخش Authentication، ورود با Email را فعال کن و گزینهٔ تأیید ایمیل را روشن نگه دار.
-6. در Authentication → URL Configuration، نشانی اصلی سایت را روی `https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/` بگذار و همین نشانی را در فهرست Redirect URLs هم اضافه کن. این نشانی باید با مسیر واقعی GitHub Pages یکی باشد تا پس از کلیک روی ایمیل تأیید، کاربر به صفحهٔ ۴۰۴ نرود.
+6. در Authentication → URL Configuration، نشانی اصلی سایت (Site URL) را روی `https://danafaraz.mahyarsoltanian1.workers.dev/learning-platform/` بگذار. این نشانی، آدرس اصلی انتشار دانافراز روی Cloudflare Workers است. در فهرست Redirect URLs هر دو مسیر زیر را مجاز کن تا ورود و تأیید ایمیل از هر دو میزبان پشتیبانی شود:
+   - `https://danafaraz.mahyarsoltanian1.workers.dev/learning-platform/**`
+   - `https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/**`
+   مسیرهای بازگشت باید دقیقاً با میزبان و مسیر اجرای سایت مطابقت داشته باشند.
 7. در تنظیمات روش‌های ورود، گزینهٔ Anonymous Sign-ins را فعال کن تا ورود بدون ایمیل ممکن باشد.
 8. فایل `supabase/migrations/20261220_anonymous_access.sql` را اجرا کن تا ستون رضایت‌نامهٔ خبر ایمیلی و سیاست‌های پایهٔ دسترسی ساخته شوند. اگر از ساختار مدرسه هم استفاده می‌کنی، ابتدا `20261213_school_structure.sql` و سپس این migration را اجرا کن؛ دسترسی ناشناس به جدول‌های مدرسه محدود می‌ماند.
 9. فایل `supabase/migrations/20261222_anonymous_cloud_and_announcements.sql` را در SQL Editor اجرا کن. این migration دسترسی حساب‌های بدون ایمیل را فقط به ردیف‌های متعلق به خودشان در پروفایل، یادداشت‌ها، پیشرفت و فعالیت‌ها برمی‌گرداند و جدول خبرهای عمومی دانافراز را می‌سازد. این migration را پس از فایل‌های قبلی اجرا کن.
