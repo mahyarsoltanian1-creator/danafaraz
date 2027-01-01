@@ -376,12 +376,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 
     setStatus("در حال بارگذاری مدل سه‌بعدی قورباغه…", "loading");
     const loader = new GLTFLoader();
-    const modelUrl = new URL(
-      ["localhost", "127.0.0.1"].includes(window.location.hostname)
-        ? "../assets/models/anatomy/frog.glb"
-        : "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/models/anatomy/frog.glb",
-      window.location.href
-    );
+    const modelUrl = new URL("../assets/models/anatomy/frog.glb", window.location.href);
     modelUrl.searchParams.set("v", "20261228-anatomy-frog-1");
 
     loader.load(
