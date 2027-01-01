@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4.148.0/config-schema.json",
+  "name": "danafaraz",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./learning-platform",
+    "base_path": "/learning-platform",
+    "run_worker_first": false
+  }
+}
