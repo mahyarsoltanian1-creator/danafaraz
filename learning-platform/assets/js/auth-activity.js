@@ -128,7 +128,7 @@
     } catch (error) {}
   }
   async function syncLocalDataForUser(userId) {
-    if (!supabaseClient || !activeSession || !activeSession.user || !userId) return;
+    if (!supabaseClient || !activeSession || !activeSession.user || !userId) return false;
     var notePrefix = STORE + "note:" + userId + ":";
     var progressPrefix = STORE + "progress:" + userId + ":";
     var notes = [];
@@ -169,11 +169,11 @@
     }
     if (notes.length) {
       var noteResult = await supabaseClient.from("study_notes").upsert(notes, { onConflict: "user_id,note_key" });
-      if (noteResult.error) return;
+      if (noteResult.error) return false;
     }
     if (progress.length) {
       var progressResult = await supabaseClient.from("learning_progress").upsert(progress, { onConflict: "user_id,resource_key" });
-      if (progressResult.error) return;
+      if (progressResult.error) return false;
     }
     var events = safeRead("events:" + userId, []);
     var syncedCount = Number(safeRead("synced-event-count:" + userId, 0)) || 0;
@@ -193,11 +193,36 @@
         };
       });
       var eventResult = await supabaseClient.from("activity_events").insert(rows);
-      if (eventResult.error) return;
+      if (eventResult.error) return false;
       syncedCount += batch.length;
       safeWrite("synced-event-count:" + userId, syncedCount);
     }
+    return true;
   }
+
+  function syncLocalDataOncePerTab(userId) {
+    if (!userId) return;
+    var key = "danafaraz-local-sync-v1:" + userId;
+    try {
+      var lastSync = Number(sessionStorage.getItem(key)) || 0;
+      if (lastSync && Date.now() - lastSync < 10 * 60 * 1000) return;
+      if (sessionStorage.getItem(key + ":running") === "1") return;
+      sessionStorage.setItem(key + ":running", "1");
+    } catch (ignored) {}
+    syncLocalDataForUser(userId).then(function (ok) {
+      try {
+        sessionStorage.removeItem(key + ":running");
+        if (ok) sessionStorage.setItem(key, String(Date.now()));
+        else sessionStorage.removeItem(key);
+      } catch (ignored) {}
+    }).catch(function () {
+      try {
+        sessionStorage.removeItem(key + ":running");
+        sessionStorage.removeItem(key);
+      } catch (ignored) {}
+    });
+  }
+
   var upgradeRefreshInFlight = false;
   function refreshPendingUpgradeSession() {
     if (!supabaseClient || !activeSession || !activeSession.user ||
@@ -528,7 +553,8 @@
     var user = currentUser();
     var progress = safeRead("last-progress:" + user.id, null);
     if (hasCloudSession(user)) {
-      var result = await supabaseClient.from("learning_progress").select("*")
+      var result = await supabaseClient.from("learning_progress")
+        .select("resource_key,title,page_url,last_opened_at,scroll_ratio")
         .eq("user_id", user.id).order("last_opened_at", { ascending: false }).limit(1).maybeSingle();
       if (!result.error && result.data) progress = result.data;
     }
@@ -1378,11 +1404,9 @@
       loadAnnouncements();
       var result = await supabaseClient.auth.getSession();
       if (result.data) activeSession = result.data.session;
-      if (activeSession && activeSession.user) {
-        await syncLocalDataForUser(activeSession.user.id);
-      }
       supabaseClient.auth.onAuthStateChange(function (_event, session) {
         activeSession = session;
+        if (activeSession && activeSession.user) syncLocalDataOncePerTab(activeSession.user.id);
         updateAccountButton();
         updateAccountModal();
         loadDashboard();
@@ -1398,6 +1422,7 @@
       updateAccountButton();
       updateAccountModal();
       loadDashboard();
+      if (activeSession && activeSession.user) syncLocalDataOncePerTab(activeSession.user.id);
       refreshPendingUpgradeSession();
       if (activeSession) {
         flushEvents();

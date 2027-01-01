@@ -1,5 +1,5 @@
-import * as THREE from "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/three.module.js";
-import { OrbitControls } from "https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/vendor/three/addons/controls/OrbitControls.js";
+import * as THREE from "../vendor/three/three.module.js";
+import { OrbitControls } from "../vendor/three/addons/controls/OrbitControls.js";
 
 const DATA_URL = new URL("../data/periodic-table-source.json", import.meta.url).href + "?v=20261228-elements-118-1";
 const ISOTOPE_URL = new URL("../data/isotopes-2024.json", import.meta.url).href + "?v=20261228-isotopes-2024-1";

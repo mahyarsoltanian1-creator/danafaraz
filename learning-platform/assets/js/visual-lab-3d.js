@@ -1,11 +1,11 @@
-import * as THREE from "three";
-import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import * as THREE from "../vendor/three/three.module.js";
+import { OrbitControls } from "../vendor/three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "../vendor/three/addons/loaders/GLTFLoader.js";
 
 (() => {
   "use strict";
 
-  const modelBase = new URL("https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/models/visual-lab/");
+  const modelBase = new URL("../models/visual-lab/", import.meta.url);
   const configs = {
     physics: {
       canvas: "physics-3d-canvas",
@@ -467,7 +467,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       tab.addEventListener("click", () => {
         const key = tab.dataset.labTab;
         requestAnimationFrame(() => {
-          const viewer = viewers.get(key);
+          const viewer = viewers.get(key) || (configs[key] ? createViewer(key, configs[key]) : null);
           viewer?.resize?.();
           if (viewer?.renderer && viewer?.ready) viewer.renderer.render(viewer.scene, viewer.camera);
         });
@@ -490,7 +490,10 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
     }
 
     bindControls();
-    Object.entries(configs).forEach(([key, cfg]) => createViewer(key, cfg));
+    const initialKey = document.body.dataset.experimentPage ||
+      document.querySelector("[data-lab-tab][aria-selected='true']")?.dataset.labTab ||
+      "physics";
+    if (configs[initialKey]) createViewer(initialKey, configs[initialKey]);
     document.addEventListener("visibilitychange", () => {
       if (document.hidden) {
         viewers.forEach(viewer => {
