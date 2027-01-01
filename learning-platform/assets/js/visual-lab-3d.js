@@ -5,7 +5,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 (() => {
   "use strict";
 
-  const modelBase = new URL("https://mahyarsoltanian1-creator.github.io/danafaraz/learning-platform/assets/models/visual-lab/");
+  const modelBase = new URL("../models/visual-lab/", import.meta.url);
   const configs = {
     physics: {
       canvas: "physics-3d-canvas",
@@ -197,7 +197,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 
     setStatus(cfg.status, "در حال آماده‌سازی مدل سه‌بعدی…", "loading");
     loader.load(
-      (() => { const url = new URL(cfg.model, modelBase); url.searchParams.set("v", "20261228-assets-origin-1"); return url.href; })(),
+      (() => { const url = new URL(cfg.model, modelBase); url.searchParams.set("v", "20270101-local-model-origin-1"); return url.href; })(),
       gltf => {
         if (viewer.disposed) return;
         viewer.root = gltf.scene;
