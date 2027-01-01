@@ -488,6 +488,9 @@ function loadThreeEngine() {
         ensureViewer(key);
       });
     });
+    document.querySelectorAll("[data-open-experiment]").forEach(button => {
+      button.addEventListener("click", () => ensureViewer(button.dataset.openExperiment));
+    });
   }
 
   function ensureViewer(key) {
