@@ -1,6 +1,25 @@
-import * as THREE from "three";
-import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+let THREE;
+let OrbitControls;
+let GLTFLoader;
+let enginePromise = null;
+
+function loadThreeEngine() {
+  if (!enginePromise) {
+    enginePromise = Promise.all([
+      import("three"),
+      import("three/addons/controls/OrbitControls.js"),
+      import("three/addons/loaders/GLTFLoader.js")
+    ]).then(([three, orbit, gltf]) => {
+      THREE = three;
+      OrbitControls = orbit.OrbitControls;
+      GLTFLoader = gltf.GLTFLoader;
+    }).catch(error => {
+      enginePromise = null;
+      throw error;
+    });
+  }
+  return enginePromise;
+}
 
 (() => {
   "use strict";
@@ -40,7 +59,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
   };
 
   const viewers = new Map();
-  const loader = new GLTFLoader();
+  let loader = null;
   const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
 
   function setStatus(id, message, state = "info") {
@@ -243,14 +262,14 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
       }
     );
 
-    const render = () => {
+    viewer.render = () => {
       if (viewer.disposed || document.hidden) {
         viewer.pulseFrame = 0;
         return;
       }
       const panel = canvas.closest(".lab-panel");
       if (panel && !panel.classList.contains("active")) {
-        viewer.pulseFrame = requestAnimationFrame(render);
+        viewer.pulseFrame = 0;
         return;
       }
       const rect = canvas.getBoundingClientRect();
@@ -259,9 +278,9 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
         if (key === "biology" && viewer.pulse?.visible) animateImpulse(viewer, performance.now());
         renderer.render(scene, camera);
       }
-      viewer.pulseFrame = requestAnimationFrame(render);
+      viewer.pulseFrame = requestAnimationFrame(viewer.render);
     };
-    viewer.pulseFrame = requestAnimationFrame(render);
+    viewer.pulseFrame = requestAnimationFrame(viewer.render);
 
     return viewer;
   }
@@ -466,12 +485,32 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
     document.querySelectorAll("[data-lab-tab]").forEach(tab => {
       tab.addEventListener("click", () => {
         const key = tab.dataset.labTab;
-        requestAnimationFrame(() => {
-          const viewer = viewers.get(key);
-          viewer?.resize?.();
-          if (viewer?.renderer && viewer?.ready) viewer.renderer.render(viewer.scene, viewer.camera);
-        });
+        ensureViewer(key);
       });
+    });
+  }
+
+  function ensureViewer(key) {
+    const cfg = configs[key];
+    if (!cfg) return;
+    if (viewers.has(key)) {
+      const existing = viewers.get(key);
+      requestAnimationFrame(() => {
+        existing.resize?.();
+        if (!document.hidden && !existing.pulseFrame) existing.pulseFrame = requestAnimationFrame(existing.render);
+        if (existing.renderer && existing.ready) existing.renderer.render(existing.scene, existing.camera);
+      });
+      return;
+    }
+    setStatus(cfg.status, "در حال آماده‌سازی موتور سه‌بعدی…", "loading");
+    loadThreeEngine().then(() => {
+      if (!viewers.has(key)) {
+        loader ||= new GLTFLoader();
+        createViewer(key, cfg);
+      }
+    }).catch(error => {
+      console.error("Visual Lab engine failed to load:", error);
+      setStatus(cfg.status, "بارگذاری موتور سه‌بعدی ناموفق بود. صفحه را دوباره بارگذاری کن.", "error");
     });
   }
 
@@ -490,27 +529,17 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
     }
 
     bindControls();
-    Object.entries(configs).forEach(([key, cfg]) => createViewer(key, cfg));
+    const activeTab = document.querySelector("[data-lab-tab][aria-selected='true']");
+    ensureViewer(activeTab?.dataset.labTab || document.body.dataset.experimentPage || "physics");
     document.addEventListener("visibilitychange", () => {
-      if (document.hidden) {
-        viewers.forEach(viewer => {
+      viewers.forEach(viewer => {
+        if (document.hidden) {
           if (viewer.pulseFrame) cancelAnimationFrame(viewer.pulseFrame);
           viewer.pulseFrame = 0;
-        });
-      } else {
-        viewers.forEach(viewer => {
-          if (!viewer.pulseFrame && !viewer.disposed) {
-            const render = () => {
-              if (viewer.disposed) return;
-              viewer.pulseFrame = requestAnimationFrame(render);
-              viewer.controls.update();
-              if (viewer.key === "biology" && viewer.pulse?.visible) animateImpulse(viewer, performance.now());
-              viewer.renderer.render(viewer.scene, viewer.camera);
-            };
-            viewer.pulseFrame = requestAnimationFrame(render);
-          }
-        });
-      }
+        } else if (viewer.canvas.closest(".lab-panel")?.classList.contains("active")) {
+          if (!viewer.pulseFrame) viewer.pulseFrame = requestAnimationFrame(viewer.render);
+        }
+      });
     });
   }
 
