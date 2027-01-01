@@ -164,9 +164,8 @@
     if (preferenceRaw !== null) {
       var preference = false;
       try { preference = JSON.parse(preferenceRaw) === true; } catch (ignored) {}
-      var preferenceResult = await supabaseClient.from("profiles")
+      await supabaseClient.from("profiles")
         .update({ product_updates_opt_in: preference }).eq("id", userId);
-      if (preferenceResult.error) return false;
     }
     if (notes.length) {
       var noteResult = await supabaseClient.from("study_notes").upsert(notes, { onConflict: "user_id,note_key" });
