@@ -1,0 +1,11 @@
+# Browser-side caching for static resources.
+# HTML pages remain on Cloudflare's default revalidation policy.
+
+/learning-platform/assets/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/learning-platform/data/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/learning-platform/visual-lab/periodic-table/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
